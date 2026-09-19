@@ -2,7 +2,7 @@
 """
 generate_report_v1.py
 
-Takes one or more detect_evolution_v1.py output files (evolution_v1_<domain>.json)
+Takes one or more detect_evolution_v1.py output files (evolution_v1_<domain>_tree.json)
 and generates a single self-contained HTML dashboard: a page per domain, each
 showing the classification-by-year line chart and a full sortable,
 filterable table of every signal change -- including the fuller evidence
@@ -11,7 +11,7 @@ for opportunity_granted / look_into cases) that the milestone-based version
 didn't have.
 
 Usage:
-    python generate_report_v1.py evolution_v1_coinbase.com.json evolution_v1_chase.com.json -o report.html
+    python generate_report_v1.py evolution_v1_coinbase.com.json evolution_v1_chase.com_tree.json -o report.html
     python generate_report_v1.py --dir . -o report.html    # auto-discovers evolution_v1_*.json in a folder
 
 Requires: no third-party Python packages. The generated HTML loads Chart.js
@@ -937,7 +937,7 @@ def main():
     parser = argparse.ArgumentParser(
         description="Generate a multi-domain HTML dashboard from chrome_signal_evolution.py outputs."
     )
-    parser.add_argument("files", nargs="*", help="Path(s) to evolution_<domain>.json files")
+    parser.add_argument("files", nargs="*", help="Path(s) to evolution_<domain>_tree.json files")
     parser.add_argument("--dir", default=None,
                          help="Directory to auto-discover evolution_*.json files in "
                               "(used instead of / in addition to explicit file paths)")
