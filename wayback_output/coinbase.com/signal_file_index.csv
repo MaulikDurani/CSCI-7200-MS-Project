@@ -1,0 +1,318 @@
+timestamp,category,signal,source,script_url,saved_file
+20191215103353,fingerprint_property,Audio stack signature,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,fingerprint_property,Audio stack signature,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20191215103353,fingerprint_property,Automation/webdriver flag,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,fingerprint_property,Automation/webdriver flag,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20181216002453,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtag/js?id=UA-32804181-1,wayback_output/coinbase.com/external/6bf6d49978af39b11769_ef68ec4e295f83b9e524.js
+20190115235753,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtag/js?id=UA-32804181-1,wayback_output/coinbase.com/external/00750899891fe7062fb2_ef68ec4e295f83b9e524.js
+20190115235753,fingerprint_property,Browser language(s),external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20191215103353,fingerprint_property,Browser language(s),external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20191215103353,fingerprint_property,Browser language(s),external,https://assets.coinbase.com/assets/main-9aabeeb333d7619508cf.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_95525e878ee538f275bf.js
+20200115233505,fingerprint_property,Browser language(s),external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20200115233505,fingerprint_property,Browser language(s),external,https://assets.coinbase.com/assets/main-b4620b6d7f585649d9b7.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_30300874920d3645c4d5.js
+20201216013413,fingerprint_property,Browser language(s),external,https://assets.coinbase.com/assets/main-9cc320a5d7ba6d64eac3.chunk.js,wayback_output/coinbase.com/external/908cbaf88080c3bd1821_419bed2b5bbc47ef36d5.js
+20210115111123,fingerprint_property,Browser language(s),external,https://assets.coinbase.com/assets/main-5dbb3b3d147218240371.chunk.js,wayback_output/coinbase.com/external/0919d5034dc4a7074539_87bf520019c13c905eef.js
+20211216005223,fingerprint_property,Browser language(s),external,https://assets.coinbase.com/assets/main-2a3e0e3cc422ac69105c.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_c676eb88cbda07933854.js
+20220115100458,fingerprint_property,Browser language(s),external,https://assets.coinbase.com/assets/main-ddccfba7a6fcdfb02385.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ede10e8c6a206df6f2c4.js
+20240115223440,fingerprint_property,Browser language(s),external,https://assets.coinbase.com/assets/cbcomponents-7ba14d15696f078f.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_2200ce66831d39da1b0c.js
+20241215163846,fingerprint_property,Browser language(s),external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,fingerprint_property,Browser language(s),external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,fingerprint_property,Browser language(s),external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20191215103353,fingerprint_property,CPU core count,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20191215103353,fingerprint_property,CPU core count,external,https://assets.coinbase.com/assets/main-9aabeeb333d7619508cf.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_95525e878ee538f275bf.js
+20200115233505,fingerprint_property,CPU core count,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20200115233505,fingerprint_property,CPU core count,external,https://assets.coinbase.com/assets/main-b4620b6d7f585649d9b7.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_30300874920d3645c4d5.js
+20231215223906,fingerprint_property,Client Hints (UA platform/version),external,https://assets.coinbase.com/assets/vendors~main-25b65c6479aee4f8.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_c7981add54313ff8211c.js
+20240115223440,fingerprint_property,Client Hints (UA platform/version),external,https://assets.coinbase.com/assets/vendors~main-82202e8befa7fa9d.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_6ddc7122206fdb1fed97.js
+20241215163846,fingerprint_property,Client Hints (UA platform/version),external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,fingerprint_property,Client Hints (UA platform/version),external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20191215103353,fingerprint_property,Device memory (RAM),external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,fingerprint_property,Device memory (RAM),external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20190115235753,fingerprint_property,Device pixel ratio,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20191215103353,fingerprint_property,Device pixel ratio,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20191215103353,fingerprint_property,Device pixel ratio,external,https://assets.coinbase.com/assets/main-9aabeeb333d7619508cf.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_95525e878ee538f275bf.js
+20200115233505,fingerprint_property,Device pixel ratio,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20200115233505,fingerprint_property,Device pixel ratio,external,https://assets.coinbase.com/assets/main-b4620b6d7f585649d9b7.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_30300874920d3645c4d5.js
+20231215223906,fingerprint_property,Device pixel ratio,external,https://assets.coinbase.com/assets/vendors~main-25b65c6479aee4f8.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_c7981add54313ff8211c.js
+20240115223440,fingerprint_property,Device pixel ratio,external,https://assets.coinbase.com/assets/vendors~main-82202e8befa7fa9d.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_6ddc7122206fdb1fed97.js
+20241215163846,fingerprint_property,Device pixel ratio,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,fingerprint_property,Device pixel ratio,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20191215103353,fingerprint_property,Do-Not-Track flag,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,fingerprint_property,Do-Not-Track flag,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20191215103353,fingerprint_property,Installed browser plugins,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20191215103353,fingerprint_property,Installed browser plugins,external,https://assets.coinbase.com/assets/main-9aabeeb333d7619508cf.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_95525e878ee538f275bf.js
+20200115233505,fingerprint_property,Installed browser plugins,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20200115233505,fingerprint_property,Installed browser plugins,external,https://assets.coinbase.com/assets/main-b4620b6d7f585649d9b7.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_30300874920d3645c4d5.js
+20190115235753,fingerprint_property,Keystroke-timing listener,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20211216005223,fingerprint_property,Keystroke-timing listener,external,https://assets.coinbase.com/assets/cds-646dd882d96f215c28ea.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_49dc4eef728ee32ad141.js
+20211216005223,fingerprint_property,Keystroke-timing listener,external,https://assets.coinbase.com/assets/vendors~main-d9ded2814ed991c4bd87.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_3be148173c2f3311e4ed.js
+20220115100458,fingerprint_property,Keystroke-timing listener,external,https://assets.coinbase.com/assets/cds-c356127555b64c3a50d9.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_a3e0a40d1083e3d39a1c.js
+20220115100458,fingerprint_property,Keystroke-timing listener,external,https://assets.coinbase.com/assets/vendors~main-62ea4558dc6efac53b4b.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ad3df71d4e6d02e68f3a.js
+20221216000911,fingerprint_property,Keystroke-timing listener,external,https://assets.coinbase.com/assets/cds-9aee888ef24ce16aaaf7.js,wayback_output/coinbase.com/external/5ce359fe9a59bbca6909_afe93878c9d34a1755cc.js
+20230115224106,fingerprint_property,Keystroke-timing listener,external,https://assets.coinbase.com/assets/cds-98286180016e59146593.js,wayback_output/coinbase.com/external/acd37ed6f8eac0ffd702_f8b03b171304ec849d52.js
+20231215223906,fingerprint_property,Keystroke-timing listener,external,https://assets.coinbase.com/assets/cds-a39697810141c01e.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_66025156595517833cf3.js
+20231215223906,fingerprint_property,Keystroke-timing listener,external,https://assets.coinbase.com/assets/vendors~main-25b65c6479aee4f8.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_c7981add54313ff8211c.js
+20240115223440,fingerprint_property,Keystroke-timing listener,external,https://assets.coinbase.com/assets/cds-1049282ed97b2aa2.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_d8d242dae2e2784c571f.js
+20240115223440,fingerprint_property,Keystroke-timing listener,external,https://assets.coinbase.com/assets/vendors~main-82202e8befa7fa9d.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_6ddc7122206fdb1fed97.js
+20241215163846,fingerprint_property,Keystroke-timing listener,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,fingerprint_property,Keystroke-timing listener,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,fingerprint_property,Keystroke-timing listener,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20191215103353,fingerprint_property,Media device enumeration (camera/mic),external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,fingerprint_property,Media device enumeration (camera/mic),external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20190115235753,fingerprint_property,Mouse-movement listener,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20211216005223,fingerprint_property,Mouse-movement listener,external,https://assets.coinbase.com/assets/vendors~main-d9ded2814ed991c4bd87.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_3be148173c2f3311e4ed.js
+20220115100458,fingerprint_property,Mouse-movement listener,external,https://assets.coinbase.com/assets/vendors~main-62ea4558dc6efac53b4b.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ad3df71d4e6d02e68f3a.js
+20231215223906,fingerprint_property,Mouse-movement listener,external,https://assets.coinbase.com/assets/vendors~main-25b65c6479aee4f8.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_c7981add54313ff8211c.js
+20240115223440,fingerprint_property,Mouse-movement listener,external,https://assets.coinbase.com/assets/vendors~main-82202e8befa7fa9d.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_6ddc7122206fdb1fed97.js
+20241215163846,fingerprint_property,Mouse-movement listener,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,fingerprint_property,Mouse-movement listener,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,fingerprint_property,Mouse-movement listener,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20241215163846,fingerprint_property,Network connection type,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,fingerprint_property,Network connection type,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,fingerprint_property,Network connection type,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20191215103353,fingerprint_property,OS platform string,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20191215103353,fingerprint_property,OS platform string,external,https://assets.coinbase.com/assets/main-9aabeeb333d7619508cf.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_95525e878ee538f275bf.js
+20200115233505,fingerprint_property,OS platform string,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20200115233505,fingerprint_property,OS platform string,external,https://assets.coinbase.com/assets/main-b4620b6d7f585649d9b7.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_30300874920d3645c4d5.js
+20221216000911,fingerprint_property,OS platform string,external,https://assets.coinbase.com/assets/vendorcontentful-d2ae3d7aa598e1dd1eff.js,wayback_output/coinbase.com/external/5ce359fe9a59bbca6909_e3cae7505c55144ef4b9.js
+20230115224106,fingerprint_property,OS platform string,external,https://assets.coinbase.com/assets/vendorcontentful-395d9b37b8b2bb81411e.js,wayback_output/coinbase.com/external/acd37ed6f8eac0ffd702_271230da974009e7f55c.js
+20231215223906,fingerprint_property,OS platform string,external,https://assets.coinbase.com/assets/vendorcontentful-4db9c1112be3be44.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_079afb8f4772ab9f5f57.js
+20231215223906,fingerprint_property,OS platform string,external,https://assets.coinbase.com/assets/vendors~main-25b65c6479aee4f8.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_c7981add54313ff8211c.js
+20240115223440,fingerprint_property,OS platform string,external,https://assets.coinbase.com/assets/vendorcontentful-65c5c9d1c0783e5f.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_4ae51d89770e96f012e6.js
+20240115223440,fingerprint_property,OS platform string,external,https://assets.coinbase.com/assets/vendors~main-82202e8befa7fa9d.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_6ddc7122206fdb1fed97.js
+20241215163846,fingerprint_property,OS platform string,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,fingerprint_property,OS platform string,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,fingerprint_property,OS platform string,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20191215103353,fingerprint_property,Screen color depth,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20191215103353,fingerprint_property,Screen color depth,external,https://assets.coinbase.com/assets/main-9aabeeb333d7619508cf.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_95525e878ee538f275bf.js
+20200115233505,fingerprint_property,Screen color depth,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20200115233505,fingerprint_property,Screen color depth,external,https://assets.coinbase.com/assets/main-b4620b6d7f585649d9b7.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_30300874920d3645c4d5.js
+20190115235753,fingerprint_property,Screen resolution,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20191215103353,fingerprint_property,Screen resolution,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20191215103353,fingerprint_property,Screen resolution,external,https://assets.coinbase.com/assets/main-9aabeeb333d7619508cf.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_95525e878ee538f275bf.js
+20200115233505,fingerprint_property,Screen resolution,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20200115233505,fingerprint_property,Screen resolution,external,https://assets.coinbase.com/assets/main-b4620b6d7f585649d9b7.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_30300874920d3645c4d5.js
+20190115235753,fingerprint_property,Supported MIME types,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20191215103353,fingerprint_property,Supported MIME types,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,fingerprint_property,Supported MIME types,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20201216013413,fingerprint_property,Supported MIME types,external,https://assets.coinbase.com/assets/vendors~main-33f8f15718f2c6288fc2.chunk.js,wayback_output/coinbase.com/external/908cbaf88080c3bd1821_35d0b63dbcc1c7a82162.js
+20210115111123,fingerprint_property,Supported MIME types,external,https://assets.coinbase.com/assets/vendors~main-407de1c28a69416b93d6.chunk.js,wayback_output/coinbase.com/external/0919d5034dc4a7074539_2310993e078afe7b1f08.js
+20211216005223,fingerprint_property,Supported MIME types,external,https://assets.coinbase.com/assets/vendors~main-d9ded2814ed991c4bd87.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_3be148173c2f3311e4ed.js
+20220115100458,fingerprint_property,Supported MIME types,external,https://assets.coinbase.com/assets/vendors~main-62ea4558dc6efac53b4b.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ad3df71d4e6d02e68f3a.js
+20231215223906,fingerprint_property,Supported MIME types,external,https://assets.coinbase.com/assets/vendors~main-25b65c6479aee4f8.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_c7981add54313ff8211c.js
+20240115223440,fingerprint_property,Supported MIME types,external,https://assets.coinbase.com/assets/vendors~main-82202e8befa7fa9d.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_6ddc7122206fdb1fed97.js
+20241215163846,fingerprint_property,Supported MIME types,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,fingerprint_property,Supported MIME types,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20191215103353,fingerprint_property,System font enumeration (probe-list side channel),external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,fingerprint_property,System font enumeration (probe-list side channel),external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20190115235753,fingerprint_property,Timezone (Intl API),external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20191215103353,fingerprint_property,Timezone (Intl API),external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,fingerprint_property,Timezone (Intl API),external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20201216013413,fingerprint_property,Timezone (Intl API),external,https://assets.coinbase.com/assets/vendors~main-33f8f15718f2c6288fc2.chunk.js,wayback_output/coinbase.com/external/908cbaf88080c3bd1821_35d0b63dbcc1c7a82162.js
+20210115111123,fingerprint_property,Timezone (Intl API),external,https://assets.coinbase.com/assets/vendors~main-407de1c28a69416b93d6.chunk.js,wayback_output/coinbase.com/external/0919d5034dc4a7074539_2310993e078afe7b1f08.js
+20211216005223,fingerprint_property,Timezone (Intl API),external,https://assets.coinbase.com/assets/vendors~main-d9ded2814ed991c4bd87.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_3be148173c2f3311e4ed.js
+20220115100458,fingerprint_property,Timezone (Intl API),external,https://assets.coinbase.com/assets/vendors~main-62ea4558dc6efac53b4b.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ad3df71d4e6d02e68f3a.js
+20231215223906,fingerprint_property,Timezone (Intl API),external,https://assets.coinbase.com/assets/vendors~main-25b65c6479aee4f8.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_c7981add54313ff8211c.js
+20240115223440,fingerprint_property,Timezone (Intl API),external,https://assets.coinbase.com/assets/vendors~main-82202e8befa7fa9d.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_6ddc7122206fdb1fed97.js
+20241215163846,fingerprint_property,Timezone (Intl API),external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,fingerprint_property,Timezone (Intl API),external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,fingerprint_property,Timezone (Intl API),external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20191215103353,fingerprint_property,Touch points supported,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,fingerprint_property,Touch points supported,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20231215223906,fingerprint_property,Touch points supported,external,https://assets.coinbase.com/assets/vendors~main-25b65c6479aee4f8.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_c7981add54313ff8211c.js
+20240115223440,fingerprint_property,Touch points supported,external,https://assets.coinbase.com/assets/vendors~main-82202e8befa7fa9d.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_6ddc7122206fdb1fed97.js
+20190115235753,fingerprint_property,Touch/scroll listener,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20211216005223,fingerprint_property,Touch/scroll listener,external,https://assets.coinbase.com/assets/vendors~main-d9ded2814ed991c4bd87.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_3be148173c2f3311e4ed.js
+20220115100458,fingerprint_property,Touch/scroll listener,external,https://assets.coinbase.com/assets/vendors~main-62ea4558dc6efac53b4b.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ad3df71d4e6d02e68f3a.js
+20221216000911,fingerprint_property,Touch/scroll listener,external,https://assets.coinbase.com/assets/cbcomponents-ab794baa53555cf0a885.js,wayback_output/coinbase.com/external/5ce359fe9a59bbca6909_0d41eafe2c74f113fd35.js
+20230115224106,fingerprint_property,Touch/scroll listener,external,https://assets.coinbase.com/assets/cbcomponents-a50609d3636d29544319.js,wayback_output/coinbase.com/external/acd37ed6f8eac0ffd702_32dd9f143e2c8f7ccee4.js
+20231215223906,fingerprint_property,Touch/scroll listener,external,https://assets.coinbase.com/assets/cbcomponents-b97d87bf27d03e5b.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_a940814cb80bb3bc3ce1.js
+20231215223906,fingerprint_property,Touch/scroll listener,external,https://assets.coinbase.com/assets/vendors~main-25b65c6479aee4f8.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_c7981add54313ff8211c.js
+20240115223440,fingerprint_property,Touch/scroll listener,external,https://assets.coinbase.com/assets/cbcomponents-7ba14d15696f078f.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_2200ce66831d39da1b0c.js
+20240115223440,fingerprint_property,Touch/scroll listener,external,https://assets.coinbase.com/assets/vendors~main-82202e8befa7fa9d.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_6ddc7122206fdb1fed97.js
+20241215163846,fingerprint_property,Touch/scroll listener,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,fingerprint_property,Touch/scroll listener,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,fingerprint_property,Touch/scroll listener,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20191215103353,fingerprint_property,WebGL renderer/vendor string,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,fingerprint_property,WebGL renderer/vendor string,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20191215103353,fingerprinting_vendor,FingerprintJS,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,fingerprinting_vendor,FingerprintJS,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20251215235934,fingerprinting_vendor,PerimeterX / HUMAN Security,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20231215223906,fingerprinting_vendor,Sardine,html,,wayback_output/coinbase.com/html/af8ada63b08f3cc40852.html
+20231215223906,fingerprinting_vendor,Sardine,inline,,wayback_output/coinbase.com/inline/af8ada63b08f3cc40852_001_898b081a71743db79d7b.js
+20231215223906,fingerprinting_vendor,Sardine,external,https://assets.coinbase.com/assets/persistedqueries-c5c052bd9e1967af.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_6d2459d6551feb49fa35.js
+20240115223440,fingerprinting_vendor,Sardine,html,,wayback_output/coinbase.com/html/ec7e75153aaef4de415e.html
+20240115223440,fingerprinting_vendor,Sardine,inline,,wayback_output/coinbase.com/inline/ec7e75153aaef4de415e_001_176e1b1f3223ca683199.js
+20240115223440,fingerprinting_vendor,Sardine,external,https://assets.coinbase.com/assets/persistedqueries-28fa5562384dfff8.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_e803b35e6bafcf46d042.js
+20241215163846,fingerprinting_vendor,Sardine,html,,wayback_output/coinbase.com/html/feb94d0f642fe9f9d73f.html
+20241215163846,fingerprinting_vendor,Sardine,inline,,wayback_output/coinbase.com/inline/feb94d0f642fe9f9d73f_001_7f6d7bb001e92996b29c.js
+20241215163846,fingerprinting_vendor,Sardine,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,fingerprinting_vendor,Sardine,html,,wayback_output/coinbase.com/html/02651e33a454ecb2c9d0.html
+20250116060443,fingerprinting_vendor,Sardine,inline,,wayback_output/coinbase.com/inline/02651e33a454ecb2c9d0_001_8b3c02da85829a686342.js
+20250116060443,fingerprinting_vendor,Sardine,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,fingerprinting_vendor,Sardine,html,,wayback_output/coinbase.com/html/e599a71d9dffe8b6b106.html
+20251215235934,fingerprinting_vendor,Sardine,inline,,wayback_output/coinbase.com/inline/e599a71d9dffe8b6b106_001_dcb2bfc78cef33d0751c.js
+20251215235934,fingerprinting_vendor,Sardine,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20231215223906,fingerprinting_vendor,ThreatMetrix,html,,wayback_output/coinbase.com/html/af8ada63b08f3cc40852.html
+20231215223906,fingerprinting_vendor,ThreatMetrix,inline,,wayback_output/coinbase.com/inline/af8ada63b08f3cc40852_001_898b081a71743db79d7b.js
+20240115223440,fingerprinting_vendor,ThreatMetrix,html,,wayback_output/coinbase.com/html/ec7e75153aaef4de415e.html
+20240115223440,fingerprinting_vendor,ThreatMetrix,inline,,wayback_output/coinbase.com/inline/ec7e75153aaef4de415e_001_176e1b1f3223ca683199.js
+20160116002514,tracking,_gaq,html,,wayback_output/coinbase.com/html/813c81291d1e6107aafc.html
+20160116002514,tracking,_gaq,inline,,wayback_output/coinbase.com/inline/813c81291d1e6107aafc_004_4c3460a446bde2d6b2f7.js
+20161215230755,tracking,_gaq,html,,wayback_output/coinbase.com/html/4ed376f8f68d178e977d.html
+20170115230653,tracking,_gaq,html,,wayback_output/coinbase.com/html/b84c0fb35ff26c82d897.html
+20171215234815,tracking,_gaq,html,,wayback_output/coinbase.com/html/13ca858e650fe037cfa4.html
+20180116010725,tracking,_gaq,html,,wayback_output/coinbase.com/html/e509e7cc045a29de29b0.html
+20181216002453,tracking,_gaq,html,,wayback_output/coinbase.com/html/6bf6d49978af39b11769.html
+20190115235753,tracking,_gaq,html,,wayback_output/coinbase.com/html/00750899891fe7062fb2.html
+20190115235753,tracking,_gaq,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20190115235753,tracking,amplitude.com,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20191215103353,tracking,amplitude.com,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,tracking,amplitude.com,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20181216002453,tracking,datalayer,html,,wayback_output/coinbase.com/html/6bf6d49978af39b11769.html
+20181216002453,tracking,datalayer,inline,,wayback_output/coinbase.com/inline/6bf6d49978af39b11769_000_2de57a779ac6bffe056b.js
+20181216002453,tracking,datalayer,inline,,wayback_output/coinbase.com/inline/6bf6d49978af39b11769_001_00ae775be5a199e5aa48.js
+20181216002453,tracking,datalayer,external,https://www.googletagmanager.com/gtag/js?id=UA-32804181-1,wayback_output/coinbase.com/external/6bf6d49978af39b11769_ef68ec4e295f83b9e524.js
+20190115235753,tracking,datalayer,html,,wayback_output/coinbase.com/html/00750899891fe7062fb2.html
+20190115235753,tracking,datalayer,inline,,wayback_output/coinbase.com/inline/00750899891fe7062fb2_000_2de57a779ac6bffe056b.js
+20190115235753,tracking,datalayer,inline,,wayback_output/coinbase.com/inline/00750899891fe7062fb2_001_00ae775be5a199e5aa48.js
+20190115235753,tracking,datalayer,external,https://www.googletagmanager.com/gtag/js?id=UA-32804181-1,wayback_output/coinbase.com/external/00750899891fe7062fb2_ef68ec4e295f83b9e524.js
+20190115235753,tracking,datalayer,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20191215103353,tracking,datalayer,external,https://assets.coinbase.com/assets/main-9aabeeb333d7619508cf.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_95525e878ee538f275bf.js
+20200115233505,tracking,datalayer,external,https://assets.coinbase.com/assets/main-b4620b6d7f585649d9b7.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_30300874920d3645c4d5.js
+20201216013413,tracking,datalayer,external,https://assets.coinbase.com/assets/vendors~main-33f8f15718f2c6288fc2.chunk.js,wayback_output/coinbase.com/external/908cbaf88080c3bd1821_35d0b63dbcc1c7a82162.js
+20201216013413,tracking,datalayer,external,https://assets.coinbase.com/assets/main-9cc320a5d7ba6d64eac3.chunk.js,wayback_output/coinbase.com/external/908cbaf88080c3bd1821_419bed2b5bbc47ef36d5.js
+20210115111123,tracking,datalayer,external,https://assets.coinbase.com/assets/vendors~main-407de1c28a69416b93d6.chunk.js,wayback_output/coinbase.com/external/0919d5034dc4a7074539_2310993e078afe7b1f08.js
+20210115111123,tracking,datalayer,external,https://assets.coinbase.com/assets/main-5dbb3b3d147218240371.chunk.js,wayback_output/coinbase.com/external/0919d5034dc4a7074539_87bf520019c13c905eef.js
+20211216005223,tracking,datalayer,html,,wayback_output/coinbase.com/html/33186c2fdc71dd701b86.html
+20211216005223,tracking,datalayer,external,https://assets.coinbase.com/assets/vendorsdatalayer-9ac4873d303d045243f0.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_b72b3ab7383e88d429ad.js
+20211216005223,tracking,datalayer,external,https://assets.coinbase.com/assets/vendors~main-d9ded2814ed991c4bd87.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_3be148173c2f3311e4ed.js
+20211216005223,tracking,datalayer,external,https://assets.coinbase.com/assets/main-2a3e0e3cc422ac69105c.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_c676eb88cbda07933854.js
+20220115100458,tracking,datalayer,html,,wayback_output/coinbase.com/html/c4310ed3538228b19599.html
+20220115100458,tracking,datalayer,external,https://assets.coinbase.com/assets/vendorsdatalayer-8e6bc59422c6e3f45fe7.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_d2665b6c3e66e270f97d.js
+20220115100458,tracking,datalayer,external,https://assets.coinbase.com/assets/vendors~main-62ea4558dc6efac53b4b.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ad3df71d4e6d02e68f3a.js
+20220115100458,tracking,datalayer,external,https://assets.coinbase.com/assets/main-ddccfba7a6fcdfb02385.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ede10e8c6a206df6f2c4.js
+20221216000911,tracking,datalayer,html,,wayback_output/coinbase.com/html/5ce359fe9a59bbca6909.html
+20221216000911,tracking,datalayer,external,https://assets.coinbase.com/assets/vendorsdatalayer-0f45e4133a1932c7ba7d.js,wayback_output/coinbase.com/external/5ce359fe9a59bbca6909_76a5e3df217c59fab76c.js
+20221216000911,tracking,datalayer,external,https://assets.coinbase.com/assets/cbcookiemanager-6147710d6d431294a036.js,wayback_output/coinbase.com/external/5ce359fe9a59bbca6909_6350f200bed6eebb8ac0.js
+20230115224106,tracking,datalayer,html,,wayback_output/coinbase.com/html/acd37ed6f8eac0ffd702.html
+20230115224106,tracking,datalayer,external,https://assets.coinbase.com/assets/vendorsdatalayer-8242d14609a8b627a248.js,wayback_output/coinbase.com/external/acd37ed6f8eac0ffd702_4e5660a6f21e503cdb46.js
+20230115224106,tracking,datalayer,external,https://assets.coinbase.com/assets/cbcookiemanager-06c1d37d284f62219a43.js,wayback_output/coinbase.com/external/acd37ed6f8eac0ffd702_2e1cb83521044afaf4e5.js
+20231215223906,tracking,datalayer,html,,wayback_output/coinbase.com/html/af8ada63b08f3cc40852.html
+20231215223906,tracking,datalayer,external,https://assets.coinbase.com/assets/vendorsdatalayer-565c8d07454bcac9.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_3825d3855631d239be36.js
+20231215223906,tracking,datalayer,external,https://assets.coinbase.com/assets/cbcookiemanager-95b7262ad6bb8d93.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_62440480e985bd90f701.js
+20240115223440,tracking,datalayer,html,,wayback_output/coinbase.com/html/ec7e75153aaef4de415e.html
+20240115223440,tracking,datalayer,external,https://assets.coinbase.com/assets/vendorsdatalayer-ce033b99c7407a44.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_1b2c0e5c48aac1c4d11e.js
+20240115223440,tracking,datalayer,external,https://assets.coinbase.com/assets/cbcookiemanager-d80a81448ac084eb.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_b1f9f09870873d0d73ef.js
+20241215163846,tracking,datalayer,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,tracking,datalayer,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,tracking,datalayer,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20181216002453,tracking,document.cookie=,external,https://www.googletagmanager.com/gtag/js?id=UA-32804181-1,wayback_output/coinbase.com/external/6bf6d49978af39b11769_ef68ec4e295f83b9e524.js
+20181216002453,tracking,document.cookie=,external,https://www.googleadservices.com/pagead/conversion.js,wayback_output/coinbase.com/external/6bf6d49978af39b11769_557a3f80060752c5ba67.js
+20190115235753,tracking,document.cookie=,external,https://www.googletagmanager.com/gtag/js?id=UA-32804181-1,wayback_output/coinbase.com/external/00750899891fe7062fb2_ef68ec4e295f83b9e524.js
+20190115235753,tracking,document.cookie=,external,https://www.googleadservices.com/pagead/conversion.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_557a3f80060752c5ba67.js
+20190115235753,tracking,document.cookie=,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20191215103353,tracking,document.cookie=,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20191215103353,tracking,document.cookie=,external,https://assets.coinbase.com/assets/main-9aabeeb333d7619508cf.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_95525e878ee538f275bf.js
+20200115233505,tracking,document.cookie=,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20200115233505,tracking,document.cookie=,external,https://assets.coinbase.com/assets/main-b4620b6d7f585649d9b7.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_30300874920d3645c4d5.js
+20201216013413,tracking,document.cookie=,external,https://assets.coinbase.com/assets/vendors~main-33f8f15718f2c6288fc2.chunk.js,wayback_output/coinbase.com/external/908cbaf88080c3bd1821_35d0b63dbcc1c7a82162.js
+20210115111123,tracking,document.cookie=,external,https://assets.coinbase.com/assets/vendors~main-407de1c28a69416b93d6.chunk.js,wayback_output/coinbase.com/external/0919d5034dc4a7074539_2310993e078afe7b1f08.js
+20211216005223,tracking,document.cookie=,external,https://assets.coinbase.com/assets/vendors~main-d9ded2814ed991c4bd87.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_3be148173c2f3311e4ed.js
+20220115100458,tracking,document.cookie=,external,https://assets.coinbase.com/assets/vendors~main-62ea4558dc6efac53b4b.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ad3df71d4e6d02e68f3a.js
+20231215223906,tracking,document.cookie=,external,https://assets.coinbase.com/assets/cbcookiemanager-95b7262ad6bb8d93.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_62440480e985bd90f701.js
+20231215223906,tracking,document.cookie=,external,https://assets.coinbase.com/assets/vendors~main-25b65c6479aee4f8.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_c7981add54313ff8211c.js
+20240115223440,tracking,document.cookie=,external,https://assets.coinbase.com/assets/cbcookiemanager-d80a81448ac084eb.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_b1f9f09870873d0d73ef.js
+20240115223440,tracking,document.cookie=,external,https://assets.coinbase.com/assets/vendors~main-82202e8befa7fa9d.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_6ddc7122206fdb1fed97.js
+20241215163846,tracking,document.cookie=,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,tracking,document.cookie=,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,tracking,document.cookie=,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20181216002453,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtag/js?id=UA-32804181-1,wayback_output/coinbase.com/external/6bf6d49978af39b11769_ef68ec4e295f83b9e524.js
+20181216002453,tracking,doubleclick.net,external,https://www.googleadservices.com/pagead/conversion.js,wayback_output/coinbase.com/external/6bf6d49978af39b11769_557a3f80060752c5ba67.js
+20190115235753,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtag/js?id=UA-32804181-1,wayback_output/coinbase.com/external/00750899891fe7062fb2_ef68ec4e295f83b9e524.js
+20190115235753,tracking,doubleclick.net,external,https://www.googleadservices.com/pagead/conversion.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_557a3f80060752c5ba67.js
+20241215163846,tracking,doubleclick.net,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,tracking,doubleclick.net,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,tracking,doubleclick.net,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20160116002514,tracking,google-analytics.com,html,,wayback_output/coinbase.com/html/813c81291d1e6107aafc.html
+20160116002514,tracking,google-analytics.com,inline,,wayback_output/coinbase.com/inline/813c81291d1e6107aafc_004_4c3460a446bde2d6b2f7.js
+20161215230755,tracking,google-analytics.com,html,,wayback_output/coinbase.com/html/4ed376f8f68d178e977d.html
+20161215230755,tracking,google-analytics.com,inline,,wayback_output/coinbase.com/inline/4ed376f8f68d178e977d_004_8f833badaa46ee62abe0.js
+20170115230653,tracking,google-analytics.com,html,,wayback_output/coinbase.com/html/b84c0fb35ff26c82d897.html
+20170115230653,tracking,google-analytics.com,inline,,wayback_output/coinbase.com/inline/b84c0fb35ff26c82d897_002_8f833badaa46ee62abe0.js
+20171215234815,tracking,google-analytics.com,html,,wayback_output/coinbase.com/html/13ca858e650fe037cfa4.html
+20171215234815,tracking,google-analytics.com,inline,,wayback_output/coinbase.com/inline/13ca858e650fe037cfa4_003_8f833badaa46ee62abe0.js
+20180116010725,tracking,google-analytics.com,html,,wayback_output/coinbase.com/html/e509e7cc045a29de29b0.html
+20180116010725,tracking,google-analytics.com,inline,,wayback_output/coinbase.com/inline/e509e7cc045a29de29b0_003_8f833badaa46ee62abe0.js
+20181216002453,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtag/js?id=UA-32804181-1,wayback_output/coinbase.com/external/6bf6d49978af39b11769_ef68ec4e295f83b9e524.js
+20190115235753,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtag/js?id=UA-32804181-1,wayback_output/coinbase.com/external/00750899891fe7062fb2_ef68ec4e295f83b9e524.js
+20181216002453,tracking,googletagmanager.com,html,,wayback_output/coinbase.com/html/6bf6d49978af39b11769.html
+20181216002453,tracking,googletagmanager.com,inline,,wayback_output/coinbase.com/inline/6bf6d49978af39b11769_000_2de57a779ac6bffe056b.js
+20181216002453,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtag/js?id=UA-32804181-1,wayback_output/coinbase.com/external/6bf6d49978af39b11769_ef68ec4e295f83b9e524.js
+20190115235753,tracking,googletagmanager.com,html,,wayback_output/coinbase.com/html/00750899891fe7062fb2.html
+20190115235753,tracking,googletagmanager.com,inline,,wayback_output/coinbase.com/inline/00750899891fe7062fb2_000_2de57a779ac6bffe056b.js
+20190115235753,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtag/js?id=UA-32804181-1,wayback_output/coinbase.com/external/00750899891fe7062fb2_ef68ec4e295f83b9e524.js
+20190115235753,tracking,googletagmanager.com,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20191215103353,tracking,googletagmanager.com,external,https://assets.coinbase.com/assets/main-9aabeeb333d7619508cf.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_95525e878ee538f275bf.js
+20200115233505,tracking,googletagmanager.com,external,https://assets.coinbase.com/assets/main-b4620b6d7f585649d9b7.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_30300874920d3645c4d5.js
+20201216013413,tracking,googletagmanager.com,external,https://assets.coinbase.com/assets/main-9cc320a5d7ba6d64eac3.chunk.js,wayback_output/coinbase.com/external/908cbaf88080c3bd1821_419bed2b5bbc47ef36d5.js
+20210115111123,tracking,googletagmanager.com,external,https://assets.coinbase.com/assets/main-5dbb3b3d147218240371.chunk.js,wayback_output/coinbase.com/external/0919d5034dc4a7074539_87bf520019c13c905eef.js
+20211216005223,tracking,googletagmanager.com,external,https://assets.coinbase.com/assets/main-2a3e0e3cc422ac69105c.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_c676eb88cbda07933854.js
+20220115100458,tracking,googletagmanager.com,external,https://assets.coinbase.com/assets/main-ddccfba7a6fcdfb02385.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ede10e8c6a206df6f2c4.js
+20241215163846,tracking,googletagmanager.com,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,tracking,googletagmanager.com,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,tracking,googletagmanager.com,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20181216002453,tracking,gtag(,html,,wayback_output/coinbase.com/html/6bf6d49978af39b11769.html
+20181216002453,tracking,gtag(,inline,,wayback_output/coinbase.com/inline/6bf6d49978af39b11769_001_00ae775be5a199e5aa48.js
+20190115235753,tracking,gtag(,html,,wayback_output/coinbase.com/html/00750899891fe7062fb2.html
+20190115235753,tracking,gtag(,inline,,wayback_output/coinbase.com/inline/00750899891fe7062fb2_001_00ae775be5a199e5aa48.js
+20190115235753,tracking,gtag(,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20191215103353,tracking,gtag(,external,https://assets.coinbase.com/assets/main-9aabeeb333d7619508cf.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_95525e878ee538f275bf.js
+20200115233505,tracking,gtag(,external,https://assets.coinbase.com/assets/main-b4620b6d7f585649d9b7.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_30300874920d3645c4d5.js
+20201216013413,tracking,gtag(,external,https://assets.coinbase.com/assets/main-9cc320a5d7ba6d64eac3.chunk.js,wayback_output/coinbase.com/external/908cbaf88080c3bd1821_419bed2b5bbc47ef36d5.js
+20210115111123,tracking,gtag(,external,https://assets.coinbase.com/assets/main-5dbb3b3d147218240371.chunk.js,wayback_output/coinbase.com/external/0919d5034dc4a7074539_87bf520019c13c905eef.js
+20211216005223,tracking,gtag(,external,https://assets.coinbase.com/assets/main-2a3e0e3cc422ac69105c.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_c676eb88cbda07933854.js
+20220115100458,tracking,gtag(,external,https://assets.coinbase.com/assets/main-ddccfba7a6fcdfb02385.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ede10e8c6a206df6f2c4.js
+20241215163846,tracking,gtag(,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,tracking,gtag(,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,tracking,gtag(,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20171215234815,tracking,localstorage.setitem,external,https://www.coinbase.com/assets/vendor/ada.4e963663-103c05e75493e33fe734c25ecbd73b2b0778fb61d785bde0e3040f613d62f024.js,wayback_output/coinbase.com/external/13ca858e650fe037cfa4_500179b2c64e280dd66f.js
+20180116010725,tracking,localstorage.setitem,external,https://www.coinbase.com/assets/vendor/ada.4e963663-103c05e75493e33fe734c25ecbd73b2b0778fb61d785bde0e3040f613d62f024.js,wayback_output/coinbase.com/external/e509e7cc045a29de29b0_500179b2c64e280dd66f.js
+20181216002453,tracking,localstorage.setitem,external,https://www.coinbase.com/assets/vendor/ada.4e963663-103c05e75493e33fe734c25ecbd73b2b0778fb61d785bde0e3040f613d62f024.js,wayback_output/coinbase.com/external/6bf6d49978af39b11769_500179b2c64e280dd66f.js
+20190115235753,tracking,localstorage.setitem,external,https://www.coinbase.com/assets/vendor/ada.4e963663-103c05e75493e33fe734c25ecbd73b2b0778fb61d785bde0e3040f613d62f024.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_500179b2c64e280dd66f.js
+20190115235753,tracking,localstorage.setitem,external,https://www2.coinbase.com/static/js/bundle.44515094.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_b31a247b9ae28f201ac9.js
+20191215103353,tracking,localstorage.setitem,external,https://assets.coinbase.com/assets/vendors~main-5980ba757d1b646554fe.chunk.js,wayback_output/coinbase.com/external/040879fc6a5560ff45ad_bed658bcebd73ad4c67b.js
+20200115233505,tracking,localstorage.setitem,external,https://assets.coinbase.com/assets/vendors~main-46597e6f9a8619b98c12.chunk.js,wayback_output/coinbase.com/external/6b0def2ded01120a809b_ffd0441ec49675e58ef1.js
+20241215163846,tracking,localstorage.setitem,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,tracking,localstorage.setitem,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,tracking,localstorage.setitem,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20160116002514,tracking,mixpanel,html,,wayback_output/coinbase.com/html/813c81291d1e6107aafc.html
+20160116002514,tracking,mixpanel,inline,,wayback_output/coinbase.com/inline/813c81291d1e6107aafc_002_4c34a0d74a413652af64.js
+20161215230755,tracking,mixpanel,html,,wayback_output/coinbase.com/html/4ed376f8f68d178e977d.html
+20161215230755,tracking,mixpanel,inline,,wayback_output/coinbase.com/inline/4ed376f8f68d178e977d_002_f5fbc68252b28735c66c.js
+20170115230653,tracking,mixpanel,html,,wayback_output/coinbase.com/html/b84c0fb35ff26c82d897.html
+20170115230653,tracking,mixpanel,inline,,wayback_output/coinbase.com/inline/b84c0fb35ff26c82d897_000_b99f1f4f1e34ed082daa.js
+20171215234815,tracking,mixpanel,html,,wayback_output/coinbase.com/html/13ca858e650fe037cfa4.html
+20171215234815,tracking,mixpanel,inline,,wayback_output/coinbase.com/inline/13ca858e650fe037cfa4_001_ce47859148b3b6ec067c.js
+20180116010725,tracking,mixpanel,html,,wayback_output/coinbase.com/html/e509e7cc045a29de29b0.html
+20180116010725,tracking,mixpanel,inline,,wayback_output/coinbase.com/inline/e509e7cc045a29de29b0_001_8b33459f64958fb55c17.js
+20201216013413,tracking,mixpanel,external,https://assets.coinbase.com/assets/main-9cc320a5d7ba6d64eac3.chunk.js,wayback_output/coinbase.com/external/908cbaf88080c3bd1821_419bed2b5bbc47ef36d5.js
+20210115111123,tracking,mixpanel,external,https://assets.coinbase.com/assets/main-5dbb3b3d147218240371.chunk.js,wayback_output/coinbase.com/external/0919d5034dc4a7074539_87bf520019c13c905eef.js
+20211216005223,tracking,mixpanel,external,https://assets.coinbase.com/assets/main-2a3e0e3cc422ac69105c.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_c676eb88cbda07933854.js
+20220115100458,tracking,mixpanel,external,https://assets.coinbase.com/assets/main-ddccfba7a6fcdfb02385.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ede10e8c6a206df6f2c4.js
+20231215223906,tracking,mixpanel,external,https://assets.coinbase.com/assets/cbcookiemanager-95b7262ad6bb8d93.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_62440480e985bd90f701.js
+20240115223440,tracking,mixpanel,external,https://assets.coinbase.com/assets/cbcookiemanager-d80a81448ac084eb.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_b1f9f09870873d0d73ef.js
+20241215163846,tracking,mixpanel,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,tracking,mixpanel,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,tracking,mixpanel,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js
+20181216002453,tracking,navigator.sendbeacon,external,https://www.googleadservices.com/pagead/conversion.js,wayback_output/coinbase.com/external/6bf6d49978af39b11769_557a3f80060752c5ba67.js
+20190115235753,tracking,navigator.sendbeacon,external,https://www.googleadservices.com/pagead/conversion.js,wayback_output/coinbase.com/external/00750899891fe7062fb2_557a3f80060752c5ba67.js
+20201216013413,tracking,navigator.sendbeacon,external,https://assets.coinbase.com/assets/vendors~main-33f8f15718f2c6288fc2.chunk.js,wayback_output/coinbase.com/external/908cbaf88080c3bd1821_35d0b63dbcc1c7a82162.js
+20210115111123,tracking,navigator.sendbeacon,external,https://assets.coinbase.com/assets/vendors~main-407de1c28a69416b93d6.chunk.js,wayback_output/coinbase.com/external/0919d5034dc4a7074539_2310993e078afe7b1f08.js
+20211216005223,tracking,navigator.sendbeacon,external,https://assets.coinbase.com/assets/vendors~main-d9ded2814ed991c4bd87.chunk.js,wayback_output/coinbase.com/external/33186c2fdc71dd701b86_3be148173c2f3311e4ed.js
+20220115100458,tracking,navigator.sendbeacon,external,https://assets.coinbase.com/assets/vendors~main-62ea4558dc6efac53b4b.chunk.js,wayback_output/coinbase.com/external/c4310ed3538228b19599_ad3df71d4e6d02e68f3a.js
+20231215223906,tracking,navigator.sendbeacon,external,https://assets.coinbase.com/assets/vendors~main-25b65c6479aee4f8.js,wayback_output/coinbase.com/external/af8ada63b08f3cc40852_c7981add54313ff8211c.js
+20240115223440,tracking,navigator.sendbeacon,external,https://assets.coinbase.com/assets/vendors~main-82202e8befa7fa9d.js,wayback_output/coinbase.com/external/ec7e75153aaef4de415e_6ddc7122206fdb1fed97.js
+20241215163846,tracking,navigator.sendbeacon,external,https://www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,wayback_output/coinbase.com/external/feb94d0f642fe9f9d73f_1b8b4a1dd798e1d88f99.js
+20250116060443,tracking,navigator.sendbeacon,external,https://www.coinbase.com/assets/sw-cache/e_DOHqNZ5z.js,wayback_output/coinbase.com/external/02651e33a454ecb2c9d0_79225ac49a2e35fe4462.js
+20251215235934,tracking,navigator.sendbeacon,external,https://www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,wayback_output/coinbase.com/external/e599a71d9dffe8b6b106_f2cc08cd2adc21961141.js

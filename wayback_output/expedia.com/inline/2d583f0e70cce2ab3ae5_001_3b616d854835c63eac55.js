@@ -1,0 +1,1 @@
+start_of_document = +new Date();

@@ -1,0 +1,469 @@
+<!doctype html>
+<title>Fingerprinting, Data Properties &amp; Tracking on linkedin.com, 2016-2025</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface-1:      #fcfcfb;
+  --page:           #f9f9f7;
+  --text-primary:   #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted:     #898781;
+  --gridline:       #e1e0d9;
+  --baseline:       #c3c2b7;
+  --border:         rgba(11,11,11,0.10);
+  --series-vendor:      #2a78d6;
+  --series-vendor-wash: #cde2fb;
+  --series-property:      #1baf7a;
+  --series-property-wash: #c8ecdf;
+  --series-tracking:      #eb6834;
+  --series-tracking-wash: #fbdcc9;
+  --cell-empty:     #eeede8;
+  /* Status is fixed -- never themed, same steps in light and dark. */
+  --status-low:      #0ca30c;
+  --status-medium:   #fab219;
+  --status-high:     #ec835a;
+  --status-critical: #d03b3b;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --surface-1:      #1a1a19;
+    --page:           #0d0d0d;
+    --text-primary:   #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted:     #898781;
+    --gridline:       #2c2c2a;
+    --baseline:       #383835;
+    --border:         rgba(255,255,255,0.10);
+    --series-vendor:      #3987e5;
+    --series-vendor-wash: #1c3552;
+    --series-property:      #199e70;
+    --series-property-wash: #163f31;
+    --series-tracking:      #d95926;
+    --series-tracking-wash: #4a2c1a;
+    --cell-empty:     #242422;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-1:      #1a1a19;
+  --page:           #0d0d0d;
+  --text-primary:   #ffffff;
+  --text-secondary: #c3c2b7;
+  --text-muted:     #898781;
+  --gridline:       #2c2c2a;
+  --baseline:       #383835;
+  --border:         rgba(255,255,255,0.10);
+  --series-vendor:      #3987e5;
+  --series-vendor-wash: #1c3552;
+  --series-property:      #199e70;
+  --series-property-wash: #163f31;
+  --series-tracking:      #d95926;
+  --series-tracking-wash: #4a2c1a;
+  --cell-empty:     #242422;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding: 32px 20px 64px;
+}
+.wrap { max-width: 1180px; margin: 0 auto; }
+h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+.sub { color: var(--text-secondary); font-size: 13.5px; margin: 0 0 18px; max-width: 78ch; }
+.note {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  margin-bottom: 20px;
+  max-width: 88ch;
+}
+.note b { color: var(--text-primary); font-weight: 600; }
+
+.legend {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 14px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  flex-wrap: wrap;
+}
+.legend .item { display: flex; align-items: center; gap: 6px; }
+.swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.sev-legend { margin-bottom: 16px; }
+.rowlabel-sev { font-size: 10.5px; margin-left: 6px; font-weight: 500; }
+.controls { margin-left: auto; display: flex; gap: 8px; }
+button.toggle {
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--text-primary);
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+button.toggle[aria-pressed="true"] { background: var(--series-vendor-wash); border-color: var(--series-vendor); }
+
+.scroller {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-1);
+}
+table.grid {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 12px;
+  width: max-content;
+  min-width: 100%;
+}
+thead th {
+  position: sticky;
+  top: 0;
+  background: var(--surface-1);
+  z-index: 3;
+  padding: 6px 4px 8px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-weight: 500;
+  border-bottom: 1px solid var(--gridline);
+  white-space: nowrap;
+}
+thead th.rowlabel-head {
+  position: sticky;
+  left: 0;
+  top: 0;
+  z-index: 4;
+  text-align: left;
+  padding-left: 12px;
+  background: var(--surface-1);
+}
+tbody th.rowlabel {
+  position: sticky;
+  left: 0;
+  background: var(--surface-1);
+  z-index: 2;
+  text-align: left;
+  font-weight: 400;
+  color: var(--text-primary);
+  padding: 0 10px;
+  white-space: nowrap;
+  border-right: 1px solid var(--gridline);
+  font-size: 12px;
+}
+tr.group-header th {
+  text-align: left;
+  padding: 10px 10px 5px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  background: var(--surface-1);
+  position: sticky;
+  left: 0;
+  border-top: 2px solid var(--gridline);
+}
+td.cell {
+  width: 30px;
+  height: 26px;
+  text-align: center;
+  vertical-align: middle;
+  padding: 0;
+  border-bottom: 1px solid var(--gridline);
+}
+td.cell .dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  margin: 0 auto;
+  background: var(--cell-empty);
+  cursor: default;
+}
+td.cell .dot.on.vendor { background: var(--series-vendor); }
+td.cell .dot.on.property { background: var(--series-property); }
+td.cell .dot.on.tracking { background: var(--series-tracking); }
+td.cell .dot.on { cursor: pointer; }
+td.cell .dot:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 2px; }
+tbody tr:hover td.cell { background: color-mix(in oklab, var(--gridline) 40%, transparent); }
+tbody tr:last-child td.cell, tbody tr:last-child th.rowlabel { border-bottom: none; }
+
+.completeness { font-size: 10.5px; color: var(--text-muted); white-space: nowrap; }
+
+#tooltip {
+  position: fixed;
+  pointer-events: none;
+  background: var(--text-primary);
+  color: var(--page);
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  max-width: 340px;
+  z-index: 10;
+  opacity: 0;
+  transition: opacity 0.08s ease;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+}
+#tooltip.show { opacity: 1; }
+#tooltip .tt-title { font-weight: 600; margin-bottom: 3px; }
+#tooltip .tt-meta { opacity: 0.75; margin-bottom: 4px; }
+#tooltip code {
+  display: block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  opacity: 0.9;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.tablewrap { display: none; margin-top: 16px; }
+.tablewrap.show { display: block; }
+.plain-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.plain-table th, .plain-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--gridline); vertical-align: top; }
+.plain-table th { color: var(--text-secondary); font-weight: 500; white-space: nowrap; }
+.tag { display: inline-block; padding: 1px 6px; border-radius: 4px; font-size: 11px; margin: 2px 4px 2px 0; }
+.tag.vendor { background: var(--series-vendor-wash); color: var(--series-vendor); }
+.tag.tracking { background: var(--series-tracking-wash); color: var(--series-tracking); }
+</style>
+
+<div class="wrap">
+  <h1>Fingerprinting, data properties &amp; tracking on linkedin.com, 2016&ndash;2025</h1>
+  <p class="sub">Homepage snapshots pulled from the Wayback Machine. Each cell marks whether a signal was found
+  somewhere in the captured HTML, inline scripts, or fetched external scripts for that snapshot &mdash; split into
+  <b>who</b> is fingerprinting (named vendors), <b>what</b> specific device/browser data is being read for a
+  fingerprint, and separately, general <b>tracking</b>/analytics. Rows in the "data properties" group are colored
+  by privacy-intrusiveness severity (legend below the grid) rather than a single flat color, so you can see at a
+  glance which detected properties matter most.</p>
+
+  <div class="note">
+    <b>Reading this responsibly:</b> this is a keyword screening tool, not a verified classifier &mdash; a hit means
+    the string/pattern showed up in captured code, not that it definitely executes or definitely fingerprints a
+    real visitor (see the false-positive caveats in <code>wayback_collector.py</code>). Vendor hits identify a
+    named product but not which specific properties that vendor's (usually minified/bundled) code reads &mdash;
+    the "data properties" row group is vendor-agnostic and answers that separately, from the same captured code.
+    Severity tiers (<code>PROPERTY_SEVERITY</code> in <code>wayback_collector.py</code>) are a documented judgment
+    call, not an objective standard &mdash; see that file for the full rationale.
+    Absence is also weaker evidence than presence: Wayback captures don't always include every subresource a page
+    loaded live (see the per-column script-fetch counts below), so a blank cell can mean "not present" or
+    "not captured," not always the same thing. The listener rows (mouse/keystroke/touch/scroll/motion) are the
+    weakest signal in the grid: those event names are also just ordinary UI code (dropdowns, carousels, drag
+    handles), so a hit means the capability is wired up, not that behavioral profiling is confirmed. Two things
+    this method structurally cannot see, no matter how the patterns are tuned: IP address (sent automatically at
+    the network layer, never appears in JavaScript) and TLS/JA3 or HTTP-header-order fingerprinting (negotiated
+    before any page script runs).
+  </div>
+
+  <div class="legend">
+    <div class="item"><span class="swatch" style="background:var(--series-vendor)"></span>Fingerprinting vendors (who)</div>
+    <div class="item"><span class="swatch" style="background:var(--series-tracking)"></span>Tracking &amp; analytics</div>
+    <div class="controls">
+      <button class="toggle" id="toggle-table" aria-pressed="false">Table view</button>
+    </div>
+  </div>
+
+  <div class="legend sev-legend" id="severity-legend"></div>
+
+  <div class="scroller">
+    <table class="grid" id="grid"></table>
+  </div>
+
+  <div class="tablewrap" id="tablewrap">
+    <table class="plain-table" id="plaintable">
+      <thead><tr><th>Snapshot</th><th>Fingerprinting vendors</th><th>Data properties read</th><th>Tracking / analytics</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+
+<div id="tooltip" role="tooltip"></div>
+
+<script>
+const DATA = {"timestamps": ["20160116015131", "20161215190212", "20170115181008", "20171215225131", "20180116014040", "20181215235422", "20190116041852", "20191216013934", "20200116000508", "20201216011631", "20210116015012", "20211216002227", "20220116000006", "20221215230220", "20230116000045", "20231216000111", "20240115235258", "20241215235822", "20250115235349", "20251216003015"], "labels": {"20160116015131": "Jan '16", "20161215190212": "Dec '16", "20170115181008": "Jan '17", "20171215225131": "Dec '17", "20180116014040": "Jan '18", "20181215235422": "Dec '18", "20190116041852": "Jan '19", "20191216013934": "Dec '19", "20200116000508": "Jan '20", "20201216011631": "Dec '20", "20210116015012": "Jan '21", "20211216002227": "Dec '21", "20220116000006": "Jan '22", "20221215230220": "Dec '22", "20230116000045": "Jan '23", "20231216000111": "Dec '23", "20240115235258": "Jan '24", "20241215235822": "Dec '24", "20250115235349": "Jan '25", "20251216003015": "Dec '25"}, "vendor_rows": ["Akamai Bot Manager", "Forter"], "property_rows": ["Screen resolution", "Touch/scroll listener", "Keystroke-timing listener", "Device pixel ratio", "OS platform string", "Timezone (Intl API)", "Network connection type", "Storage quota estimate", "Audio stack signature", "Automation-framework artifacts (Selenium/PhantomJS)", "Installed browser plugins", "Private-browsing storage probe (legacy FileSystem API)", "System font enumeration (probe-list side channel)", "WebGL renderer/vendor string", "WebRTC local IP (ICE candidates)", "Supported MIME types", "Battery status", "Touch points supported", "Do-Not-Track flag", "Automation/webdriver flag", "Device memory (RAM)", "Browser language(s)", "CPU core count", "Media device enumeration (camera/mic)", "Screen color depth"], "property_severity": {"Screen resolution": "medium", "Touch/scroll listener": "high", "Keystroke-timing listener": "high", "Device pixel ratio": "medium", "OS platform string": "low", "Timezone (Intl API)": "medium", "Network connection type": "medium", "Storage quota estimate": "high", "Audio stack signature": "high", "Automation-framework artifacts (Selenium/PhantomJS)": "medium", "Installed browser plugins": "high", "Private-browsing storage probe (legacy FileSystem API)": "critical", "System font enumeration (probe-list side channel)": "high", "WebGL renderer/vendor string": "high", "WebRTC local IP (ICE candidates)": "critical", "Supported MIME types": "high", "Battery status": "medium", "Touch points supported": "medium", "Do-Not-Track flag": "low", "Automation/webdriver flag": "medium", "Device memory (RAM)": "medium", "Browser language(s)": "low", "CPU core count": "medium", "Media device enumeration (camera/mic)": "high", "Screen color depth": "medium"}, "tracking_rows": ["document.cookie=", "localstorage.setitem", "scorecardresearch", "navigator.sendbeacon", "tealium", "outbrain", "comscore"], "matrix": {"20160116015131": {"fingerprinting_vendor": {}, "fingerprint_property": {"Timezone (Intl API)": {"sources": ["external"], "ctx": "p=l.intlLocale,\"zh\"!==p&&(p+=\"-u-nu-latn-ca-gregory\"),g=new Intl.DateTimeFormat(p,k),r=g.format(d)}catch(n){r=d.toLocale"}}, "tracking": {"comscore": {"sources": ["external"], "ctx": "ageViewEvent\",CHROME_INITIATOR:\"CHROME\",APP_INITIATOR:\"APP\",COMSCORE_DATA:{c1:2,c2:6402952,c3:\"\",c4:\"\",c5:\"\",c6:\"\",c15:\""}, "scorecardresearch": {"sources": ["external"], "ctx": "URL:\"http\"+(\"s\"===document.URL.charAt(4)?\"s://sb\":\"://b\")+\".scorecardresearch.com/b?\",setTreatment:function(a){try{var b"}, "localstorage.setitem": {"sources": ["external"], "ctx": "type.hasOwnProperty,HAS_LOCAL_STORAGE=function(){try{return localStorage.setItem(\"injectLStest\",\"ok\"),localStorage.remov"}, "document.cookie=": {"sources": ["external"], "ctx": ":b=\"\",a=a+\"\\x3d\"+c+b+\"; path\\x3d/\",d&&(a+=\"; domain\\x3d\"+d),document.cookie=a)};b.getPageKey=function(){return document."}}}, "20161215190212": {"fingerprinting_vendor": {}, "fingerprint_property": {"Timezone (Intl API)": {"sources": ["external"], "ctx": "p=l.intlLocale,\"zh\"!==p&&(p+=\"-u-nu-latn-ca-gregory\"),g=new Intl.DateTimeFormat(p,k),r=g.format(d)}catch(m){r=d.toLocale"}, "Screen resolution": {"sources": ["external"], "ctx": "ation/json\");var v={},g={};g[d]=p,g[a]=e,g[c]=n,g[o]=i,g[l]=screen.width,g[s]=screen.height,g[u]=(new Date).getTimezoneO"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "e():d.addEventListener(\"load\",e)},attachEvents:function(){d.addEventListener(\"scroll\",a.loadVisibleImages);d.addEventLis"}}, "tracking": {"comscore": {"sources": ["external", "html", "inline"], "ctx": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n\n \n \n \n\n \n \n\n<script class=\"comscore-tracking\">\n (function(_e, _r) {\n var isNielsenDisab"}, "scorecardresearch": {"sources": ["external", "html"], "ctx": "indow.require));\n<\/script>\n<noscript>\n <img src=\"https://sb.scorecardresearch.com/b?c1=2&amp;c2=6402952&amp;c3=&amp;c4=&"}, "localstorage.setitem": {"sources": ["external"], "ctx": "):a})+'\"'})},l=function(a,b){var c=k(JSON.stringify(a));try{localStorage.setItem(b,btoa(c))}catch(d){}},q=function(a,b){"}, "document.cookie=": {"sources": ["external"], "ctx": "toGMTString()):b=\"\";a&&(f=\";domain\\x3d\"+a);h&&(g=\";secure\");document.cookie=c+\"\\x3d\"+d+b+\";path\\x3d/\"+f+g},readCookie:fu"}}}, "20170115181008": {"fingerprinting_vendor": {}, "fingerprint_property": {"Timezone (Intl API)": {"sources": ["external"], "ctx": "p=l.intlLocale,\"zh\"!==p&&(p+=\"-u-nu-latn-ca-gregory\"),g=new Intl.DateTimeFormat(p,k),r=g.format(d)}catch(m){r=d.toLocale"}, "Screen resolution": {"sources": ["external"], "ctx": "ation/json\");var v={},g={};g[d]=p,g[a]=e,g[c]=n,g[o]=i,g[l]=screen.width,g[s]=screen.height,g[u]=(new Date).getTimezoneO"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "e():d.addEventListener(\"load\",e)},attachEvents:function(){d.addEventListener(\"scroll\",a.loadVisibleImages);d.addEventLis"}}, "tracking": {"comscore": {"sources": ["external", "html", "inline"], "ctx": "3ou4umkyupw2uqgn7za7w\" async defer><\/script>\n<script class=\"comscore-tracking\">(function(_e,_r){var isNielsenDisabled=tr"}, "scorecardresearch": {"sources": ["external", "html"], "ctx": ",window.require));<\/script>\n<noscript>\n<img src=\"https://sb.scorecardresearch.com/b?c1=2&amp;c2=6402952&amp;c3=&amp;c4=&"}, "localstorage.setitem": {"sources": ["external"], "ctx": "):a})+'\"'})},l=function(a,b){var c=k(JSON.stringify(a));try{localStorage.setItem(b,btoa(c))}catch(d){}},q=function(a,b){"}, "document.cookie=": {"sources": ["external"], "ctx": "toGMTString()):b=\"\";a&&(f=\";domain\\x3d\"+a);h&&(g=\";secure\");document.cookie=c+\"\\x3d\"+d+b+\";path\\x3d/\"+f+g},readCookie:fu"}}}, "20171215225131": {"fingerprinting_vendor": {}, "fingerprint_property": {"Timezone (Intl API)": {"sources": ["external"], "ctx": "q&&(q+=\"-u-nu-latn-ca-gregory\");t=q+r;(d=s[t])||(d=s[t]=new Intl.DateTimeFormat(q,p));l=d.format(n)},void 0)===g.errorOb"}, "Screen resolution": {"sources": ["external"], "ctx": "ation/json\");var v={},g={};g[d]=p,g[a]=e,g[c]=n,g[o]=i,g[l]=screen.width,g[s]=screen.height,g[u]=(new Date).getTimezoneO"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "ns(\"active\"),a(l)):c||d.classList.remove(\"active\")}),window.addEventListener(\"keydown\",function(b){if(l){if(37===b.keyCo"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "e():d.addEventListener(\"load\",e)},attachEvents:function(){d.addEventListener(\"scroll\",a.loadVisibleImages);d.addEventLis"}}, "tracking": {"comscore": {"sources": ["external", "html", "inline"], "ctx": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n\n \n \n \n\n \n \n\n<script class=\"comscore-tracking\">\n (function(_e, _r) {\n var isNielsenDisab"}, "scorecardresearch": {"sources": ["external", "html"], "ctx": "indow.require));\n<\/script>\n<noscript>\n <img src=\"https://sb.scorecardresearch.com/b?c1=2&amp;c2=6402952&amp;c3=&amp;c4=&"}, "localstorage.setitem": {"sources": ["external"], "ctx": "):a})+'\"'})},l=function(a,b){var c=k(JSON.stringify(a));try{localStorage.setItem(b,btoa(c))}catch(d){}},q=function(a,b){"}, "document.cookie=": {"sources": ["external"], "ctx": "toGMTString()):b=\"\";a&&(f=\";domain\\x3d\"+a);h&&(g=\";secure\");document.cookie=c+\"\\x3d\"+d+b+\";path\\x3d/\"+f+g},readCookie:fu"}}}, "20180116014040": {"fingerprinting_vendor": {}, "fingerprint_property": {"Timezone (Intl API)": {"sources": ["external"], "ctx": "q&&(q+=\"-u-nu-latn-ca-gregory\");t=q+r;(d=s[t])||(d=s[t]=new Intl.DateTimeFormat(q,p));l=d.format(n)},void 0)===g.errorOb"}, "Screen resolution": {"sources": ["external"], "ctx": "ation/json\");var v={},g={};g[d]=p,g[a]=e,g[c]=n,g[o]=i,g[l]=screen.width,g[s]=screen.height,g[u]=(new Date).getTimezoneO"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "ns(\"active\"),a(l)):c||d.classList.remove(\"active\")}),window.addEventListener(\"keydown\",function(b){if(l){if(37===b.keyCo"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "e():d.addEventListener(\"load\",e)},attachEvents:function(){d.addEventListener(\"scroll\",a.loadVisibleImages);d.addEventLis"}}, "tracking": {"comscore": {"sources": ["external", "html", "inline"], "ctx": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n\n \n \n \n\n \n \n\n<script class=\"comscore-tracking\">\n (function(_e, _r) {\n var isNielsenDisab"}, "scorecardresearch": {"sources": ["external", "html"], "ctx": "indow.require));\n<\/script>\n<noscript>\n <img src=\"https://sb.scorecardresearch.com/b?c1=2&amp;c2=6402952&amp;c3=&amp;c4=&"}, "localstorage.setitem": {"sources": ["external"], "ctx": "):a})+'\"'})},l=function(a,b){var c=k(JSON.stringify(a));try{localStorage.setItem(b,btoa(c))}catch(d){}},q=function(a,b){"}, "document.cookie=": {"sources": ["external"], "ctx": "toGMTString()):b=\"\";a&&(f=\";domain\\x3d\"+a);h&&(g=\";secure\");document.cookie=c+\"\\x3d\"+d+b+\";path\\x3d/\"+f+g},readCookie:fu"}}}, "20181215235422": {"fingerprinting_vendor": {}, "fingerprint_property": {"Timezone (Intl API)": {"sources": ["external"], "ctx": "m&&(m+=\"-u-nu-latn-ca-gregory\");r=m+k;(s=n[r])||(s=n[r]=new Intl.DateTimeFormat(m,c));f=s.format(l)},void 0)===e.errorOb"}, "Screen resolution": {"sources": ["external"], "ctx": "ation/json\");var v={},g={};g[d]=p,g[o]=t,g[c]=n,g[a]=i,g[l]=screen.width,g[s]=screen.height,g[u]=(new Date).getTimezoneO"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "ns(\"active\"),a(l)):c||d.classList.remove(\"active\")}),window.addEventListener(\"keydown\",function(b){if(l){if(37===b.keyCo"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "e():d.addEventListener(\"load\",e)},attachEvents:function(){d.addEventListener(\"scroll\",a.loadVisibleImages);d.addEventLis"}}, "tracking": {"comscore": {"sources": ["external", "html", "inline"], "ctx": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n\n \n \n \n\n \n \n\n<script class=\"comscore-tracking\">\n (function(_e, _r) {\n var isNielsenDisab"}, "scorecardresearch": {"sources": ["external", "html"], "ctx": "indow.require));\n<\/script>\n<noscript>\n <img src=\"https://sb.scorecardresearch.com/b?c1=2&amp;c2=6402952&amp;c3=&amp;c4=&"}, "localstorage.setitem": {"sources": ["external"], "ctx": "):M})+'\"'})},o=function(M,D){var w=a(JSON.stringify(M));try{localStorage.setItem(D,btoa(w))}catch(A){}},I=function(M,D){"}, "document.cookie=": {"sources": ["external"], "ctx": "toGMTString()):b=\"\";a&&(f=\";domain\\x3d\"+a);h&&(g=\";secure\");document.cookie=c+\"\\x3d\"+d+b+\";path\\x3d/\"+f+g},readCookie:fu"}}}, "20190116041852": {"fingerprinting_vendor": {}, "fingerprint_property": {"Timezone (Intl API)": {"sources": ["external"], "ctx": "m&&(m+=\"-u-nu-latn-ca-gregory\");r=m+k;(s=n[r])||(s=n[r]=new Intl.DateTimeFormat(m,c));f=s.format(l)},void 0)===e.errorOb"}, "Screen resolution": {"sources": ["external"], "ctx": "ation/json\");var v={},g={};g[d]=p,g[o]=t,g[c]=n,g[a]=i,g[l]=screen.width,g[s]=screen.height,g[u]=(new Date).getTimezoneO"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "ns(\"active\"),a(l)):c||d.classList.remove(\"active\")}),window.addEventListener(\"keydown\",function(b){if(l){if(37===b.keyCo"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "e():d.addEventListener(\"load\",e)},attachEvents:function(){d.addEventListener(\"scroll\",a.loadVisibleImages);d.addEventLis"}}, "tracking": {"comscore": {"sources": ["external", "html", "inline"], "ctx": "\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n\n \n \n \n\n \n \n\n<script class=\"comscore-tracking\">\n (function(_e, _r) {\n var isNielsenDisab"}, "scorecardresearch": {"sources": ["external", "html"], "ctx": "indow.require));\n<\/script>\n<noscript>\n <img src=\"https://sb.scorecardresearch.com/b?c1=2&amp;c2=6402952&amp;c3=&amp;c4=&"}, "localstorage.setitem": {"sources": ["external"], "ctx": "):M})+'\"'})},o=function(M,D){var w=a(JSON.stringify(M));try{localStorage.setItem(D,btoa(w))}catch(A){}},I=function(M,D){"}, "document.cookie=": {"sources": ["external"], "ctx": "toGMTString()):b=\"\";a&&(f=\";domain\\x3d\"+a);h&&(g=\";secure\");document.cookie=c+\"\\x3d\"+d+b+\";path\\x3d/\"+f+g},readCookie:fu"}}}, "20191216013934": {"fingerprinting_vendor": {}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "Selector(\"input:first-of-type\"),this.isIOSDevice=\"iPhone\"===navigator.platform||\"iPad\"===navigator.platform||\"iPod\"===na"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "his._attachEventListeners()}_attachEventListeners(){this.el.addEventListener(\"keydown\",this._handleKeydownNavEvents.bind"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "eWindowResize.bind(this)),\"ontouchstart\"in window?(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}, "Network connection type": {"sources": ["external"], "ctx": "ation(),this.done()}_readNetworkInformation(){if(navigator&&navigator.connection){let e={},t=navigator.connection.downli"}, "Device pixel ratio": {"sources": ["external"], "ctx": "onst $=\"timezoneOffset\",J=\"screenWidth\",Q=\"screenHeight\",Y=\"devicePixelRatio\",Z=\"currentContext\",ee=\"/transactional-rout"}, "Screen resolution": {"sources": ["external"], "ctx": "id\");const t={[$]:(new Date).getTimezoneOffset(),[J]:window.screen.width,[Q]:window.screen.height,[Y]:window.devicePixel"}}, "tracking": {"document.cookie=": {"sources": ["external"], "ctx": "ute(v);if(e){const t=this.getLangCookieString(e);null!==t&&(document.cookie=t),location.reload()}}getLangCookieString(t)"}, "localstorage.setitem": {"sources": ["external"], "ctx": "\"top\")})}dismiss(){this.onHideAlert(),this._firstVisitOnly&&localStorage.setItem(N,!0)}}class K{constructor(t){if(!t)thr"}, "tealium": {"sources": ["external"], "ctx": "mentSystemLoadEvent\",Ft=\"ExternalMarketingTagFireEvent\",Wt=\"tealium\",Ut=\"/litms/api/metadata/user\";function isProd(){con"}, "scorecardresearch": {"sources": ["external"], "ctx": "use strict\";const e=window.encodeURIComponent,t=\"https://sb.scorecardresearch.com/b?\",n=\"ns_\";function i(e,t){for(var n "}, "navigator.sendbeacon": {"sources": ["external"], "ctx": ",i,a||this.globalTrackingUrl,this.disableSendBeacon?null:n&&navigator.sendBeacon&&navigator.sendBeacon.bind(navigator))}"}}}, "20200116000508": {"fingerprinting_vendor": {}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "Selector(\"input:first-of-type\"),this.isIOSDevice=\"iPhone\"===navigator.platform||\"iPad\"===navigator.platform||\"iPod\"===na"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "his._attachEventListeners()}_attachEventListeners(){this.el.addEventListener(\"keydown\",this._handleKeydownNavEvents.bind"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "eWindowResize.bind(this)),\"ontouchstart\"in window?(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}, "Network connection type": {"sources": ["external"], "ctx": "ation(),this.done()}_readNetworkInformation(){if(navigator&&navigator.connection){let e={},t=navigator.connection.downli"}, "Device pixel ratio": {"sources": ["external"], "ctx": "onst J=\"timezoneOffset\",Q=\"screenWidth\",Y=\"screenHeight\",Z=\"devicePixelRatio\",$=\"currentContext\",ee=\"/transactional-rout"}, "Screen resolution": {"sources": ["external"], "ctx": "id\");const t={[J]:(new Date).getTimezoneOffset(),[Q]:window.screen.width,[Y]:window.screen.height,[Z]:window.devicePixel"}}, "tracking": {"document.cookie=": {"sources": ["external"], "ctx": "ute(w);if(e){const t=this.getLangCookieString(e);null!==t&&(document.cookie=t),location.reload()}}getLangCookieString(t)"}, "localstorage.setitem": {"sources": ["external"], "ctx": "\"top\")})}dismiss(){this.onHideAlert(),this._firstVisitOnly&&localStorage.setItem(M,!0)}}class F{constructor(t){if(!t)thr"}, "tealium": {"sources": ["external"], "ctx": "mentSystemLoadEvent\",Wt=\"ExternalMarketingTagFireEvent\",Ut=\"tealium\",Ht=\"/litms/api/metadata/user\";function isProd(){con"}, "scorecardresearch": {"sources": ["external"], "ctx": "use strict\";const e=window.encodeURIComponent,t=\"https://sb.scorecardresearch.com/b?\",n=\"ns_\";function i(e,t){for(var n "}, "navigator.sendbeacon": {"sources": ["external"], "ctx": ",i,a||this.globalTrackingUrl,this.disableSendBeacon?null:n&&navigator.sendBeacon&&navigator.sendBeacon.bind(navigator))}"}}}, "20201216011631": {"fingerprinting_vendor": {"Akamai Bot Manager": {"sources": ["external"], "ctx": "s\",\"system\\\\ center\\\\ operations\\\\ manager\",\"^econtext\\\\/\",\"akamai\",\"cfschedule\",\"searchme\\\\.com\\\\/support\\\\/\",\"fortimai"}}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "[within Akamai Bot Manager scope] Selector(\"input:first-of-type\"),this.isIOSDevice=\"iPhone\"===navigator.platform||\"iPad\"===navigator.platform||\"iPod\"===na"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "[within Akamai Bot Manager scope] is.mainButton=i,this.closeButton=n,this.buttons=[i],this.el.addEventListener(\"keyup\",e=>this._onKeyUp(e)),this.mainButto"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "[within Akamai Bot Manager scope] eWindowResize.bind(this)),\"ontouchstart\"in window?(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}, "Device pixel ratio": {"sources": ["external"], "ctx": "Width:window.screen.width,screenHeight:window.screen.height,devicePixelRatio:window.devicePixelRatio,currentContext:e};t"}, "Screen resolution": {"sources": ["external"], "ctx": "oneOffset:(new Date).getTimezoneOffset(),screenWidth:window.screen.width,screenHeight:window.screen.height,devicePixelRa"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external"], "ctx": ",n,s||this.globalTrackingUrl,this.disableSendBeacon?null:i&&navigator.sendBeacon&&navigator.sendBeacon.bind(navigator))}"}, "outbrain": {"sources": ["external"], "ctx": "ntype\",\"^lwp\",\"\\\\(compatible\\\\;\\\\ optimizer\\\\)\",\"infolink\",\"outbrain\",\"^prerender\",\"admantx\",\"^inagist\\\\ url\\\\ resolver\""}, "localstorage.setitem": {"sources": ["external"], "ctx": "i-lib:global-impression-count-map\"))||{},n=i[e]||0;i[e]=n+t,localStorage.setItem(\"guest-ui-lib:global-impression-count-m"}, "tealium": {"sources": ["external"], "ctx": "e.cfg.v;return\"urn:li:tagManagementSystemProfile:(\".concat(\"tealium\",\",\").concat(t,\",\").concat(i,\")\")}(e),\",\").concat(pa"}, "document.cookie=": {"sources": ["external"], "ctx": "nction vt(e){try{window.localStorage.setItem(mt,e)}catch(t){document.cookie=\"\".concat(mt,\"=\").concat(e,\";path=/\")}}funct"}, "scorecardresearch": {"sources": ["external"], "ctx": "(\"?\")[0]||\"\";e.push(\"c9=\".concat(v(t)));const n=\"https://sb.scorecardresearch.com/b?\"+e.join(\"&\");let r=new Image;r.src="}}}, "20210116015012": {"fingerprinting_vendor": {"Akamai Bot Manager": {"sources": ["external"], "ctx": "s\",\"system\\\\ center\\\\ operations\\\\ manager\",\"^econtext\\\\/\",\"akamai\",\"cfschedule\",\"searchme\\\\.com\\\\/support\\\\/\",\"fortimai"}}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "Selector(\"input:first-of-type\"),this.isIOSDevice=\"iPhone\"===navigator.platform||\"iPad\"===navigator.platform||\"iPod\"===na"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "[within Akamai Bot Manager scope] tListener(\"click\",this.clickEventListener,!0),document.body.addEventListener(\"keydown\",this.keydownEventListener,!0)}tra"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "eWindowResize.bind(this)),\"ontouchstart\"in window?(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}, "Device pixel ratio": {"sources": ["external"], "ctx": "Width:window.screen.width,screenHeight:window.screen.height,devicePixelRatio:window.devicePixelRatio,currentContext:e};t"}, "Screen resolution": {"sources": ["external"], "ctx": "oneOffset:(new Date).getTimezoneOffset(),screenWidth:window.screen.width,screenHeight:window.screen.height,devicePixelRa"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external"], "ctx": ",n,s||this.globalTrackingUrl,this.disableSendBeacon?null:i&&navigator.sendBeacon&&navigator.sendBeacon.bind(navigator))}"}, "outbrain": {"sources": ["external"], "ctx": "ntype\",\"^lwp\",\"\\\\(compatible\\\\;\\\\ optimizer\\\\)\",\"infolink\",\"outbrain\",\"^prerender\",\"admantx\",\"^inagist\\\\ url\\\\ resolver\""}, "tealium": {"sources": ["external"], "ctx": "e.cfg.v;return\"urn:li:tagManagementSystemProfile:(\".concat(\"tealium\",\",\").concat(t,\",\").concat(i,\")\")}(e),\",\").concat(pa"}, "localstorage.setitem": {"sources": ["external"], "ctx": "i-lib:global-impression-count-map\"))||{},n=i[e]||0;i[e]=n+t,localStorage.setItem(\"guest-ui-lib:global-impression-count-m"}, "document.cookie=": {"sources": ["external"], "ctx": "nction vt(e){try{window.localStorage.setItem(mt,e)}catch(t){document.cookie=\"\".concat(mt,\"=\").concat(e,\";path=/\")}}funct"}, "scorecardresearch": {"sources": ["external"], "ctx": "(\"?\")[0]||\"\";e.push(\"c9=\".concat(v(t)));const n=\"https://sb.scorecardresearch.com/b?\"+e.join(\"&\");let r=new Image;r.src="}}}, "20211216002227": {"fingerprinting_vendor": {"Akamai Bot Manager": {"sources": ["external"], "ctx": "s\",\"system\\\\ center\\\\ operations\\\\ manager\",\"^econtext\\\\/\",\"akamai\",\"cfschedule\",\"searchme\\\\.com\\\\/support\\\\/\",\"fortimai"}}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "Selector(\"input:first-of-type\"),this.isIOSDevice=\"iPhone\"===navigator.platform||\"iPad\"===navigator.platform||\"iPod\"===na"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "i,this.closeButton=n,this.buttons=[i],this._isList&&this.el.addEventListener(\"keyup\",e=>this._onKeyUp(e)),this.expandabl"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "WindowResize.bind(this)),\"ontouchstart\"in window&&(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}, "Device pixel ratio": {"sources": ["external"], "ctx": " Ye=\"timezoneOffset\",Xe=\"screenWidth\",$e=\"screenHeight\",Ze=\"devicePixelRatio\",et=\"currentContext\",tt=\"/transactional-rou"}, "Screen resolution": {"sources": ["external"], "ctx": "\");const t={[Ye]:(new Date).getTimezoneOffset(),[Xe]:window.screen.width,[$e]:window.screen.height,[Ze]:window.devicePix"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external"], "ctx": ",n,s||this.globalTrackingUrl,this.disableSendBeacon?null:i&&navigator.sendBeacon&&navigator.sendBeacon.bind(navigator))}"}, "outbrain": {"sources": ["external"], "ctx": "ntype\",\"^lwp\",\"\\\\(compatible\\\\;\\\\ optimizer\\\\)\",\"infolink\",\"outbrain\",\"^prerender\",\"admantx\",\"^inagist\\\\ url\\\\ resolver\""}, "localstorage.setitem": {"sources": ["external"], "ctx": "i-lib:global-impression-count-map\"))||{},n=i[e]||0;i[e]=n+t,localStorage.setItem(\"ssr-ui-lib:global-impression-count-map"}, "tealium": {"sources": ["external"], "ctx": "e.cfg.v;return\"urn:li:tagManagementSystemProfile:(\".concat(\"tealium\",\",\").concat(t,\",\").concat(i,\")\")}(e),\",\").concat(pa"}, "scorecardresearch": {"sources": ["external"], "ctx": "(\"?\")[0]||\"\";e.push(\"c9=\".concat(B(t)));const n=\"https://sb.scorecardresearch.com/b?\"+e.join(\"&\");let r=new Image;return"}, "document.cookie=": {"sources": ["external"], "ctx": "SON.stringify(e)),n=new Date;n.setTime(n.getTime()+31536e6),document.cookie=\"\".concat(tn,\"=\").concat(t,\";expires=\").conc"}}}, "20220116000006": {"fingerprinting_vendor": {"Akamai Bot Manager": {"sources": ["external"], "ctx": "s\",\"system\\\\ center\\\\ operations\\\\ manager\",\"^econtext\\\\/\",\"akamai\",\"cfschedule\",\"searchme\\\\.com\\\\/support\\\\/\",\"fortimai"}}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "Selector(\"input:first-of-type\"),this.isIOSDevice=\"iPhone\"===navigator.platform||\"iPad\"===navigator.platform||\"iPod\"===na"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "i,this.closeButton=n,this.buttons=[i],this._isList&&this.el.addEventListener(\"keyup\",e=>this._onKeyUp(e)),this.expandabl"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "WindowResize.bind(this)),\"ontouchstart\"in window&&(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}, "Device pixel ratio": {"sources": ["external"], "ctx": " Ye=\"timezoneOffset\",Xe=\"screenWidth\",$e=\"screenHeight\",Ze=\"devicePixelRatio\",et=\"currentContext\",tt=\"/transactional-rou"}, "Screen resolution": {"sources": ["external"], "ctx": "\");const t={[Ye]:(new Date).getTimezoneOffset(),[Xe]:window.screen.width,[$e]:window.screen.height,[Ze]:window.devicePix"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external"], "ctx": ",n,s||this.globalTrackingUrl,this.disableSendBeacon?null:i&&navigator.sendBeacon&&navigator.sendBeacon.bind(navigator))}"}, "outbrain": {"sources": ["external"], "ctx": "ntype\",\"^lwp\",\"\\\\(compatible\\\\;\\\\ optimizer\\\\)\",\"infolink\",\"outbrain\",\"^prerender\",\"admantx\",\"^inagist\\\\ url\\\\ resolver\""}, "localstorage.setitem": {"sources": ["external"], "ctx": "i-lib:global-impression-count-map\"))||{},n=i[e]||0;i[e]=n+t,localStorage.setItem(\"ssr-ui-lib:global-impression-count-map"}, "tealium": {"sources": ["external"], "ctx": "e.cfg.v;return\"urn:li:tagManagementSystemProfile:(\".concat(\"tealium\",\",\").concat(t,\",\").concat(i,\")\")}(e),\",\").concat(pa"}, "scorecardresearch": {"sources": ["external"], "ctx": "(\"?\")[0]||\"\";e.push(\"c9=\".concat(B(t)));const n=\"https://sb.scorecardresearch.com/b?\"+e.join(\"&\");let r=new Image;return"}, "document.cookie=": {"sources": ["external"], "ctx": "SON.stringify(e)),n=new Date;n.setTime(n.getTime()+31536e6),document.cookie=\"\".concat(tn,\"=\").concat(t,\";expires=\").conc"}}}, "20221215230220": {"fingerprinting_vendor": {"Akamai Bot Manager": {"sources": ["external"], "ctx": "s\",\"system\\\\ center\\\\ operations\\\\ manager\",\"^econtext\\\\/\",\"akamai\",\"cfschedule\",\"searchme\\\\.com\\\\/support\\\\/\",\"fortimai"}}, "fingerprint_property": {"Network connection type": {"sources": ["external"], "ctx": "N_TYPE:\"x-effective-connection-type\"};function Hr(){const e=navigator.connection||navigator.mozConnection||navigator.web"}, "OS platform string": {"sources": ["external"], "ctx": "Selector(\"input:first-of-type\"),this.isIOSDevice=\"iPhone\"===navigator.platform||\"iPad\"===navigator.platform||\"iPod\"===na"}, "Storage quota estimate": {"sources": ["external"], "ctx": ".cookieEnabled,n=navigator.storage;return e&&$t()&&t&&n}()&&navigator.storage.estimate().then((function(o){if(!((o.quota"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "i,this.closeButton=r,this.buttons=[i],this._isList&&this.el.addEventListener(\"keyup\",e=>this._onKeyUp(e)),this.expandabl"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "WindowResize.bind(this)),\"ontouchstart\"in window&&(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}, "Device pixel ratio": {"sources": ["external"], "ctx": " fo=\"timezoneOffset\",po=\"screenWidth\",vo=\"screenHeight\",go=\"devicePixelRatio\",mo=\"currentContext\",yo=\"/transactional-rou"}, "Screen resolution": {"sources": ["external"], "ctx": "\");const t={[fo]:(new Date).getTimezoneOffset(),[po]:window.screen.width,[vo]:window.screen.height,[go]:window.devicePix"}}, "tracking": {"comscore": {"sources": ["external", "html"], "ctx": "8be5\" data-enable-page-view-heartbeat-tracking data-disable-comscore-tracking data-page-instance=\"urn:li:page:d_homepage"}, "navigator.sendbeacon": {"sources": ["external"], "ctx": ",n,i){return new Promise((function(r){if(on){var o=!1;try{o=navigator.sendBeacon(e,t)}catch(e){}if(o)return void r({type"}, "outbrain": {"sources": ["external"], "ctx": "ntype\",\"^lwp\",\"\\\\(compatible\\\\;\\\\ optimizer\\\\)\",\"infolink\",\"outbrain\",\"^prerender\",\"admantx\",\"^inagist\\\\ url\\\\ resolver\""}, "tealium": {"sources": ["external"], "ctx": "e.cfg.v;return\"urn:li:tagManagementSystemProfile:(\".concat(\"tealium\",\",\").concat(t,\",\").concat(n,\")\")}(e),\",\").concat(pa"}, "localstorage.setitem": {"sources": ["external"], "ctx": "is.sessionRedirectEl.value=H(t,\"originalSessionRedirect\",e),localStorage.setItem(\"voyager-web:anonymous-login\",Date.now("}, "scorecardresearch": {"sources": ["external"], "ctx": "(\"?\")[0]||\"\";e.push(\"c9=\".concat(V(t)));const n=\"https://sb.scorecardresearch.com/b?\"+e.join(\"&\");let r=new Image;return"}, "document.cookie=": {"sources": ["external"], "ctx": "SON.stringify(e)),n=new Date;n.setTime(n.getTime()+31536e6),document.cookie=\"\".concat(ya,\"=\").concat(t,\";expires=\").conc"}}}, "20230116000045": {"fingerprinting_vendor": {"Akamai Bot Manager": {"sources": ["external"], "ctx": "s\",\"system\\\\ center\\\\ operations\\\\ manager\",\"^econtext\\\\/\",\"akamai\",\"cfschedule\",\"searchme\\\\.com\\\\/support\\\\/\",\"fortimai"}}, "fingerprint_property": {"Audio stack signature": {"sources": ["external"], "ctx": "\"kind\",\"label\",\"audioKey\",\"excludeIOS11\",\"userAgent\",\"webkitOfflineAudioContext\",\"createOscillator\",\"type\",\"triangle\",\"f"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "ionFormat\",\"_SHADER\",\"precision \",\"toLowerCase\",\" shader \",\"WEBGL_debug_renderer_info\",\"&nbsp;\",\"className\",\"adsbox\",\"ge"}, "WebRTC local IP (ICE candidates)": {"sources": ["external"], "ctx": "lice\",\"00000000\",\"each\",\"prototype\",\"forEach\",\"map\",\"push\",\"RTCPeerConnection\",\"webkitRTCPeerConnection\",\"msRTCPeerConne"}, "Installed browser plugins": {"sources": ["external"], "ctx": "s(n)):e(t[r(\"0x11d\")](n))}static[r(\"0x11d\")](e){if(void 0===navigator.plugins||null===navigator.plugins)return e[r(\"0x2e"}, "Device memory (RAM)": {"sources": ["external"], "ctx": "8\")][r(\"0x59\")]||t[r(\"0x2e\")])}static[r(\"0x5a\")](e,t){let n=navigator.deviceMemory||t[r(\"0x2e\")];n!==t.NOT_AVAILABLE&&(n"}, "Touch points supported": {"sources": ["external"], "ctx": "ic[r(\"0x14e\")](){let e,t=0;void 0!==navigator[r(\"0x14f\")]?t=navigator.maxTouchPoints:void 0!==navigator[r(\"0x150\")]&&(t="}, "Battery status": {"sources": ["external"], "ctx": "](i)){t=!0;break}}return t}static[r(\"0x139\")](e,t){void 0!==navigator.getBattery?navigator[r(\"0x13a\")]().then((function("}, "Automation/webdriver flag": {"sources": ["external"], "ctx": "e){e(navigator.userAgent)}static[r(\"0x26\")](e,t){e(void 0===navigator.webdriver||null===navigator.webdriver?t.NOT_AVAILA"}, "OS platform string": {"sources": ["external"], "ctx": "Selector(\"input:first-of-type\"),this.isIOSDevice=\"iPhone\"===navigator.platform||\"iPad\"===navigator.platform||\"iPod\"===na"}, "Device pixel ratio": {"sources": ["external"], "ctx": "iceMemoryKey\",\"pixelDepthKey\",\"pixelDepth\",\"pixelRatioKey\",\"devicePixelRatio\",\"getScreenResolution\",\"screenOrientationKe"}, "Storage quota estimate": {"sources": ["external"], "ctx": ".cookieEnabled,n=navigator.storage;return e&&Zt()&&t&&n}()&&navigator.storage.estimate().then((function(o){if(!((o.quota"}, "Automation-framework artifacts (Selenium/PhantomJS)": {"sources": ["external"], "ctx": "driver\",\"document\",\"getAttribute\",\"_Selenium_IDE_Recorder\",\"__webdriver_script_fn\",\"Selenium\",\"_phantom\",\"PhantomJS\",\"NO"}, "Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external"], "ctx": "ackKey\",\"getDoNotTrack\",\"incognitoKey\",\"RequestFileSystem\",\"webkitRequestFileSystem\",\"estimate\",\"quota\",\"safariIncognito"}, "System font enumeration (probe-list side channel)": {"sources": ["external"], "ctx": "erif\",\"Monaco\",\"Monotype Corsiva\",\"MS Gothic\",\"MS PGothic\",\"MS Reference Sans Serif\",\"MS Sans Serif\",\"MS Serif\",\"MYRIAD "}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "i,this.closeButton=r,this.buttons=[i],this._isList&&this.el.addEventListener(\"keyup\",e=>this._onKeyUp(e)),this.expandabl"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "WindowResize.bind(this)),\"ontouchstart\"in window&&(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}, "Screen resolution": {"sources": ["external"], "ctx": "\");const t={[fo]:(new Date).getTimezoneOffset(),[po]:window.screen.width,[vo]:window.screen.height,[go]:window.devicePix"}}, "tracking": {"comscore": {"sources": ["external", "html"], "ctx": "a28a\" data-enable-page-view-heartbeat-tracking data-disable-comscore-tracking data-page-instance=\"urn:li:page:d_homepage"}, "navigator.sendbeacon": {"sources": ["external"], "ctx": ",n,i){return new Promise((function(r){if(rn){var o=!1;try{o=navigator.sendBeacon(e,t)}catch(e){}if(o)return void r({type"}, "outbrain": {"sources": ["external"], "ctx": "ntype\",\"^lwp\",\"\\\\(compatible\\\\;\\\\ optimizer\\\\)\",\"infolink\",\"outbrain\",\"^prerender\",\"admantx\",\"^inagist\\\\ url\\\\ resolver\""}, "tealium": {"sources": ["external"], "ctx": "e.cfg.v;return\"urn:li:tagManagementSystemProfile:(\".concat(\"tealium\",\",\").concat(t,\",\").concat(n,\")\")}(e),\",\").concat(pa"}, "localstorage.setitem": {"sources": ["external"], "ctx": "i-lib:global-impression-count-map\"))||{},i=n[e]||0;n[e]=i+t,localStorage.setItem(\"ssr-ui-lib:global-impression-count-map"}, "scorecardresearch": {"sources": ["external"], "ctx": "(\"?\")[0]||\"\";e.push(\"c9=\".concat(V(t)));const n=\"https://sb.scorecardresearch.com/b?\"+e.join(\"&\");let r=new Image;return"}, "document.cookie=": {"sources": ["external"], "ctx": "SON.stringify(e)),n=new Date;n.setTime(n.getTime()+31536e6),document.cookie=\"\".concat(ya,\"=\").concat(t,\";expires=\").conc"}}}, "20231216000111": {"fingerprinting_vendor": {"Akamai Bot Manager": {"sources": ["external"], "ctx": "s\",\"system\\\\ center\\\\ operations\\\\ manager\",\"^econtext\\\\/\",\"akamai\",\"cfschedule\",\"searchme\\\\.com\\\\/support\\\\/\",\"fortimai"}}, "fingerprint_property": {"Audio stack signature": {"sources": ["external"], "ctx": "ces\",\"audio\",\"excludeIOS11\",\"userAgent\",\"match\",\"EXCLUDED\",\"OfflineAudioContext\",\"createOscillator\",\"frequency\",\"setValu"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "ebgl stencil bits\",\"STENCIL_BITS\",\"VENDOR\",\"webgl version\",\"WEBGL_debug_renderer_info\",\"webgl unmasked vendor\",\"UNMASKED"}, "WebRTC local IP (ICE candidates)": {"sources": ["external"], "ctx": "pe\",\"forEach\",\"hasOwnProperty\",\"map\",\"push\",\"getIPs\",\"webkitRTCPeerConnection\",\"mozRTCPeerConnection\",\"msRTCPeerConnecti"}, "Installed browser plugins": {"sources": ["external"], "ctx": "tRegularPlugins(n))}static getRegularPlugins(e){if(void 0===navigator.plugins||null===navigator[r(\"0x120\")])return e[r(\""}, "Supported MIME types": {"sources": ["external"], "ctx": "==navigator[r(\"0x11b\")])return void e(t[r(\"0x31\")]);const n=navigator.mimeTypes,i=[];for(let e=0;e<n[r(\"0x3\")];e++){cons"}, "Network connection type": {"sources": ["external"], "ctx": ",e(n)})):e(t.NOT_AVAILABLE)}static[r(\"0x13e\")](e,t){const n=navigator.connection;e(void 0!==n?{downlink:n[r(\"0x13f\")],do"}, "OS platform string": {"sources": ["external"], "ctx": "ator[r(\"0x147\")]||e[r(\"0x31\")]}static[r(\"0x148\")](e){return navigator.platform?navigator[r(\"0x149\")]:e[r(\"0x31\")]}static"}, "Device pixel ratio": {"sources": ["external"], "ctx": "][r(\"0x64\")]||t[r(\"0x31\")])}static[r(\"0x65\")](e,t){e(window.devicePixelRatio||t[r(\"0x31\")])}static[r(\"0x66\")](e,n){e(t.g"}, "Storage quota estimate": {"sources": ["external"], "ctx": "lse r(\"0x92\")in navigator&&r(\"0x93\")in navigator[r(\"0x92\")]?navigator.storage.estimate()[r(\"0x22\")]((function(t){const n"}, "Automation-framework artifacts (Selenium/PhantomJS)": {"sources": ["external"], "ctx": "ver\",\"document\",\"documentElement\",\"_Selenium_IDE_Recorder\",\"__webdriver_script_fn\",\"Selenium\",\"callPhantom\",\"_phantom\",\""}, "Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external"], "ctx": "ackKey\",\"getDoNotTrack\",\"incognitoKey\",\"RequestFileSystem\",\"webkitRequestFileSystem\",\"storage\",\"estimate\",\"Safari\",\"safa"}, "System font enumeration (probe-list side channel)": {"sources": ["external"], "ctx": "\",\"Monotype Corsiva\",\"MS Gothic\",\"MS Outlook\",\"MS PGothic\",\"MS Reference Sans Serif\",\"MS Serif\",\"MYRIAD\",\"MYRIAD PRO\",\"P"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "i,this.closeButton=r,this.buttons=[i],this._isList&&this.el.addEventListener(\"keyup\",e=>this._onKeyUp(e)),this.expandabl"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "WindowResize.bind(this)),\"ontouchstart\"in window&&(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}, "Screen resolution": {"sources": ["external"], "ctx": "\");const t={[eo]:(new Date).getTimezoneOffset(),[to]:window.screen.width,[no]:window.screen.height,[ro]:window.devicePix"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external"], "ctx": ",n,i){return new Promise((function(r){if(Wt){var o=!1;try{o=navigator.sendBeacon(e,t)}catch(e){}if(o)return void r({type"}, "outbrain": {"sources": ["external"], "ctx": "ntype\",\"^lwp\",\"\\\\(compatible\\\\;\\\\ optimizer\\\\)\",\"infolink\",\"outbrain\",\"^prerender\",\"admantx\",\"^inagist\\\\ url\\\\ resolver\""}, "tealium": {"sources": ["external"], "ctx": "e.cfg.v;return\"urn:li:tagManagementSystemProfile:(\".concat(\"tealium\",\",\").concat(t,\",\").concat(n,\")\")}(e),\",\").concat(pa"}, "localstorage.setitem": {"sources": ["external"], "ctx": "essionRedirectEl.value=h(n,\"originalSessionRedirect\",t);try{localStorage.setItem(\"voyager-web:anonymous-login\",Date.now("}, "document.cookie=": {"sources": ["external"], "ctx": "SON.stringify(e)),n=new Date;n.setTime(n.getTime()+31536e6),document.cookie=\"\".concat(ua,\"=\").concat(t,\";expires=\").conc"}}}, "20240115235258": {"fingerprinting_vendor": {"Akamai Bot Manager": {"sources": ["external"], "ctx": "s\",\"system\\\\ center\\\\ operations\\\\ manager\",\"^econtext\\\\/\",\"akamai\",\"cfschedule\",\"searchme\\\\.com\\\\/support\\\\/\",\"fortimai"}}, "fingerprint_property": {"Audio stack signature": {"sources": ["external"], "ctx": "ces\",\"audio\",\"excludeIOS11\",\"userAgent\",\"match\",\"EXCLUDED\",\"OfflineAudioContext\",\"createOscillator\",\"frequency\",\"setValu"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "ebgl stencil bits\",\"STENCIL_BITS\",\"VENDOR\",\"webgl version\",\"WEBGL_debug_renderer_info\",\"webgl unmasked vendor\",\"UNMASKED"}, "WebRTC local IP (ICE candidates)": {"sources": ["external"], "ctx": "pe\",\"forEach\",\"hasOwnProperty\",\"map\",\"push\",\"getIPs\",\"webkitRTCPeerConnection\",\"mozRTCPeerConnection\",\"msRTCPeerConnecti"}, "Installed browser plugins": {"sources": ["external"], "ctx": "tRegularPlugins(n))}static getRegularPlugins(e){if(void 0===navigator.plugins||null===navigator[r(\"0x120\")])return e[r(\""}, "Supported MIME types": {"sources": ["external"], "ctx": "==navigator[r(\"0x11b\")])return void e(t[r(\"0x31\")]);const n=navigator.mimeTypes,i=[];for(let e=0;e<n[r(\"0x3\")];e++){cons"}, "Network connection type": {"sources": ["external"], "ctx": ",e(n)})):e(t.NOT_AVAILABLE)}static[r(\"0x13e\")](e,t){const n=navigator.connection;e(void 0!==n?{downlink:n[r(\"0x13f\")],do"}, "OS platform string": {"sources": ["external"], "ctx": "ator[r(\"0x147\")]||e[r(\"0x31\")]}static[r(\"0x148\")](e){return navigator.platform?navigator[r(\"0x149\")]:e[r(\"0x31\")]}static"}, "Device pixel ratio": {"sources": ["external"], "ctx": "][r(\"0x64\")]||t[r(\"0x31\")])}static[r(\"0x65\")](e,t){e(window.devicePixelRatio||t[r(\"0x31\")])}static[r(\"0x66\")](e,n){e(t.g"}, "Storage quota estimate": {"sources": ["external"], "ctx": "lse r(\"0x92\")in navigator&&r(\"0x93\")in navigator[r(\"0x92\")]?navigator.storage.estimate()[r(\"0x22\")]((function(t){const n"}, "Automation-framework artifacts (Selenium/PhantomJS)": {"sources": ["external"], "ctx": "ver\",\"document\",\"documentElement\",\"_Selenium_IDE_Recorder\",\"__webdriver_script_fn\",\"Selenium\",\"callPhantom\",\"_phantom\",\""}, "Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external"], "ctx": "ackKey\",\"getDoNotTrack\",\"incognitoKey\",\"RequestFileSystem\",\"webkitRequestFileSystem\",\"storage\",\"estimate\",\"Safari\",\"safa"}, "System font enumeration (probe-list side channel)": {"sources": ["external"], "ctx": "\",\"Monotype Corsiva\",\"MS Gothic\",\"MS Outlook\",\"MS PGothic\",\"MS Reference Sans Serif\",\"MS Serif\",\"MYRIAD\",\"MYRIAD PRO\",\"P"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "i,this.closeButton=r,this.buttons=[i],this._isList&&this.el.addEventListener(\"keyup\",e=>this._onKeyUp(e)),this.expandabl"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "WindowResize.bind(this)),\"ontouchstart\"in window&&(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}, "Screen resolution": {"sources": ["external"], "ctx": "\");const t={[eo]:(new Date).getTimezoneOffset(),[to]:window.screen.width,[no]:window.screen.height,[ro]:window.devicePix"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external"], "ctx": ",n,i){return new Promise((function(r){if(Wt){var o=!1;try{o=navigator.sendBeacon(e,t)}catch(e){}if(o)return void r({type"}, "outbrain": {"sources": ["external"], "ctx": "ntype\",\"^lwp\",\"\\\\(compatible\\\\;\\\\ optimizer\\\\)\",\"infolink\",\"outbrain\",\"^prerender\",\"admantx\",\"^inagist\\\\ url\\\\ resolver\""}, "tealium": {"sources": ["external"], "ctx": "e.cfg.v;return\"urn:li:tagManagementSystemProfile:(\".concat(\"tealium\",\",\").concat(t,\",\").concat(n,\")\")}(e),\",\").concat(pa"}, "localstorage.setitem": {"sources": ["external"], "ctx": "essionRedirectEl.value=h(n,\"originalSessionRedirect\",t);try{localStorage.setItem(\"voyager-web:anonymous-login\",Date.now("}, "document.cookie=": {"sources": ["external"], "ctx": "SON.stringify(e)),n=new Date;n.setTime(n.getTime()+31536e6),document.cookie=\"\".concat(ua,\"=\").concat(t,\";expires=\").conc"}}}, "20241215235822": {"fingerprinting_vendor": {"Forter": {"sources": ["external"], "ctx": "oardingRedirectUrl\"),l=Ua(\"trackingPrefix\");this._isEligibleForTermsAndConditionsSkip(e.selectedBy)&&a.appendChild(dx(\"t"}, "Akamai Bot Manager": {"sources": ["external"], "ctx": "s\",\"system\\\\ center\\\\ operations\\\\ manager\",\"^econtext\\\\/\",\"akamai\",\"cfschedule\",\"searchme\\\\.com\\\\/support\\\\/\",\"fortimai"}}, "fingerprint_property": {"Audio stack signature": {"sources": ["external"], "ctx": "ces\",\"audio\",\"excludeIOS11\",\"userAgent\",\"match\",\"EXCLUDED\",\"OfflineAudioContext\",\"createOscillator\",\"frequency\",\"setValu"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "ebgl stencil bits\",\"STENCIL_BITS\",\"VENDOR\",\"webgl version\",\"WEBGL_debug_renderer_info\",\"webgl unmasked vendor\",\"UNMASKED"}, "WebRTC local IP (ICE candidates)": {"sources": ["external"], "ctx": "pe\",\"forEach\",\"hasOwnProperty\",\"map\",\"push\",\"getIPs\",\"webkitRTCPeerConnection\",\"mozRTCPeerConnection\",\"msRTCPeerConnecti"}, "Installed browser plugins": {"sources": ["external"], "ctx": "tRegularPlugins(n))}static getRegularPlugins(e){if(void 0===navigator.plugins||null===navigator[r(\"0x120\")])return e[r(\""}, "Supported MIME types": {"sources": ["external"], "ctx": "==navigator[r(\"0x11b\")])return void e(t[r(\"0x31\")]);const n=navigator.mimeTypes,i=[];for(let e=0;e<n[r(\"0x3\")];e++){cons"}, "Touch points supported": {"sources": ["external"], "ctx": "fr(\"0x1dd\"))>=0?\"Mac\":fr(\"0x1de\"),(\"ontouchstart\"in window||navigator.maxTouchPoints>0||navigator[fr(\"0x14e\")]>0)&&fr(\"0"}, "Battery status": {"sources": ["external"], "ctx": "{t=!0;break}}return t}},{key:q,value:function(e,t){void 0!==navigator.getBattery?navigator[fr(\"0x139\")]().then((function"}, "Network connection type": {"sources": ["external"], "ctx": ",e(n)})):e(t.NOT_AVAILABLE)}static[r(\"0x13e\")](e,t){const n=navigator.connection;e(void 0!==n?{downlink:n[r(\"0x13f\")],do"}, "OS platform string": {"sources": ["external"], "ctx": "ator[r(\"0x147\")]||e[r(\"0x31\")]}static[r(\"0x148\")](e){return navigator.platform?navigator[r(\"0x149\")]:e[r(\"0x31\")]}static"}, "Do-Not-Track flag": {"sources": ["external"], "ctx": "or.platform:e[fr(\"0x2c\")]}},{key:X,value:function(e){return navigator.doNotTrack?navigator[fr(\"0x14b\")]:navigator[fr(\"0x"}, "Device pixel ratio": {"sources": ["external"], "ctx": "][r(\"0x64\")]||t[r(\"0x31\")])}static[r(\"0x65\")](e,t){e(window.devicePixelRatio||t[r(\"0x31\")])}static[r(\"0x66\")](e,n){e(t.g"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "w[fr(\"0x70\")]&&window[fr(\"0x70\")][fr(\"0x71\")]?e((new window.Intl.DateTimeFormat)[fr(\"0x72\")]().timeZone):e(t.NOT_AVAILAB"}, "Storage quota estimate": {"sources": ["external"], "ctx": "lse r(\"0x92\")in navigator&&r(\"0x93\")in navigator[r(\"0x92\")]?navigator.storage.estimate()[r(\"0x22\")]((function(t){const n"}, "Automation-framework artifacts (Selenium/PhantomJS)": {"sources": ["external"], "ctx": "ver\",\"document\",\"documentElement\",\"_Selenium_IDE_Recorder\",\"__webdriver_script_fn\",\"Selenium\",\"callPhantom\",\"_phantom\",\""}, "Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external"], "ctx": "ackKey\",\"getDoNotTrack\",\"incognitoKey\",\"RequestFileSystem\",\"webkitRequestFileSystem\",\"storage\",\"estimate\",\"Safari\",\"safa"}, "System font enumeration (probe-list side channel)": {"sources": ["external"], "ctx": "\",\"Monotype Corsiva\",\"MS Gothic\",\"MS Outlook\",\"MS PGothic\",\"MS Reference Sans Serif\",\"MS Serif\",\"MYRIAD\",\"MYRIAD PRO\",\"P"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "i,this.closeButton=r,this.buttons=[i],this._isList&&this.el.addEventListener(\"keyup\",e=>this._onKeyUp(e)),this.expandabl"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "WindowResize.bind(this)),\"ontouchstart\"in window&&(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}, "Screen resolution": {"sources": ["external"], "ctx": "\");const t={[Fo]:(new Date).getTimezoneOffset(),[Uo]:window.screen.width,[Bo]:window.screen.height,[Ho]:window.devicePix"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external"], "ctx": ",n,i){return new Promise((function(r){if(Kt){var o=!1;try{o=navigator.sendBeacon(e,t)}catch(e){}if(o)return void r({type"}, "outbrain": {"sources": ["external"], "ctx": "ntype\",\"^lwp\",\"\\\\(compatible\\\\;\\\\ optimizer\\\\)\",\"infolink\",\"outbrain\",\"^prerender\",\"admantx\",\"^inagist\\\\ url\\\\ resolver\""}, "tealium": {"sources": ["external"], "ctx": "e.cfg.v;return\"urn:li:tagManagementSystemProfile:(\".concat(\"tealium\",\",\").concat(t,\",\").concat(n,\")\")}(e),\",\").concat(pa"}, "localstorage.setitem": {"sources": ["external"], "ctx": "essionRedirectEl.value=h(n,\"originalSessionRedirect\",t);try{localStorage.setItem(\"voyager-web:anonymous-login\",Date.now("}, "document.cookie=": {"sources": ["external"], "ctx": "SON.stringify(e)),n=new Date;n.setTime(n.getTime()+31536e6),document.cookie=\"\".concat(Sc,\"=\").concat(t,\";expires=\").conc"}}}, "20250115235349": {"fingerprinting_vendor": {"Forter": {"sources": ["external"], "ctx": "oardingRedirectUrl\"),l=La(\"trackingPrefix\");this._isEligibleForTermsAndConditionsSkip(e.selectedBy)&&a.appendChild(ex(\"t"}, "Akamai Bot Manager": {"sources": ["external"], "ctx": "s\",\"system\\\\ center\\\\ operations\\\\ manager\",\"^econtext\\\\/\",\"akamai\",\"cfschedule\",\"searchme\\\\.com\\\\/support\\\\/\",\"fortimai"}}, "fingerprint_property": {"Audio stack signature": {"sources": ["external"], "ctx": "ces\",\"audio\",\"excludeIOS11\",\"userAgent\",\"match\",\"EXCLUDED\",\"OfflineAudioContext\",\"createOscillator\",\"frequency\",\"setValu"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "ebgl stencil bits\",\"STENCIL_BITS\",\"VENDOR\",\"webgl version\",\"WEBGL_debug_renderer_info\",\"webgl unmasked vendor\",\"UNMASKED"}, "WebRTC local IP (ICE candidates)": {"sources": ["external"], "ctx": "pe\",\"forEach\",\"hasOwnProperty\",\"map\",\"push\",\"getIPs\",\"webkitRTCPeerConnection\",\"mozRTCPeerConnection\",\"msRTCPeerConnecti"}, "Installed browser plugins": {"sources": ["external"], "ctx": "tRegularPlugins(n))}static getRegularPlugins(e){if(void 0===navigator.plugins||null===navigator[r(\"0x120\")])return e[r(\""}, "Supported MIME types": {"sources": ["external"], "ctx": "==navigator[r(\"0x11b\")])return void e(t[r(\"0x31\")]);const n=navigator.mimeTypes,i=[];for(let e=0;e<n[r(\"0x3\")];e++){cons"}, "Touch points supported": {"sources": ["external"], "ctx": "sr(\"0x1dd\"))>=0?\"Mac\":sr(\"0x1de\"),(\"ontouchstart\"in window||navigator.maxTouchPoints>0||navigator[sr(\"0x14e\")]>0)&&sr(\"0"}, "Battery status": {"sources": ["external"], "ctx": "{t=!0;break}}return t}},{key:q,value:function(e,t){void 0!==navigator.getBattery?navigator[sr(\"0x139\")]().then((function"}, "Network connection type": {"sources": ["external"], "ctx": ",e(n)})):e(t.NOT_AVAILABLE)}static[r(\"0x13e\")](e,t){const n=navigator.connection;e(void 0!==n?{downlink:n[r(\"0x13f\")],do"}, "OS platform string": {"sources": ["external"], "ctx": "ator[r(\"0x147\")]||e[r(\"0x31\")]}static[r(\"0x148\")](e){return navigator.platform?navigator[r(\"0x149\")]:e[r(\"0x31\")]}static"}, "Do-Not-Track flag": {"sources": ["external"], "ctx": "or.platform:e[sr(\"0x2c\")]}},{key:X,value:function(e){return navigator.doNotTrack?navigator[sr(\"0x14b\")]:navigator[sr(\"0x"}, "Device pixel ratio": {"sources": ["external"], "ctx": "][r(\"0x64\")]||t[r(\"0x31\")])}static[r(\"0x65\")](e,t){e(window.devicePixelRatio||t[r(\"0x31\")])}static[r(\"0x66\")](e,n){e(t.g"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "w[sr(\"0x70\")]&&window[sr(\"0x70\")][sr(\"0x71\")]?e((new window.Intl.DateTimeFormat)[sr(\"0x72\")]().timeZone):e(t.NOT_AVAILAB"}, "Storage quota estimate": {"sources": ["external"], "ctx": "lse r(\"0x92\")in navigator&&r(\"0x93\")in navigator[r(\"0x92\")]?navigator.storage.estimate()[r(\"0x22\")]((function(t){const n"}, "Automation-framework artifacts (Selenium/PhantomJS)": {"sources": ["external"], "ctx": "ver\",\"document\",\"documentElement\",\"_Selenium_IDE_Recorder\",\"__webdriver_script_fn\",\"Selenium\",\"callPhantom\",\"_phantom\",\""}, "Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external"], "ctx": "ackKey\",\"getDoNotTrack\",\"incognitoKey\",\"RequestFileSystem\",\"webkitRequestFileSystem\",\"storage\",\"estimate\",\"Safari\",\"safa"}, "System font enumeration (probe-list side channel)": {"sources": ["external"], "ctx": "\",\"Monotype Corsiva\",\"MS Gothic\",\"MS Outlook\",\"MS PGothic\",\"MS Reference Sans Serif\",\"MS Serif\",\"MYRIAD\",\"MYRIAD PRO\",\"P"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "i,this.closeButton=r,this.buttons=[i],this._isList&&this.el.addEventListener(\"keyup\",e=>this._onKeyUp(e)),this.expandabl"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "WindowResize.bind(this)),\"ontouchstart\"in window&&(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}, "Screen resolution": {"sources": ["external"], "ctx": "\");const t={[Lo]:(new Date).getTimezoneOffset(),[Oo]:window.screen.width,[Po]:window.screen.height,[Do]:window.devicePix"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external"], "ctx": ",n,i){return new Promise((function(r){if(Ut){var o=!1;try{o=navigator.sendBeacon(e,t)}catch(e){}if(o)return void r({type"}, "outbrain": {"sources": ["external"], "ctx": "ntype\",\"^lwp\",\"\\\\(compatible\\\\;\\\\ optimizer\\\\)\",\"infolink\",\"outbrain\",\"^prerender\",\"admantx\",\"^inagist\\\\ url\\\\ resolver\""}, "tealium": {"sources": ["external"], "ctx": "ofile\"],n=e.cfg.v;return`urn:li:tagManagementSystemProfile:(tealium,${t},${n})`}(e)},${parseInt(t)})`}function dd(e){con"}, "localstorage.setitem": {"sources": ["external"], "ctx": "essionRedirectEl.value=h(n,\"originalSessionRedirect\",t);try{localStorage.setItem(\"voyager-web:anonymous-login\",Date.now("}, "document.cookie=": {"sources": ["external"], "ctx": "SON.stringify(e)),n=new Date;n.setTime(n.getTime()+31536e6),document.cookie=\"\".concat(Tc,\"=\").concat(t,\";expires=\").conc"}}}, "20251216003015": {"fingerprinting_vendor": {"Forter": {"sources": ["external"], "ctx": "oardingRedirectUrl\"),c=Jo(\"trackingPrefix\");this._isEligibleForTermsAndConditionsSkip(e.selectedBy)&&a.appendChild(E_(\"t"}, "Akamai Bot Manager": {"sources": ["external"], "ctx": "s\",\"system\\\\ center\\\\ operations\\\\ manager\",\"^econtext\\\\/\",\"akamai\",\"cfschedule\",\"searchme\\\\.com\\\\/support\\\\/\",\"fortimai"}}, "fingerprint_property": {"Audio stack signature": {"sources": ["external"], "ctx": "ces\",\"audio\",\"excludeIOS11\",\"userAgent\",\"match\",\"EXCLUDED\",\"OfflineAudioContext\",\"createOscillator\",\"frequency\",\"setValu"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "ebgl stencil bits\",\"STENCIL_BITS\",\"VENDOR\",\"webgl version\",\"WEBGL_debug_renderer_info\",\"webgl unmasked vendor\",\"UNMASKED"}, "WebRTC local IP (ICE candidates)": {"sources": ["external"], "ctx": "pe\",\"forEach\",\"hasOwnProperty\",\"map\",\"push\",\"getIPs\",\"webkitRTCPeerConnection\",\"mozRTCPeerConnection\",\"msRTCPeerConnecti"}, "Installed browser plugins": {"sources": ["external"], "ctx": "tRegularPlugins(n))}static getRegularPlugins(e){if(void 0===navigator.plugins||null===navigator[r(\"0x120\")])return e[r(\""}, "Supported MIME types": {"sources": ["external"], "ctx": "==navigator[r(\"0x11b\")])return void e(t[r(\"0x31\")]);const n=navigator.mimeTypes,i=[];for(let e=0;e<n[r(\"0x3\")];e++){cons"}, "CPU core count": {"sources": ["external"], "ctx": "R}}},{key:\"getHardwareConcurrency\",value:function(e){return navigator.hardwareConcurrency?navigator.hardwareConcurrency:"}, "Device memory (RAM)": {"sources": ["external"], "ctx": "AILABLE)}},{key:\"deviceMemoryKey\",value:function(e,t){var n=navigator.deviceMemory||t.NOT_AVAILABLE;n!==t.NOT_AVAILABLE&"}, "Touch points supported": {"sources": ["external"], "ctx": ",{key:\"getTouchSupport\",value:function(){var e,t=0;void 0!==navigator.maxTouchPoints?t=navigator.maxTouchPoints:void 0!="}, "Battery status": {"sources": ["external"], "ctx": "}}return t}},{key:\"batteryKey\",value:function(e,t){void 0!==navigator.getBattery?navigator.getBattery().then((function(t"}, "Network connection type": {"sources": ["external"], "ctx": ",e(n)})):e(t.NOT_AVAILABLE)}static[r(\"0x13e\")](e,t){const n=navigator.connection;e(void 0!==n?{downlink:n[r(\"0x13f\")],do"}, "Automation/webdriver flag": {"sources": ["external"], "ctx": "getBrowserNameAndVersion().split(\" \")[0];\"Chrome\"!==i||!0!==navigator.webdriver?\"Firefox\"===i&&window.document.documentE"}, "Browser language(s)": {"sources": ["external"], "ctx": "gator.webdriver)}},{key:\"languageKey\",value:function(e,t){e(navigator.language||navigator.userLanguage||navigator.browse"}, "OS platform string": {"sources": ["external"], "ctx": "ator[r(\"0x147\")]||e[r(\"0x31\")]}static[r(\"0x148\")](e){return navigator.platform?navigator[r(\"0x149\")]:e[r(\"0x31\")]}static"}, "Do-Not-Track flag": {"sources": ["external"], "ctx": "T_AVAILABLE}},{key:\"getDoNotTrack\",value:function(e){return navigator.doNotTrack?navigator.doNotTrack:navigator.msDoNotT"}, "Screen color depth": {"sources": ["external"], "ctx": "ILABLE)}},{key:\"colorDepthKey\",value:function(e,t){e(window.screen.colorDepth||t.NOT_AVAILABLE)}},{key:\"deviceMemoryKey\""}, "Device pixel ratio": {"sources": ["external"], "ctx": "][r(\"0x64\")]||t[r(\"0x31\")])}static[r(\"0x65\")](e,t){e(window.devicePixelRatio||t[r(\"0x31\")])}static[r(\"0x66\")](e,n){e(t.g"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": ")}},{key:\"timezone\",value:function(e,t){window.Intl&&window.Intl.DateTimeFormat?e((new window.Intl.DateTimeFormat).resol"}, "Screen resolution": {"sources": ["external"], "ctx": "{key:\"getScreenResolution\",value:function(){return{w:window.screen.width,h:window.screen.height}}},{key:\"availableScreen"}, "Media device enumeration (camera/mic)": {"sources": ["external"], "ctx": "(!t.isEnumerateDevicesSupported())return e(n.NOT_AVAILABLE);navigator.mediaDevices.enumerateDevices().then((function(t){"}, "Storage quota estimate": {"sources": ["external"], "ctx": "lse r(\"0x92\")in navigator&&r(\"0x93\")in navigator[r(\"0x92\")]?navigator.storage.estimate()[r(\"0x22\")]((function(t){const n"}, "Automation-framework artifacts (Selenium/PhantomJS)": {"sources": ["external"], "ctx": "ver\",\"document\",\"documentElement\",\"_Selenium_IDE_Recorder\",\"__webdriver_script_fn\",\"Selenium\",\"callPhantom\",\"_phantom\",\""}, "Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external"], "ctx": "ackKey\",\"getDoNotTrack\",\"incognitoKey\",\"RequestFileSystem\",\"webkitRequestFileSystem\",\"storage\",\"estimate\",\"Safari\",\"safa"}, "System font enumeration (probe-list side channel)": {"sources": ["external"], "ctx": "\",\"Monotype Corsiva\",\"MS Gothic\",\"MS Outlook\",\"MS PGothic\",\"MS Reference Sans Serif\",\"MS Serif\",\"MYRIAD\",\"MYRIAD PRO\",\"P"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "i,this.closeButton=r,this.buttons=[i],this._isList&&this.el.addEventListener(\"keyup\",e=>this._onKeyUp(e)),this.expandabl"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "WindowResize.bind(this)),\"ontouchstart\"in window&&(this._el.addEventListener(\"touchstart\",this._handleTouchStart.bind(th"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external"], "ctx": ",n,i){return new Promise((function(r){if(Ft){var o=!1;try{o=navigator.sendBeacon(e,t)}catch(e){}if(o)return void r({type"}, "localstorage.setitem": {"sources": ["external"], "ctx": ".openDatabase(null,null,null,null)}catch(e){a=!0}try{window.localStorage.setItem(\"test\",1)}catch(e){a=!0}}void 0===a&&(a"}, "document.cookie=": {"sources": ["external"], "ctx": "i),o.push(\"expires=\"+(n instanceof Date?n.toUTCString():n)),document.cookie=o.join(\"; \")}},deleteItem:function(e){this.s"}, "outbrain": {"sources": ["external"], "ctx": "ntype\",\"^lwp\",\"\\\\(compatible\\\\;\\\\ optimizer\\\\)\",\"infolink\",\"outbrain\",\"^prerender\",\"admantx\",\"^inagist\\\\ url\\\\ resolver\""}, "tealium": {"sources": ["external"], "ctx": "ofile\"],n=e.cfg.v;return`urn:li:tagManagementSystemProfile:(tealium,${t},${n})`}(e)},${parseInt(t)})`}function td(e){con"}}}}, "meta": {"20160116015131": {"external_script_count": 5, "inline_script_count": 9, "external_scripts_fetched": 4, "url": "https://www.linkedin.com/"}, "20161215190212": {"external_script_count": 9, "inline_script_count": 15, "external_scripts_fetched": 9, "url": "https://www.linkedin.com/"}, "20170115181008": {"external_script_count": 9, "inline_script_count": 15, "external_scripts_fetched": 9, "url": "https://www.linkedin.com/"}, "20171215225131": {"external_script_count": 8, "inline_script_count": 10, "external_scripts_fetched": 8, "url": "https://www.linkedin.com/"}, "20180116014040": {"external_script_count": 8, "inline_script_count": 10, "external_scripts_fetched": 8, "url": "https://www.linkedin.com/"}, "20181215235422": {"external_script_count": 9, "inline_script_count": 10, "external_scripts_fetched": 9, "url": "https://www.linkedin.com/"}, "20190116041852": {"external_script_count": 9, "inline_script_count": 10, "external_scripts_fetched": 9, "url": "https://www.linkedin.com/"}, "20191216013934": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}, "20200116000508": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}, "20201216011631": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}, "20210116015012": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}, "20211216002227": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}, "20220116000006": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}, "20221215230220": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}, "20230116000045": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}, "20231216000111": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}, "20240115235258": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}, "20241215235822": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}, "20250115235349": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}, "20251216003015": {"external_script_count": 2, "inline_script_count": 1, "external_scripts_fetched": 2, "url": "https://www.linkedin.com/"}}};
+const GROUPS = [
+  { cat: "fingerprinting_vendor", cls: "vendor", rows: DATA.vendor_rows, header: "Fingerprinting vendors (who)", label: "Fingerprinting vendor" },
+  { cat: "fingerprint_property", cls: "property", rows: DATA.property_rows, header: "Data properties read for the fingerprint (what)", label: "Data property" },
+  { cat: "tracking", cls: "tracking", rows: DATA.tracking_rows, header: "Tracking & analytics (user-data collection)", label: "Tracking signal" }
+];
+const SEVERITY_META = [
+    { key: "low", label: "Low", color: "var(--status-low)" },
+    { key: "medium", label: "Medium", color: "var(--status-medium)" },
+    { key: "high", label: "High", color: "var(--status-high)" },
+    { key: "critical", label: "Critical", color: "var(--status-critical)" }
+];
+const SEVERITY_BY_KEY = Object.fromEntries(SEVERITY_META.map(s => [s.key, s]));
+
+function fmtSources(sources) {
+  const names = {html: "page HTML", inline: "inline script", external: "external script"};
+  return sources.map(s => names[s] || s).join(", ");
+}
+
+function buildGrid() {
+  const table = document.getElementById("grid");
+  const ts = DATA.timestamps;
+  let thead = "<thead><tr><th class=\"rowlabel-head\">Signal</th>";
+  for (const t of ts) {
+    thead += `<th>${DATA.labels[t]}</th>`;
+  }
+  thead += "</tr>";
+  thead += "<tr><th class=\"rowlabel-head\"></th>";
+  for (const t of ts) {
+    const m = DATA.meta[t];
+    thead += `<th class="completeness">${m.external_scripts_fetched}/${m.external_script_count} ext</th>`;
+  }
+  thead += "</tr></thead>";
+  table.innerHTML = thead;
+
+  const tbody = document.createElement("tbody");
+
+  function addGroupHeader(text) {
+    const tr = document.createElement("tr");
+    tr.className = "group-header";
+    const th = document.createElement("th");
+    th.colSpan = ts.length + 1;
+    th.textContent = text;
+    tr.appendChild(th);
+    tbody.appendChild(tr);
+  }
+
+  function addRows(rows, cat, cls, groupLabel) {
+    for (const key of rows) {
+      const sev = cat === "fingerprint_property" ? SEVERITY_BY_KEY[DATA.property_severity[key]] : null;
+      const tr = document.createElement("tr");
+      const rowTh = document.createElement("th");
+      rowTh.className = "rowlabel";
+      rowTh.scope = "row";
+      rowTh.appendChild(document.createTextNode(key));
+      if (sev) {
+        const sevSpan = document.createElement("span");
+        sevSpan.className = "rowlabel-sev";
+        sevSpan.style.color = sev.color;
+        sevSpan.textContent = sev.label;
+        rowTh.appendChild(sevSpan);
+      }
+      tr.appendChild(rowTh);
+      for (const t of ts) {
+        const td = document.createElement("td");
+        td.className = "cell";
+        const cellData = DATA.matrix[t][cat][key];
+        const dot = document.createElement("span");
+        dot.className = "dot" + (cellData ? " on " + cls : "");
+        if (cellData && sev) dot.style.background = sev.color;
+        const sevSuffix = sev ? ` · ${sev.label} severity` : "";
+        if (cellData) {
+          dot.tabIndex = 0;
+          dot.setAttribute("role", "button");
+          dot.setAttribute("aria-label", `${key} detected at ${DATA.labels[t]}, in ${fmtSources(cellData.sources)}${sevSuffix}`);
+          const show = (e) => showTooltip(e, key, t, cellData, groupLabel, sev);
+          dot.addEventListener("pointerenter", show);
+          dot.addEventListener("pointermove", show);
+          dot.addEventListener("focus", (e) => showTooltip(e, key, t, cellData, groupLabel, sev));
+          dot.addEventListener("pointerleave", hideTooltip);
+          dot.addEventListener("blur", hideTooltip);
+        } else {
+          dot.setAttribute("aria-label", `${key} not detected at ${DATA.labels[t]}${sevSuffix}`);
+        }
+        td.appendChild(dot);
+        tr.appendChild(td);
+      }
+      tbody.appendChild(tr);
+    }
+  }
+
+  for (const g of GROUPS) {
+    addGroupHeader(g.header);
+    addRows(g.rows, g.cat, g.cls, g.label);
+  }
+
+  table.appendChild(tbody);
+}
+
+const tooltip = document.getElementById("tooltip");
+function showTooltip(e, key, ts, cellData, groupLabel, sev) {
+  tooltip.innerHTML = "";
+  const title = document.createElement("div");
+  title.className = "tt-title";
+  title.textContent = key;
+  const meta = document.createElement("div");
+  meta.className = "tt-meta";
+  const sevSuffix = sev ? ` · ${sev.label} severity` : "";
+  meta.textContent = `${DATA.labels[ts]} · ${groupLabel} · found in ${fmtSources(cellData.sources)}${sevSuffix}`;
+  const code = document.createElement("code");
+  code.textContent = cellData.ctx;
+  tooltip.appendChild(title);
+  tooltip.appendChild(meta);
+  tooltip.appendChild(code);
+  tooltip.classList.add("show");
+  const x = (e.clientX ?? e.target.getBoundingClientRect().left) + 14;
+  const y = (e.clientY ?? e.target.getBoundingClientRect().top) + 14;
+  const maxX = window.innerWidth - 360;
+  tooltip.style.left = Math.min(x, maxX) + "px";
+  tooltip.style.top = y + "px";
+}
+function hideTooltip() { tooltip.classList.remove("show"); }
+
+function renderSeverityLegend() {
+  const el = document.getElementById("severity-legend");
+  const label = document.createElement("div");
+  label.className = "item";
+  label.textContent = "Data properties read, colored by privacy severity:";
+  el.appendChild(label);
+  for (const s of SEVERITY_META) {
+    const item = document.createElement("div"); item.className = "item";
+    const sw = document.createElement("span"); sw.className = "swatch"; sw.style.background = s.color;
+    const text = document.createElement("span"); text.textContent = s.label;
+    item.appendChild(sw); item.appendChild(text);
+    el.appendChild(item);
+  }
+}
+
+function buildPlainTable() {
+  const tbody = document.querySelector("#plaintable tbody");
+  tbody.innerHTML = "";
+  for (const t of DATA.timestamps) {
+    const tr = document.createElement("tr");
+    const th = document.createElement("th");
+    th.textContent = DATA.labels[t];
+    tr.appendChild(th);
+
+    for (const g of GROUPS) {
+      const td = document.createElement("td");
+      for (const k of Object.keys(DATA.matrix[t][g.cat])) {
+        const span = document.createElement("span");
+        const sev = g.cat === "fingerprint_property" ? SEVERITY_BY_KEY[DATA.property_severity[k]] : null;
+        span.className = "tag " + (sev ? "" : g.cls);
+        if (sev) {
+          span.style.background = `color-mix(in oklab, ${sev.color} 18%, transparent)`;
+          span.style.color = sev.color;
+        }
+        span.textContent = sev ? `${k} (${sev.label})` : k;
+        td.appendChild(span);
+      }
+      tr.appendChild(td);
+    }
+
+    tbody.appendChild(tr);
+  }
+}
+
+buildGrid();
+renderSeverityLegend();
+buildPlainTable();
+
+const toggleBtn = document.getElementById("toggle-table");
+const tablewrap = document.getElementById("tablewrap");
+const scroller = document.querySelector(".scroller");
+toggleBtn.addEventListener("click", () => {
+  const showing = tablewrap.classList.toggle("show");
+  toggleBtn.setAttribute("aria-pressed", String(showing));
+  toggleBtn.textContent = showing ? "Grid view" : "Table view";
+  scroller.style.display = showing ? "none" : "";
+});
+</script>

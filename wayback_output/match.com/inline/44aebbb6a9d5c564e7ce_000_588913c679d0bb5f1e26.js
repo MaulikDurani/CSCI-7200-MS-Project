@@ -1,0 +1,1 @@
+if(window.oneTrustManager && window.oneTrustManager.setNecessaryConsented) { window.oneTrustManager.setNecessaryConsented(true);}

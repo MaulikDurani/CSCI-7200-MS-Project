@@ -1,0 +1,489 @@
+{
+  "domain": "walmart.com",
+  "start_date": "2019-01-01",
+  "end_date": "2024-01-01",
+  "signal_count": 33,
+  "signals": [
+    {
+      "signal_name": "localstorage.setitem",
+      "category": "tracking",
+      "website_persistence": {
+        "score": 0.983,
+        "longest_run_days": 1795,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.7169,
+        "longest_gap_days": 1309,
+        "touch_count": 4,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "criteo",
+      "category": "tracking",
+      "website_persistence": {
+        "score": 0.8007,
+        "longest_run_days": 1462,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "doubleclick.net",
+      "category": "tracking",
+      "website_persistence": {
+        "score": 0.8007,
+        "longest_run_days": 1462,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.9053,
+        "longest_gap_days": 1653,
+        "touch_count": 6,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "omniture",
+      "category": "tracking",
+      "website_persistence": {
+        "score": 0.8007,
+        "longest_run_days": 1462,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.4452,
+        "longest_gap_days": 813,
+        "touch_count": 6,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "Touch/scroll listener",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.7831,
+        "longest_run_days": 1430,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.6703,
+        "longest_gap_days": 1224,
+        "touch_count": 2,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "Screen resolution",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.6002,
+        "longest_run_days": 1096,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.6479,
+        "longest_gap_days": 1183,
+        "touch_count": 3,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "PerimeterX / HUMAN Security",
+      "category": "fingerprinting_vendor",
+      "website_persistence": {
+        "score": 0.5991,
+        "longest_run_days": 1094,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "document.cookie=",
+      "category": "tracking",
+      "website_persistence": {
+        "score": 0.4003,
+        "longest_run_days": 731,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.3182,
+        "longest_gap_days": 581,
+        "touch_count": 10,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "Akamai Bot Manager",
+      "category": "fingerprinting_vendor",
+      "website_persistence": {
+        "score": 0.4003,
+        "longest_run_days": 731,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "Keystroke-timing listener",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.4003,
+        "longest_run_days": 731,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "ThreatMetrix",
+      "category": "fingerprinting_vendor",
+      "website_persistence": {
+        "score": 0.3992,
+        "longest_run_days": 729,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "Automation-framework artifacts (Selenium/PhantomJS)",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.2163,
+        "longest_run_days": 395,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "Screen color depth",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.2163,
+        "longest_run_days": 395,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "Device pixel ratio",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.1999,
+        "longest_run_days": 365,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.839,
+        "longest_gap_days": 1532,
+        "touch_count": 2,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "Installed browser plugins",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.5444,
+        "longest_gap_days": 994,
+        "touch_count": 1,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "OS platform string",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.3949,
+        "longest_gap_days": 721,
+        "touch_count": 13,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "Supported MIME types",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.5444,
+        "longest_gap_days": 994,
+        "touch_count": 1,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "Forter",
+      "category": "fingerprinting_vendor",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "Touch points supported",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "Battery status",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.6939,
+        "longest_gap_days": 1267,
+        "touch_count": 1,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "Browser language(s)",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.5712,
+        "longest_gap_days": 1043,
+        "touch_count": 3,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "Device memory (RAM)",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "Do-Not-Track flag",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "Geolocation (GPS/network)",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.8122,
+        "longest_gap_days": 1483,
+        "touch_count": 1,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "navigator.sendbeacon",
+      "category": "tracking",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.9819,
+        "longest_gap_days": 1793,
+        "touch_count": 1,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "Audio stack signature",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.2037,
+        "longest_gap_days": 372,
+        "touch_count": 7,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "System font enumeration (probe-list side channel)",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.6939,
+        "longest_gap_days": 1267,
+        "touch_count": 1,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "WebGL renderer/vendor string",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0164,
+        "longest_run_days": 30,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "Iovation",
+      "category": "fingerprinting_vendor",
+      "website_persistence": {
+        "score": 0.0,
+        "longest_run_days": 0,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "_gaq",
+      "category": "tracking",
+      "website_persistence": {
+        "score": 0.0,
+        "longest_run_days": 0,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.9053,
+        "longest_gap_days": 1653,
+        "touch_count": 5,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "Client Hints (UA platform/version)",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0,
+        "longest_run_days": 0,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.4332,
+        "longest_gap_days": 791,
+        "touch_count": 12,
+        "total_days": 1826
+      }
+    },
+    {
+      "signal_name": "Speech-synthesis voice list",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0,
+        "longest_run_days": 0,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 1.0,
+        "longest_gap_days": 1826,
+        "touch_count": 0
+      }
+    },
+    {
+      "signal_name": "WebRTC local IP (ICE candidates)",
+      "category": "fingerprint_property",
+      "website_persistence": {
+        "score": 0.0,
+        "longest_run_days": 0,
+        "total_days": 1826
+      },
+      "browser_stability": {
+        "score": 0.1035,
+        "longest_gap_days": 189,
+        "touch_count": 22,
+        "total_days": 1826
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+window.addEventListener('load',function(){window.RUM_PATH=play.concatJsUrl('rumCore');window.RUM_POST_URL=play.addCsrfTokenToUrl("https:\/\/www.linkedin.com\/lite\/rum-track");window.LI.RUM={};window.LI.RUM.flags={rs_timings_individual:"n5000",rs_timings_individual_detail:"enabled"};play.getScript(RUM_PATH);});

@@ -1,0 +1,1 @@
+(function(w) { try { w.expads = w.expads || {}; w.expads.slots = w.expads.slots || {}; w.expads.slots["DEFAULT-CENTERTOP3"] = { height : 60, width : 468, path : "/23171577/expedia.us_en/home/all/CT3", sizeMap : {}, slotTargeting : {"placementId":"DEFAULT-CENTERTOP3"} }; } catch (e) { console.log(e.message); } })(window);

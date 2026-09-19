@@ -1,0 +1,1 @@
+{"url":"https://static01.nyt.com/images/2025/12/15/multimedia/15australia-shooting-jewish-anger-hwqm/15australia-shooting-jewish-anger-hwqm-verticalTwoByThree735-v2.jpg"}

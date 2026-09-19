@@ -1,0 +1,1 @@
+(function (d) {var e = d.createElement('script');e.async = true;e.type = 'text/javascript';e.src = '//nexus.ensighten.com/turner/cnn-prod/Bootstrap.js';d.getElementsByTagName('body')[0].appendChild(e);})(document);

@@ -1,0 +1,1618 @@
+<!DOCTYPE html>
+<html  lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+  <head>
+    <meta charset="utf-8" /><script type="text/javascript">(window.NREUM||(NREUM={})).init={ajax:{deny_list:["bam.nr-data.net"]}};(window.NREUM||(NREUM={})).loader_config={licenseKey:"b67fc6a152",applicationID:"70700070"};/*! For license information please see nr-loader-rum-1221.min.js.LICENSE.txt */
+(function(){var __webpack_modules__={507:function(__unused_webpack_module,__webpack_exports__,__webpack_require__){"use strict";function detectPolyfillFeatures(){var featureStatus={};return checkAndAddFeature("Promise","PROMISE"),checkAndAddFeature("Array.prototype.includes","ARRAY_INCLUDES"),checkAndAddFeature("Object.assign","OBJECT_ASSIGN"),checkAndAddFeature("Object.entries","OBJECT_ENTRIES"),featureStatus;function checkAndAddFeature(funcString,featName){try{var func=eval("self."+funcString);-1!==func.toString().indexOf("[native code]")?featureStatus[featName]=Status.NATIVE:featureStatus[featName]=Status.CHANGED}catch(e){featureStatus[featName]=Status.UNAVAIL}}}__webpack_require__.d(__webpack_exports__,{n:function(){return detectPolyfillFeatures}});var Status={UNAVAIL:"NotSupported",NATIVE:"Detected",CHANGED:"Modified"}},2687:function(e,t,r){"use strict";var n=r(2141);t.Z=(0,n.ky)(16)},1719:function(e,t,r){"use strict";r.d(t,{I:function(){return n}});var n=0,i=navigator.userAgent.match(/Firefox[\/\s](\d+\.\d+)/);i&&(n=+i[1])},3524:function(e,t,r){"use strict";var n,i;if(r.d(t,{H:function(){return i}}),r(8283).B){var o=document.createElement("div");o.innerHTML="\x3c!--[if lte IE 6]><div></div><![endif]--\x3e\x3c!--[if lte IE 7]><div></div><![endif]--\x3e\x3c!--[if lte IE 8]><div></div><![endif]--\x3e\x3c!--[if lte IE 9]><div></div><![endif]--\x3e",n=o.getElementsByTagName("div").length}i=4===n?6:3===n?7:2===n?8:1===n?9:0},5970:function(e,t,r){"use strict";r.d(t,{Mt:function(){return p},C5:function(){return u},OP:function(){return C},Yu:function(){return b},Dg:function(){return d},CX:function(){return s},GE:function(){return h},sU:function(){return R}});var n={};r.r(n),r.d(n,{agent:function(){return w},match:function(){return x},version:function(){return m}});var i=r(4580),o=function(e,t){var r=this;return e&&"object"==typeof e?t&&"object"==typeof t?(Object.assign(this,t),void Object.entries(e).forEach((function(e){var t=e[0],n=e[1];r[t]=n}))):console.error("setting a Configurable requires a model to set its initial properties"):console.error("setting a Configurable requires an object as input")},a={beacon:i.ce.beacon,errorBeacon:i.ce.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0},c={};function u(e){if(!e)throw new Error("All info objects require an agent identifier!");if(!c[e])throw new Error("Info for "+e+" was never set");return c[e]}function s(e,t){if(!e)throw new Error("All info objects require an agent identifier!");c[e]=new o(t,a),(0,i.Qy)(e,c[e],"info")}var f={privacy:{cookies_enabled:!0},ajax:{deny_list:void 0,enabled:!0},distributed_tracing:{enabled:void 0,exclude_newrelic_header:void 0,cors_use_newrelic_header:void 0,cors_use_tracecontext_headers:void 0,allowed_origins:void 0},ssl:void 0,obfuscate:void 0,jserrors:{enabled:!0},metrics:{enabled:!0},page_action:{enabled:!0},page_view_event:{enabled:!0},page_view_timing:{enabled:!0},session_trace:{enabled:!0},spa:{enabled:!0}},l={};function d(e,t){if(!e)throw new Error("All configuration objects require an agent identifier!");l[e]=new o(t,f),(0,i.Qy)(e,l[e],"config")}function p(e,t){if(!e)throw new Error("All configuration objects require an agent identifier!");var r=function(e){if(!e)throw new Error("All configuration objects require an agent identifier!");if(!l[e])throw new Error("Configuration for "+e+" was never set");return l[e]}(e);if(r){for(var n=t.split("."),i=0;i<n.length-1;i++)if("object"!=typeof(r=r[n[i]]))return;r=r[n[n.length-1]]}return r}var v={accountID:void 0,trustKey:void 0,agentID:void 0,licenseKey:void 0,applicationID:void 0,xpid:void 0},_={};function h(e,t){if(!e)throw new Error("All loader-config objects require an agent identifier!");_[e]=new o(t,v),(0,i.Qy)(e,_[e],"loader_config")}var b=(0,i.mF)().o,g=r(3524),y=r(9206),w=null,m=null;if(navigator.userAgent){var k=navigator.userAgent,O=k.match(/Version\/(\S+)\s+Safari/);O&&-1===k.indexOf("Chrome")&&-1===k.indexOf("Chromium")&&(w="Safari",m=O[1])}function x(e,t){if(!w)return!1;if(e!==w)return!1;if(!t)return!0;if(!m)return!1;for(var r=m.split("."),n=t.split("."),i=0;i<n.length;i++)if(n[i]!==r[i])return!1;return!0}var E=r(2141),P=r(8283).B?window.sessionStorage:void 0,S="NRBA_SESSION_ID";var j=self.XMLHttpRequest,A=j&&j.prototype,q={};function C(e){if(!e)throw new Error("All runtime objects require an agent identifier!");if(!q[e])throw new Error("Runtime for "+e+" was never set");return q[e]}function R(e,t){if(!e)throw new Error("All runtime objects require an agent identifier!");var r,a;q[e]=new o(t,(r=e,{customTransaction:void 0,disabled:!1,features:{},maxBytes:6===g.H?2e3:3e4,offset:(0,y.yf)(),onerror:void 0,origin:""+self.location,ptid:void 0,releaseIds:{},sessionId:1==p(r,"privacy.cookies_enabled")&&P?(null===(a=P.getItem(S))&&(a=(0,E.ky)(16),P.setItem(S,a)),a):null,xhrWrappable:j&&A&&A.addEventListener&&!/CriOS/.test(navigator.userAgent),userAgent:n})),(0,i.Qy)(e,q[e],"runtime")}},8873:function(e,t,r){"use strict";r.d(t,{q:function(){return n}});var n=["1221","PROD"].filter((function(e){return e})).join(".")},1925:function(e,t,r){"use strict";r.d(t,{w:function(){return i}});var n={agentIdentifier:""},i=function(e){var t=this;if("object"!=typeof e)return console.error("shared context requires an object as input");this.sharedContext={},Object.assign(this.sharedContext,n),Object.entries(e).forEach((function(e){var r=e[0],i=e[1];Object.keys(n).includes(r)&&(t.sharedContext[r]=i)}))}},2071:function(e,t,r){"use strict";r.d(t,{ee:function(){return n}});var n,i=r(4580),o=r(9010),a=r(9599),c="nr@context",u=(0,i.fP)();function s(){}function f(){return new s}function l(){(n.backlog.api||n.backlog.feature)&&(n.aborted=!0,n.backlog={})}u.ee?n=u.ee:(n=function e(t,r){var i={},u={},d={},p={on:h,addEventListener:h,removeEventListener:b,emit:_,get:y,listeners:g,context:v,buffer:w,abort:l,aborted:!1,isBuffering:m,debugId:r,backlog:t&&t.backlog?t.backlog:{}};return p;function v(e){return e&&e instanceof s?e:e?(0,o.X)(e,c,f):f()}function _(e,r,i,o,a){if(!1!==a&&(a=!0),!n.aborted||o){t&&a&&t.emit(e,r,i);for(var c=v(i),s=g(e),f=s.length,l=0;l<f;l++)s[l].apply(c,r);var d=k()[u[e]];return d&&d.push([p,e,r,c]),c}}function h(e,t){i[e]=g(e).concat(t)}function b(e,t){var r=i[e];if(r)for(var n=0;n<r.length;n++)r[n]===t&&r.splice(n,1)}function g(e){return i[e]||[]}function y(t){return d[t]=d[t]||e(p,t)}function w(e,t){var r=k();p.aborted||(0,a.D)(e,(function(e,n){t=t||"feature",u[n]=t,t in r||(r[t]=[])}))}function m(e){return!!k()[u[e]]}function k(){return p.backlog}}(void 0,"globalEE"),u.ee=n)},3195:function(e,t,r){"use strict";r.d(t,{E:function(){return n},p:function(){return i}});var n=r(2071).ee.get("handle");function i(e,t,r,i,o){o?(o.buffer([e],i),o.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},4539:function(e,t,r){"use strict";r.d(t,{X:function(){return o}});var n=r(3195);o.on=a;var i=o.handlers={};function o(e,t,r,o){a(o||n.E,i,e,t,r)}function a(e,t,r,i,o){o||(o="feature"),e||(e=n.E);var a=t[o]=t[o]||{};(a[r]=a[r]||[]).push([e,i])}},3585:function(e,t,r){"use strict";r.d(t,{m:function(){return o}});var n=!1;try{var i=Object.defineProperty({},"passive",{get:function(){n=!0}});self.addEventListener("testPassive",null,i),self.removeEventListener("testPassive",null,i)}catch(e){}function o(e){return n?{passive:!0,capture:!!e}:!!e}},2141:function(e,t,r){"use strict";function n(){var e=null,t=0,r=self.crypto||self.msCrypto;function n(){return e?15&e[t++]:16*Math.random()|0}r&&r.getRandomValues&&(e=r.getRandomValues(new Uint8Array(31)));for(var i,o="xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx",a="",c=0;c<o.length;c++)a+="x"===(i=o[c])?n().toString(16):"y"===i?(i=3&n()|8).toString(16):i;return a}function i(e){var t=null,r=0,n=self.crypto||self.msCrypto;n&&n.getRandomValues&&Uint8Array&&(t=n.getRandomValues(new Uint8Array(31)));for(var i=[],o=0;o<e;o++)i.push(a().toString(16));return i.join("");function a(){return t?15&t[r++]:16*Math.random()|0}}r.d(t,{Rl:function(){return n},ky:function(){return i}})},9206:function(e,t,r){"use strict";r.d(t,{nb:function(){return u},os:function(){return s},yf:function(){return c},zO:function(){return a}});var n=r(1209),i=(new Date).getTime(),o=i;function a(){return n.G&&performance.now?Math.round(performance.now()):(i=Math.max((new Date).getTime(),i))-o}function c(){return i}function u(e){o=e}function s(){return o}},1209:function(e,t,r){"use strict";var n,i;r.d(t,{G:function(){return o}});var o=void 0!==(null==(n=self.performance)||null==(i=n.timing)?void 0:i.navigationStart)},745:function(e,t,r){"use strict";r.d(t,{s:function(){return c},v:function(){return u}});var n=r(7036),i=r(1719),o=r(9206),a=r(1209),c=!0;function u(e){var t=function(){if(i.I&&i.I<9)return;if(a.G)return c=!1,self.performance.timing.navigationStart}();t&&((0,n.B)(e,"starttime",t),(0,o.nb)(t))}},7036:function(e,t,r){"use strict";r.d(t,{B:function(){return o},L:function(){return a}});var n=r(9206),i={};function o(e,t,r){void 0===r&&(r=(0,n.zO)()+(0,n.os)()),i[e]=i[e]||{},i[e][t]=r}function a(e,t,r,n){var o,a,c=e.sharedContext.agentIdentifier,u=null==(o=i[c])?void 0:o[r],s=null==(a=i[c])?void 0:a[n];void 0!==u&&void 0!==s&&e.store("measures",t,{value:s-u})}},8547:function(e,t,r){"use strict";r.d(t,{T:function(){return i}});var n=r(8283),i={isFileProtocol:function(){var e,t=(0,n.ek)(),r=Boolean("file:"===(null==(e=t.location)?void 0:e.protocol));r&&(i.supportabilityMetricSent=!0);return r},supportabilityMetricSent:!1}},9011:function(e,t,r){"use strict";r.d(t,{K:function(){return o}});var n=r(5970),i=["ajax","jserrors","metrics","page_action","page_view_event","page_view_timing","session_trace","spa"];function o(e){var t={};return i.forEach((function(r){t[r]=function(e,t){return!0!==(0,n.OP)(t).disabled&&!1!==(0,n.Mt)(t,e+".enabled")}(r,e)})),t}},8025:function(e,t,r){"use strict";r.d(t,{W:function(){return i}});var n=r(2071),i=function(e,t,r){void 0===r&&(r=[]),this.agentIdentifier=e,this.aggregator=t,this.ee=n.ee.get(e),this.externalFeatures=r}},9010:function(e,t,r){"use strict";r.d(t,{X:function(){return i}});var n=Object.prototype.hasOwnProperty;function i(e,t,r){if(n.call(e,t))return e[t];var i=r();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,t,{value:i,writable:!0,enumerable:!1}),i}catch(e){}return e[t]=i,i}},9599:function(e,t,r){"use strict";r.d(t,{D:function(){return i}});var n=Object.prototype.hasOwnProperty;function i(e,t){var r=[],i="",o=0;for(i in e)n.call(e,i)&&(r[o]=t(i,e[i]),o+=1);return r}},248:function(e,t,r){"use strict";r.d(t,{$c:function(){return s},Ng:function(){return f},RR:function(){return u}});var n=r(5970),i=r(1925),o=r(8547);function a(e,t){return a=Object.setPrototypeOf?Object.setPrototypeOf.bind():function(e,t){return e.__proto__=t,e},a(e,t)}var c={regex:/^file:\/\/(.*)/,replacement:"file://OBFUSCATED"},u=function(e){var t,r;function n(t){return e.call(this,t)||this}r=e,(t=n).prototype=Object.create(r.prototype),t.prototype.constructor=t,a(t,r);var i=n.prototype;return i.shouldObfuscate=function(){return s(this.sharedContext.agentIdentifier).length>0},i.obfuscateString=function(e){if(!e||"string"!=typeof e)return e;for(var t=s(this.sharedContext.agentIdentifier),r=e,n=0;n<t.length;n++){var i=t[n].regex,o=t[n].replacement||"*";r=r.replace(i,o)}return r},n}(i.w);function s(e){var t=[],r=(0,n.Mt)(e,"obfuscate")||[];return t=t.concat(r),o.T.isFileProtocol()&&t.push(c),t}function f(e){for(var t=!1,r=!1,n=0;n<e.length;n++){"regex"in e[n]?"string"!=typeof e[n].regex&&e[n].regex.constructor!==RegExp&&(console&&console.warn&&console.warn('An obfuscation replacement rule contains a "regex" value with an invalid type (must be a string or RegExp)'),r=!0):(console&&console.warn&&console.warn('An obfuscation replacement rule was detected missing a "regex" value.'),r=!0);var i=e[n].replacement;i&&"string"!=typeof i&&(console&&console.warn&&console.warn('An obfuscation replacement rule contains a "replacement" value with an invalid type (must be a string)'),t=!0)}return!t&&!r}},4580:function(e,t,r){"use strict";r.d(t,{EZ:function(){return u},Qy:function(){return c},ce:function(){return i},fP:function(){return o},gG:function(){return s},mF:function(){return a}});var n=r(9206),i={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net"};function o(){return self.NREUM||(self.NREUM={}),void 0===self.newrelic&&(self.newrelic=self.NREUM),self.NREUM}function a(){var e=o();if(!e.o){var t=self,r=t.XMLHttpRequest;e.o={ST:setTimeout,SI:t.setImmediate,CT:clearTimeout,XHR:r,REQ:t.Request,EV:t.Event,PR:t.Promise,MO:t.MutationObserver,FETCH:t.fetch}}return e}function c(e,t,r){var i,a,c=o(),u=c.initializedAgents||{},s=u[e]||{};return Object.keys(s).length||(s.initializedAt={ms:(0,n.zO)(),date:new Date}),c.initializedAgents=Object.assign({},u,((a={})[e]=Object.assign({},s,((i={})[r]=t,i)),a)),c}function u(e,t){o()[e]=t}function s(){var e,t;return e=o(),t=e.info||{},e.info=Object.assign({beacon:i.beacon,errorBeacon:i.errorBeacon},t),function(){var e=o(),t=e.init||{};e.init=Object.assign({},t)}(),a(),function(){var e=o(),t=e.loader_config||{};e.loader_config=Object.assign({},t)}(),o()}},8283:function(e,t,r){"use strict";r.d(t,{B:function(){return a},ek:function(){return o},n2:function(){return c}});var n=self,i=n;function o(){return i}var a=Boolean("object"==typeof window&&self.document),c=Boolean("undefined"!=typeof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator)},8539:function(e){e.exports=function(e,t,r){t||(t=0),void 0===r&&(r=e?e.length:0);for(var n=-1,i=r-t||0,o=Array(i<0?0:i);++n<i;)o[n]=e[t+n];return o}}},__webpack_module_cache__={},inProgress,dataWebpackPrefix;function __webpack_require__(e){var t=__webpack_module_cache__[e];if(void 0!==t)return t.exports;var r=__webpack_module_cache__[e]={exports:{}};return __webpack_modules__[e](r,r.exports,__webpack_require__),r.exports}__webpack_require__.m=__webpack_modules__,__webpack_require__.n=function(e){var t=e&&e.__esModule?function(){return e.default}:function(){return e};return __webpack_require__.d(t,{a:t}),t},__webpack_require__.d=function(e,t){for(var r in t)__webpack_require__.o(t,r)&&!__webpack_require__.o(e,r)&&Object.defineProperty(e,r,{enumerable:!0,get:t[r]})},__webpack_require__.f={},__webpack_require__.e=function(e){return Promise.all(Object.keys(__webpack_require__.f).reduce((function(t,r){return __webpack_require__.f[r](e,t),t}),[]))},__webpack_require__.u=function(e){return e+"."+__webpack_require__.h().slice(0,8)+"-1221.js"},__webpack_require__.h=function(){return"25fcbbf1b6e5e9bcbd37"},__webpack_require__.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},inProgress={},dataWebpackPrefix="NRBA:",__webpack_require__.l=function(e,t,r,n){if(inProgress[e])inProgress[e].push(t);else{var i,o;if(void 0!==r)for(var a=document.getElementsByTagName("script"),c=0;c<a.length;c++){var u=a[c];if(u.getAttribute("src")==e||u.getAttribute("data-webpack")==dataWebpackPrefix+r){i=u;break}}i||(o=!0,(i=document.createElement("script")).charset="utf-8",i.timeout=120,__webpack_require__.nc&&i.setAttribute("nonce",__webpack_require__.nc),i.setAttribute("data-webpack",dataWebpackPrefix+r),i.src=e),inProgress[e]=[t];var s=function(t,r){i.onerror=i.onload=null,clearTimeout(f);var n=inProgress[e];if(delete inProgress[e],i.parentNode&&i.parentNode.removeChild(i),n&&n.forEach((function(e){return e(r)})),t)return t(r)},f=setTimeout(s.bind(null,void 0,{type:"timeout",target:i}),12e4);i.onerror=s.bind(null,i.onerror),i.onload=s.bind(null,i.onload),o&&document.head.appendChild(i)}},__webpack_require__.r=function(e){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},__webpack_require__.p="https://js-agent.newrelic.com/",function(){var e={195:0,10:0};__webpack_require__.f.j=function(t,r){var n=__webpack_require__.o(e,t)?e[t]:void 0;if(0!==n)if(n)r.push(n[2]);else{var i=new Promise((function(r,i){n=e[t]=[r,i]}));r.push(n[2]=i);var o=__webpack_require__.p+__webpack_require__.u(t),a=new Error;__webpack_require__.l(o,(function(r){if(__webpack_require__.o(e,t)&&(0!==(n=e[t])&&(e[t]=void 0),n)){var i=r&&("load"===r.type?"missing":r.type),o=r&&r.target&&r.target.src;a.message="Loading chunk "+t+" failed.\n("+i+": "+o+")",a.name="ChunkLoadError",a.type=i,a.request=o,n[1](a)}}),"chunk-"+t,t)}};var t=function(t,r){var n,i,o=r[0],a=r[1],c=r[2],u=0;if(o.some((function(t){return 0!==e[t]}))){for(n in a)__webpack_require__.o(a,n)&&(__webpack_require__.m[n]=a[n]);if(c)c(__webpack_require__)}for(t&&t(r);u<o.length;u++)i=o[u],__webpack_require__.o(e,i)&&e[i]&&e[i][0](),e[i]=0},r=self.webpackChunkNRBA=self.webpackChunkNRBA||[];r.forEach(t.bind(null,0)),r.push=t.bind(null,r.push.bind(r))}();var __webpack_exports__={};!function(){"use strict";__webpack_require__.r(__webpack_exports__);var e=__webpack_require__(507),t=__webpack_require__(2687),r=__webpack_require__(3585),n=__webpack_require__(8283),i=n.B&&window,o=i&&i.document;function a(e){if(!o||"complete"===o.readyState)return e()||!0}function c(e){a(e)||i.addEventListener("load",e,(0,r.m)(!1))}function u(e){a(e)||o.addEventListener("DOMContentLoaded",e,(0,r.m)(!1))}var s=__webpack_require__(2071);function f(){f=function(){return e};var e={},t=Object.prototype,r=t.hasOwnProperty,n=Object.defineProperty||function(e,t,r){e[t]=r.value},i="function"==typeof Symbol?Symbol:{},o=i.iterator||"@@iterator",a=i.asyncIterator||"@@asyncIterator",c=i.toStringTag||"@@toStringTag";function u(e,t,r){return Object.defineProperty(e,t,{value:r,enumerable:!0,configurable:!0,writable:!0}),e[t]}try{u({},"")}catch(e){u=function(e,t,r){return e[t]=r}}function s(e,t,r,i){var o=t&&t.prototype instanceof p?t:p,a=Object.create(o.prototype),c=new P(i||[]);return n(a,"_invoke",{value:k(e,r,c)}),a}function l(e,t,r){try{return{type:"normal",arg:e.call(t,r)}}catch(e){return{type:"throw",arg:e}}}e.wrap=s;var d={};function p(){}function v(){}function _(){}var h={};u(h,o,(function(){return this}));var b=Object.getPrototypeOf,g=b&&b(b(S([])));g&&g!==t&&r.call(g,o)&&(h=g);var y=_.prototype=p.prototype=Object.create(h);function w(e){["next","throw","return"].forEach((function(t){u(e,t,(function(e){return this._invoke(t,e)}))}))}function m(e,t){function i(n,o,a,c){var u=l(e[n],e,o);if("throw"!==u.type){var s=u.arg,f=s.value;return f&&"object"==typeof f&&r.call(f,"__await")?t.resolve(f.__await).then((function(e){i("next",e,a,c)}),(function(e){i("throw",e,a,c)})):t.resolve(f).then((function(e){s.value=e,a(s)}),(function(e){return i("throw",e,a,c)}))}c(u.arg)}var o;n(this,"_invoke",{value:function(e,r){function n(){return new t((function(t,n){i(e,r,t,n)}))}return o=o?o.then(n,n):n()}})}function k(e,t,r){var n="suspendedStart";return function(i,o){if("executing"===n)throw new Error("Generator is already running");if("completed"===n){if("throw"===i)throw o;return j()}for(r.method=i,r.arg=o;;){var a=r.delegate;if(a){var c=O(a,r);if(c){if(c===d)continue;return c}}if("next"===r.method)r.sent=r._sent=r.arg;else if("throw"===r.method){if("suspendedStart"===n)throw n="completed",r.arg;r.dispatchException(r.arg)}else"return"===r.method&&r.abrupt("return",r.arg);n="executing";var u=l(e,t,r);if("normal"===u.type){if(n=r.done?"completed":"suspendedYield",u.arg===d)continue;return{value:u.arg,done:r.done}}"throw"===u.type&&(n="completed",r.method="throw",r.arg=u.arg)}}}function O(e,t){var r=e.iterator[t.method];if(void 0===r){if(t.delegate=null,"throw"===t.method){if(e.iterator.return&&(t.method="return",t.arg=void 0,O(e,t),"throw"===t.method))return d;t.method="throw",t.arg=new TypeError("The iterator does not provide a 'throw' method")}return d}var n=l(r,e.iterator,t.arg);if("throw"===n.type)return t.method="throw",t.arg=n.arg,t.delegate=null,d;var i=n.arg;return i?i.done?(t[e.resultName]=i.value,t.next=e.nextLoc,"return"!==t.method&&(t.method="next",t.arg=void 0),t.delegate=null,d):i:(t.method="throw",t.arg=new TypeError("iterator result is not an object"),t.delegate=null,d)}function x(e){var t={tryLoc:e[0]};1 in e&&(t.catchLoc=e[1]),2 in e&&(t.finallyLoc=e[2],t.afterLoc=e[3]),this.tryEntries.push(t)}function E(e){var t=e.completion||{};t.type="normal",delete t.arg,e.completion=t}function P(e){this.tryEntries=[{tryLoc:"root"}],e.forEach(x,this),this.reset(!0)}function S(e){if(e){var t=e[o];if(t)return t.call(e);if("function"==typeof e.next)return e;if(!isNaN(e.length)){var n=-1,i=function t(){for(;++n<e.length;)if(r.call(e,n))return t.value=e[n],t.done=!1,t;return t.value=void 0,t.done=!0,t};return i.next=i}}return{next:j}}function j(){return{value:void 0,done:!0}}return v.prototype=_,n(y,"constructor",{value:_,configurable:!0}),n(_,"constructor",{value:v,configurable:!0}),v.displayName=u(_,c,"GeneratorFunction"),e.isGeneratorFunction=function(e){var t="function"==typeof e&&e.constructor;return!!t&&(t===v||"GeneratorFunction"===(t.displayName||t.name))},e.mark=function(e){return Object.setPrototypeOf?Object.setPrototypeOf(e,_):(e.__proto__=_,u(e,c,"GeneratorFunction")),e.prototype=Object.create(y),e},e.awrap=function(e){return{__await:e}},w(m.prototype),u(m.prototype,a,(function(){return this})),e.AsyncIterator=m,e.async=function(t,r,n,i,o){void 0===o&&(o=Promise);var a=new m(s(t,r,n,i),o);return e.isGeneratorFunction(r)?a:a.next().then((function(e){return e.done?e.value:a.next()}))},w(y),u(y,c,"Generator"),u(y,o,(function(){return this})),u(y,"toString",(function(){return"[object Generator]"})),e.keys=function(e){var t=Object(e),r=[];for(var n in t)r.push(n);return r.reverse(),function e(){for(;r.length;){var n=r.pop();if(n in t)return e.value=n,e.done=!1,e}return e.done=!0,e}},e.values=S,P.prototype={constructor:P,reset:function(e){if(this.prev=0,this.next=0,this.sent=this._sent=void 0,this.done=!1,this.delegate=null,this.method="next",this.arg=void 0,this.tryEntries.forEach(E),!e)for(var t in this)"t"===t.charAt(0)&&r.call(this,t)&&!isNaN(+t.slice(1))&&(this[t]=void 0)},stop:function(){this.done=!0;var e=this.tryEntries[0].completion;if("throw"===e.type)throw e.arg;return this.rval},dispatchException:function(e){if(this.done)throw e;var t=this;function n(r,n){return a.type="throw",a.arg=e,t.next=r,n&&(t.method="next",t.arg=void 0),!!n}for(var i=this.tryEntries.length-1;i>=0;--i){var o=this.tryEntries[i],a=o.completion;if("root"===o.tryLoc)return n("end");if(o.tryLoc<=this.prev){var c=r.call(o,"catchLoc"),u=r.call(o,"finallyLoc");if(c&&u){if(this.prev<o.catchLoc)return n(o.catchLoc,!0);if(this.prev<o.finallyLoc)return n(o.finallyLoc)}else if(c){if(this.prev<o.catchLoc)return n(o.catchLoc,!0)}else{if(!u)throw new Error("try statement without catch or finally");if(this.prev<o.finallyLoc)return n(o.finallyLoc)}}}},abrupt:function(e,t){for(var n=this.tryEntries.length-1;n>=0;--n){var i=this.tryEntries[n];if(i.tryLoc<=this.prev&&r.call(i,"finallyLoc")&&this.prev<i.finallyLoc){var o=i;break}}o&&("break"===e||"continue"===e)&&o.tryLoc<=t&&t<=o.finallyLoc&&(o=null);var a=o?o.completion:{};return a.type=e,a.arg=t,o?(this.method="next",this.next=o.finallyLoc,d):this.complete(a)},complete:function(e,t){if("throw"===e.type)throw e.arg;return"break"===e.type||"continue"===e.type?this.next=e.arg:"return"===e.type?(this.rval=this.arg=e.arg,this.method="return",this.next="end"):"normal"===e.type&&t&&(this.next=t),d},finish:function(e){for(var t=this.tryEntries.length-1;t>=0;--t){var r=this.tryEntries[t];if(r.finallyLoc===e)return this.complete(r.completion,r.afterLoc),E(r),d}},catch:function(e){for(var t=this.tryEntries.length-1;t>=0;--t){var r=this.tryEntries[t];if(r.tryLoc===e){var n=r.completion;if("throw"===n.type){var i=n.arg;E(r)}return i}}throw new Error("illegal catch attempt")},delegateYield:function(e,t,r){return this.delegate={iterator:S(e),resultName:t,nextLoc:r},"next"===this.method&&(this.arg=void 0),d}},e}function l(e,t,r,n,i,o,a){try{var c=e[o](a),u=c.value}catch(e){return void r(e)}c.done?t(u):Promise.resolve(u).then(n,i)}var d=0;function p(e){var t;(t=f().mark((function t(){var r,n;return f().wrap((function(t){for(;;)switch(t.prev=t.next){case 0:if(!d++){t.next=2;break}return t.abrupt("return");case 2:return t.prev=2,t.next=5,__webpack_require__.e(859).then(__webpack_require__.bind(__webpack_require__,7859));case 5:return r=t.sent,n=r.aggregator,t.next=9,n(e);case 9:t.next=15;break;case 11:t.prev=11,t.t0=t.catch(2),console.error("Failed to successfully load all aggregators. Aborting...\n",t.t0),s.ee.abort();case 15:case"end":return t.stop()}}),t,null,[[2,11]])})),function(){var e=this,r=arguments;return new Promise((function(n,i){var o=t.apply(e,r);function a(e){l(o,n,i,a,c,"next",e)}function c(e){l(o,n,i,a,c,"throw",e)}a(void 0)}))})()}var v=__webpack_require__(8539),_=__webpack_require__.n(v),h=__webpack_require__(4580),b=__webpack_require__(5970),g=__webpack_require__(3195),y=__webpack_require__(9599),w=__webpack_require__(9206);var m=!1;var k=__webpack_require__(7036),O=__webpack_require__(745),x=__webpack_require__(8025);function E(e,t){return E=Object.setPrototypeOf?Object.setPrototypeOf.bind():function(e,t){return e.__proto__=t,e},E(e,t)}var P,S,j,A=function(e){var t,r;function i(t){var r;return r=e.call(this,t)||this,n.B?((0,O.v)(t),(0,k.B)(t,"firstbyte",(0,w.yf)()),c((function(){return r.measureWindowLoaded()})),u((function(){return r.measureDomContentLoaded()})),r):function(e){if(void 0===e)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return e}(r)}r=e,(t=i).prototype=Object.create(r.prototype),t.prototype.constructor=t,E(t,r);var o=i.prototype;return o.measureWindowLoaded=function(){var e=(0,w.zO)();(0,k.B)(this.agentIdentifier,"onload",e+(0,w.os)()),(0,g.p)("timing",["load",e],void 0,void 0,this.ee)},o.measureDomContentLoaded=function(){(0,k.B)(this.agentIdentifier,"domContent",(0,w.zO)()+(0,w.os)())},i}(x.W);function q(e,t){return q=Object.setPrototypeOf?Object.setPrototypeOf.bind():function(e,t){return e.__proto__=t,e},q(e,t)}n.B&&(void 0!==document.hidden?(P="hidden",S="visibilitychange",j="visibilityState"):void 0!==document.msHidden?(P="msHidden",S="msvisibilitychange"):void 0!==document.webkitHidden&&(P="webkitHidden",S="webkitvisibilitychange",j="webkitVisibilityState"));var C=function(e){var t,i;function o(t){var i,o;if(!(i=e.call(this,t)||this).isEnabled()||!n.B)return function(e){if(void 0===e)throw new ReferenceError("this hasn't been initialised - super() hasn't been called");return e}(i);if(i.pageHiddenTime="hidden"===document.visibilityState?-1:1/0,i.performanceObserver,i.lcpPerformanceObserver,i.clsPerformanceObserver,i.fiRecorded=!1,"PerformanceObserver"in window&&"function"==typeof window.PerformanceObserver){i.performanceObserver=new PerformanceObserver((function(){var e;return(e=i).perfObserver.apply(e,arguments)}));try{i.performanceObserver.observe({entryTypes:["paint"]})}catch(e){}i.lcpPerformanceObserver=new PerformanceObserver((function(){var e;return(e=i).lcpObserver.apply(e,arguments)}));try{i.lcpPerformanceObserver.observe({entryTypes:["largest-contentful-paint"]})}catch(e){}i.clsPerformanceObserver=new PerformanceObserver((function(){var e;return(e=i).clsObserver.apply(e,arguments)}));try{i.clsPerformanceObserver.observe({type:"layout-shift",buffered:!0})}catch(e){}}if("addEventListener"in document){i.fiRecorded=!1;["click","keydown","mousedown","pointerdown","touchstart"].forEach((function(e){document.addEventListener(e,(function(){var e;return(e=i).captureInteraction.apply(e,arguments)}),(0,r.m)(!1))}))}return o=function(){var e;return(e=i).captureVisibilityChange.apply(e,arguments)},"addEventListener"in document&&S&&document.addEventListener(S,(function(){j&&document[j]?o(document[j]):document[P]?o("hidden"):o("visible")}),(0,r.m)(!1)),i}i=e,(t=o).prototype=Object.create(i.prototype),t.prototype.constructor=t,q(t,i);var a=o.prototype;return a.isEnabled=function(){return!1!==(0,b.Mt)(this.agentIdentifier,"page_view_timing.enabled")},a.perfObserver=function(e,t){var r=this;e.getEntries().forEach((function(e){"first-paint"===e.name?(0,g.p)("timing",["fp",Math.floor(e.startTime)],void 0,void 0,r.ee):"first-contentful-paint"===e.name&&(0,g.p)("timing",["fcp",Math.floor(e.startTime)],void 0,void 0,r.ee)}))},a.lcpObserver=function(e,t){var r=e.getEntries();if(r.length>0){var n=r[r.length-1];if(this.pageHiddenTime<n.startTime)return;var i=[n],o=this.addConnectionAttributes({});o&&i.push(o),(0,g.p)("lcp",i,void 0,void 0,this.ee)}},a.clsObserver=function(e){var t=this;e.getEntries().forEach((function(e){e.hadRecentInput||(0,g.p)("cls",[e],void 0,void 0,t.ee)}))},a.addConnectionAttributes=function(e){var t=navigator.connection||navigator.mozConnection||navigator.webkitConnection;if(t)return t.type&&(e["net-type"]=t.type),t.effectiveType&&(e["net-etype"]=t.effectiveType),t.rtt&&(e["net-rtt"]=t.rtt),t.downlink&&(e["net-dlink"]=t.downlink),e},a.captureInteraction=function(e){if(e instanceof b.Yu.EV&&!this.fiRecorded){var t=Math.round(e.timeStamp),r={type:e.type};this.addConnectionAttributes(r),t<=(0,w.zO)()?r.fid=(0,w.zO)()-t:t>(0,w.os)()&&t<=Date.now()?(t-=(0,w.os)(),r.fid=(0,w.zO)()-t):t=(0,w.zO)(),this.fiRecorded=!0,(0,g.p)("timing",["fi",t,r],void 0,void 0,this.ee)}},a.captureVisibilityChange=function(e){"hidden"===e&&(this.pageHiddenTime=(0,w.zO)(),(0,g.p)("pageHide",[this.pageHiddenTime],void 0,void 0,this.ee))},o}(x.W),R=__webpack_require__(4539),L="React",T="Angular",N="AngularJS",I="Backbone",B="Ember",M="Vue",D="Meteor",F="Zepto",G="Jquery";function W(){if(!n.B)return[];var e=[];try{(function(){try{if(window.React||window.ReactDOM||window.ReactRedux)return!0;if(document.querySelector("[data-reactroot], [data-reactid]"))return!0;for(var e=document.querySelectorAll("body > div"),t=0;t<e.length;t++)if(Object.keys(e[t]).indexOf("_reactRootContainer")>=0)return!0;return!1}catch(e){return!1}})()&&e.push(L),function(){try{return!!window.angular||(!!document.querySelector(".ng-binding, [ng-app], [data-ng-app], [ng-controller], [data-ng-controller], [ng-repeat], [data-ng-repeat]")||!!document.querySelector('script[src*="angular.js"], script[src*="angular.min.js"]'))}catch(e){return!1}}()&&e.push(N),function(){try{return!!(window.hasOwnProperty("ng")&&window.ng.hasOwnProperty("coreTokens")&&window.ng.coreTokens.hasOwnProperty("NgZone"))||!!document.querySelectorAll("[ng-version]").length}catch(e){return!1}}()&&e.push(T),window.Backbone&&e.push(I),window.Ember&&e.push(B),window.Vue&&e.push(M),window.Meteor&&e.push(D),window.Zepto&&e.push(F),window.jQuery&&e.push(G)}catch(e){}return e}var H,z=__webpack_require__(8547),V=__webpack_require__(248),U=__webpack_require__(8873);function Z(e,t,r){return Z=X()?Reflect.construct.bind():function(e,t,r){var n=[null];n.push.apply(n,t);var i=new(Function.bind.apply(e,n));return r&&Q(i,r.prototype),i},Z.apply(null,arguments)}function X(){if("undefined"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if("function"==typeof Proxy)return!0;try{return Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],(function(){}))),!0}catch(e){return!1}}function Q(e,t){return Q=Object.setPrototypeOf?Object.setPrototypeOf.bind():function(e,t){return e.__proto__=t,e},Q(e,t)}var J,Y,K,$=Boolean(self.Worker),ee=Boolean(self.SharedWorker),te=Boolean(null==(H=self.navigator)?void 0:H.serviceWorker);function re(e,t){return re=Object.setPrototypeOf?Object.setPrototypeOf.bind():function(e,t){return e.__proto__=t,e},re(e,t)}var ne,ie,oe,ae=function(e){var t,r;function i(t,r){var n;return void 0===r&&(r={}),(n=e.call(this,t)||this).PfFeatStatusEnum=r,n.singleChecks(),(0,R.X)("record-supportability",(function(){var e;return(e=n).recordSupportability.apply(e,arguments)}),void 0,n.ee),(0,R.X)("record-custom",(function(){var e;return(e=n).recordCustom.apply(e,arguments)}),void 0,n.ee),n}r=e,(t=i).prototype=Object.create(r.prototype),t.prototype.constructor=t,re(t,r);var o=i.prototype;return o.recordSupportability=function(e,t){var r=["sm",e,{name:e},t];return(0,g.p)("storeMetric",r,null,void 0,this.ee),r},o.recordCustom=function(e,t){var r=["cm",e,{name:e},t];return(0,g.p)("storeEventMetrics",r,null,void 0,this.ee),r},o.singleChecks=function(){var e=this;this.recordSupportability("Generic/Version/"+U.q+"/Detected"),n.B&&u((function(){W().forEach((function(t){e.recordSupportability("Framework/"+t+"/Detected")}))})),z.T.isFileProtocol()&&(this.recordSupportability("Generic/FileProtocol/Detected"),z.T.supportabilityMetricSent=!0);var t=(0,V.$c)(this.agentIdentifier);t.length>0&&this.recordSupportability("Generic/Obfuscate/Detected"),t.length>0&&!(0,V.Ng)(t)&&this.recordSupportability("Generic/Obfuscate/Invalid"),n.B&&this.reportPolyfillsNeeded(),function(e){if(!J){if($){J=Worker;try{self.Worker=r(J,"Dedicated")}catch(e){a(e,"Dedicated")}if(ee){Y=SharedWorker;try{self.SharedWorker=r(Y,"Shared")}catch(e){a(e,"Shared")}}else i("Shared");if(te){K=navigator.serviceWorker.register;try{self.navigator.serviceWorker.register=(t=K,function(){for(var e,r=arguments.length,n=new Array(r),i=0;i<r;i++)n[i]=arguments[i];return o("Service",null==(e=n[1])?void 0:e.type),t.apply(navigator.serviceWorker,n)})}catch(e){a(e,"Service")}}else i("Service");var t;return}i("All")}function r(e,t){return new Proxy(e,{construct:function(e,r){var n;return o(t,null==(n=r[1])?void 0:n.type),Z(e,r)}})}function i(t){n.n2||e("Workers/"+t+"/Unavailable")}function o(t,r){e("module"===r?"Workers/"+t+"/Module":"Workers/"+t+"/Classic")}function a(t,r){e("Workers/"+r+"/SM/Unsupported"),console.warn("NR Agent: Unable to capture "+r+" workers.",t)}}(this.recordSupportability.bind(this))},o.reportPolyfillsNeeded=function(){this.recordSupportability("Generic/Polyfill/Promise/"+this.PfFeatStatusEnum.PROMISE),this.recordSupportability("Generic/Polyfill/ArrayIncludes/"+this.PfFeatStatusEnum.ARRAY_INCLUDES),this.recordSupportability("Generic/Polyfill/ObjectAssign/"+this.PfFeatStatusEnum.OBJECT_ASSIGN),this.recordSupportability("Generic/Polyfill/ObjectEntries/"+this.PfFeatStatusEnum.OBJECT_ENTRIES)},i}(x.W),ce=__webpack_require__(9011),ue=(0,e.n)();try{!function(){if(!m){var e=(0,h.gG)();n.n2&&(e.info.jsAttributes=Object.assign({},e.info.jsAttributes,{isWorker:!0}));try{(0,b.CX)(t.Z,e.info),(0,b.Dg)(t.Z,e.init),(0,b.GE)(t.Z,e.loader_config),(0,b.sU)(t.Z,{}),function(e){var t=(0,h.fP)(),r=s.ee.get(e),n=r.get("tracer"),i="api-",o="api-ixn-";function a(){}(0,y.D)(["setErrorHandler","finished","addToTrace","inlineHit","addRelease"],(function(e,r){t[r]=u(i,r,!0,"api")})),t.addPageAction=u(i,"addPageAction",!0),t.setCurrentRouteName=u(i,"routeName",!0),t.setPageViewName=function(t,r){if("string"==typeof t)return"/"!==t.charAt(0)&&(t="/"+t),(0,b.OP)(e).customTransaction=(r||"http://custom.transaction")+t,u(i,"setPageViewName",!0,"api")()},t.setCustomAttribute=function(t,r){var n,o=(0,b.C5)(e);return(0,b.CX)(e,Object.assign({},o,{jsAttributes:Object.assign({},o.jsAttributes,(n={},n[t]=r,n))})),u(i,"setCustomAttribute",!0,"api")()},t.interaction=function(){return(new a).get()};var c=a.prototype={createTracer:function(e,t){var i={},o=this,a="function"==typeof t;return(0,g.p)("api-ixn-tracer",[(0,w.zO)(),e,i],o,void 0,r),function(){if(n.emit((a?"":"no-")+"fn-start",[(0,w.zO)(),o,a],i),a)try{return t.apply(this,arguments)}catch(e){throw n.emit("fn-err",[arguments,this,"string"==typeof e?new Error(e):e],i),e}finally{n.emit("fn-end",[(0,w.zO)()],i)}}}};function u(e,t,n,i){return function(){return(0,g.p)("record-supportability",["API/"+t+"/called"],void 0,void 0,r),(0,g.p)(e+t,[(0,w.zO)()].concat(_()(arguments)),n?null:this,i,r),n?void 0:this}}(0,y.D)("actionText,setName,setAttribute,save,ignore,onEnd,getContext,end,get".split(","),(function(e,t){c[t]=u(o,t)})),t.noticeError=function(e,t){"string"==typeof e&&(e=new Error(e)),(0,g.p)("record-supportability",["API/noticeError/called"],void 0,void 0,r),(0,g.p)("err",[e,(0,w.zO)(),!1,t],void 0,void 0,r)}}(t.Z),m=!0}catch(e){}}}();var se=(0,ce.K)(t.Z);se.page_view_event&&new A(t.Z),se.page_view_timing&&new C(t.Z),se.metrics&&new ae(t.Z,ue),ne="lite",void 0===oe&&(oe=1e3),ie?setTimeout((function(){return p(ne)}),oe):n.B?c((function(){return p(ne)})):p(ne)}catch(e){var fe,le,de;null!=(fe=self)&&null!=(le=fe.newrelic)&&null!=(de=le.ee)&&de.abort&&self.newrelic.ee.abort()}}(),self.NRBA=__webpack_exports__})();
+//# sourceMappingURL=https://js-agent.newrelic.com/nr-loader-rum-1221.min.25fcbbf1.map</script>
+<script>window.dataLayer = window.dataLayer || []; window.dataLayer.push({"entityLanguage":"en","entityCountry":"US","siteName":"Internal Revenue Service","entityLangcode":"en","entityVid":"2707851","entityCreated":"1528516479","entityStatus":"1","entityType":"node","entityBundle":"pup_home_page","entityId":"58476","entityTitle":"Home","primaryCategory":"node","subCategory1":"58476","userUid":0});</script>
+<link rel="canonical" href="https://www.irs.gov/" />
+<meta name="robots" content="index, follow" />
+<link rel="shortlink" href="https://www.irs.gov/" />
+<meta name="description" content="Pay your taxes. Get your refund status. Find IRS forms and answers to tax questions. We help you understand and meet your federal tax responsibilities." />
+<meta name="abstract" content="Pay your taxes. Get your refund status. Find IRS forms and answers to tax questions. We help you understand and meet your federal tax responsibilities." />
+<meta property="og:image:url" content="https://www.irs.gov/pub/image/logo_small.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:alt" content="IRS logo" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Home | Internal Revenue Service" />
+<meta name="twitter:dnt" content="on" />
+<meta name="twitter:image:alt" content="IRS logo" />
+<meta name="twitter:image" content="https://www.irs.gov/pub/image/logo_small.jpg" />
+<meta name="Generator" content="Drupal 9 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="audience" content="NULL" />
+<meta name="irsStandard-type" content="NULL" />
+<meta name="uniqueID" content="58476" />
+<meta name="isHistorical" content="NULL" />
+<meta name="historical-date" content="NULL" />
+<meta name="changed" content="1673628901" />
+<meta name="topic" content="NULL" />
+<meta name="guidance" content="NULL" />
+<meta name="channel" content="NULL" />
+<meta name="organization" content="NULL" />
+<meta name="otID" content="NULL" />
+<meta name="prod_SEID" content="vp4sb" />
+<link rel="icon" href="/themes/custom/pup_base/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="alternate" hreflang="en" href="https://www.irs.gov/" />
+<link rel="alternate" hreflang="es" href="https://www.irs.gov/es" />
+<link rel="alternate" hreflang="zh-hans" href="https://www.irs.gov/zh-hans" />
+<link rel="alternate" hreflang="zh-hant" href="https://www.irs.gov/zh-hant" />
+<link rel="alternate" hreflang="ko" href="https://www.irs.gov/ko" />
+<link rel="alternate" hreflang="ru" href="https://www.irs.gov/ru" />
+<link rel="alternate" hreflang="vi" href="https://www.irs.gov/vi" />
+<link rel="alternate" hreflang="ht" href="https://www.irs.gov/ht" />
+<script src="/pub/google_tag/gtm_container/google_tag.script.js?ro1fy4" defer></script>
+<script>window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={};</script>
+
+    <title>Internal Revenue Service | An official website of the United States government</title>
+    <link rel="stylesheet" media="all" href="/pub/css/css_U2v4WEavInYzpx9Vc8-sltDGf2A9zL0_l1Gzbu72pnU.css" />
+<link rel="stylesheet" media="all" href="/pub/css/css_wZ5pEvAsr-RqL4yrcUhH6Hd_SlrxFRolFlTcrTUywCQ.css" />
+<link rel="stylesheet" media="screen" href="/pub/css/css_GlfS0J7ZFW07okrPGgXMxgkJgG0BloD8Aa2-26kz0Xk.css" />
+<link rel="stylesheet" media="all" href="/pub/css/css_dgC5EXMZnHfezKI2xr90YBonR67TzABdJlse0NZEtJk.css" />
+<link rel="stylesheet" media="print" href="/pub/css/css_xQTS2qQSo3cks8a_83t-RQvhqy2U9IVLK8XdwR4x2Jk.css" />
+
+    <script src="/pub/js/js_VtkcjFQQkl8LUjLRngI5dzVyEzEkDSA1slWICvqqaXw.js"></script>
+
+  
+<script>(window.BOOMR_mq=window.BOOMR_mq||[]).push(["addVar",{"rua.upush":"true","rua.cpush":"true","rua.upre":"false","rua.cpre":"true","rua.uprl":"false","rua.cprl":"false","rua.cprf":"false","rua.trans":"SJ-b9b398f3-52d0-45d0-a51d-5b929c0edff7","rua.cook":"false","rua.ims":"false","rua.ufprl":"false","rua.cfprl":"false","rua.isuxp":"false","rua.texp":"norulematch"}]);</script>
+                              <script>!function(a){var e="https://s.go-mpulse.net/boomerang/",t="addEventListener";if("False"=="True")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="YVPKX-K5D8K-83D3W-U8X45-X3FTN",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BOOMR||!a.BOOMR.version&&!a.BOOMR.snippetExecuted){a.BOOMR=a.BOOMR||{},a.BOOMR.snippetExecuted=!0;var i,_,o,r=document.createElement("iframe");if(a[t])a[t]("load",n,!1);else if(a.attachEvent)a.attachEvent("onload",n);r.src="javascript:void(0)",r.title="",r.role="presentation",(r.frameElement||r).style.cssText="width:0;height:0;border:0;display:none;",o=document.getElementsByTagName("script")[0],o.parentNode.insertBefore(r,o);try{_=r.contentWindow.document}catch(O){i=document.domain,r.src="javascript:var d=document.open();d.domain='"+i+"';void(0);",_=r.contentWindow.document}_.open()._l=function(){var a=this.createElement("script");if(i)this.domain=i;a.id="boomr-if-as",a.src=e+"YVPKX-K5D8K-83D3W-U8X45-X3FTN",BOOMR_lstart=(new Date).getTime(),this.body.appendChild(a)},_.write("<bo"+'dy onload="document._l();">'),_.close()}}(),"".length>0)if(a&&"performance"in a&&a.performance&&"function"==typeof a.performance.setResourceTimingBufferSize)a.performance.setResourceTimingBufferSize();!function(){if(BOOMR=a.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var e="true"=="true"?1:0,t="",n="z7y6ux3ipsauay6eqbgq-f-18ed5130f-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,_={"ak.v":"34","ak.cp":"8675","ak.ai":parseInt("388528",10),"ak.ol":"0","ak.cr":4,"ak.ipv":4,"ak.proto":"http/1.0","ak.rid":"2c0a327e","ak.r":43972,"ak.a2":e,"ak.m":"dscna","ak.n":"essl","ak.bpcip":"207.241.234.0","ak.cport":45652,"ak.gh":"23.216.148.71","ak.quicv":"","ak.tlsv":"tls1.2","ak.0rtt":"","ak.csrc":"-","ak.acc":"reno","ak.t":"1673822285","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==2btmyHadsRzRpVvOCww7zdbYJQDbL3TKLq0TvfEzndw9yGLz7lL3kg9OzEls0XNrfl+UdW4VnHuyezu6G7C2Ohzru61v83FMyAt3+2sY8OkyR4OL91Zi6DKeDN79IBfkXiHRCo76I4HaEE4fDEH0U1HBVI+kgNkIB8i2KNbxNnjoz2SP43zpl+iulaTqUKk3UUzaAySggBTBTT3sqVgjhe4XTmImQ9kqgPUqUK6a+N+Ls/xn5eVZ2EeqdgEztJO3dp8Q2J0Dm8bNtdRREdpiM9f1LNjbu9pitjLtURXQcXDPR2hOhb6pfoZPC0qTOuYgiHZeDoWJdLzRadLBBZHu8NTkLIQMgl24+4ugtkloA+4lskOQKve6SMfbDRxV21y9cjSechvHieyRXM4hzIw4Uhg80+1Bia+xLfd+05poAzw=","ak.pv":"175","ak.dpoabenc":"","ak.tf":i};if(""!==t)_["ak.ruds"]=t;var o={i:!1,av:function(e){var t="http.initiator";if(e&&(!e[t]||"spa_hard"===e[t]))_["ak.feo"]=void 0!==a.aFeoApplied?1:0,BOOMR.addVar(_)},rv:function(){var a=["ak.bpcip","ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(a)}};BOOMR.plugins.AK={akVars:_,akDNSPreFetchDomain:n,init:function(){if(!o.i){var a=BOOMR.subscribe;a("before_beacon",o.av,null,null),a("onbeacon",o.rv,null,null),o.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+  <body class="path-frontpage page-node-type-pup-home-page has-glyphicons">
+    <a href="#main-content" class="visually-hidden focusable skip-link">
+      Skip to main content
+    </a>
+    <noscript aria-hidden="true"><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KV978ZL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <div id='mobile-clickable-overlay' class='mobile-menu-overlay'></div>
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<h1 class="visually-hidden sr-only">Home Page</h1>
+
+
+<header id="navbar" role="banner">
+
+  
+  
+          
+    
+    
+          <div class="pup-header_official">
+        <div class="container header-official-message">
+          <div class="inline-official">
+            <div class="official-site-flag">
+            </div>
+              <div class="region region-header-official">
+    
+
+ 
+
+<section id="block-governmentbanner" data-block-plugin-id="block_content:2d0fd18b-5f78-424d-a8b7-dfb90febb231" class="block block-block-content block-block-content2d0fd18b-5f78-424d-a8b7-dfb90febb231 clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><p>An official website of the United States Government</p>
+</div>
+      
+  </section>
+
+
+  </div>
+
+          </div>
+        </div>
+      </div>
+    
+    <div class="pup-header-main">
+      <div class="container">
+        <div class="row pup-header-main__content">
+          
+                                        
+                                        <div class="col-xs-2 no-gutter pup-header-content-lt">
+                    <div class="region region-header-left">
+                <a class="logo navbar-btn pull-left" href="/" title="Home" rel="home">
+            <img src="/themes/custom/pup_base/IRS-Logo.svg" alt="Home" />
+            <img class="print-logo" src="/themes/custom/pup_irs/images/logo-print.svg" alt="Home" />
+        </a>
+            
+  </div>
+
+                </div>
+              
+              
+              <div class="col-sm-10 hidden-xs hidden-sm pup-header-content-rt">
+                  <div class="region region-header-right">
+    <section class="language-switcher-language-url block block-language block-language-blocklanguage-interface clearfix" id="block-languageswitcher" role="navigation" data-block-plugin-id="language_block:language_interface">
+  
+    
+
+        <div class="dropdown pup-switch-hidden">
+    <button class="btn btn-default dropdown-toggle" type="button" id="languageSwitcher" data-toggle="dropdown" aria-label="Press enter to activate the menu, then navigate with the tab key." aria-expanded="false">
+      English
+      <i class="fa fa-chevron-down"></i>
+    </button>
+    <ul class="dropdown-menu" block="languageswitcher" aria-labelledby="languageSwitcher"><li hreflang="es" data-drupal-link-system-path="&lt;front&gt;" class="es"><a href="/es" class="language-link" lang="es" hreflang="es" data-drupal-link-system-path="&lt;front&gt;">Español</a></li><li hreflang="zh-hans" data-drupal-link-system-path="&lt;front&gt;" class="zh-hans"><a href="/zh-hans" class="language-link" lang="zh-hans" hreflang="zh-hans" data-drupal-link-system-path="&lt;front&gt;">中文 (简体)</a></li><li hreflang="zh-hant" data-drupal-link-system-path="&lt;front&gt;" class="zh-hant"><a href="/zh-hant" class="language-link" lang="zh-hant" hreflang="zh-hant" data-drupal-link-system-path="&lt;front&gt;">中文 (繁體)</a></li><li hreflang="ko" data-drupal-link-system-path="&lt;front&gt;" class="ko"><a href="/ko" class="language-link" lang="ko" hreflang="ko" data-drupal-link-system-path="&lt;front&gt;">한국어</a></li><li hreflang="ru" data-drupal-link-system-path="&lt;front&gt;" class="ru"><a href="/ru" class="language-link" lang="ru" hreflang="ru" data-drupal-link-system-path="&lt;front&gt;">Русский</a></li><li hreflang="vi" data-drupal-link-system-path="&lt;front&gt;" class="vi"><a href="/vi" class="language-link" lang="vi" hreflang="vi" data-drupal-link-system-path="&lt;front&gt;">Tiếng Việt</a></li><li hreflang="ht" data-drupal-link-system-path="&lt;front&gt;" class="ht"><a href="/ht" class="language-link" lang="ht" hreflang="ht" data-drupal-link-system-path="&lt;front&gt;">Kreyòl ayisyen</a></li></ul>
+    </div>
+
+  </section>
+
+<nav role="navigation" aria-labelledby="block-pup-irs-informationmenu-2-menu" id="block-pup-irs-informationmenu-2" data-block-plugin-id="system_menu_block:pup-info-menu" class="pup-nav-en">
+            
+  <h2 class="visually-hidden" id="block-pup-irs-informationmenu-2-menu">Information Menu</h2>
+  
+
+        
+      <ul block="pup_irs_informationmenu_2" class="menu menu--pup-info-menu nav">
+                      <li class="first">
+                                        <a href="/help/telephone-assistance" title="Help" data-drupal-link-system-path="node/16916">Help</a>
+              </li>
+                      <li>
+                                        <a href="/newsroom" title="News" data-drupal-link-system-path="node/19646">News</a>
+              </li>
+                      <li>
+                                        <a href="/charities-and-nonprofits" data-drupal-link-system-path="node/58461">Charities &amp; Nonprofits</a>
+              </li>
+                      <li class="last">
+                                        <a href="/tax-professionals" class="pup-info-menu-button" data-drupal-link-system-path="node/11">Tax Pros</a>
+              </li>
+        </ul>
+  
+
+  </nav>
+
+  </div>
+
+              </div>
+              
+                            <div class="col-xs-10 hidden-md hidden-lg no-gutter">
+                <ul class="pup-header-mobile-menu pull-right">
+                  <li id="pup-mobile-navbar-searchBtn" class="pup-header-mobile-menu__searchBtn" data-target="#navbar-collapse">
+                    Search
+                    <span class="sr-only">Toggle search</span>
+                                          <div id="navbar-collapse"  class="pup-header-content-rt col-xs-12 hidden-md hidden-lg collapse no-gutter">
+                          <div class="region region-search-form-collapsible">
+      <div class="pup-site-header-search-block pup-search-box-hidden">
+            <div class="pup-site-header-search-block__searchfield">
+        <form block="exposedformpup_site_index_searchsite_search_srt_relevance_4" action="/site-index-search" method="get" id="views-exposed-form-pup-site-index-search-site-search-srt-relevance" accept-charset="UTF-8" novalidate>
+  <div class="form--inline form-inline clearfix">
+  
+
+
+
+
+
+
+
+
+<div class="form-item form-group js-form-item form-type-textfield js-form-type-textfield form-item-search js-form-item-search">
+
+
+    
+    
+            <label for="search-main-mobile" class="control-label">Search</label>
+    
+    <input placeholder="Search" aria-label="Search" data-drupal-selector="edit-search" class="form-text form-control" type="text" id="search-main-mobile" name="search" value="" size="30" maxlength="128" />
+
+    
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="form-item form-group js-form-item form-type-select js-form-type-select form-item-field-pup-historical-1 js-form-item-field-pup-historical-1">
+
+
+    
+    
+            <label for="edit-field-pup-historical-1" class="control-label">Include Historical Content</label>
+    
+    <div class="select-style select-wrapper"><select data-drupal-selector="edit-field-pup-historical-1" class="form-select form-control" id="edit-field-pup-historical-1" name="field_pup_historical_1"><option value="All">- Any -</option><option value="1" selected="selected">No</option></select></div>
+
+    
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="form-item form-group js-form-item form-type-select js-form-type-select form-item-field-pup-historical js-form-item-field-pup-historical">
+
+
+    
+    
+            <label for="edit-field-pup-historical" class="control-label">Include Historical Content</label>
+    
+    <div class="select-style select-wrapper"><select data-drupal-selector="edit-field-pup-historical" class="form-select form-control" id="edit-field-pup-historical" name="field_pup_historical"><option value="All">- Any -</option><option value="1" selected="selected">No</option></select></div>
+
+    
+
+</div>
+<div data-drupal-selector="edit-actions" class="form-actions form-group js-form-wrapper form-wrapper" id="edit-actions"><button title="Search" data-drupal-selector="edit-submit-pup-site-index-search" class="button js-form-submit form-submit btn-primary btn icon-before" type="submit" id="edit-submit-pup-site-index-search" value="Search" name=""><span class="icon glyphicon glyphicon-search" aria-hidden="true"></span>
+Search</button></div>
+
+</div>
+
+</form>
+
+      </div>
+      </div>
+
+  </div>
+
+                      </div>
+                                      </li>
+                                      <li id="pup-mobile-navbar-infoBtn" class="pup-header-mobile-menu__infoBtn">  <div class="region region-help-menu-mobile">
+    <nav role="navigation" aria-labelledby="block-helpmenumobile-menu" id="block-helpmenumobile" data-block-plugin-id="system_menu_block:help-menu-mobile">
+            
+  <h2 class="visually-hidden" id="block-helpmenumobile-menu">Help Menu Mobile</h2>
+  
+
+        
+      <ul block="helpmenumobile" class="menu menu--help-menu-mobile nav">
+                      <li class="first last">
+                                        <a href="/help/telephone-assistance" data-drupal-link-system-path="node/16916">Help</a>
+              </li>
+        </ul>
+  
+
+  </nav>
+
+  </div>
+</li>
+                                    <li id="pup-mobile-navbar-menuBtn" class="pup-header-mobile-menu__menuBtn mobile-menu-icon" data-target="#pup-header-nav-collapse">
+                    Menu
+                    <span class="sr-only">Toggle menu</span>
+                  </li>
+                </ul>
+              </div>
+          
+
+        </div>       </div>
+    </div> 
+          <div class="header-nav hidden-xs hidden-sm">
+          <div class="container-fluid">
+              <div class="region region-site-navigation">
+    <nav role="navigation" aria-labelledby="block-mainnavigationmobile-2-menu" id="block-mainnavigationmobile-2" data-block-plugin-id="system_menu_block:main_mobile">
+            
+  <h2 class="visually-hidden" id="block-mainnavigationmobile-2-menu">Main navigation mobile</h2>
+  
+
+        
+
+              <ul block="mainnavigationmobile_2" class="menu nav" id="accessible-megamenu-navigation">
+        <a id="stickyNavLogo" class="logo navbar-btn pull-left" href="/" title="Home" rel="home">
+          <img src="/themes/custom/pup_base/IRS-Logo.svg" alt="Home">
+          <img class="print-logo accessible-megamenu-panel" src="/themes/custom/pup_irs/images/logo-print.svg" alt="Home" role="region" aria-expanded="false" aria-hidden="true">
+        </a>
+                                                                <li class="expanded megamenu-top-nav-item dropdown">	
+          <a href="/filing" aria-controls="accessible-megamenu-file-submenu" aria-expanded="false" aria-label="File menu has additional options. Use the spacebar to open the File sub menu or enter to navigate to the File page." role="application" id="accessible-megamenu-nav-item-0">File</a>
+                                        <ul block="mainnavigationmobile_2" class="menu dropdown-menu" id="accessible-megamenu-file-submenu" aria-expanded="false" aria-hidden="true" aria-labeledby="accessible-megamenu-nav-item-0" role="region">
+       <div class="mega-menu-container">
+                                                                        <li><a href="/filing" class="mobile-only-text" id="accessible-megamenu-file-submenu-0" data-drupal-link-system-path="node/19656">Overview</a>
+                  </li>
+                                                                                <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-file-submenu-1">INFORMATION FOR…</span>
+                  </li>
+                                                                      <li><a href="/individuals" id="accessible-megamenu-file-submenu-2" data-drupal-link-system-path="node/19456">Individuals</a>
+                  </li>
+                                                                      <li><a href="/businesses" id="accessible-megamenu-file-submenu-3" data-drupal-link-system-path="node/18976">Business & Self Employed</a>
+                  </li>
+                                                                      <li><a href="/charities-and-nonprofits" id="accessible-megamenu-file-submenu-4" data-drupal-link-system-path="node/58461">Charities and Nonprofits</a>
+                  </li>
+                                                                      <li><a href="/individuals/international-taxpayers" id="accessible-megamenu-file-submenu-5" data-drupal-link-system-path="node/19696">International Taxpayers</a>
+                  </li>
+                                                                      <li><a href="/government-entities/federal-state-local-governments" id="accessible-megamenu-file-submenu-6" data-drupal-link-system-path="node/19446">Federal State and Local Governments</a>
+                  </li>
+                                                                      <li><a href="/government-entities/indian-tribal-governments" id="accessible-megamenu-file-submenu-7" data-drupal-link-system-path="node/19601">Indian Tribal Governments</a>
+                  </li>
+                                                                      <li><a href="/tax-exempt-bonds" id="accessible-megamenu-file-submenu-8" data-drupal-link-system-path="node/19671">Tax Exempt Bonds</a>
+                  </li>
+                                                          </div>
+                                                  <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-file-submenu-9">FILING FOR INDIVIDUALS</span>
+                  </li>
+                                                                      <li><a href="/filing/individuals/who-should-file" id="accessible-megamenu-file-submenu-10" data-drupal-link-system-path="node/105206">Who Should File</a>
+                  </li>
+                                                                      <li><a href="/filing/individuals/how-to-file" id="accessible-megamenu-file-submenu-11" data-drupal-link-system-path="node/22856">How to File</a>
+                  </li>
+                                                                      <li><a href="/filing/individuals/when-to-file" id="accessible-megamenu-file-submenu-12" data-drupal-link-system-path="node/22726">When to File</a>
+                  </li>
+                                                                      <li><a href="/filing/where-to-file-tax-returns-addresses-listed-by-return-type" id="accessible-megamenu-file-submenu-13" data-drupal-link-system-path="node/2442">Where to File</a>
+                  </li>
+                                                                      <li><a href="/filing/individuals/update-my-information" id="accessible-megamenu-file-submenu-14" data-drupal-link-system-path="node/22861">Update My Information</a>
+                  </li>
+                                                          </div>
+                                                  <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-file-submenu-15">POPULAR</span>
+                  </li>
+                                                                      <li><a href="/individuals/get-transcript" id="accessible-megamenu-file-submenu-16" data-drupal-link-system-path="node/64256">Get Your Tax Record</a>
+                  </li>
+                                                                      <li><a href="/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online" id="accessible-megamenu-file-submenu-17" data-drupal-link-system-path="node/17153">Apply for an Employer ID Number (EIN)</a>
+                  </li>
+                                                                      <li><a href="/filing/wheres-my-amended-return" id="accessible-megamenu-file-submenu-18" data-drupal-link-system-path="node/17175">Check Your Amended Return Status</a>
+                  </li>
+                                                                      <li><a href="/identity-theft-fraud-scams/get-an-identity-protection-pin" id="accessible-megamenu-file-submenu-19" data-drupal-link-system-path="node/16696">Get an Identity Protection PIN (IP PIN)</a>
+                  </li>
+                    </div>
+        </ul>
+  
+            </li>
+                                                              <li class="expanded megamenu-top-nav-item dropdown">	
+          <a href="/payments" aria-controls="accessible-megamenu-pay-submenu" aria-expanded="false" aria-label="Pay menu has additional options. Use the spacebar to open the Pay sub menu or enter to navigate to the Pay page." role="application" id="accessible-megamenu-nav-item-1">Pay</a>
+                                        <ul block="mainnavigationmobile_2" class="menu dropdown-menu" id="accessible-megamenu-pay-submenu" aria-expanded="false" aria-hidden="true" aria-labeledby="accessible-megamenu-nav-item-1" role="region">
+       <div class="mega-menu-container">
+                                                                        <li><a href="/payments" class="mobile-only-text" id="accessible-megamenu-pay-submenu-0" data-drupal-link-system-path="node/19551">Overview</a>
+                  </li>
+                                                                                <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-pay-submenu-1">PAY BY</span>
+                  </li>
+                                                                      <li><a href="/payments/direct-pay" id="accessible-megamenu-pay-submenu-2" data-drupal-link-system-path="node/10224">Bank Account (Direct Pay)</a>
+                  </li>
+                                                                      <li><a href="/payments/pay-taxes-by-credit-or-debit-card" id="accessible-megamenu-pay-submenu-3" data-drupal-link-system-path="node/15583">Debit or Credit Card</a>
+                  </li>
+                                                                      <li><a href="/payments/online-payment-agreement-application" id="accessible-megamenu-pay-submenu-4" data-drupal-link-system-path="node/16716">Payment Plan (Installment Agreement)</a>
+                  </li>
+                                                                      <li><a href="/payments/eftps-the-electronic-federal-tax-payment-system" id="accessible-megamenu-pay-submenu-5" data-drupal-link-system-path="node/15488">Electronic Federal Tax Payment System (EFTPS)</a>
+                  </li>
+                                                          </div>
+                                                  <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-pay-submenu-6">POPULAR</span>
+                  </li>
+                                                                      <li><a href="/payments/your-online-account" id="accessible-megamenu-pay-submenu-7" data-drupal-link-system-path="node/11608">Your Online Account</a>
+                  </li>
+                                                                      <li><a href="/individuals/tax-withholding-estimator" id="accessible-megamenu-pay-submenu-8" data-drupal-link-system-path="node/107181">Tax Withholding Estimator</a>
+                  </li>
+                                                                      <li><a href="/businesses/small-businesses-self-employed/estimated-taxes" id="accessible-megamenu-pay-submenu-9" data-drupal-link-system-path="node/17135">Estimated Taxes</a>
+                  </li>
+                                                                      <li><a href="/payments/penalties" id="accessible-megamenu-pay-submenu-10" data-drupal-link-system-path="node/91826">Penalties</a>
+                  </li>
+                    </div>
+        </ul>
+  
+            </li>
+                                                              <li class="expanded megamenu-top-nav-item dropdown">	
+          <a href="/refunds" aria-controls="accessible-megamenu-refunds-submenu" aria-expanded="false" aria-label="Refunds menu has additional options. Use the spacebar to open the Refunds sub menu or enter to navigate to the Refunds page." role="application" id="accessible-megamenu-nav-item-2">Refunds</a>
+                                        <ul block="mainnavigationmobile_2" class="menu dropdown-menu" id="accessible-megamenu-refunds-submenu" aria-expanded="false" aria-hidden="true" aria-labeledby="accessible-megamenu-nav-item-2" role="region">
+       <div class="mega-menu-container">
+                                                                        <li><a href="/refunds" class="mobile-only-text" id="accessible-megamenu-refunds-submenu-0" data-drupal-link-system-path="node/19556">Overview</a>
+                  </li>
+                                                                    <div class="mega-menu-column no-header-extra-padding">
+                                                    <li><a href="https://sa.www4.irs.gov/irfof/lang/en/irfofgetstatus.jsp" class="mega-menu-column-header" id="accessible-megamenu-refunds-submenu-1">Where's My Refund</a>
+                  </li>
+                                                                      <li><a href="/refunds/what-to-expect-for-refunds-this-year" id="accessible-megamenu-refunds-submenu-2" data-drupal-link-system-path="node/9503">What to Expect</a>
+                  </li>
+                                                                      <li><a href="/refunds/get-your-refund-faster-tell-irs-to-direct-deposit-your-refund-to-one-two-or-three-accounts" id="accessible-megamenu-refunds-submenu-3" data-drupal-link-system-path="node/10971">Direct Deposit</a>
+                  </li>
+                                                                      <li><a href="/taxtopics/tc203" id="accessible-megamenu-refunds-submenu-4" data-drupal-link-system-path="node/67936">Reduced Refunds</a>
+                  </li>
+                                                                      <li><a href="/forms-pubs/about-form-1040x" id="accessible-megamenu-refunds-submenu-5" data-drupal-link-system-path="node/19996">Fix/Correct a Return</a>
+                  </li>
+                    </div>
+        </ul>
+  
+            </li>
+                                                              <li class="expanded megamenu-top-nav-item dropdown">	
+          <a href="/credits-and-deductions" aria-controls="accessible-megamenu-credits &amp; deductions-submenu" aria-expanded="false" aria-label="Credits &amp; Deductions menu has additional options. Use the spacebar to open the Credits &amp; Deductions sub menu or enter to navigate to the Credits &amp; Deductions page." role="application" id="accessible-megamenu-nav-item-3">Credits & Deductions</a>
+                                        <ul block="mainnavigationmobile_2" class="menu dropdown-menu" id="accessible-megamenu-credits &amp; deductions-submenu" aria-expanded="false" aria-hidden="true" aria-labeledby="accessible-megamenu-nav-item-3" role="region">
+       <div class="mega-menu-container">
+                                                                        <li><a href="/credits-and-deductions" class="mobile-only-text" id="accessible-megamenu-credits &amp; deductions-submenu-0" data-drupal-link-system-path="node/80206">Overview</a>
+                  </li>
+                                                                                <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-credits &amp; deductions-submenu-1">INFORMATION FOR...</span>
+                  </li>
+                                                                      <li><a href="/credits-deductions-for-individuals" title="For you and your family" id="accessible-megamenu-credits &amp; deductions-submenu-2" data-drupal-link-system-path="node/5">Individuals</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            For you and your family
+          </span>
+        </li>
+                                                                      <li><a href="/credits-deductions/businesses" title="Standard mileage and other information" id="accessible-megamenu-credits &amp; deductions-submenu-3" data-drupal-link-system-path="node/19941">Businesses & Self-Employed</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Standard mileage and other information
+          </span>
+        </li>
+                                                          </div>
+                                                  <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-credits &amp; deductions-submenu-4">POPULAR</span>
+                  </li>
+                                                                      <li><a href="/credits-deductions/individuals/earned-income-tax-credit-eitc" id="accessible-megamenu-credits &amp; deductions-submenu-5" data-drupal-link-system-path="node/18966">Earned Income Credit (EITC)</a>
+                  </li>
+                                                                      <li><a href="/credits-deductions/advance-child-tax-credit-payments-in-2021" id="accessible-megamenu-credits &amp; deductions-submenu-6" data-drupal-link-system-path="node/95076">Advance Child Tax Credit</a>
+                  </li>
+                                                                      <li><a href="/help/ita/how-much-is-my-standard-deduction" id="accessible-megamenu-credits &amp; deductions-submenu-7" data-drupal-link-system-path="node/5229">Standard Deduction</a>
+                  </li>
+                                                                      <li><a href="/credits-deductions/individuals/hctc" id="accessible-megamenu-credits &amp; deductions-submenu-8" data-drupal-link-system-path="node/17082">Health Coverage</a>
+                  </li>
+                                                                      <li><a href="/retirement-plans" id="accessible-megamenu-credits &amp; deductions-submenu-9" data-drupal-link-system-path="node/19741">Retirement Plans</a>
+                  </li>
+                    </div>
+        </ul>
+  
+            </li>
+                                                              <li class="expanded megamenu-top-nav-item dropdown">	
+          <a href="/forms-instructions" aria-controls="accessible-megamenu-forms &amp; instructions-submenu" aria-expanded="false" aria-label="Forms &amp; Instructions menu has additional options. Use the spacebar to open the Forms &amp; Instructions sub menu or enter to navigate to the Forms &amp; Instructions page." role="application" id="accessible-megamenu-nav-item-4">Forms & Instructions</a>
+                                        <ul block="mainnavigationmobile_2" class="menu dropdown-menu" id="accessible-megamenu-forms &amp; instructions-submenu" aria-expanded="false" aria-hidden="true" aria-labeledby="accessible-megamenu-nav-item-4" role="region">
+       <div class="mega-menu-container">
+                                                                        <li><a href="/forms-instructions" class="mobile-only-text" id="accessible-megamenu-forms &amp; instructions-submenu-0" data-drupal-link-system-path="node/6">Overview</a>
+                  </li>
+                                                                                <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-forms &amp; instructions-submenu-1">POPULAR FORMS & INSTRUCTIONS</span>
+                  </li>
+                                                                      <li><a href="/forms-pubs/about-form-1040" title="Individual Tax Return" id="accessible-megamenu-forms &amp; instructions-submenu-2" data-drupal-link-system-path="node/16022">Form 1040</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Individual Tax Return
+          </span>
+        </li>
+                                                                      <li><a href="/pub/irs-pdf/i1040gi.pdf" title="Instructions for Form 1040 " id="accessible-megamenu-forms &amp; instructions-submenu-3">Form 1040 Instructions</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Instructions for Form 1040 
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-w-9" title="Request for Taxpayer Identification Number (TIN) and Certification" id="accessible-megamenu-forms &amp; instructions-submenu-4" data-drupal-link-system-path="node/15825">Form W-9</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Request for Taxpayer Identification Number (TIN) and Certification
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-4506-t" title="Request for Transcript of Tax Return" id="accessible-megamenu-forms &amp; instructions-submenu-5" data-drupal-link-system-path="node/10554">Form 4506-T</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Request for Transcript of Tax Return
+          </span>
+        </li>
+                                                          </div>
+                                      <div class="mega-menu-column extra-padding">
+                                                    <li><a href="/forms-pubs/about-form-w-4" class="mega-menu-column-header" title="Employee&#039;s Withholding Certificate" id="accessible-megamenu-forms &amp; instructions-submenu-6" data-drupal-link-system-path="node/15498">Form W-4</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Employee&#039;s Withholding Certificate
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-941" title="Employer&#039;s Quarterly Federal Tax Return" id="accessible-megamenu-forms &amp; instructions-submenu-7" data-drupal-link-system-path="node/53446">Form 941</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Employer&#039;s Quarterly Federal Tax Return
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-w-2" title="Employers engaged in a trade or business who pay compensation" id="accessible-megamenu-forms &amp; instructions-submenu-8" data-drupal-link-system-path="node/5737">Form W-2</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Employers engaged in a trade or business who pay compensation
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-9465" title="Installment Agreement Request" id="accessible-megamenu-forms &amp; instructions-submenu-9" data-drupal-link-system-path="node/15532">Form 9465</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Installment Agreement Request
+          </span>
+        </li>
+                                                          </div>
+                                                  <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-forms &amp; instructions-submenu-10">POPULAR FOR TAX PROS</span>
+                  </li>
+                                                                      <li><a href="/forms-pubs/about-form-1040x" title="Amend/Fix Return" id="accessible-megamenu-forms &amp; instructions-submenu-11" data-drupal-link-system-path="node/19996">Form 1040-X</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Amend/Fix Return
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-2848" title="Apply for Power of Attorney" id="accessible-megamenu-forms &amp; instructions-submenu-12" data-drupal-link-system-path="node/15839">Form 2848</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Apply for Power of Attorney
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-w-7" title="Apply for an ITIN" id="accessible-megamenu-forms &amp; instructions-submenu-13" data-drupal-link-system-path="node/15536">Form W-7</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Apply for an ITIN
+          </span>
+        </li>
+                                                                      <li><a href="/pub/irs-pdf/pcir230.pdf" title="Rules Governing Practice before IRS" id="accessible-megamenu-forms &amp; instructions-submenu-14">Circular 230</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Rules Governing Practice before IRS
+          </span>
+        </li>
+                    </div>
+        </ul>
+  
+            </li>
+                  </ul>
+  
+
+  </nav>
+  <div class="pup-site-header-search-block pup-search-box-hidden">
+            <div class="pup-site-header-search-block__searchfield">
+        <form block="pup_irs_exposedformpup_site_index_searchsite_search_srt_relevance_2" action="/site-index-search" method="get" id="views-exposed-form-pup-site-index-search-site-search-srt-relevance" accept-charset="UTF-8" novalidate>
+  <div class="form--inline form-inline clearfix">
+  
+
+
+
+
+
+
+
+
+<div class="form-item form-group js-form-item form-type-textfield js-form-type-textfield form-item-search js-form-item-search">
+
+
+    
+    
+            <label for="search-main" class="control-label">Search</label>
+    
+    <input placeholder="Search" aria-label="Search" data-drupal-selector="edit-search" class="form-text form-control" type="text" id="search-main" name="search" value="" size="30" maxlength="128" />
+
+    
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="form-item form-group js-form-item form-type-select js-form-type-select form-item-field-pup-historical-1 js-form-item-field-pup-historical-1">
+
+
+    
+    
+            <label for="edit-field-pup-historical-1" class="control-label">Include Historical Content</label>
+    
+    <div class="select-style select-wrapper"><select data-drupal-selector="edit-field-pup-historical-1" class="form-select form-control" id="edit-field-pup-historical-1" name="field_pup_historical_1"><option value="All">- Any -</option><option value="1" selected="selected">No</option></select></div>
+
+    
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="form-item form-group js-form-item form-type-select js-form-type-select form-item-field-pup-historical js-form-item-field-pup-historical">
+
+
+    
+    
+            <label for="edit-field-pup-historical" class="control-label">Include Historical Content</label>
+    
+    <div class="select-style select-wrapper"><select data-drupal-selector="edit-field-pup-historical" class="form-select form-control" id="edit-field-pup-historical" name="field_pup_historical"><option value="All">- Any -</option><option value="1" selected="selected">No</option></select></div>
+
+    
+
+</div>
+<div data-drupal-selector="edit-actions" class="form-actions form-group js-form-wrapper form-wrapper" id="edit-actions"><button title="Search" data-drupal-selector="edit-submit-pup-site-index-search" class="button js-form-submit form-submit btn-primary btn icon-before" type="submit" id="edit-submit-pup-site-index-search" value="Search" name=""><span class="icon glyphicon glyphicon-search" aria-hidden="true"></span>
+Search</button></div>
+
+</div>
+
+</form>
+
+      </div>
+      </div>
+
+  </div>
+
+          </div>
+      </div>
+    
+          <div id="pup-info-menu-collapse"  class="pup-header-content-rt col-xs-12 hidden-md hidden-lg collapse no-gutter">
+          <div class="region region-info-menu-collapsible">
+    <nav role="navigation" aria-labelledby="block-pup-irs-informationmenu-menu" id="block-pup-irs-informationmenu" data-block-plugin-id="system_menu_block:pup-info-menu" class="pup-nav-en">
+            
+  <h2 class="visually-hidden" id="block-pup-irs-informationmenu-menu">Information Menu</h2>
+  
+
+        
+      <ul block="pup_irs_informationmenu" class="menu menu--pup-info-menu nav">
+                      <li class="first">
+                                        <a href="/help/telephone-assistance" title="Help" data-drupal-link-system-path="node/16916">Help</a>
+              </li>
+                      <li>
+                                        <a href="/newsroom" title="News" data-drupal-link-system-path="node/19646">News</a>
+              </li>
+                      <li>
+                                        <a href="/charities-and-nonprofits" data-drupal-link-system-path="node/58461">Charities &amp; Nonprofits</a>
+              </li>
+                      <li class="last">
+                                        <a href="/tax-professionals" class="pup-info-menu-button" data-drupal-link-system-path="node/11">Tax Pros</a>
+              </li>
+        </ul>
+  
+
+  </nav>
+
+  </div>
+
+      </div>
+    
+          <div id="pup-header-nav-collapse"  class="pup-header-content-rt col-xs-12 hidden-md hidden-lg collapse no-gutter">
+          <div class="region region-header-nav-collapsible">
+    <section id="block-accordionmainnavigationmobile" data-block-plugin-id="accordion_menus_block:main_mobile" class="block block-accordion-menus block-accordion-menus-blockmain-mobile clearfix">
+  
+    
+
+      <div class="accordion_menus_block_container main_mobile">
+  <h2 class="accordion-title">
+    <a href="#">File</a>
+  </h2>
+  <div class="accordion_menus-block-content">
+    <ul><li><a href="/filing" class="mobile-only-text">Overview</a></li><li><span class="mega-menu-column-header">INFORMATION FOR…</span></li><li><a href="/individuals">Individuals</a></li><li><a href="/businesses">Business &amp; Self Employed</a></li><li><a href="/charities-and-nonprofits">Charities and Nonprofits</a></li><li><a href="/individuals/international-taxpayers">International Taxpayers</a></li><li><a href="/government-entities/federal-state-local-governments">Federal State and Local Governments</a></li><li><a href="/government-entities/indian-tribal-governments">Indian Tribal Governments</a></li><li><a href="/tax-exempt-bonds">Tax Exempt Bonds</a></li><li><span class="mega-menu-column-header">FILING FOR INDIVIDUALS</span></li><li><a href="/filing/individuals/who-should-file">Who Should File</a></li><li><a href="/filing/individuals/how-to-file">How to File</a></li><li><a href="/filing/individuals/when-to-file">When to File</a></li><li><a href="/filing/where-to-file-tax-returns-addresses-listed-by-return-type">Where to File</a></li><li><a href="/filing/individuals/update-my-information">Update My Information</a></li><li><span class="mega-menu-column-header">POPULAR</span></li><li><a href="/individuals/get-transcript">Get Your Tax Record</a></li><li><a href="/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online">Apply for an Employer ID Number (EIN)</a></li><li><a href="/filing/wheres-my-amended-return">Check Your Amended Return Status</a></li><li><a href="/identity-theft-fraud-scams/get-an-identity-protection-pin">Get an Identity Protection PIN (IP PIN)</a></li></ul>
+  </div>
+  <h2 class="accordion-title">
+    <a href="#">Pay</a>
+  </h2>
+  <div class="accordion_menus-block-content">
+    <ul><li><a href="/payments" class="mobile-only-text">Overview</a></li><li><span class="mega-menu-column-header">PAY BY</span></li><li><a href="/payments/direct-pay">Bank Account (Direct Pay)</a></li><li><a href="/payments/pay-taxes-by-credit-or-debit-card">Debit or Credit Card</a></li><li><a href="/payments/online-payment-agreement-application">Payment Plan (Installment Agreement)</a></li><li><a href="/payments/eftps-the-electronic-federal-tax-payment-system">Electronic Federal Tax Payment System (EFTPS)</a></li><li><span class="mega-menu-column-header">POPULAR</span></li><li><a href="/payments/your-online-account">Your Online Account</a></li><li><a href="/individuals/tax-withholding-estimator">Tax Withholding Estimator</a></li><li><a href="/businesses/small-businesses-self-employed/estimated-taxes">Estimated Taxes</a></li><li><a href="/payments/penalties">Penalties</a></li></ul>
+  </div>
+  <h2 class="accordion-title">
+    <a href="#">Refunds</a>
+  </h2>
+  <div class="accordion_menus-block-content">
+    <ul><li><a href="/refunds" class="mobile-only-text">Overview</a></li><li><a href="https://sa.www4.irs.gov/irfof/lang/en/irfofgetstatus.jsp" class="mega-menu-column-header">Where&#039;s My Refund</a></li><li><a href="/refunds/what-to-expect-for-refunds-this-year">What to Expect</a></li><li><a href="/refunds/get-your-refund-faster-tell-irs-to-direct-deposit-your-refund-to-one-two-or-three-accounts">Direct Deposit</a></li><li><a href="/taxtopics/tc203">Reduced Refunds</a></li><li><a href="/forms-pubs/about-form-1040x">Fix/Correct a Return</a></li></ul>
+  </div>
+  <h2 class="accordion-title">
+    <a href="#">Credits &amp; Deductions</a>
+  </h2>
+  <div class="accordion_menus-block-content">
+    <ul><li><a href="/credits-and-deductions" class="mobile-only-text">Overview</a></li><li><span class="mega-menu-column-header">INFORMATION FOR...</span></li><li><a href="/credits-deductions-for-individuals" title="For you and your family">Individuals</a></li><li><a href="/credits-deductions/businesses" title="Standard mileage and other information">Businesses &amp; Self-Employed</a></li><li><span class="mega-menu-column-header">POPULAR</span></li><li><a href="/credits-deductions/individuals/earned-income-tax-credit-eitc">Earned Income Credit (EITC)</a></li><li><a href="/credits-deductions/advance-child-tax-credit-payments-in-2021">Advance Child Tax Credit</a></li><li><a href="/help/ita/how-much-is-my-standard-deduction">Standard Deduction</a></li><li><a href="/credits-deductions/individuals/hctc">Health Coverage</a></li><li><a href="/retirement-plans">Retirement Plans</a></li></ul>
+  </div>
+  <h2 class="accordion-title">
+    <a href="#">Forms &amp; Instructions</a>
+  </h2>
+  <div class="accordion_menus-block-content">
+    <ul><li><a href="/forms-instructions" class="mobile-only-text">Overview</a></li><li><span class="mega-menu-column-header">POPULAR FORMS &amp; INSTRUCTIONS</span></li><li><a href="/forms-pubs/about-form-1040" title="Individual Tax Return">Form 1040</a></li><li><a href="/pub/irs-pdf/i1040gi.pdf" title="Instructions for Form 1040 ">Form 1040 Instructions</a></li><li><a href="/forms-pubs/about-form-w-9" title="Request for Taxpayer Identification Number (TIN) and Certification">Form W-9</a></li><li><a href="/forms-pubs/about-form-4506-t" title="Request for Transcript of Tax Return">Form 4506-T</a></li><li><a href="/forms-pubs/about-form-w-4" class="mega-menu-column-header" title="Employee&#039;s Withholding Certificate">Form W-4</a></li><li><a href="/forms-pubs/about-form-941" title="Employer&#039;s Quarterly Federal Tax Return">Form 941</a></li><li><a href="/forms-pubs/about-form-w-2" title="Employers engaged in a trade or business who pay compensation">Form W-2</a></li><li><a href="/forms-pubs/about-form-9465" title="Installment Agreement Request">Form 9465</a></li><li><span class="mega-menu-column-header">POPULAR FOR TAX PROS</span></li><li><a href="/forms-pubs/about-form-1040x" title="Amend/Fix Return">Form 1040-X</a></li><li><a href="/forms-pubs/about-form-2848" title="Apply for Power of Attorney">Form 2848</a></li><li><a href="/forms-pubs/about-form-w-7" title="Apply for an ITIN">Form W-7</a></li><li><a href="/pub/irs-pdf/pcir230.pdf" title="Rules Governing Practice before IRS">Circular 230</a></li></ul>
+  </div>
+</div>
+
+  </section>
+
+<nav role="navigation" aria-labelledby="block-mainnavigationmobile-menu" id="block-mainnavigationmobile" data-block-plugin-id="system_menu_block:main_mobile">
+            
+  <h2 class="visually-hidden" id="block-mainnavigationmobile-menu">Main navigation mobile</h2>
+  
+
+        
+
+              <ul block="mainnavigationmobile" class="menu nav" id="accessible-megamenu-navigation">
+        <a id="stickyNavLogo" class="logo navbar-btn pull-left" href="/" title="Home" rel="home">
+          <img src="/themes/custom/pup_base/IRS-Logo.svg" alt="Home">
+          <img class="print-logo accessible-megamenu-panel" src="/themes/custom/pup_irs/images/logo-print.svg" alt="Home" role="region" aria-expanded="false" aria-hidden="true">
+        </a>
+                                                                <li class="expanded megamenu-top-nav-item dropdown">	
+          <a href="/filing" aria-controls="accessible-megamenu-file-submenu" aria-expanded="false" aria-label="File menu has additional options. Use the spacebar to open the File sub menu or enter to navigate to the File page." role="application" id="accessible-megamenu-nav-item-0">File</a>
+                                        <ul block="mainnavigationmobile" class="menu dropdown-menu" id="accessible-megamenu-file-submenu" aria-expanded="false" aria-hidden="true" aria-labeledby="accessible-megamenu-nav-item-0" role="region">
+       <div class="mega-menu-container">
+                                                                        <li><a href="/filing" class="mobile-only-text" id="accessible-megamenu-file-submenu-0" data-drupal-link-system-path="node/19656">Overview</a>
+                  </li>
+                                                                                <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-file-submenu-1">INFORMATION FOR…</span>
+                  </li>
+                                                                      <li><a href="/individuals" id="accessible-megamenu-file-submenu-2" data-drupal-link-system-path="node/19456">Individuals</a>
+                  </li>
+                                                                      <li><a href="/businesses" id="accessible-megamenu-file-submenu-3" data-drupal-link-system-path="node/18976">Business & Self Employed</a>
+                  </li>
+                                                                      <li><a href="/charities-and-nonprofits" id="accessible-megamenu-file-submenu-4" data-drupal-link-system-path="node/58461">Charities and Nonprofits</a>
+                  </li>
+                                                                      <li><a href="/individuals/international-taxpayers" id="accessible-megamenu-file-submenu-5" data-drupal-link-system-path="node/19696">International Taxpayers</a>
+                  </li>
+                                                                      <li><a href="/government-entities/federal-state-local-governments" id="accessible-megamenu-file-submenu-6" data-drupal-link-system-path="node/19446">Federal State and Local Governments</a>
+                  </li>
+                                                                      <li><a href="/government-entities/indian-tribal-governments" id="accessible-megamenu-file-submenu-7" data-drupal-link-system-path="node/19601">Indian Tribal Governments</a>
+                  </li>
+                                                                      <li><a href="/tax-exempt-bonds" id="accessible-megamenu-file-submenu-8" data-drupal-link-system-path="node/19671">Tax Exempt Bonds</a>
+                  </li>
+                                                          </div>
+                                                  <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-file-submenu-9">FILING FOR INDIVIDUALS</span>
+                  </li>
+                                                                      <li><a href="/filing/individuals/who-should-file" id="accessible-megamenu-file-submenu-10" data-drupal-link-system-path="node/105206">Who Should File</a>
+                  </li>
+                                                                      <li><a href="/filing/individuals/how-to-file" id="accessible-megamenu-file-submenu-11" data-drupal-link-system-path="node/22856">How to File</a>
+                  </li>
+                                                                      <li><a href="/filing/individuals/when-to-file" id="accessible-megamenu-file-submenu-12" data-drupal-link-system-path="node/22726">When to File</a>
+                  </li>
+                                                                      <li><a href="/filing/where-to-file-tax-returns-addresses-listed-by-return-type" id="accessible-megamenu-file-submenu-13" data-drupal-link-system-path="node/2442">Where to File</a>
+                  </li>
+                                                                      <li><a href="/filing/individuals/update-my-information" id="accessible-megamenu-file-submenu-14" data-drupal-link-system-path="node/22861">Update My Information</a>
+                  </li>
+                                                          </div>
+                                                  <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-file-submenu-15">POPULAR</span>
+                  </li>
+                                                                      <li><a href="/individuals/get-transcript" id="accessible-megamenu-file-submenu-16" data-drupal-link-system-path="node/64256">Get Your Tax Record</a>
+                  </li>
+                                                                      <li><a href="/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online" id="accessible-megamenu-file-submenu-17" data-drupal-link-system-path="node/17153">Apply for an Employer ID Number (EIN)</a>
+                  </li>
+                                                                      <li><a href="/filing/wheres-my-amended-return" id="accessible-megamenu-file-submenu-18" data-drupal-link-system-path="node/17175">Check Your Amended Return Status</a>
+                  </li>
+                                                                      <li><a href="/identity-theft-fraud-scams/get-an-identity-protection-pin" id="accessible-megamenu-file-submenu-19" data-drupal-link-system-path="node/16696">Get an Identity Protection PIN (IP PIN)</a>
+                  </li>
+                    </div>
+        </ul>
+  
+            </li>
+                                                              <li class="expanded megamenu-top-nav-item dropdown">	
+          <a href="/payments" aria-controls="accessible-megamenu-pay-submenu" aria-expanded="false" aria-label="Pay menu has additional options. Use the spacebar to open the Pay sub menu or enter to navigate to the Pay page." role="application" id="accessible-megamenu-nav-item-1">Pay</a>
+                                        <ul block="mainnavigationmobile" class="menu dropdown-menu" id="accessible-megamenu-pay-submenu" aria-expanded="false" aria-hidden="true" aria-labeledby="accessible-megamenu-nav-item-1" role="region">
+       <div class="mega-menu-container">
+                                                                        <li><a href="/payments" class="mobile-only-text" id="accessible-megamenu-pay-submenu-0" data-drupal-link-system-path="node/19551">Overview</a>
+                  </li>
+                                                                                <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-pay-submenu-1">PAY BY</span>
+                  </li>
+                                                                      <li><a href="/payments/direct-pay" id="accessible-megamenu-pay-submenu-2" data-drupal-link-system-path="node/10224">Bank Account (Direct Pay)</a>
+                  </li>
+                                                                      <li><a href="/payments/pay-taxes-by-credit-or-debit-card" id="accessible-megamenu-pay-submenu-3" data-drupal-link-system-path="node/15583">Debit or Credit Card</a>
+                  </li>
+                                                                      <li><a href="/payments/online-payment-agreement-application" id="accessible-megamenu-pay-submenu-4" data-drupal-link-system-path="node/16716">Payment Plan (Installment Agreement)</a>
+                  </li>
+                                                                      <li><a href="/payments/eftps-the-electronic-federal-tax-payment-system" id="accessible-megamenu-pay-submenu-5" data-drupal-link-system-path="node/15488">Electronic Federal Tax Payment System (EFTPS)</a>
+                  </li>
+                                                          </div>
+                                                  <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-pay-submenu-6">POPULAR</span>
+                  </li>
+                                                                      <li><a href="/payments/your-online-account" id="accessible-megamenu-pay-submenu-7" data-drupal-link-system-path="node/11608">Your Online Account</a>
+                  </li>
+                                                                      <li><a href="/individuals/tax-withholding-estimator" id="accessible-megamenu-pay-submenu-8" data-drupal-link-system-path="node/107181">Tax Withholding Estimator</a>
+                  </li>
+                                                                      <li><a href="/businesses/small-businesses-self-employed/estimated-taxes" id="accessible-megamenu-pay-submenu-9" data-drupal-link-system-path="node/17135">Estimated Taxes</a>
+                  </li>
+                                                                      <li><a href="/payments/penalties" id="accessible-megamenu-pay-submenu-10" data-drupal-link-system-path="node/91826">Penalties</a>
+                  </li>
+                    </div>
+        </ul>
+  
+            </li>
+                                                              <li class="expanded megamenu-top-nav-item dropdown">	
+          <a href="/refunds" aria-controls="accessible-megamenu-refunds-submenu" aria-expanded="false" aria-label="Refunds menu has additional options. Use the spacebar to open the Refunds sub menu or enter to navigate to the Refunds page." role="application" id="accessible-megamenu-nav-item-2">Refunds</a>
+                                        <ul block="mainnavigationmobile" class="menu dropdown-menu" id="accessible-megamenu-refunds-submenu" aria-expanded="false" aria-hidden="true" aria-labeledby="accessible-megamenu-nav-item-2" role="region">
+       <div class="mega-menu-container">
+                                                                        <li><a href="/refunds" class="mobile-only-text" id="accessible-megamenu-refunds-submenu-0" data-drupal-link-system-path="node/19556">Overview</a>
+                  </li>
+                                                                    <div class="mega-menu-column no-header-extra-padding">
+                                                    <li><a href="https://sa.www4.irs.gov/irfof/lang/en/irfofgetstatus.jsp" class="mega-menu-column-header" id="accessible-megamenu-refunds-submenu-1">Where's My Refund</a>
+                  </li>
+                                                                      <li><a href="/refunds/what-to-expect-for-refunds-this-year" id="accessible-megamenu-refunds-submenu-2" data-drupal-link-system-path="node/9503">What to Expect</a>
+                  </li>
+                                                                      <li><a href="/refunds/get-your-refund-faster-tell-irs-to-direct-deposit-your-refund-to-one-two-or-three-accounts" id="accessible-megamenu-refunds-submenu-3" data-drupal-link-system-path="node/10971">Direct Deposit</a>
+                  </li>
+                                                                      <li><a href="/taxtopics/tc203" id="accessible-megamenu-refunds-submenu-4" data-drupal-link-system-path="node/67936">Reduced Refunds</a>
+                  </li>
+                                                                      <li><a href="/forms-pubs/about-form-1040x" id="accessible-megamenu-refunds-submenu-5" data-drupal-link-system-path="node/19996">Fix/Correct a Return</a>
+                  </li>
+                    </div>
+        </ul>
+  
+            </li>
+                                                              <li class="expanded megamenu-top-nav-item dropdown">	
+          <a href="/credits-and-deductions" aria-controls="accessible-megamenu-credits &amp; deductions-submenu" aria-expanded="false" aria-label="Credits &amp; Deductions menu has additional options. Use the spacebar to open the Credits &amp; Deductions sub menu or enter to navigate to the Credits &amp; Deductions page." role="application" id="accessible-megamenu-nav-item-3">Credits & Deductions</a>
+                                        <ul block="mainnavigationmobile" class="menu dropdown-menu" id="accessible-megamenu-credits &amp; deductions-submenu" aria-expanded="false" aria-hidden="true" aria-labeledby="accessible-megamenu-nav-item-3" role="region">
+       <div class="mega-menu-container">
+                                                                        <li><a href="/credits-and-deductions" class="mobile-only-text" id="accessible-megamenu-credits &amp; deductions-submenu-0" data-drupal-link-system-path="node/80206">Overview</a>
+                  </li>
+                                                                                <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-credits &amp; deductions-submenu-1">INFORMATION FOR...</span>
+                  </li>
+                                                                      <li><a href="/credits-deductions-for-individuals" title="For you and your family" id="accessible-megamenu-credits &amp; deductions-submenu-2" data-drupal-link-system-path="node/5">Individuals</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            For you and your family
+          </span>
+        </li>
+                                                                      <li><a href="/credits-deductions/businesses" title="Standard mileage and other information" id="accessible-megamenu-credits &amp; deductions-submenu-3" data-drupal-link-system-path="node/19941">Businesses & Self-Employed</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Standard mileage and other information
+          </span>
+        </li>
+                                                          </div>
+                                                  <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-credits &amp; deductions-submenu-4">POPULAR</span>
+                  </li>
+                                                                      <li><a href="/credits-deductions/individuals/earned-income-tax-credit-eitc" id="accessible-megamenu-credits &amp; deductions-submenu-5" data-drupal-link-system-path="node/18966">Earned Income Credit (EITC)</a>
+                  </li>
+                                                                      <li><a href="/credits-deductions/advance-child-tax-credit-payments-in-2021" id="accessible-megamenu-credits &amp; deductions-submenu-6" data-drupal-link-system-path="node/95076">Advance Child Tax Credit</a>
+                  </li>
+                                                                      <li><a href="/help/ita/how-much-is-my-standard-deduction" id="accessible-megamenu-credits &amp; deductions-submenu-7" data-drupal-link-system-path="node/5229">Standard Deduction</a>
+                  </li>
+                                                                      <li><a href="/credits-deductions/individuals/hctc" id="accessible-megamenu-credits &amp; deductions-submenu-8" data-drupal-link-system-path="node/17082">Health Coverage</a>
+                  </li>
+                                                                      <li><a href="/retirement-plans" id="accessible-megamenu-credits &amp; deductions-submenu-9" data-drupal-link-system-path="node/19741">Retirement Plans</a>
+                  </li>
+                    </div>
+        </ul>
+  
+            </li>
+                                                              <li class="expanded megamenu-top-nav-item dropdown">	
+          <a href="/forms-instructions" aria-controls="accessible-megamenu-forms &amp; instructions-submenu" aria-expanded="false" aria-label="Forms &amp; Instructions menu has additional options. Use the spacebar to open the Forms &amp; Instructions sub menu or enter to navigate to the Forms &amp; Instructions page." role="application" id="accessible-megamenu-nav-item-4">Forms & Instructions</a>
+                                        <ul block="mainnavigationmobile" class="menu dropdown-menu" id="accessible-megamenu-forms &amp; instructions-submenu" aria-expanded="false" aria-hidden="true" aria-labeledby="accessible-megamenu-nav-item-4" role="region">
+       <div class="mega-menu-container">
+                                                                        <li><a href="/forms-instructions" class="mobile-only-text" id="accessible-megamenu-forms &amp; instructions-submenu-0" data-drupal-link-system-path="node/6">Overview</a>
+                  </li>
+                                                                                <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-forms &amp; instructions-submenu-1">POPULAR FORMS & INSTRUCTIONS</span>
+                  </li>
+                                                                      <li><a href="/forms-pubs/about-form-1040" title="Individual Tax Return" id="accessible-megamenu-forms &amp; instructions-submenu-2" data-drupal-link-system-path="node/16022">Form 1040</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Individual Tax Return
+          </span>
+        </li>
+                                                                      <li><a href="/pub/irs-pdf/i1040gi.pdf" title="Instructions for Form 1040 " id="accessible-megamenu-forms &amp; instructions-submenu-3">Form 1040 Instructions</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Instructions for Form 1040 
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-w-9" title="Request for Taxpayer Identification Number (TIN) and Certification" id="accessible-megamenu-forms &amp; instructions-submenu-4" data-drupal-link-system-path="node/15825">Form W-9</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Request for Taxpayer Identification Number (TIN) and Certification
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-4506-t" title="Request for Transcript of Tax Return" id="accessible-megamenu-forms &amp; instructions-submenu-5" data-drupal-link-system-path="node/10554">Form 4506-T</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Request for Transcript of Tax Return
+          </span>
+        </li>
+                                                          </div>
+                                      <div class="mega-menu-column extra-padding">
+                                                    <li><a href="/forms-pubs/about-form-w-4" class="mega-menu-column-header" title="Employee&#039;s Withholding Certificate" id="accessible-megamenu-forms &amp; instructions-submenu-6" data-drupal-link-system-path="node/15498">Form W-4</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Employee&#039;s Withholding Certificate
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-941" title="Employer&#039;s Quarterly Federal Tax Return" id="accessible-megamenu-forms &amp; instructions-submenu-7" data-drupal-link-system-path="node/53446">Form 941</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Employer&#039;s Quarterly Federal Tax Return
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-w-2" title="Employers engaged in a trade or business who pay compensation" id="accessible-megamenu-forms &amp; instructions-submenu-8" data-drupal-link-system-path="node/5737">Form W-2</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Employers engaged in a trade or business who pay compensation
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-9465" title="Installment Agreement Request" id="accessible-megamenu-forms &amp; instructions-submenu-9" data-drupal-link-system-path="node/15532">Form 9465</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Installment Agreement Request
+          </span>
+        </li>
+                                                          </div>
+                                                  <div class="mega-menu-column">
+                                                    <li><span class="mega-menu-column-header" id="accessible-megamenu-forms &amp; instructions-submenu-10">POPULAR FOR TAX PROS</span>
+                  </li>
+                                                                      <li><a href="/forms-pubs/about-form-1040x" title="Amend/Fix Return" id="accessible-megamenu-forms &amp; instructions-submenu-11" data-drupal-link-system-path="node/19996">Form 1040-X</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Amend/Fix Return
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-2848" title="Apply for Power of Attorney" id="accessible-megamenu-forms &amp; instructions-submenu-12" data-drupal-link-system-path="node/15839">Form 2848</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Apply for Power of Attorney
+          </span>
+        </li>
+                                                                      <li><a href="/forms-pubs/about-form-w-7" title="Apply for an ITIN" id="accessible-megamenu-forms &amp; instructions-submenu-13" data-drupal-link-system-path="node/15536">Form W-7</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Apply for an ITIN
+          </span>
+        </li>
+                                                                      <li><a href="/pub/irs-pdf/pcir230.pdf" title="Rules Governing Practice before IRS" id="accessible-megamenu-forms &amp; instructions-submenu-14">Circular 230</a>
+                  </li>
+              <li class="mega-menu-helper-text">
+          <span class="desktop-only-text">
+            Rules Governing Practice before IRS
+          </span>
+        </li>
+                    </div>
+        </ul>
+  
+            </li>
+                  </ul>
+  
+
+  </nav>
+<nav role="navigation" aria-labelledby="block-pup-irs-mainnavigation-menu" id="block-pup-irs-mainnavigation" data-block-plugin-id="system_menu_block:main">
+            <h2 class="sr-only" id="block-pup-irs-mainnavigation-menu">Main navigation</h2>
+
+      
+        <ul block="pup_irs_mainnavigation" class="menu nav navbar-nav">
+                                          <li>
+            <a href="/filing" class="top-level-nav-item">File</a>
+                            </li>
+                                      <li>
+            <a href="/payments" class="top-level-nav-item">Pay</a>
+                            </li>
+                                      <li>
+            <a href="/refunds" class="top-level-nav-item">Refunds</a>
+                            </li>
+                                      <li>
+            <a href="/credits-and-deductions" class="top-level-nav-item">Credits &amp; Deductions</a>
+                            </li>
+                                      <li>
+            <a href="/forms-instructions" class="top-level-nav-item">Forms &amp; Instructions</a>
+                            </li>
+        </ul>
+        
+
+
+
+  </nav>
+<nav role="navigation" aria-labelledby="block-pup-irs-infomenumobile-menu" id="block-pup-irs-infomenumobile" data-block-plugin-id="system_menu_block:info-menu-mobile">
+            
+  <h2 class="visually-hidden" id="block-pup-irs-infomenumobile-menu">Info Menu Mobile</h2>
+  
+
+        
+      <ul block="pup_irs_infomenumobile" class="menu menu--info-menu-mobile nav">
+                      <li class="first">
+                                        <a href="/help/telephone-assistance" title="Help" data-drupal-link-system-path="node/16916">Help</a>
+              </li>
+                      <li>
+                                        <a href="/newsroom" title="News" data-drupal-link-system-path="node/19646">News</a>
+              </li>
+                      <li>
+                                        <a href="/charities-and-nonprofits" data-drupal-link-system-path="node/58461">Charities &amp; Nonprofits</a>
+              </li>
+                      <li class="last">
+                                        <a href="/tax-professionals" title="Tax Pros" data-drupal-link-system-path="node/11">Tax Pros</a>
+              </li>
+        </ul>
+  
+
+  </nav>
+
+  </div>
+
+      </div>
+    
+   </header>
+
+  <div id="pup-homepage-random-hero" class="pup-homepage-random-hero">
+            <div id="pup-homepage-random-hero-wrapper" class="pup-homepage-random-hero-wrapper">
+      <div class="pup-homepage-random-hero-content">
+                  <div class="pup-homepage-random-hero-message">
+            Helping people understand and meet their tax responsibilities
+          </div>
+              </div>
+    </div>
+  </div>
+    <script>
+        let heroes = [];
+                                heroes.push({src: '/pub/2021-10/hero-1-optimized.jpg', alt: 'Two people at a computer', class: 'hero-img-shown pup-hero-caption-light', borderColor: '#c7a97b' });
+                                    heroes.push({src: '/pub/2021-10/hero-2-optimized.jpg', alt: 'Two people at a computer', class: 'hero-img-shown pup-hero-caption-light', borderColor: '#c7a97b' });
+                                    heroes.push({src: '/pub/2021-10/hero-3-optimized.jpg', alt: 'Two people at a computer', class: 'hero-img-shown pup-hero-caption-dark', borderColor: '#c7a97b' });
+        
+        let random_hero_idx = Math.floor(Math.random() * heroes.length);
+    let hero_image = document.createElement('img');
+    hero_image.src = heroes[random_hero_idx].src;
+    hero_image.alt = heroes[random_hero_idx].alt;
+    hero_image.className = heroes[random_hero_idx].class;
+    document.getElementById('pup-homepage-random-hero').insertBefore(hero_image, document.getElementById('pup-homepage-random-hero-wrapper'));
+    if (heroes[random_hero_idx].borderColor != '') {
+      let captionElement = document.querySelector('#pup-homepage-random-hero-wrapper .pup-homepage-random-hero-message');
+      captionElement.style.setProperty('--borderColor', heroes[random_hero_idx].borderColor);
+    }
+  </script>
+
+<div class="container">
+  <div role="main" class="pup-main-container js-quickedit-main-content">
+    <div class="row">
+                  <section class="col-sm-12">
+
+                
+                            <div class="region region-content">
+    <div data-drupal-messages-fallback class="hidden"></div>  <article role="article" about="/node/58476" class="pup-home-page is-promoted full clearfix" id="main-content">
+
+  
+    
+
+  
+  <div class='pup-home-cards'>
+             <div class='row'>
+      <div class="col-md-12 pup-home-cards__first clearfix">
+                  
+            <h2 class="field field--name-field-pup-top-tasks-heading field--type-string field--label-hidden field--item">How can we help you?</h2>
+      
+                  <ul class="row match-height">
+          <li class="col-sm-6 col-md-4">  <div class="paragraph paragraph--type--pup-htt paragraph--view-mode--default">
+          <a href="/payments/your-online-account" class='top-8 equalHeight'>
+        <i class="fa fa-folder-o"></i>Sign in to Your Account
+      </a>
+      </div>
+</li>
+          <li class="col-sm-6 col-md-4">  <div class="paragraph paragraph--type--pup-htt paragraph--view-mode--default">
+          <a href="/refunds" class='top-8 equalHeight'>
+        <i class="fa fa-search"></i>Get Your Refund Status
+      </a>
+      </div>
+</li>
+          <li class="col-sm-6 col-md-4">  <div class="paragraph paragraph--type--pup-htt paragraph--view-mode--default">
+          <a href="/payments" class='top-8 equalHeight'>
+        <i class="fa fa-money"></i>Make a Payment
+      </a>
+      </div>
+</li>
+          <li class="col-sm-6 col-md-4">  <div class="paragraph paragraph--type--pup-htt paragraph--view-mode--default">
+          <a href="/individuals/get-transcript" class='top-8 equalHeight'>
+        <i class="fa fa-file-text-o"></i>Get Your Tax Record
+      </a>
+      </div>
+</li>
+          <li class="col-sm-6 col-md-4">  <div class="paragraph paragraph--type--pup-htt paragraph--view-mode--default">
+          <a href="/filing/wheres-my-amended-return" class='top-8 equalHeight'>
+        <i class="fa fa-check-square-o"></i>Check Your Amended Return Status
+      </a>
+      </div>
+</li>
+          <li class="col-sm-6 col-md-4">  <div class="paragraph paragraph--type--pup-htt paragraph--view-mode--default">
+          <a href="/forms-instructions" class='top-8 equalHeight'>
+        <i class="fa fa-info-circle"></i>Find Forms &amp; Instructions
+      </a>
+      </div>
+</li>
+          <li class="col-sm-6 col-md-4">  <div class="paragraph paragraph--type--pup-htt paragraph--view-mode--default">
+          <a href="/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online" class='top-8 equalHeight'>
+        <i class="fa fa-laptop"></i>Apply for an Employer ID Number (EIN)
+      </a>
+      </div>
+</li>
+          <li class="col-sm-6 col-md-4">  <div class="paragraph paragraph--type--pup-htt paragraph--view-mode--default">
+          <a href="/help/ita" class='top-8 equalHeight'>
+        <i class="fa fa-question-circle"></i>Get Answers to Your Tax Questions
+      </a>
+      </div>
+</li>
+          <li class="col-sm-6 col-md-4">  <div class="paragraph paragraph--type--pup-htt paragraph--view-mode--default">
+          <a href="/individuals/tax-withholding-estimator" class='top-8 equalHeight'>
+        <i class="fa fa-calculator"></i>Check Your Federal Tax Withholding
+      </a>
+      </div>
+</li>
+      </ul>
+
+      </div>
+     </div>
+              <div class='row'>
+        <div class="col-md-12 pup-home-cards__third">
+                      
+            <h2 class="field field--name-field-pup-tools-carousel-heading field--type-string field--label-hidden field--item pup-carousel-heading">Tools &amp; Applications</h2>
+      
+                    
+
+<div id="pup-homepage-tools" class="pup-slick-carousel">
+            <a class="pup-slick-slide"
+         data-description="Your Online Account"
+         href="/payments/your-online-account">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/OLA-desktop-250-208.png" alt="View Your Account Information" />
+        <h3>Your Online Account</h3>
+        <p>Make payments toward your balance and manage profile preferences for account activity.</p>
+      </div>
+              <div class="pup-carousel-link-text">Go to your account</div>
+            
+      </a>
+                <a class="pup-slick-slide"
+         data-description="Where&#039;s My Refund?"
+         href="/refunds">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/1205-Where%27sMyRefund_Desktop-250-208.png" alt="Where&#039;s My Refund?" />
+        <h3>Where&#039;s My Refund?</h3>
+        <p>Find the status of your last return and check on your refund.</p>
+      </div>
+              <div class="pup-carousel-link-text">Check your refund status</div>
+            
+      </a>
+                <a class="pup-slick-slide"
+         data-description="Pay Directly From Your Bank Account"
+         href="/payments/direct-pay">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/DirectPay_Mobile-250-208.png" alt="Pay Directly From Your Bank Account" />
+        <h3>Pay Directly From Your Bank Account</h3>
+        <p>Use Direct Pay to securely pay your taxes from your checking or savings account.</p>
+      </div>
+              <div class="pup-carousel-link-text">Pay your taxes</div>
+            
+      </a>
+                <a class="pup-slick-slide"
+         data-description="Get Your Tax Records"
+         href="/individuals/get-transcript">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/1205-GetTranscript_laptop-250-208.png" alt="Get Your Tax Records" />
+        <h3>Get Your Tax Records</h3>
+        <p>Request your transcripts online or by mail.</p>
+      </div>
+              <div class="pup-carousel-link-text">Get your transcript</div>
+            
+      </a>
+                <a class="pup-slick-slide"
+         data-description="Identity Protection PIN (IP PIN)"
+         href="/identity-theft-fraud-scams/get-an-identity-protection-pin">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/homepage-tools-ippin-laptop.png" alt="Identity Protection PIN (IP PIN)" />
+        <h3>Identity Protection PIN (IP PIN)</h3>
+        <p>Protect yourself from tax-related identity theft.</p>
+      </div>
+              <div class="pup-carousel-link-text">Register for your IP PIN</div>
+            
+      </a>
+                <a class="pup-slick-slide"
+         data-description="Tax Withholding Estimator"
+         href="/individuals/tax-withholding-estimator">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/TWE_laptop-250-208.png" alt="Tax Withholding Estimator" />
+        <h3>Tax Withholding Estimator</h3>
+        <p>Make sure you have the right amount of tax withheld from your paycheck.</p>
+      </div>
+              <div class="pup-carousel-link-text">Check your withholding</div>
+            
+      </a>
+                <a class="pup-slick-slide"
+         data-description="IRS2Go Mobile App"
+         href="/newsroom/irs2goapp">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/IRS2Go_Mobile-250-208.png" alt="IRS2Go Mobile App" />
+        <h3>IRS2Go Mobile App</h3>
+        <p>Check your refund status, make a payment, get free tax help and more.</p>
+      </div>
+              <div class="pup-carousel-link-text">Download the IRS2Go app</div>
+            
+      </a>
+      </div><!-- .pup-carousel -->
+
+        </div>
+      </div>
+              <div class='row'>
+        <div class="col-md-12 pup-home-cards__fourth">
+                      
+            <h2 class="field field--name-field-pup-news-carousel-heading field--type-string field--label-hidden field--item pup-carousel-heading">News &amp; Announcements</h2>
+      
+                    
+
+<div id="pup-homepage-news" class="pup-slick-carousel">
+                <a class="pup-slick-slide"
+         data-description="Clean vehicle tax credits"
+         href="/credits-and-deductions-under-the-inflation-reduction-act-of-2022">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/ev-charging.jpg" alt="New updates on previously owned, new and commercial vehicles" />
+        <h3>Clean vehicle tax credits</h3>
+        <p>New updates on previously owned, new and commercial vehicles</p>
+      </div>
+              <div class="pup-carousel-link-text">Find out more</div>
+            
+      </a>
+                    <a class="pup-slick-slide"
+         data-description="IRS and the Inflation Reduction Act of 2022"
+         href="/inflation-reduction-act-of-2022">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/homepage-news-ira.png" alt="Get the latest Notices and Guidance" />
+        <h3>IRS and the Inflation Reduction Act of 2022</h3>
+        <p>Get the latest Notices and Guidance</p>
+      </div>
+              <div class="pup-carousel-link-text">Check here for updates</div>
+            
+      </a>
+                    <a class="pup-slick-slide"
+         data-description="IRS Free File"
+         href="/filing/free-file-do-your-federal-taxes-for-free">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/homepage-news-freefile-thumbsup.jpg" alt="Prepare and file your federal income taxes online for free" />
+        <h3>IRS Free File</h3>
+        <p>Prepare and file your federal income taxes online for free</p>
+      </div>
+              <div class="pup-carousel-link-text">Find out how to file for free</div>
+            
+      </a>
+                    <a class="pup-slick-slide"
+         data-description="National Taxpayer Advocate – Annual Report to Congress"
+         href="https://www.taxpayeradvocate.irs.gov/AnnualReport2022">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/homepage-news-tasreport.jpg" alt="Report assesses taxpayer service challenges in 2022 and outlook for 2023." />
+        <h3>National Taxpayer Advocate – Annual Report to Congress</h3>
+        <p>Report assesses taxpayer service challenges in 2022 and outlook for 2023.</p>
+      </div>
+              <div class="pup-carousel-link-text">Read the report</div>
+            
+      </a>
+                    <a class="pup-slick-slide"
+         data-description="IRS is hiring"
+         href="https://www.jobs.irs.gov/find-job/irs-events">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/homepage-news-hiring.png" alt="Prepare and file your federal income taxes online for free." />
+        <h3>IRS is hiring</h3>
+        <p>Virtual and In-Person Hiring Events</p>
+      </div>
+              <div class="pup-carousel-link-text">Get more information</div>
+            
+      </a>
+                    <a class="pup-slick-slide"
+         data-description="Special filing season alerts"
+         href="/newsroom/help-for-taxpayers-and-tax-professionals">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/homepage-news-special-filing-250-208_0.png" alt="Tax season alerts and planning ahead for 2023" />
+        <h3>Special filing season alerts</h3>
+        <p>Tax season alerts and planning ahead for 2023</p>
+      </div>
+              <div class="pup-carousel-link-text">Read the latest developments</div>
+            
+      </a>
+                    <a class="pup-slick-slide"
+         data-description="IRS operations status"
+         href="/newsroom/irs-operations-during-covid-19-mission-critical-functions-continue">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/pen-calc-return-250-208.jpg" alt="IRS continues to process returns and issue refunds" />
+        <h3>IRS operations status</h3>
+        <p>Check our current processing times for returns, refunds and other services.</p>
+      </div>
+              <div class="pup-carousel-link-text">Get the latest updates</div>
+            
+      </a>
+                    <a class="pup-slick-slide"
+         data-description="A Closer Look"
+         href="/about-irs/a-closer-look-at-the-irs-large-business-and-international-division">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/closer-look-250-208.jpg" alt="IRS Large Business and International Division" />
+        <h3>A Closer Look</h3>
+        <p>NEW: IRS Large Business and International Division</p>
+      </div>
+              <div class="pup-carousel-link-text">Read insights from the IRS</div>
+            
+      </a>
+                    <div class="pup-slick-slide"
+           data-description="Recruiting Volunteers to Prepare Taxes in Communities">
+        
+                        
+            <div class="field field--name-field-pup-video-callout field--type-entity-reference field--label-hidden field--item"><div>
+  
+  
+            <div class="field field--name-field-media-video-embed-field field--type-video-embed-field field--label-hidden field--item"><div class="video-embed-field-provider-youtube video-embed-field-responsive-video form-group"><iframe width="854" height="480" frameborder="0" allowfullscreen="allowfullscreen" title="Recruiting Volunteers to Prepare Taxes in Communities Across America" src="https://www.youtube.com/embed/NX8ZYt9C8jU?autoplay=0&amp;start=0&amp;rel=0"></iframe>
+</div>
+</div>
+      
+</div>
+</div>
+      
+      <h3>Recruiting Volunteers to Prepare Taxes in Communities</h3>
+      <p>Help people in your community with their taxes through the VITA and TCE programs.</p>
+      
+      </div>
+                    <a class="pup-slick-slide"
+         data-description="IRS on Twitter"
+         href="https://twitter.com/IRSnews">
+        
+                        <div class="paragraph paragraph--type--pup-hsc paragraph--view-mode--default slide-with-image">
+                        <img src="/pub/image/Twitter-EN.jpg" alt="Follow @IRSnews on Twitter for the latest news and announcements." />
+        <h3>IRS on Twitter</h3>
+        <p>Follow @IRSnews on Twitter for the latest news and announcements.</p>
+      </div>
+              <div class="pup-carousel-link-text">Read the latest IRS tweets</div>
+            
+      </a>
+      </div><!-- .pup-carousel -->
+
+        </div>
+      </div>
+      </div>
+
+
+</article>
+
+
+  </div>
+
+              </section>
+    </div>
+  </div>
+</div>
+
+  <footer class="pup-footer" role="contentinfo" aria-label="footer">
+    <section class="container" role="tablist" aria-multiselectable="true">
+              <div class="row menu">
+            <div class="region region-footer-first">
+    <nav role="navigation" aria-labelledby="block-footernavigation-2-menu" id="block-footernavigation-2" data-block-plugin-id="system_menu_block:pup-footer-navigation">
+            
+  <h2 class="visually-hidden" id="block-footernavigation-2-menu">Footer Navigation</h2>
+  
+
+        
+      <ul block="footernavigation_2" class="menu menu--pup-footer-navigation nav">
+                      <li class="expanded dropdown first">
+                                                                    <span class="footer-column-header navbar-text dropdown-toggle" data-toggle="dropdown">Our Agency <span class="caret"></span></span>
+                        <ul block="footernavigation_2" class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/about-irs" data-drupal-link-system-path="node/18841">About IRS</a>
+              </li>
+                      <li>
+                                        <a href="https://jobs.irs.gov/">Careers</a>
+              </li>
+                      <li>
+                                        <a href="/statistics/soi-tax-stats-irs-operations-and-budget" data-drupal-link-system-path="node/506">Operations and Budget</a>
+              </li>
+                      <li>
+                                        <a href="/statistics" data-drupal-link-system-path="node/19746">Tax Statistics</a>
+              </li>
+                      <li>
+                                        <a href="/help/telephone-assistance" data-drupal-link-system-path="node/16916">Help</a>
+              </li>
+                      <li class="last">
+                                        <a href="/help/contact-your-local-irs-office" data-drupal-link-system-path="node/16903">Find a Local Office</a>
+              </li>
+        </ul>
+  
+              </li>
+                      <li class="expanded dropdown">
+                                                                    <span class="footer-column-header navbar-text dropdown-toggle" data-toggle="dropdown">Know Your Rights <span class="caret"></span></span>
+                        <ul block="footernavigation_2" class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/taxpayer-bill-of-rights" data-drupal-link-system-path="node/19686">Taxpayer Bill of Rights</a>
+              </li>
+                      <li>
+                                        <a href="/taxpayer-advocate" data-drupal-link-system-path="node/18846">Taxpayer Advocate Service</a>
+              </li>
+                      <li>
+                                        <a href="/appeals" data-drupal-link-system-path="node/19036">Independent Office of Appeals</a>
+              </li>
+                      <li>
+                                        <a href="/about-irs/protecting-taxpayer-civil-rights" data-drupal-link-system-path="node/15736">Civil Rights </a>
+              </li>
+                      <li>
+                                        <a href="/privacy-disclosure/irs-freedom-of-information" data-drupal-link-system-path="node/10662">FOIA</a>
+              </li>
+                      <li class="last">
+                                        <a href="https://home.treasury.gov/footer/no-fear-act">No FEAR Act Data</a>
+              </li>
+        </ul>
+  
+              </li>
+                      <li class="expanded dropdown">
+                                                                    <span class="footer-column-header navbar-text dropdown-toggle" data-toggle="dropdown">Resolve an Issue <span class="caret"></span></span>
+                        <ul block="footernavigation_2" class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/individuals/understanding-your-irs-notice-or-letter" data-drupal-link-system-path="node/16683">IRS Notices and Letters</a>
+              </li>
+                      <li>
+                                        <a href="/identity-theft-central" data-drupal-link-system-path="node/19616">Identity Theft</a>
+              </li>
+                      <li>
+                                        <a href="/privacy-disclosure/report-phishing" data-drupal-link-system-path="node/15745">Phishing</a>
+              </li>
+                      <li>
+                                        <a href="/compliance/criminal-investigation/tax-fraud-alerts" data-drupal-link-system-path="node/15416">Tax Fraud</a>
+              </li>
+                      <li>
+                                        <a href="/compliance/criminal-investigation" data-drupal-link-system-path="node/19091">Criminal Investigation</a>
+              </li>
+                      <li class="last">
+                                        <a href="/compliance/whistleblower-office" data-drupal-link-system-path="node/7935">Whistleblower Office</a>
+              </li>
+        </ul>
+  
+              </li>
+                      <li class="expanded dropdown">
+                                                                    <span class="footer-column-header navbar-text dropdown-toggle" data-toggle="dropdown">Languages <span class="caret"></span></span>
+                        <ul block="footernavigation_2" class="dropdown-menu">
+                      <li class="first">
+                                        <a href="https://www.irs.gov/es">Español</a>
+              </li>
+                      <li>
+                                        <a href="https://www.irs.gov/zh-hans">中文 (简体)</a>
+              </li>
+                      <li>
+                                        <a href="https://www.irs.gov/zh-hant">中文 (繁體)</a>
+              </li>
+                      <li>
+                                        <a href="https://www.irs.gov/ko">한국어</a>
+              </li>
+                      <li>
+                                        <a href="https://www.irs.gov/ru">Pусский</a>
+              </li>
+                      <li>
+                                        <a href="https://www.irs.gov/vi">Tiếng Việt</a>
+              </li>
+                      <li>
+                                        <a href="https://www.irs.gov/ht">Kreyòl ayisyen</a>
+              </li>
+                      <li>
+                                        <a href="https://www.irs.gov">English</a>
+              </li>
+                      <li class="last">
+                                        <a href="/help/languages" data-drupal-link-system-path="node/80696">Other Languages</a>
+              </li>
+        </ul>
+  
+              </li>
+                      <li class="expanded dropdown last">
+                                                                    <span class="footer-column-header navbar-text dropdown-toggle" data-toggle="dropdown">Related Sites <span class="caret"></span></span>
+                        <ul block="footernavigation_2" class="dropdown-menu">
+                      <li class="first">
+                                        <a href="https://www.treasury.gov/">U.S. Treasury</a>
+              </li>
+                      <li>
+                                        <a href="https://www.treasury.gov/tigta/">Treasury Inspector General for Tax Administration</a>
+              </li>
+                      <li>
+                                        <a href="https://www.usa.gov/">USA.gov</a>
+              </li>
+                      <li class="last">
+                                        <a href="https://www.usaspending.gov">USAspending.gov</a>
+              </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+
+  </nav>
+
+  </div>
+
+        </div>
+          </section>
+    <div class="container">
+      <div class="row pup-footer-social-media-links">
+          <div class="region region-social-media-footer pull-right">
+    <section id="block-socialmediaforfooter" data-block-plugin-id="block_content:40b0cf2e-cb49-4f62-888d-000cf00eb582" class="block block-block-content block-block-content40b0cf2e-cb49-4f62-888d-000cf00eb582 clearfix">
+  
+    
+
+        <div class="row">
+          <div class="social-icon">  <div class="paragraph paragraph--type--social-media-footer paragraph--view-mode--default">
+    		          <a href="https://www.facebook.com/IRS" aria-label="fa-facebook-square"> 
+				  <i aria-hidden class="fa fa-facebook-square"></i>
+			  </a>
+		        </div>
+</div>
+          <div class="social-icon">  <div class="paragraph paragraph--type--social-media-footer paragraph--view-mode--default">
+    		          <a href="https://www.twitter.com/IRSnews" aria-label="fa-twitter-square"> 
+				  <i aria-hidden class="fa fa-twitter-square"></i>
+			  </a>
+		        </div>
+</div>
+          <div class="social-icon">  <div class="paragraph paragraph--type--social-media-footer paragraph--view-mode--default">
+    		          <a href="https://www.instagram.com/irsnews" aria-label="fa-instagram"> 
+				  <i aria-hidden class="fa fa-instagram"></i>
+			  </a>
+		        </div>
+</div>
+          <div class="social-icon">  <div class="paragraph paragraph--type--social-media-footer paragraph--view-mode--default">
+    		          <a href="https://www.linkedin.com/company/irs" aria-label="fa-linkedin"> 
+				  <i aria-hidden class="fa fa-linkedin"></i>
+			  </a>
+		        </div>
+</div>
+          <div class="social-icon">  <div class="paragraph paragraph--type--social-media-footer paragraph--view-mode--default">
+    		          <a href="https://www.youtube.com/user/irsvideos" aria-label="fa-youtube-play"> 
+				  <i aria-hidden class="fa fa-youtube-play"></i>
+			  </a>
+		        </div>
+</div>
+      </div>
+
+  </section>
+
+
+  </div>
+
+      </div>
+    </div>  
+    <div class="pup-footer-bottom">
+      <div class="container">
+        <div class="pup-footer-logo">
+          <a href="/"><img class="pup-footer-logo-img" src="/themes/custom/pup_base/IRS-Logo.svg" alt="Home"></a>
+        </div>
+        <div class="subfooter-menu">
+            <div class="region region-subfooter">
+    <nav role="navigation" aria-labelledby="block-subfooter-menu" id="block-subfooter" data-block-plugin-id="system_menu_block:subfooter">
+            
+  <h2 class="visually-hidden" id="block-subfooter-menu">Subfooter</h2>
+  
+
+        
+      <ul block="subfooter" class="menu menu--subfooter nav">
+                      <li class="first">
+                                        <a href="/privacy-disclosure/irs-privacy-policy" data-drupal-link-system-path="node/15856">Privacy Policy</a>
+              </li>
+                      <li class="last">
+                                        <a href="/accessibility" data-drupal-link-system-path="node/82611">Accessibility</a>
+              </li>
+        </ul>
+  
+
+  </nav>
+
+  </div>
+
+        </div>
+      </div>
+    </div>
+  </footer>
+<!-- Start GA AutoTracker Code -->
+<script src='/static_assets/js/libs/jquery.min.js' type='text/javascript'></script>
+<script type='text/javascript' src='/static_assets/js/reporting/autotracker.js'></script>
+<script type='text/javascript'>addLinkerEvents();</script> <!--End AutoTracker Code -->
+<!--412017-->
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","scriptPath":null,"pathPrefix":"","currentPath":"node\/58476","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"dataLayer":{"defaultLang":"en","languages":{"en":{"id":"en","name":"English","direction":"ltr","weight":-10},"es":{"id":"es","name":"Spanish","direction":"ltr","weight":-9},"zh-hans":{"id":"zh-hans","name":"Chinese, Simplified","direction":"ltr","weight":-8},"zh-hant":{"id":"zh-hant","name":"Chinese, Traditional","direction":"ltr","weight":-7},"ko":{"id":"ko","name":"Korean","direction":"ltr","weight":-6},"ru":{"id":"ru","name":"Russian","direction":"ltr","weight":-5},"vi":{"id":"vi","name":"Vietnamese","direction":"ltr","weight":-4},"ht":{"id":"ht","name":"Haitian Creole","direction":"ltr","weight":-3}}},"data":{"extlink":{"extTarget":false,"extTargetNoOverride":false,"extNofollow":false,"extNoreferrer":false,"extFollowNoOverride":false,"extClass":"ext","extLabel":"(link is external)","extImgClass":true,"extSubdomains":true,"extExclude":"","extInclude":"","extCssExclude":".paragraph--type--social-media-footer, .btn-primary, .btn-secondary","extCssExplicit":"","extAlert":false,"extAlertText":"","mailtoClass":"mailto","mailtoLabel":"(link sends email)","extUseFontAwesome":true,"extIconPlacement":"append","extFaLinkClasses":"fa fa-external-link fa-external-link-alt","extFaMailtoClasses":"fa fa-envelope-o","whitelistedDomains":[]}},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click","tooltip_enabled":1,"tooltip_animation":1,"tooltip_container":"body","tooltip_delay":"0","tooltip_html":0,"tooltip_placement":"auto left","tooltip_selector":"","tooltip_trigger":"hover"},"accordion_menus":{"accordion_closed":{"main_mobile":"main_mobile"}},"ajaxTrustedUrl":{"\/site-index-search":true},"chosen":{"selector":"select:not(:hidden,[id*=\u0027edit-state\u0027])","minimum_single":25,"minimum_multiple":20,"minimum_width":200,"use_relative_width":false,"options":{"disable_search":false,"disable_search_threshold":0,"allow_single_deselect":false,"search_contains":true,"placeholder_text_multiple":"Choose some option","placeholder_text_single":"Choose an option","no_results_text":"No results match","max_shown_results":null,"inherit_select_classes":true}},"ajax":[],"user":{"uid":0,"permissionsHash":"0739e2e380d53f0273523af86d956743aeea46d433d5bf14a6c903a67516a208"}}</script>
+<script src="/pub/js/js_lgTx_XGk3VT7rCPqUdWKMhvs2Pq7brqpB-BYcQqeMP4.js"></script>
+<script src="https://static.addtoany.com/menu/page.js" async></script>
+<script src="/pub/js/js_Jhb9Tdtt0NbKQfSPViJS3mXNG8MGbPjZW8TjY_K5qds.js"></script>
+
+  <script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","licenseKey":"b67fc6a152","applicationID":"70700070","transactionName":"blMHY0AHDUcDUEZQWFcZJFRGDwxaTXdATEdYWjlZXQIGaCFcXE1FVloJUkA6LVsGVmRQUk51CllGFAxYDlZAFAlPXwBA","queueTime":0,"applicationTime":347,"atts":"QhQEFQgdHkk=","errorBeacon":"bam.nr-data.net","agent":""}</script></body>
+</html>

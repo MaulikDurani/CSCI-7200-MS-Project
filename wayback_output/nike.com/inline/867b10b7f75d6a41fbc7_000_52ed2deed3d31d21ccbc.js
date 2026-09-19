@@ -1,0 +1,1 @@
+window.LOCALIZATION={"country":{"code":"us","local":"United States","name":"United States"},"language":{"code":"en","local":"English","name":"English"},"currency":{"code":"USD","name":"United States dollar","symbol":"$"}};

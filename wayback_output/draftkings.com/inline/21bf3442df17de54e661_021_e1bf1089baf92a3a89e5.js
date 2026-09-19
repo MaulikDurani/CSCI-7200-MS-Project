@@ -1,0 +1,1 @@
+try { $("#ESig").css("width", "40px").attr("maxlength", 3); } catch (e) {}

@@ -1,0 +1,1 @@
+window.swgUserInfoXhrObject = new XMLHttpRequest();

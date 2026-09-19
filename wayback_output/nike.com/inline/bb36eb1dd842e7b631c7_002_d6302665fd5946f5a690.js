@@ -1,0 +1,1 @@
+window.nike.exp.script.device_detect.redirectOnAgentMismatch('false', 'https://m.nike.com/');

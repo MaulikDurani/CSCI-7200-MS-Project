@@ -1,0 +1,487 @@
+timestamp,category,signal,source,script_url,saved_file
+20191215223619,fingerprint_property,Device pixel ratio,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b2b164feb9d3a01214ce.js
+20200116001432,fingerprint_property,Device pixel ratio,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b2b164feb9d3a01214ce.js
+20221216014958,fingerprint_property,Device pixel ratio,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_10209e262f69537962a3.js
+20230115184947,fingerprint_property,Device pixel ratio,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_10209e262f69537962a3.js
+20241217004722,fingerprint_property,Device pixel ratio,external,https://c.travel-assets.com/lotus-home-ui/pap.026a3d618eca5bb9f11a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_dde20d26b68d0e290d93.js
+20251025164722,fingerprint_property,Device pixel ratio,external,https://c.travel-assets.com/lotus-home-ui/pap.71dd88c423cfc0077fba.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_17e5e3e6fd1a6a2b4dc4.js
+20191215223619,fingerprint_property,Do-Not-Track flag,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b2b164feb9d3a01214ce.js
+20200116001432,fingerprint_property,Do-Not-Track flag,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b2b164feb9d3a01214ce.js
+20201215214728,fingerprint_property,Do-Not-Track flag,html,,wayback_output/expedia.com/html/36f8b88950b2f05c01bc.html
+20201215214728,fingerprint_property,Do-Not-Track flag,inline,,wayback_output/expedia.com/inline/36f8b88950b2f05c01bc_002_c51fb16fd7bc4d78a583.js
+20201215214728,fingerprint_property,Do-Not-Track flag,external,https://c.travel-assets.com/blossom-flex-ui/pap.5a491fa5294c040cfe80.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_8a0eeebd282e0a9867be.js
+20211216003005,fingerprint_property,Do-Not-Track flag,html,,wayback_output/expedia.com/html/6f678576c32fdb13421c.html
+20211216003005,fingerprint_property,Do-Not-Track flag,inline,,wayback_output/expedia.com/inline/6f678576c32fdb13421c_002_57ee1e3ceda75692a49f.js
+20211216003005,fingerprint_property,Do-Not-Track flag,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_444beacfc41a039a67a5.js
+20220115160804,fingerprint_property,Do-Not-Track flag,html,,wayback_output/expedia.com/html/f3a940992127d4104abc.html
+20220115160804,fingerprint_property,Do-Not-Track flag,inline,,wayback_output/expedia.com/inline/f3a940992127d4104abc_002_dcf4f9428a07c27b4507.js
+20220115160804,fingerprint_property,Do-Not-Track flag,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/f3a940992127d4104abc_444beacfc41a039a67a5.js
+20221216014958,fingerprint_property,Do-Not-Track flag,html,,wayback_output/expedia.com/html/edb1ba4efa1a0fed62d3.html
+20221216014958,fingerprint_property,Do-Not-Track flag,inline,,wayback_output/expedia.com/inline/edb1ba4efa1a0fed62d3_002_8dfc5ffe608a645efcb3.js
+20221216014958,fingerprint_property,Do-Not-Track flag,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_10209e262f69537962a3.js
+20230115184947,fingerprint_property,Do-Not-Track flag,html,,wayback_output/expedia.com/html/8427737f431d7e76172e.html
+20230115184947,fingerprint_property,Do-Not-Track flag,inline,,wayback_output/expedia.com/inline/8427737f431d7e76172e_002_4c163a981e8c9abc490f.js
+20230115184947,fingerprint_property,Do-Not-Track flag,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_10209e262f69537962a3.js
+20231216000720,fingerprint_property,Do-Not-Track flag,html,,wayback_output/expedia.com/html/f284ede886eb646a7bd6.html
+20231216000720,fingerprint_property,Do-Not-Track flag,inline,,wayback_output/expedia.com/inline/f284ede886eb646a7bd6_002_58a526bf92877c4ac0de.js
+20240116044550,fingerprint_property,Do-Not-Track flag,html,,wayback_output/expedia.com/html/c7393e46531bcc7aa5c7.html
+20240116044550,fingerprint_property,Do-Not-Track flag,inline,,wayback_output/expedia.com/inline/c7393e46531bcc7aa5c7_002_c68734f301cd01dd4734.js
+20241217004722,fingerprint_property,Do-Not-Track flag,html,,wayback_output/expedia.com/html/0f60dee47080e9f547ff.html
+20241217004722,fingerprint_property,Do-Not-Track flag,inline,,wayback_output/expedia.com/inline/0f60dee47080e9f547ff_002_2e773e8d1c31c4cf8a00.js
+20241217004722,fingerprint_property,Do-Not-Track flag,external,https://c.travel-assets.com/lotus-home-ui/pap.026a3d618eca5bb9f11a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_dde20d26b68d0e290d93.js
+20251025164722,fingerprint_property,Do-Not-Track flag,html,,wayback_output/expedia.com/html/7f8999af40e5185bcbef.html
+20251025164722,fingerprint_property,Do-Not-Track flag,inline,,wayback_output/expedia.com/inline/7f8999af40e5185bcbef_002_f27fe3b9889db280ebab.js
+20251025164722,fingerprint_property,Do-Not-Track flag,external,https://c.travel-assets.com/lotus-home-ui/pap.71dd88c423cfc0077fba.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_17e5e3e6fd1a6a2b4dc4.js
+20171215233817,fingerprint_property,Geolocation (GPS/network),external,https://b.travel-assets.com/typeahead-web/1-138/efe85cd300938eac75807f5c6706fea29b745fe8/script/universal_typeahead_bundle.min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_0d64c78562639206fb8d.js
+20180116012856,fingerprint_property,Geolocation (GPS/network),external,https://b.travel-assets.com/typeahead-web/1-140/9c8e1bfd90ead74a1e2d9bcceb2aaaed4c85282a/script/universal_typeahead_bundle.min.js,wayback_output/expedia.com/external/b732dbb8bad0ffd102f6_98f6e2426ba9e3d37e3d.js
+20181215232630,fingerprint_property,Geolocation (GPS/network),external,https://b.travel-assets.com/typeahead-web/1-214/57d600bc82f1f9bb9206e16eedb0239229d98603/script/universal_typeahead_bundle.min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_3cc0a9637442ffe03438.js
+20190116010742,fingerprint_property,Geolocation (GPS/network),external,https://b.travel-assets.com/typeahead-web/1-214/57d600bc82f1f9bb9206e16eedb0239229d98603/script/universal_typeahead_bundle.min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_3cc0a9637442ffe03438.js
+20211216003005,fingerprint_property,Geolocation (GPS/network),external,https://c.travel-assets.com/blossom-flex-ui/app.9b8271693fbc1bfb7a73.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_3938628bc03d3d4b99eb.js
+20220115160804,fingerprint_property,Geolocation (GPS/network),external,https://c.travel-assets.com/blossom-flex-ui/app.09e8a15d871d27951769.js,wayback_output/expedia.com/external/f3a940992127d4104abc_4287d2cab40a823bd9d3.js
+20221216014958,fingerprint_property,Geolocation (GPS/network),external,https://c.travel-assets.com/blossom-flex-ui/app.801287345497488315de.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_29ea6f44383525faa9c1.js
+20221216014958,fingerprint_property,Geolocation (GPS/network),external,https://c.travel-assets.com/blossom-flex-ui/uitk-typeahead.5b313ed021416f5a0642.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_0c4fcba96e5b223b478d.js
+20230115184947,fingerprint_property,Geolocation (GPS/network),external,https://c.travel-assets.com/blossom-flex-ui/app.3161af8fc7246aebadbe.js,wayback_output/expedia.com/external/8427737f431d7e76172e_65176c720112f3328a58.js
+20230115184947,fingerprint_property,Geolocation (GPS/network),external,https://c.travel-assets.com/blossom-flex-ui/uitk-typeahead.5b313ed021416f5a0642.js,wayback_output/expedia.com/external/8427737f431d7e76172e_0c4fcba96e5b223b478d.js
+20231216000720,fingerprint_property,Geolocation (GPS/network),external,https://c.travel-assets.com/blossom-flex-ui/node_modules~uitk-react-typeahead.fdbd89f1804caabd9cb2.js,wayback_output/expedia.com/external/f284ede886eb646a7bd6_324ddd08e3ecefb38093.js
+20240116044550,fingerprint_property,Geolocation (GPS/network),external,https://c.travel-assets.com/blossom-flex-ui/node_modules~uitk-react-typeahead.24b0cf265b6937dfa730.js,wayback_output/expedia.com/external/c7393e46531bcc7aa5c7_1d9b70f4bee6b8a514c4.js
+20241217004722,fingerprint_property,Geolocation (GPS/network),external,https://c.travel-assets.com/lotus-home-ui/egds.ae041a4936317517d9d3.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_e7a2d977c1ec52aae379.js
+20251025164722,fingerprint_property,Geolocation (GPS/network),external,https://c.travel-assets.com/lotus-home-ui/egds.b7b15a1505cd628f5590.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_657900be1dc4ec9f52c2.js
+20251025164722,fingerprint_property,Geolocation (GPS/network),external,https://c.travel-assets.com/lotus-home-ui/app.957d7065f424d2c8bf61.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_4fc5da6c28ec5fef8bf7.js
+20160115222131,fingerprint_property,Keystroke-timing listener,external,https://a.travel-assets.com/uitoolkit/2-51/334b495e654d9bf26956434469babf0a8368c7a0/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/cded3040972ef43d2329_092201df9c467e5a0ffb.js
+20170115233918,fingerprint_property,Keystroke-timing listener,external,https://a.travel-assets.com/uitoolkit/2-81/7674242e7cea6c87595dc84ed83ac5930a4ee32d/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/7f4cb5952a4fd5172f3e_7022c30f0bb62c2c08e0.js
+20171215233817,fingerprint_property,Keystroke-timing listener,external,https://a.travel-assets.com/uitoolkit/2-165/192c27f535c481e99296484cb798cdd51d32872c/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_004dc9bb635c0a0cc64f.js
+20180116012856,fingerprint_property,Keystroke-timing listener,external,https://a.travel-assets.com/uitoolkit/2-166/4e1c8f445ddee5a86dbadb0c116a1c899bcba51e/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/b732dbb8bad0ffd102f6_2373309b92284e850f9d.js
+20181215232630,fingerprint_property,Keystroke-timing listener,external,https://a.travel-assets.com/uitoolkit/2-200/bfe8fce1ac68f9e65094aee6596a919350cbc5ea/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_a570c28ffce0da063f92.js
+20190116010742,fingerprint_property,Keystroke-timing listener,external,https://a.travel-assets.com/uitoolkit/2-203/654d97531317089b8d70d5a30b5b19c20c63415a/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_0e82fd16a96d4a65537c.js
+20191215223619,fingerprint_property,Keystroke-timing listener,external,https://a.travel-assets.com/uitoolkit/2-229/b77323fd3491fd2e4facf86d89728b0fc9f9258a/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_fcc093a8ee50f4cd6f51.js
+20200116001432,fingerprint_property,Keystroke-timing listener,external,https://a.travel-assets.com/uitoolkit/2-229/b77323fd3491fd2e4facf86d89728b0fc9f9258a/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/d22a951a145273213604_fcc093a8ee50f4cd6f51.js
+20201215214728,fingerprint_property,Keystroke-timing listener,external,https://c.travel-assets.com/blossom-flex-ui/uitk.650ed114ab42e572b0ee.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_0a47145c7991e2b0b531.js
+20211216003005,fingerprint_property,Keystroke-timing listener,external,https://c.travel-assets.com/blossom-flex-ui/uitk.e21d4566635e6a5870c3.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_4ed94655aee89cf0b66c.js
+20220115160804,fingerprint_property,Keystroke-timing listener,external,https://c.travel-assets.com/blossom-flex-ui/uitk.57795a5fb97e3e6b7ba7.js,wayback_output/expedia.com/external/f3a940992127d4104abc_67678336d383e5fe8c3d.js
+20221216014958,fingerprint_property,Keystroke-timing listener,external,https://c.travel-assets.com/blossom-flex-ui/uitk.2e3909e31902fb19cd0d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_1692ab3aef7614dfc3f2.js
+20230115184947,fingerprint_property,Keystroke-timing listener,external,https://c.travel-assets.com/blossom-flex-ui/uitk.547af9f3eb0798d6fa88.js,wayback_output/expedia.com/external/8427737f431d7e76172e_1fc6438c65489b2bcd4c.js
+20231216000720,fingerprint_property,Keystroke-timing listener,external,https://c.travel-assets.com/blossom-flex-ui/node_modules~uitk-react-menu.21926bae41b05334bea1.js,wayback_output/expedia.com/external/f284ede886eb646a7bd6_0902da9091ee7d449beb.js
+20240116044550,fingerprint_property,Keystroke-timing listener,external,https://c.travel-assets.com/blossom-flex-ui/node_modules~uitk-react-menu.242afdc7a491bb873216.js,wayback_output/expedia.com/external/c7393e46531bcc7aa5c7_c39d7e2b2e66eb98fe41.js
+20241217004722,fingerprint_property,Keystroke-timing listener,external,https://c.travel-assets.com/lotus-home-ui/egds.ae041a4936317517d9d3.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_e7a2d977c1ec52aae379.js
+20251025164722,fingerprint_property,Keystroke-timing listener,external,https://c.travel-assets.com/lotus-home-ui/egds.b7b15a1505cd628f5590.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_657900be1dc4ec9f52c2.js
+20251025164722,fingerprint_property,Keystroke-timing listener,external,https://c.travel-assets.com/lotus-home-ui/app-shared.c6b9b2ad1b478b7ae67a.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_c1390e9f8aeb85b1625d.js
+20241217004722,fingerprint_property,Mouse-movement listener,external,https://c.travel-assets.com/lotus-home-ui/egds.ae041a4936317517d9d3.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_e7a2d977c1ec52aae379.js
+20251025164722,fingerprint_property,Mouse-movement listener,external,https://c.travel-assets.com/lotus-home-ui/egds.b7b15a1505cd628f5590.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_657900be1dc4ec9f52c2.js
+20160115222131,fingerprint_property,OS platform string,external,https://a.travel-assets.com/uitoolkit/2-51/334b495e654d9bf26956434469babf0a8368c7a0/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/cded3040972ef43d2329_092201df9c467e5a0ffb.js
+20160115222131,fingerprint_property,OS platform string,external,https://www.expedia.com/minify/client-logger-bundle-min-1013242220.js?v=release-2016-01-r2-1255-1508849-1,wayback_output/expedia.com/external/cded3040972ef43d2329_8a2fb8851bd71bfc184f.js
+20160115222131,fingerprint_property,OS platform string,external,https://b.travel-assets.com/uitoolkit/2-51/334b495e654d9bf26956434469babf0a8368c7a0/datacapture/js/client-logging-bundle-min.js,wayback_output/expedia.com/external/cded3040972ef43d2329_743221ff0e3fdf6f30ef.js
+20161215235850,fingerprint_property,OS platform string,external,https://www.expedia.com/minify/client-logger-bundle-min-1013242220.js?v=release-2016-12-r2-4941-1722035-1,wayback_output/expedia.com/external/2d583f0e70cce2ab3ae5_07c1f2bd13effad26302.js
+20161215235850,fingerprint_property,OS platform string,external,https://b.travel-assets.com/datacapture/2-93/8234fa7d6733c54382ae04b73bb444fcb7369035/datacapture/js/client-logging-bundle-min.js,wayback_output/expedia.com/external/2d583f0e70cce2ab3ae5_4d9e3bf20bd771874e22.js
+20170115233918,fingerprint_property,OS platform string,external,https://a.travel-assets.com/uitoolkit/2-81/7674242e7cea6c87595dc84ed83ac5930a4ee32d/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/7f4cb5952a4fd5172f3e_7022c30f0bb62c2c08e0.js
+20170115233918,fingerprint_property,OS platform string,external,https://www.expedia.com/minify/client-logger-bundle-min-1013242220.js?v=release-2017-01-r2-5018-1733355-1,wayback_output/expedia.com/external/7f4cb5952a4fd5172f3e_da8f72dbaa7c4dc6748b.js
+20170115233918,fingerprint_property,OS platform string,external,https://b.travel-assets.com/datacapture/2-95/66f85d821bf12e4c0713696a9669677bae515763/datacapture/js/client-logging-bundle-min.js,wayback_output/expedia.com/external/7f4cb5952a4fd5172f3e_1a5dd967795e4b222bef.js
+20171215233817,fingerprint_property,OS platform string,external,https://a.travel-assets.com/uitoolkit/2-165/192c27f535c481e99296484cb798cdd51d32872c/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_004dc9bb635c0a0cc64f.js
+20180116012856,fingerprint_property,OS platform string,external,https://a.travel-assets.com/uitoolkit/2-166/4e1c8f445ddee5a86dbadb0c116a1c899bcba51e/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/b732dbb8bad0ffd102f6_2373309b92284e850f9d.js
+20181215232630,fingerprint_property,OS platform string,external,https://a.travel-assets.com/uitoolkit/2-200/bfe8fce1ac68f9e65094aee6596a919350cbc5ea/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_a570c28ffce0da063f92.js
+20190116010742,fingerprint_property,OS platform string,external,https://a.travel-assets.com/uitoolkit/2-203/654d97531317089b8d70d5a30b5b19c20c63415a/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_0e82fd16a96d4a65537c.js
+20191215223619,fingerprint_property,OS platform string,external,https://a.travel-assets.com/uitoolkit/2-229/b77323fd3491fd2e4facf86d89728b0fc9f9258a/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_fcc093a8ee50f4cd6f51.js
+20200116001432,fingerprint_property,OS platform string,external,https://a.travel-assets.com/uitoolkit/2-229/b77323fd3491fd2e4facf86d89728b0fc9f9258a/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/d22a951a145273213604_fcc093a8ee50f4cd6f51.js
+20160115222131,fingerprint_property,Screen color depth,html,,wayback_output/expedia.com/html/cded3040972ef43d2329.html
+20160115222131,fingerprint_property,Screen color depth,inline,,wayback_output/expedia.com/inline/cded3040972ef43d2329_008_f6b092760ce09dca44e5.js
+20161215235850,fingerprint_property,Screen color depth,html,,wayback_output/expedia.com/html/2d583f0e70cce2ab3ae5.html
+20161215235850,fingerprint_property,Screen color depth,inline,,wayback_output/expedia.com/inline/2d583f0e70cce2ab3ae5_009_b2c395f7d3a465ae7c21.js
+20161215235850,fingerprint_property,Screen color depth,external,https://a.travel-assets.com/ads/2.0/2f66f573d4afa4c4dcadbe66923b54fc0f79368f/expads-min.js,wayback_output/expedia.com/external/2d583f0e70cce2ab3ae5_bff7aaa9d29fe5a1ae86.js
+20170115233918,fingerprint_property,Screen color depth,html,,wayback_output/expedia.com/html/7f4cb5952a4fd5172f3e.html
+20170115233918,fingerprint_property,Screen color depth,inline,,wayback_output/expedia.com/inline/7f4cb5952a4fd5172f3e_009_ce0f640328decf109351.js
+20191215223619,fingerprint_property,Screen color depth,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b2b164feb9d3a01214ce.js
+20200116001432,fingerprint_property,Screen color depth,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b2b164feb9d3a01214ce.js
+20201215214728,fingerprint_property,Screen color depth,external,https://c.travel-assets.com/blossom-flex-ui/pap.5a491fa5294c040cfe80.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_8a0eeebd282e0a9867be.js
+20211216003005,fingerprint_property,Screen color depth,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_444beacfc41a039a67a5.js
+20220115160804,fingerprint_property,Screen color depth,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/f3a940992127d4104abc_444beacfc41a039a67a5.js
+20221216014958,fingerprint_property,Screen color depth,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_10209e262f69537962a3.js
+20230115184947,fingerprint_property,Screen color depth,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_10209e262f69537962a3.js
+20241217004722,fingerprint_property,Screen color depth,external,https://c.travel-assets.com/lotus-home-ui/pap.026a3d618eca5bb9f11a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_dde20d26b68d0e290d93.js
+20171215233817,fingerprint_property,Screen resolution,external,https://b.travel-assets.com/globalcontrols-service/content/293a63eb71fd49acfeb1099a607da3a2592c8ca4/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_0e1e8664876426bf5b45.js
+20181215232630,fingerprint_property,Screen resolution,external,https://c.travel-assets.com/globalcontrols-service/content/1c91c468f89c46363257c6edb3c7858088241eb6/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_17fe03e02388f9beb62b.js
+20190116010742,fingerprint_property,Screen resolution,external,https://b.travel-assets.com/globalcontrols-service/content/4186db8e0707465e0fdd43b68733fe20ce70122e/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_512eef0f074da8211ed9.js
+20191215223619,fingerprint_property,Screen resolution,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b2b164feb9d3a01214ce.js
+20191215223619,fingerprint_property,Screen resolution,external,https://c.travel-assets.com/globalcontrols-service/content/91f7b9003798ff3a549091dfa6c1574590ee4437/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b334cf7c98fb11e97ae6.js
+20200116001432,fingerprint_property,Screen resolution,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b2b164feb9d3a01214ce.js
+20200116001432,fingerprint_property,Screen resolution,external,https://a.travel-assets.com/globalcontrols-service/content/0140693caddb61a1bffb2bf01106b9e2d040cf1c/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/d22a951a145273213604_50564253f8f8eaf11301.js
+20201215214728,fingerprint_property,Screen resolution,external,https://c.travel-assets.com/blossom-flex-ui/pap.5a491fa5294c040cfe80.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_8a0eeebd282e0a9867be.js
+20211216003005,fingerprint_property,Screen resolution,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_444beacfc41a039a67a5.js
+20220115160804,fingerprint_property,Screen resolution,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/f3a940992127d4104abc_444beacfc41a039a67a5.js
+20221216014958,fingerprint_property,Screen resolution,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_10209e262f69537962a3.js
+20230115184947,fingerprint_property,Screen resolution,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_10209e262f69537962a3.js
+20241217004722,fingerprint_property,Screen resolution,external,https://c.travel-assets.com/lotus-home-ui/pap.026a3d618eca5bb9f11a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_dde20d26b68d0e290d93.js
+20241217004722,fingerprint_property,Timezone (Intl API),external,https://c.travel-assets.com/lotus-home-ui/egds.ae041a4936317517d9d3.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_e7a2d977c1ec52aae379.js
+20251025164722,fingerprint_property,Timezone (Intl API),external,https://c.travel-assets.com/lotus-home-ui/egds.b7b15a1505cd628f5590.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_657900be1dc4ec9f52c2.js
+20160115222131,fingerprint_property,Touch/scroll listener,external,https://a.travel-assets.com/uitoolkit/2-51/334b495e654d9bf26956434469babf0a8368c7a0/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/cded3040972ef43d2329_092201df9c467e5a0ffb.js
+20170115233918,fingerprint_property,Touch/scroll listener,external,https://a.travel-assets.com/uitoolkit/2-81/7674242e7cea6c87595dc84ed83ac5930a4ee32d/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/7f4cb5952a4fd5172f3e_7022c30f0bb62c2c08e0.js
+20201215214728,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/pap.5a491fa5294c040cfe80.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_8a0eeebd282e0a9867be.js
+20201215214728,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/uitk.650ed114ab42e572b0ee.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_0a47145c7991e2b0b531.js
+20201215214728,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/bernie.092017aa1f604a1d82d7.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_719089d74b580c7413cc.js
+20201215214728,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/flex-LandingPage.8c1da579716eb8420cfc.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_4bba6c4b0092202fb0f5.js
+20210116002422,fingerprint_property,Touch/scroll listener,html,,wayback_output/expedia.com/html/c652e93cd28472d4fdc9.html
+20210116002422,fingerprint_property,Touch/scroll listener,inline,,wayback_output/expedia.com/inline/c652e93cd28472d4fdc9_000_f8678bcd3cf9c6272077.js
+20211216003005,fingerprint_property,Touch/scroll listener,html,,wayback_output/expedia.com/html/6f678576c32fdb13421c.html
+20211216003005,fingerprint_property,Touch/scroll listener,inline,,wayback_output/expedia.com/inline/6f678576c32fdb13421c_000_f8678bcd3cf9c6272077.js
+20211216003005,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_444beacfc41a039a67a5.js
+20211216003005,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/uitk.e21d4566635e6a5870c3.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_4ed94655aee89cf0b66c.js
+20211216003005,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/bernie.8d4ba448edc01376fc16.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_9d4791286d4b995c462e.js
+20220115160804,fingerprint_property,Touch/scroll listener,html,,wayback_output/expedia.com/html/f3a940992127d4104abc.html
+20220115160804,fingerprint_property,Touch/scroll listener,inline,,wayback_output/expedia.com/inline/f3a940992127d4104abc_000_f8678bcd3cf9c6272077.js
+20220115160804,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/f3a940992127d4104abc_444beacfc41a039a67a5.js
+20220115160804,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/uitk.57795a5fb97e3e6b7ba7.js,wayback_output/expedia.com/external/f3a940992127d4104abc_67678336d383e5fe8c3d.js
+20220115160804,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/bernie.8d4ba448edc01376fc16.js,wayback_output/expedia.com/external/f3a940992127d4104abc_9d4791286d4b995c462e.js
+20221216014958,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_10209e262f69537962a3.js
+20221216014958,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/uitk.2e3909e31902fb19cd0d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_1692ab3aef7614dfc3f2.js
+20230115184947,fingerprint_property,Touch/scroll listener,html,,wayback_output/expedia.com/html/8427737f431d7e76172e.html
+20230115184947,fingerprint_property,Touch/scroll listener,inline,,wayback_output/expedia.com/inline/8427737f431d7e76172e_000_2d0a598b79f8be5d0b56.js
+20230115184947,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_10209e262f69537962a3.js
+20230115184947,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/uitk.547af9f3eb0798d6fa88.js,wayback_output/expedia.com/external/8427737f431d7e76172e_1fc6438c65489b2bcd4c.js
+20231216000720,fingerprint_property,Touch/scroll listener,html,,wayback_output/expedia.com/html/f284ede886eb646a7bd6.html
+20231216000720,fingerprint_property,Touch/scroll listener,inline,,wayback_output/expedia.com/inline/f284ede886eb646a7bd6_000_2d0a598b79f8be5d0b56.js
+20231216000720,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/node_modules~uitk-react-menu.21926bae41b05334bea1.js,wayback_output/expedia.com/external/f284ede886eb646a7bd6_0902da9091ee7d449beb.js
+20240116044550,fingerprint_property,Touch/scroll listener,html,,wayback_output/expedia.com/html/c7393e46531bcc7aa5c7.html
+20240116044550,fingerprint_property,Touch/scroll listener,inline,,wayback_output/expedia.com/inline/c7393e46531bcc7aa5c7_000_2d0a598b79f8be5d0b56.js
+20240116044550,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/blossom-flex-ui/node_modules~uitk-react-menu.242afdc7a491bb873216.js,wayback_output/expedia.com/external/c7393e46531bcc7aa5c7_c39d7e2b2e66eb98fe41.js
+20241217004722,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/lotus-home-ui/egds.ae041a4936317517d9d3.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_e7a2d977c1ec52aae379.js
+20241217004722,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/lotus-home-ui/bernie.a8e16fb57e15ed9e0d3a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_ae5afbac77871f52fdfb.js
+20241217004722,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/lotus-home-ui/pap.026a3d618eca5bb9f11a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_dde20d26b68d0e290d93.js
+20250116015425,fingerprint_property,Touch/scroll listener,html,,wayback_output/expedia.com/html/bcea5dc4cde80fbde76b.html
+20250116015425,fingerprint_property,Touch/scroll listener,inline,,wayback_output/expedia.com/inline/bcea5dc4cde80fbde76b_000_0546c4574870d067486e.js
+20251025164722,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/lotus-home-ui/egds.b7b15a1505cd628f5590.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_657900be1dc4ec9f52c2.js
+20251025164722,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/lotus-home-ui/bernie.077a81bf0c05d9cddb52.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_75f9f073420ef312b568.js
+20251025164722,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/lotus-home-ui/shared-ui.ee51e16073033d29a3f4.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_9d1e2e895880fa0f0e37.js
+20251025164722,fingerprint_property,Touch/scroll listener,external,https://c.travel-assets.com/lotus-home-ui/app-shared.c6b9b2ad1b478b7ae67a.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_c1390e9f8aeb85b1625d.js
+20171215233817,fingerprinting_vendor,Akamai Bot Manager,external,https://b.travel-assets.com/typeahead-web/1-138/efe85cd300938eac75807f5c6706fea29b745fe8/script/universal_typeahead_bundle.min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_0d64c78562639206fb8d.js
+20180116012856,fingerprinting_vendor,Akamai Bot Manager,external,https://b.travel-assets.com/typeahead-web/1-140/9c8e1bfd90ead74a1e2d9bcceb2aaaed4c85282a/script/universal_typeahead_bundle.min.js,wayback_output/expedia.com/external/b732dbb8bad0ffd102f6_98f6e2426ba9e3d37e3d.js
+20181215232630,fingerprinting_vendor,Akamai Bot Manager,external,https://a.travel-assets.com/bundles/locate-me-service/917bae90b04034773c3d31a54fe7ba2c2fb23e2f/scripts/locateme-bundle-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_cf10939d308d1bafd0ab.js
+20190116010742,fingerprinting_vendor,Akamai Bot Manager,external,https://a.travel-assets.com/bundles/locate-me-service/ae809b05eb4e61b6236cc104d65e5773f11da42e/scripts/locateme-bundle-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_d3b4d9353233be7f3489.js
+20191215223619,fingerprinting_vendor,Akamai Bot Manager,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b2b164feb9d3a01214ce.js
+20191215223619,fingerprinting_vendor,Akamai Bot Manager,external,https://a.travel-assets.com/bundles/locate-me-service/583df9b91bb8afdda97a49d5139c38703f89f4e3/scripts/locateme-bundle-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b9184cc4f6d183fdea2d.js
+20200116001432,fingerprinting_vendor,Akamai Bot Manager,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b2b164feb9d3a01214ce.js
+20200116001432,fingerprinting_vendor,Akamai Bot Manager,external,https://a.travel-assets.com/bundles/locate-me-service/524140ef3a3551b6ebf2fe93decd73af0fe2b280/scripts/locateme-bundle-min.js,wayback_output/expedia.com/external/d22a951a145273213604_db952cab3147c96d281a.js
+20201215214728,fingerprinting_vendor,Akamai Bot Manager,external,https://c.travel-assets.com/blossom-flex-ui/pap.5a491fa5294c040cfe80.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_8a0eeebd282e0a9867be.js
+20211216003005,fingerprinting_vendor,Akamai Bot Manager,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_444beacfc41a039a67a5.js
+20220115160804,fingerprinting_vendor,Akamai Bot Manager,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/f3a940992127d4104abc_444beacfc41a039a67a5.js
+20221216014958,fingerprinting_vendor,Akamai Bot Manager,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_10209e262f69537962a3.js
+20230115184947,fingerprinting_vendor,Akamai Bot Manager,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_10209e262f69537962a3.js
+20231216000720,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/expedia.com/html/f284ede886eb646a7bd6.html
+20231216000720,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/expedia.com/inline/f284ede886eb646a7bd6_001_c69268b56d4b38830ad5.js
+20240116044550,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/expedia.com/html/c7393e46531bcc7aa5c7.html
+20240116044550,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/expedia.com/inline/c7393e46531bcc7aa5c7_001_a1e200a1727db4fdeeaf.js
+20241217004722,fingerprinting_vendor,Akamai Bot Manager,external,https://c.travel-assets.com/lotus-home-ui/pap.026a3d618eca5bb9f11a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_dde20d26b68d0e290d93.js
+20251025164722,fingerprinting_vendor,Akamai Bot Manager,external,https://c.travel-assets.com/lotus-home-ui/app.957d7065f424d2c8bf61.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_4fc5da6c28ec5fef8bf7.js
+20251025164722,fingerprinting_vendor,Arkose Labs,external,https://c.travel-assets.com/lotus-home-ui/app.957d7065f424d2c8bf61.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_4fc5da6c28ec5fef8bf7.js
+20160115222131,tracking,_gaq,html,,wayback_output/expedia.com/html/cded3040972ef43d2329.html
+20160115222131,tracking,_gaq,inline,,wayback_output/expedia.com/inline/cded3040972ef43d2329_092_ba8dcec63bc99765003e.js
+20191215223619,tracking,demdex.net,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b2b164feb9d3a01214ce.js
+20200116001432,tracking,demdex.net,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b2b164feb9d3a01214ce.js
+20201215214728,tracking,demdex.net,external,https://c.travel-assets.com/blossom-flex-ui/pap.5a491fa5294c040cfe80.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_8a0eeebd282e0a9867be.js
+20211216003005,tracking,demdex.net,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_444beacfc41a039a67a5.js
+20220115160804,tracking,demdex.net,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/f3a940992127d4104abc_444beacfc41a039a67a5.js
+20221216014958,tracking,demdex.net,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_10209e262f69537962a3.js
+20230115184947,tracking,demdex.net,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_10209e262f69537962a3.js
+20241217004722,tracking,demdex.net,external,https://c.travel-assets.com/lotus-home-ui/pap.026a3d618eca5bb9f11a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_dde20d26b68d0e290d93.js
+20160115222131,tracking,document.cookie=,external,https://a.travel-assets.com/uitoolkit/2-51/334b495e654d9bf26956434469babf0a8368c7a0/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/cded3040972ef43d2329_092201df9c467e5a0ffb.js
+20161215235850,tracking,document.cookie=,html,,wayback_output/expedia.com/html/2d583f0e70cce2ab3ae5.html
+20161215235850,tracking,document.cookie=,inline,,wayback_output/expedia.com/inline/2d583f0e70cce2ab3ae5_023_53ff004f21fadc0f7513.js
+20170115233918,tracking,document.cookie=,html,,wayback_output/expedia.com/html/7f4cb5952a4fd5172f3e.html
+20170115233918,tracking,document.cookie=,inline,,wayback_output/expedia.com/inline/7f4cb5952a4fd5172f3e_025_53ff004f21fadc0f7513.js
+20170115233918,tracking,document.cookie=,external,https://a.travel-assets.com/uitoolkit/2-81/7674242e7cea6c87595dc84ed83ac5930a4ee32d/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/7f4cb5952a4fd5172f3e_7022c30f0bb62c2c08e0.js
+20171215233817,tracking,document.cookie=,html,,wayback_output/expedia.com/html/20ff2c732e081c242cfd.html
+20171215233817,tracking,document.cookie=,inline,,wayback_output/expedia.com/inline/20ff2c732e081c242cfd_040_0f6d0c874ee844bbb8b5.js
+20171215233817,tracking,document.cookie=,external,https://a.travel-assets.com/uitoolkit/2-165/192c27f535c481e99296484cb798cdd51d32872c/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_004dc9bb635c0a0cc64f.js
+20171215233817,tracking,document.cookie=,external,https://a.travel-assets.com/bundles/locate-me-service/319a87d4e0cbd5bbed56c41f6d9187a354e1b745/scripts/locateme-bundle-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_1cc0d6bb25c7395ab56b.js
+20171215233817,tracking,document.cookie=,external,https://b.travel-assets.com/globalcontrols-service/content/293a63eb71fd49acfeb1099a607da3a2592c8ca4/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_0e1e8664876426bf5b45.js
+20171215233817,tracking,document.cookie=,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-c4b1d78bd9eac7ef6909554c0e2bd267-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_2db9bd9314a71c20cd3c.js
+20180116012856,tracking,document.cookie=,html,,wayback_output/expedia.com/html/b732dbb8bad0ffd102f6.html
+20180116012856,tracking,document.cookie=,inline,,wayback_output/expedia.com/inline/b732dbb8bad0ffd102f6_040_0f6d0c874ee844bbb8b5.js
+20180116012856,tracking,document.cookie=,external,https://a.travel-assets.com/uitoolkit/2-166/4e1c8f445ddee5a86dbadb0c116a1c899bcba51e/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/b732dbb8bad0ffd102f6_2373309b92284e850f9d.js
+20180116012856,tracking,document.cookie=,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-60a8da82673c90666740b4b3372f681f-min.js,wayback_output/expedia.com/external/b732dbb8bad0ffd102f6_e0b5c108ff88d99662c1.js
+20181215232630,tracking,document.cookie=,html,,wayback_output/expedia.com/html/186396a8b3b02d8ffaba.html
+20181215232630,tracking,document.cookie=,inline,,wayback_output/expedia.com/inline/186396a8b3b02d8ffaba_037_dd52ffeb41dfe939d993.js
+20181215232630,tracking,document.cookie=,external,https://a.travel-assets.com/uitoolkit/2-200/bfe8fce1ac68f9e65094aee6596a919350cbc5ea/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_a570c28ffce0da063f92.js
+20181215232630,tracking,document.cookie=,external,https://a.travel-assets.com/bundles/locate-me-service/917bae90b04034773c3d31a54fe7ba2c2fb23e2f/scripts/locateme-bundle-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_cf10939d308d1bafd0ab.js
+20181215232630,tracking,document.cookie=,external,https://c.travel-assets.com/globalcontrols-service/content/1c91c468f89c46363257c6edb3c7858088241eb6/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_17fe03e02388f9beb62b.js
+20181215232630,tracking,document.cookie=,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-758981060704416311ce9436a264f202-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_a9d359313b97d118332b.js
+20190116010742,tracking,document.cookie=,html,,wayback_output/expedia.com/html/a8f727bec24afb3c8bf5.html
+20190116010742,tracking,document.cookie=,inline,,wayback_output/expedia.com/inline/a8f727bec24afb3c8bf5_038_dd52ffeb41dfe939d993.js
+20190116010742,tracking,document.cookie=,external,https://a.travel-assets.com/uitoolkit/2-203/654d97531317089b8d70d5a30b5b19c20c63415a/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_0e82fd16a96d4a65537c.js
+20190116010742,tracking,document.cookie=,external,https://a.travel-assets.com/bundles/locate-me-service/ae809b05eb4e61b6236cc104d65e5773f11da42e/scripts/locateme-bundle-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_d3b4d9353233be7f3489.js
+20190116010742,tracking,document.cookie=,external,https://b.travel-assets.com/globalcontrols-service/content/4186db8e0707465e0fdd43b68733fe20ce70122e/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_512eef0f074da8211ed9.js
+20190116010742,tracking,document.cookie=,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-8b9cae6a7ffa0aa84ff82ed1575e9183-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_1cb486ad5897eff0f77d.js
+20191215223619,tracking,document.cookie=,html,,wayback_output/expedia.com/html/2adf38e0b632f20655e0.html
+20191215223619,tracking,document.cookie=,inline,,wayback_output/expedia.com/inline/2adf38e0b632f20655e0_037_4078f166536b651626c5.js
+20191215223619,tracking,document.cookie=,external,https://a.travel-assets.com/uitoolkit/2-229/b77323fd3491fd2e4facf86d89728b0fc9f9258a/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_fcc093a8ee50f4cd6f51.js
+20191215223619,tracking,document.cookie=,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b2b164feb9d3a01214ce.js
+20191215223619,tracking,document.cookie=,external,https://a.travel-assets.com/bundles/locate-me-service/583df9b91bb8afdda97a49d5139c38703f89f4e3/scripts/locateme-bundle-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b9184cc4f6d183fdea2d.js
+20191215223619,tracking,document.cookie=,external,https://c.travel-assets.com/globalcontrols-service/content/91f7b9003798ff3a549091dfa6c1574590ee4437/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b334cf7c98fb11e97ae6.js
+20191215223619,tracking,document.cookie=,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-73acf3645d426df4e115250d8a031a89-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_8b0569f72dc01c7c1df3.js
+20200116001432,tracking,document.cookie=,html,,wayback_output/expedia.com/html/d22a951a145273213604.html
+20200116001432,tracking,document.cookie=,inline,,wayback_output/expedia.com/inline/d22a951a145273213604_037_4078f166536b651626c5.js
+20200116001432,tracking,document.cookie=,external,https://a.travel-assets.com/uitoolkit/2-229/b77323fd3491fd2e4facf86d89728b0fc9f9258a/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/d22a951a145273213604_fcc093a8ee50f4cd6f51.js
+20200116001432,tracking,document.cookie=,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b2b164feb9d3a01214ce.js
+20200116001432,tracking,document.cookie=,external,https://a.travel-assets.com/bundles/locate-me-service/524140ef3a3551b6ebf2fe93decd73af0fe2b280/scripts/locateme-bundle-min.js,wayback_output/expedia.com/external/d22a951a145273213604_db952cab3147c96d281a.js
+20200116001432,tracking,document.cookie=,external,https://a.travel-assets.com/globalcontrols-service/content/0140693caddb61a1bffb2bf01106b9e2d040cf1c/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/d22a951a145273213604_50564253f8f8eaf11301.js
+20200116001432,tracking,document.cookie=,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-2411fc522fb03edbd9c48339f905602d-min.js,wayback_output/expedia.com/external/d22a951a145273213604_598ce3e92b17ac013a73.js
+20201215214728,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/app.fa57f9cd9bee8fa9c013.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_4dfc4989531817b12385.js
+20201215214728,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/vendor.549dfb57119438aece07.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_d5c3faca8e1f2a28d595.js
+20201215214728,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/pap.5a491fa5294c040cfe80.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_8a0eeebd282e0a9867be.js
+20201215214728,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/flex-LandingPage.8c1da579716eb8420cfc.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_4bba6c4b0092202fb0f5.js
+20211216003005,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/app.9b8271693fbc1bfb7a73.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_3938628bc03d3d4b99eb.js
+20211216003005,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/vendor.98194c5a4036b1058a00.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_ef6871918dd04b8daf85.js
+20211216003005,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_444beacfc41a039a67a5.js
+20220115160804,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/app.09e8a15d871d27951769.js,wayback_output/expedia.com/external/f3a940992127d4104abc_4287d2cab40a823bd9d3.js
+20220115160804,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/vendor.3643847595e30aebc6b3.js,wayback_output/expedia.com/external/f3a940992127d4104abc_ed581d21ec9703a0d71d.js
+20220115160804,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/f3a940992127d4104abc_444beacfc41a039a67a5.js
+20221216014958,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/vendor.01b5457c9575b8c90c69.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_d1f13fdc29c30a9319af.js
+20221216014958,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/shared-ui.273591c4bcf00df4cb9d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_5a7490c95e275d17f299.js
+20221216014958,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_10209e262f69537962a3.js
+20230115184947,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/vendor.c7dca7ac6d79fa9fa79e.js,wayback_output/expedia.com/external/8427737f431d7e76172e_1d02be0693b38a5c499d.js
+20230115184947,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/shared-ui.2270c27c34427633331d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_647c579ffc4fb92e66f5.js
+20230115184947,tracking,document.cookie=,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_10209e262f69537962a3.js
+20241217004722,tracking,document.cookie=,external,https://c.travel-assets.com/lotus-home-ui/pap.026a3d618eca5bb9f11a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_dde20d26b68d0e290d93.js
+20251025164722,tracking,document.cookie=,external,https://c.travel-assets.com/lotus-home-ui/vendor.676ccb88ec3b3efb0423.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_12c898d423e752d811a2.js
+20251025164722,tracking,document.cookie=,external,https://c.travel-assets.com/lotus-home-ui/shared-ui.ee51e16073033d29a3f4.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_9d1e2e895880fa0f0e37.js
+20160115222131,tracking,doubleclick.net,html,,wayback_output/expedia.com/html/cded3040972ef43d2329.html
+20160115222131,tracking,doubleclick.net,inline,,wayback_output/expedia.com/inline/cded3040972ef43d2329_035_b2ed723f54ca4b07aadb.js
+20160115222131,tracking,doubleclick.net,inline,,wayback_output/expedia.com/inline/cded3040972ef43d2329_087_70d5e0f7428f99355633.js
+20161215235850,tracking,doubleclick.net,html,,wayback_output/expedia.com/html/2d583f0e70cce2ab3ae5.html
+20161215235850,tracking,doubleclick.net,inline,,wayback_output/expedia.com/inline/2d583f0e70cce2ab3ae5_039_9ea6810cf9d8b82b9a1e.js
+20161215235850,tracking,doubleclick.net,inline,,wayback_output/expedia.com/inline/2d583f0e70cce2ab3ae5_091_5ca064c39d6454326f80.js
+20161215235850,tracking,doubleclick.net,external,https://www.googletagservices.com/tag/js/gpt.js,wayback_output/expedia.com/external/2d583f0e70cce2ab3ae5_0cf65a05afb068274f81.js
+20170115233918,tracking,doubleclick.net,html,,wayback_output/expedia.com/html/7f4cb5952a4fd5172f3e.html
+20170115233918,tracking,doubleclick.net,inline,,wayback_output/expedia.com/inline/7f4cb5952a4fd5172f3e_041_515bac164508a5100e9b.js
+20170115233918,tracking,doubleclick.net,inline,,wayback_output/expedia.com/inline/7f4cb5952a4fd5172f3e_093_5ca064c39d6454326f80.js
+20170115233918,tracking,doubleclick.net,external,https://www.googletagservices.com/tag/js/gpt.js,wayback_output/expedia.com/external/7f4cb5952a4fd5172f3e_0cf65a05afb068274f81.js
+20171215233817,tracking,doubleclick.net,html,,wayback_output/expedia.com/html/20ff2c732e081c242cfd.html
+20171215233817,tracking,doubleclick.net,inline,,wayback_output/expedia.com/inline/20ff2c732e081c242cfd_020_58b78881499ca874544c.js
+20180116012856,tracking,doubleclick.net,html,,wayback_output/expedia.com/html/b732dbb8bad0ffd102f6.html
+20180116012856,tracking,doubleclick.net,inline,,wayback_output/expedia.com/inline/b732dbb8bad0ffd102f6_020_58b78881499ca874544c.js
+20181215232630,tracking,doubleclick.net,html,,wayback_output/expedia.com/html/186396a8b3b02d8ffaba.html
+20181215232630,tracking,doubleclick.net,inline,,wayback_output/expedia.com/inline/186396a8b3b02d8ffaba_019_a1846b764f34ce4e3006.js
+20190116010742,tracking,doubleclick.net,html,,wayback_output/expedia.com/html/a8f727bec24afb3c8bf5.html
+20190116010742,tracking,doubleclick.net,inline,,wayback_output/expedia.com/inline/a8f727bec24afb3c8bf5_019_878c94cbdc2ab7befbaf.js
+20191215223619,tracking,doubleclick.net,html,,wayback_output/expedia.com/html/2adf38e0b632f20655e0.html
+20191215223619,tracking,doubleclick.net,inline,,wayback_output/expedia.com/inline/2adf38e0b632f20655e0_020_6e70400e0d4fc49ba4ef.js
+20200116001432,tracking,doubleclick.net,html,,wayback_output/expedia.com/html/d22a951a145273213604.html
+20200116001432,tracking,doubleclick.net,inline,,wayback_output/expedia.com/inline/d22a951a145273213604_020_845bc1623278c1b6c837.js
+20160115222131,tracking,google-analytics.com,html,,wayback_output/expedia.com/html/cded3040972ef43d2329.html
+20160115222131,tracking,google-analytics.com,inline,,wayback_output/expedia.com/inline/cded3040972ef43d2329_092_ba8dcec63bc99765003e.js
+20160115222131,tracking,localstorage.setitem,html,,wayback_output/expedia.com/html/cded3040972ef43d2329.html
+20160115222131,tracking,localstorage.setitem,inline,,wayback_output/expedia.com/inline/cded3040972ef43d2329_021_0e4d10eb36d0a6aaa6ed.js
+20160115222131,tracking,localstorage.setitem,external,https://b.travel-assets.com/uitoolkit/2-51/334b495e654d9bf26956434469babf0a8368c7a0/core/js/uitk-lib-bundle-min.js,wayback_output/expedia.com/external/cded3040972ef43d2329_48fefa60126daa06b41d.js
+20160115222131,tracking,localstorage.setitem,external,https://a.travel-assets.com/ads/2.0/3de69957332957aa830a34f579d75c1d014e4bc0/expads-min.js,wayback_output/expedia.com/external/cded3040972ef43d2329_8228dbd4f437ae33e227.js
+20161215235850,tracking,localstorage.setitem,external,https://b.travel-assets.com/uitoolkit/2-80/24859c47f97bdec09673bb552c94b13151a676b2/core/js/uitk-lib-bundle-min.js,wayback_output/expedia.com/external/2d583f0e70cce2ab3ae5_5758d708bbdc8aaa526c.js
+20161215235850,tracking,localstorage.setitem,external,https://b.travel-assets.com/datacapture/2-93/8234fa7d6733c54382ae04b73bb444fcb7369035/datacapture/js/client-logging-bundle-min.js,wayback_output/expedia.com/external/2d583f0e70cce2ab3ae5_4d9e3bf20bd771874e22.js
+20161215235850,tracking,localstorage.setitem,external,https://a.travel-assets.com/ads/2.0/2f66f573d4afa4c4dcadbe66923b54fc0f79368f/expads-min.js,wayback_output/expedia.com/external/2d583f0e70cce2ab3ae5_bff7aaa9d29fe5a1ae86.js
+20170115233918,tracking,localstorage.setitem,external,https://b.travel-assets.com/uitoolkit/2-81/7674242e7cea6c87595dc84ed83ac5930a4ee32d/core/js/uitk-lib-bundle-min.js,wayback_output/expedia.com/external/7f4cb5952a4fd5172f3e_6d3c9ce2490c349162a2.js
+20170115233918,tracking,localstorage.setitem,external,https://b.travel-assets.com/datacapture/2-95/66f85d821bf12e4c0713696a9669677bae515763/datacapture/js/client-logging-bundle-min.js,wayback_output/expedia.com/external/7f4cb5952a4fd5172f3e_1a5dd967795e4b222bef.js
+20171215233817,tracking,localstorage.setitem,html,,wayback_output/expedia.com/html/20ff2c732e081c242cfd.html
+20171215233817,tracking,localstorage.setitem,inline,,wayback_output/expedia.com/inline/20ff2c732e081c242cfd_001_0096b675a5a2ae0fc9ef.js
+20171215233817,tracking,localstorage.setitem,external,https://b.travel-assets.com/globalcontrols-service/content/293a63eb71fd49acfeb1099a607da3a2592c8ca4/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_0e1e8664876426bf5b45.js
+20171215233817,tracking,localstorage.setitem,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-c4b1d78bd9eac7ef6909554c0e2bd267-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_2db9bd9314a71c20cd3c.js
+20180116012856,tracking,localstorage.setitem,html,,wayback_output/expedia.com/html/b732dbb8bad0ffd102f6.html
+20180116012856,tracking,localstorage.setitem,inline,,wayback_output/expedia.com/inline/b732dbb8bad0ffd102f6_001_0096b675a5a2ae0fc9ef.js
+20180116012856,tracking,localstorage.setitem,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-60a8da82673c90666740b4b3372f681f-min.js,wayback_output/expedia.com/external/b732dbb8bad0ffd102f6_e0b5c108ff88d99662c1.js
+20180116012856,tracking,localstorage.setitem,external,https://a.travel-assets.com/bundles/mercury-web/mercury/script-f1d065e62ff310838ca4877188d833ff-min.js,wayback_output/expedia.com/external/b732dbb8bad0ffd102f6_ff3bf421e0b4d2c5e422.js
+20181215232630,tracking,localstorage.setitem,html,,wayback_output/expedia.com/html/186396a8b3b02d8ffaba.html
+20181215232630,tracking,localstorage.setitem,inline,,wayback_output/expedia.com/inline/186396a8b3b02d8ffaba_000_0096b675a5a2ae0fc9ef.js
+20181215232630,tracking,localstorage.setitem,external,https://c.travel-assets.com/globalcontrols-service/content/1c91c468f89c46363257c6edb3c7858088241eb6/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_17fe03e02388f9beb62b.js
+20181215232630,tracking,localstorage.setitem,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-758981060704416311ce9436a264f202-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_a9d359313b97d118332b.js
+20190116010742,tracking,localstorage.setitem,html,,wayback_output/expedia.com/html/a8f727bec24afb3c8bf5.html
+20190116010742,tracking,localstorage.setitem,inline,,wayback_output/expedia.com/inline/a8f727bec24afb3c8bf5_000_0096b675a5a2ae0fc9ef.js
+20190116010742,tracking,localstorage.setitem,external,https://b.travel-assets.com/globalcontrols-service/content/4186db8e0707465e0fdd43b68733fe20ce70122e/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_512eef0f074da8211ed9.js
+20190116010742,tracking,localstorage.setitem,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-8b9cae6a7ffa0aa84ff82ed1575e9183-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_1cb486ad5897eff0f77d.js
+20191215223619,tracking,localstorage.setitem,html,,wayback_output/expedia.com/html/2adf38e0b632f20655e0.html
+20191215223619,tracking,localstorage.setitem,inline,,wayback_output/expedia.com/inline/2adf38e0b632f20655e0_000_0096b675a5a2ae0fc9ef.js
+20191215223619,tracking,localstorage.setitem,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b2b164feb9d3a01214ce.js
+20191215223619,tracking,localstorage.setitem,external,https://c.travel-assets.com/globalcontrols-service/content/91f7b9003798ff3a549091dfa6c1574590ee4437/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b334cf7c98fb11e97ae6.js
+20191215223619,tracking,localstorage.setitem,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-73acf3645d426df4e115250d8a031a89-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_8b0569f72dc01c7c1df3.js
+20200116001432,tracking,localstorage.setitem,html,,wayback_output/expedia.com/html/d22a951a145273213604.html
+20200116001432,tracking,localstorage.setitem,inline,,wayback_output/expedia.com/inline/d22a951a145273213604_000_0096b675a5a2ae0fc9ef.js
+20200116001432,tracking,localstorage.setitem,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b2b164feb9d3a01214ce.js
+20200116001432,tracking,localstorage.setitem,external,https://a.travel-assets.com/globalcontrols-service/content/0140693caddb61a1bffb2bf01106b9e2d040cf1c/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/d22a951a145273213604_50564253f8f8eaf11301.js
+20200116001432,tracking,localstorage.setitem,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-2411fc522fb03edbd9c48339f905602d-min.js,wayback_output/expedia.com/external/d22a951a145273213604_598ce3e92b17ac013a73.js
+20201215214728,tracking,localstorage.setitem,external,https://c.travel-assets.com/blossom-flex-ui/pap.5a491fa5294c040cfe80.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_8a0eeebd282e0a9867be.js
+20211216003005,tracking,localstorage.setitem,external,https://c.travel-assets.com/blossom-flex-ui/app.9b8271693fbc1bfb7a73.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_3938628bc03d3d4b99eb.js
+20211216003005,tracking,localstorage.setitem,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_444beacfc41a039a67a5.js
+20220115160804,tracking,localstorage.setitem,external,https://c.travel-assets.com/blossom-flex-ui/app.09e8a15d871d27951769.js,wayback_output/expedia.com/external/f3a940992127d4104abc_4287d2cab40a823bd9d3.js
+20220115160804,tracking,localstorage.setitem,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/f3a940992127d4104abc_444beacfc41a039a67a5.js
+20221216014958,tracking,localstorage.setitem,external,https://c.travel-assets.com/blossom-flex-ui/app.801287345497488315de.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_29ea6f44383525faa9c1.js
+20221216014958,tracking,localstorage.setitem,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_10209e262f69537962a3.js
+20230115184947,tracking,localstorage.setitem,external,https://c.travel-assets.com/blossom-flex-ui/app.3161af8fc7246aebadbe.js,wayback_output/expedia.com/external/8427737f431d7e76172e_65176c720112f3328a58.js
+20230115184947,tracking,localstorage.setitem,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_10209e262f69537962a3.js
+20241217004722,tracking,localstorage.setitem,external,https://c.travel-assets.com/lotus-home-ui/pap.026a3d618eca5bb9f11a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_dde20d26b68d0e290d93.js
+20251025164722,tracking,localstorage.setitem,external,https://c.travel-assets.com/lotus-home-ui/pap.71dd88c423cfc0077fba.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_17e5e3e6fd1a6a2b4dc4.js
+20251025164722,tracking,localstorage.setitem,external,https://c.travel-assets.com/lotus-home-ui/app.957d7065f424d2c8bf61.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_4fc5da6c28ec5fef8bf7.js
+20191215223619,tracking,navigator.sendbeacon,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b2b164feb9d3a01214ce.js
+20200116001432,tracking,navigator.sendbeacon,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b2b164feb9d3a01214ce.js
+20201215214728,tracking,navigator.sendbeacon,html,,wayback_output/expedia.com/html/36f8b88950b2f05c01bc.html
+20201215214728,tracking,navigator.sendbeacon,inline,,wayback_output/expedia.com/inline/36f8b88950b2f05c01bc_002_c51fb16fd7bc4d78a583.js
+20201215214728,tracking,navigator.sendbeacon,external,https://c.travel-assets.com/blossom-flex-ui/pap.5a491fa5294c040cfe80.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_8a0eeebd282e0a9867be.js
+20211216003005,tracking,navigator.sendbeacon,html,,wayback_output/expedia.com/html/6f678576c32fdb13421c.html
+20211216003005,tracking,navigator.sendbeacon,inline,,wayback_output/expedia.com/inline/6f678576c32fdb13421c_002_57ee1e3ceda75692a49f.js
+20211216003005,tracking,navigator.sendbeacon,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_444beacfc41a039a67a5.js
+20220115160804,tracking,navigator.sendbeacon,html,,wayback_output/expedia.com/html/f3a940992127d4104abc.html
+20220115160804,tracking,navigator.sendbeacon,inline,,wayback_output/expedia.com/inline/f3a940992127d4104abc_002_dcf4f9428a07c27b4507.js
+20220115160804,tracking,navigator.sendbeacon,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/f3a940992127d4104abc_444beacfc41a039a67a5.js
+20221216014958,tracking,navigator.sendbeacon,html,,wayback_output/expedia.com/html/edb1ba4efa1a0fed62d3.html
+20221216014958,tracking,navigator.sendbeacon,inline,,wayback_output/expedia.com/inline/edb1ba4efa1a0fed62d3_002_8dfc5ffe608a645efcb3.js
+20221216014958,tracking,navigator.sendbeacon,external,https://c.travel-assets.com/blossom-flex-ui/vendor.01b5457c9575b8c90c69.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_d1f13fdc29c30a9319af.js
+20221216014958,tracking,navigator.sendbeacon,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_10209e262f69537962a3.js
+20230115184947,tracking,navigator.sendbeacon,html,,wayback_output/expedia.com/html/8427737f431d7e76172e.html
+20230115184947,tracking,navigator.sendbeacon,inline,,wayback_output/expedia.com/inline/8427737f431d7e76172e_002_4c163a981e8c9abc490f.js
+20230115184947,tracking,navigator.sendbeacon,external,https://c.travel-assets.com/blossom-flex-ui/vendor.c7dca7ac6d79fa9fa79e.js,wayback_output/expedia.com/external/8427737f431d7e76172e_1d02be0693b38a5c499d.js
+20230115184947,tracking,navigator.sendbeacon,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_10209e262f69537962a3.js
+20231216000720,tracking,navigator.sendbeacon,html,,wayback_output/expedia.com/html/f284ede886eb646a7bd6.html
+20231216000720,tracking,navigator.sendbeacon,inline,,wayback_output/expedia.com/inline/f284ede886eb646a7bd6_002_58a526bf92877c4ac0de.js
+20240116044550,tracking,navigator.sendbeacon,html,,wayback_output/expedia.com/html/c7393e46531bcc7aa5c7.html
+20240116044550,tracking,navigator.sendbeacon,inline,,wayback_output/expedia.com/inline/c7393e46531bcc7aa5c7_002_c68734f301cd01dd4734.js
+20241217004722,tracking,navigator.sendbeacon,html,,wayback_output/expedia.com/html/0f60dee47080e9f547ff.html
+20241217004722,tracking,navigator.sendbeacon,inline,,wayback_output/expedia.com/inline/0f60dee47080e9f547ff_002_2e773e8d1c31c4cf8a00.js
+20241217004722,tracking,navigator.sendbeacon,external,https://c.travel-assets.com/lotus-home-ui/pap.026a3d618eca5bb9f11a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_dde20d26b68d0e290d93.js
+20251025164722,tracking,navigator.sendbeacon,html,,wayback_output/expedia.com/html/7f8999af40e5185bcbef.html
+20251025164722,tracking,navigator.sendbeacon,inline,,wayback_output/expedia.com/inline/7f8999af40e5185bcbef_002_f27fe3b9889db280ebab.js
+20251025164722,tracking,navigator.sendbeacon,external,https://c.travel-assets.com/lotus-home-ui/pap.71dd88c423cfc0077fba.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_17e5e3e6fd1a6a2b4dc4.js
+20251025164722,tracking,navigator.sendbeacon,external,https://c.travel-assets.com/lotus-home-ui/vendor.676ccb88ec3b3efb0423.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_12c898d423e752d811a2.js
+20251025164722,tracking,navigator.sendbeacon,external,https://c.travel-assets.com/lotus-home-ui/shared-ui.ee51e16073033d29a3f4.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_9d1e2e895880fa0f0e37.js
+20160115222131,tracking,omniture,html,,wayback_output/expedia.com/html/cded3040972ef43d2329.html
+20160115222131,tracking,omniture,inline,,wayback_output/expedia.com/inline/cded3040972ef43d2329_006_b05f24e1388666879066.js
+20160115222131,tracking,omniture,inline,,wayback_output/expedia.com/inline/cded3040972ef43d2329_094_a4473bd03e6d77d1a125.js
+20161215235850,tracking,omniture,html,,wayback_output/expedia.com/html/2d583f0e70cce2ab3ae5.html
+20161215235850,tracking,omniture,inline,,wayback_output/expedia.com/inline/2d583f0e70cce2ab3ae5_006_e57f97c29812ae89204b.js
+20161215235850,tracking,omniture,inline,,wayback_output/expedia.com/inline/2d583f0e70cce2ab3ae5_095_a25aa071416afe7c7459.js
+20161215235850,tracking,omniture,inline,,wayback_output/expedia.com/inline/2d583f0e70cce2ab3ae5_096_69f31207bdc6fe1a64e4.js
+20170115233918,tracking,omniture,html,,wayback_output/expedia.com/html/7f4cb5952a4fd5172f3e.html
+20170115233918,tracking,omniture,inline,,wayback_output/expedia.com/inline/7f4cb5952a4fd5172f3e_006_ebf4166408ac7dcaf307.js
+20170115233918,tracking,omniture,inline,,wayback_output/expedia.com/inline/7f4cb5952a4fd5172f3e_097_a25aa071416afe7c7459.js
+20170115233918,tracking,omniture,inline,,wayback_output/expedia.com/inline/7f4cb5952a4fd5172f3e_098_45e0e68f2d13af839f1b.js
+20170115233918,tracking,omniture,external,https://a.travel-assets.com/uitoolkit/2-81/7674242e7cea6c87595dc84ed83ac5930a4ee32d/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/7f4cb5952a4fd5172f3e_7022c30f0bb62c2c08e0.js
+20171215233817,tracking,omniture,html,,wayback_output/expedia.com/html/20ff2c732e081c242cfd.html
+20171215233817,tracking,omniture,external,https://a.travel-assets.com/uitoolkit/2-165/192c27f535c481e99296484cb798cdd51d32872c/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_004dc9bb635c0a0cc64f.js
+20171215233817,tracking,omniture,external,https://b.travel-assets.com/globalcontrols-service/content/293a63eb71fd49acfeb1099a607da3a2592c8ca4/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_0e1e8664876426bf5b45.js
+20171215233817,tracking,omniture,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-c4b1d78bd9eac7ef6909554c0e2bd267-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_2db9bd9314a71c20cd3c.js
+20171215233817,tracking,omniture,external,https://b.travel-assets.com/typeahead-web/1-138/efe85cd300938eac75807f5c6706fea29b745fe8/script/universal_typeahead_bundle.min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_0d64c78562639206fb8d.js
+20180116012856,tracking,omniture,html,,wayback_output/expedia.com/html/b732dbb8bad0ffd102f6.html
+20180116012856,tracking,omniture,external,https://a.travel-assets.com/uitoolkit/2-166/4e1c8f445ddee5a86dbadb0c116a1c899bcba51e/core/js/uitk-core-bundle-min.js,wayback_output/expedia.com/external/b732dbb8bad0ffd102f6_2373309b92284e850f9d.js
+20180116012856,tracking,omniture,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-60a8da82673c90666740b4b3372f681f-min.js,wayback_output/expedia.com/external/b732dbb8bad0ffd102f6_e0b5c108ff88d99662c1.js
+20180116012856,tracking,omniture,external,https://b.travel-assets.com/typeahead-web/1-140/9c8e1bfd90ead74a1e2d9bcceb2aaaed4c85282a/script/universal_typeahead_bundle.min.js,wayback_output/expedia.com/external/b732dbb8bad0ffd102f6_98f6e2426ba9e3d37e3d.js
+20181215232630,tracking,omniture,html,,wayback_output/expedia.com/html/186396a8b3b02d8ffaba.html
+20181215232630,tracking,omniture,inline,,wayback_output/expedia.com/inline/186396a8b3b02d8ffaba_045_e8919aaf045d44547cf6.js
+20181215232630,tracking,omniture,external,https://c.travel-assets.com/globalcontrols-service/content/1c91c468f89c46363257c6edb3c7858088241eb6/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_17fe03e02388f9beb62b.js
+20181215232630,tracking,omniture,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-758981060704416311ce9436a264f202-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_a9d359313b97d118332b.js
+20181215232630,tracking,omniture,external,https://b.travel-assets.com/typeahead-web/1-214/57d600bc82f1f9bb9206e16eedb0239229d98603/script/universal_typeahead_bundle.min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_3cc0a9637442ffe03438.js
+20190116010742,tracking,omniture,html,,wayback_output/expedia.com/html/a8f727bec24afb3c8bf5.html
+20190116010742,tracking,omniture,inline,,wayback_output/expedia.com/inline/a8f727bec24afb3c8bf5_046_f5917b443a5492111733.js
+20190116010742,tracking,omniture,external,https://b.travel-assets.com/globalcontrols-service/content/4186db8e0707465e0fdd43b68733fe20ce70122e/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_512eef0f074da8211ed9.js
+20190116010742,tracking,omniture,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-8b9cae6a7ffa0aa84ff82ed1575e9183-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_1cb486ad5897eff0f77d.js
+20190116010742,tracking,omniture,external,https://b.travel-assets.com/typeahead-web/1-214/57d600bc82f1f9bb9206e16eedb0239229d98603/script/universal_typeahead_bundle.min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_3cc0a9637442ffe03438.js
+20191215223619,tracking,omniture,html,,wayback_output/expedia.com/html/2adf38e0b632f20655e0.html
+20191215223619,tracking,omniture,inline,,wayback_output/expedia.com/inline/2adf38e0b632f20655e0_045_ab2cff6001205fca8c7a.js
+20191215223619,tracking,omniture,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b2b164feb9d3a01214ce.js
+20191215223619,tracking,omniture,external,https://a.travel-assets.com/platform-analytics-prime/1/dctk-compatibility-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b6036da6393c9f5b303d.js
+20191215223619,tracking,omniture,external,https://c.travel-assets.com/globalcontrols-service/content/91f7b9003798ff3a549091dfa6c1574590ee4437/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b334cf7c98fb11e97ae6.js
+20191215223619,tracking,omniture,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-73acf3645d426df4e115250d8a031a89-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_8b0569f72dc01c7c1df3.js
+20200116001432,tracking,omniture,html,,wayback_output/expedia.com/html/d22a951a145273213604.html
+20200116001432,tracking,omniture,inline,,wayback_output/expedia.com/inline/d22a951a145273213604_045_bc87d7c31f52b465a84c.js
+20200116001432,tracking,omniture,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b2b164feb9d3a01214ce.js
+20200116001432,tracking,omniture,external,https://a.travel-assets.com/platform-analytics-prime/1/dctk-compatibility-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b6036da6393c9f5b303d.js
+20200116001432,tracking,omniture,external,https://a.travel-assets.com/globalcontrols-service/content/0140693caddb61a1bffb2bf01106b9e2d040cf1c/scripts/1/en_US/globalcontrols-min.js,wayback_output/expedia.com/external/d22a951a145273213604_50564253f8f8eaf11301.js
+20200116001432,tracking,omniture,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-2411fc522fb03edbd9c48339f905602d-min.js,wayback_output/expedia.com/external/d22a951a145273213604_598ce3e92b17ac013a73.js
+20201215214728,tracking,omniture,html,,wayback_output/expedia.com/html/36f8b88950b2f05c01bc.html
+20201215214728,tracking,omniture,inline,,wayback_output/expedia.com/inline/36f8b88950b2f05c01bc_001_881d2db98e2747b11e95.js
+20201215214728,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/app.fa57f9cd9bee8fa9c013.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_4dfc4989531817b12385.js
+20201215214728,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/pap.5a491fa5294c040cfe80.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_8a0eeebd282e0a9867be.js
+20201215214728,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/bernie.092017aa1f604a1d82d7.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_719089d74b580c7413cc.js
+20210116002422,tracking,omniture,html,,wayback_output/expedia.com/html/c652e93cd28472d4fdc9.html
+20210116002422,tracking,omniture,inline,,wayback_output/expedia.com/inline/c652e93cd28472d4fdc9_001_f2827960e835f0c263b4.js
+20211216003005,tracking,omniture,html,,wayback_output/expedia.com/html/6f678576c32fdb13421c.html
+20211216003005,tracking,omniture,inline,,wayback_output/expedia.com/inline/6f678576c32fdb13421c_001_dbd04c38271067f948ac.js
+20211216003005,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/app.9b8271693fbc1bfb7a73.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_3938628bc03d3d4b99eb.js
+20211216003005,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_444beacfc41a039a67a5.js
+20211216003005,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/bernie.8d4ba448edc01376fc16.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_9d4791286d4b995c462e.js
+20220115160804,tracking,omniture,html,,wayback_output/expedia.com/html/f3a940992127d4104abc.html
+20220115160804,tracking,omniture,inline,,wayback_output/expedia.com/inline/f3a940992127d4104abc_001_80b56bd995be1159f753.js
+20220115160804,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/app.09e8a15d871d27951769.js,wayback_output/expedia.com/external/f3a940992127d4104abc_4287d2cab40a823bd9d3.js
+20220115160804,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/f3a940992127d4104abc_444beacfc41a039a67a5.js
+20220115160804,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/bernie.8d4ba448edc01376fc16.js,wayback_output/expedia.com/external/f3a940992127d4104abc_9d4791286d4b995c462e.js
+20221216014958,tracking,omniture,html,,wayback_output/expedia.com/html/edb1ba4efa1a0fed62d3.html
+20221216014958,tracking,omniture,inline,,wayback_output/expedia.com/inline/edb1ba4efa1a0fed62d3_001_99cd35e87eaa659e92cb.js
+20221216014958,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/app.801287345497488315de.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_29ea6f44383525faa9c1.js
+20221216014958,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_10209e262f69537962a3.js
+20221216014958,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/global-components.6fad89204bad03a0ef36.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_5c3dc1b4ac9d583e0487.js
+20230115184947,tracking,omniture,html,,wayback_output/expedia.com/html/8427737f431d7e76172e.html
+20230115184947,tracking,omniture,inline,,wayback_output/expedia.com/inline/8427737f431d7e76172e_001_8e1577f3389e538861de.js
+20230115184947,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/app.3161af8fc7246aebadbe.js,wayback_output/expedia.com/external/8427737f431d7e76172e_65176c720112f3328a58.js
+20230115184947,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_10209e262f69537962a3.js
+20230115184947,tracking,omniture,external,https://c.travel-assets.com/blossom-flex-ui/global-components.0c6cec97cf474ed2abf8.js,wayback_output/expedia.com/external/8427737f431d7e76172e_e274fb2f01bc4ac75db1.js
+20231216000720,tracking,omniture,html,,wayback_output/expedia.com/html/f284ede886eb646a7bd6.html
+20231216000720,tracking,omniture,inline,,wayback_output/expedia.com/inline/f284ede886eb646a7bd6_001_c69268b56d4b38830ad5.js
+20240116044550,tracking,omniture,html,,wayback_output/expedia.com/html/c7393e46531bcc7aa5c7.html
+20240116044550,tracking,omniture,inline,,wayback_output/expedia.com/inline/c7393e46531bcc7aa5c7_001_a1e200a1727db4fdeeaf.js
+20241217004722,tracking,omniture,html,,wayback_output/expedia.com/html/0f60dee47080e9f547ff.html
+20241217004722,tracking,omniture,inline,,wayback_output/expedia.com/inline/0f60dee47080e9f547ff_001_f46e34dd52c5ec62715e.js
+20241217004722,tracking,omniture,external,https://c.travel-assets.com/lotus-home-ui/egds.ae041a4936317517d9d3.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_e7a2d977c1ec52aae379.js
+20241217004722,tracking,omniture,external,https://c.travel-assets.com/lotus-home-ui/bernie.a8e16fb57e15ed9e0d3a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_ae5afbac77871f52fdfb.js
+20241217004722,tracking,omniture,external,https://c.travel-assets.com/lotus-home-ui/global-components.da075447596d138a81d9.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_e60848afb457b6265478.js
+20241217004722,tracking,omniture,external,https://c.travel-assets.com/lotus-home-ui/pap.026a3d618eca5bb9f11a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_dde20d26b68d0e290d93.js
+20251025164722,tracking,omniture,html,,wayback_output/expedia.com/html/7f8999af40e5185bcbef.html
+20251025164722,tracking,omniture,inline,,wayback_output/expedia.com/inline/7f8999af40e5185bcbef_001_6a2835e949b511a52fec.js
+20251025164722,tracking,omniture,external,https://c.travel-assets.com/lotus-home-ui/egds.b7b15a1505cd628f5590.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_657900be1dc4ec9f52c2.js
+20251025164722,tracking,omniture,external,https://c.travel-assets.com/lotus-home-ui/bernie.077a81bf0c05d9cddb52.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_75f9f073420ef312b568.js
+20251025164722,tracking,omniture,external,https://c.travel-assets.com/lotus-home-ui/app.957d7065f424d2c8bf61.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_4fc5da6c28ec5fef8bf7.js
+20160115222131,tracking,tealium,html,,wayback_output/expedia.com/html/cded3040972ef43d2329.html
+20160115222131,tracking,tealium,inline,,wayback_output/expedia.com/inline/cded3040972ef43d2329_089_5ae253db14bb5eee9b23.js
+20161215235850,tracking,tealium,html,,wayback_output/expedia.com/html/2d583f0e70cce2ab3ae5.html
+20161215235850,tracking,tealium,inline,,wayback_output/expedia.com/inline/2d583f0e70cce2ab3ae5_093_fd662342d525113c5f53.js
+20170115233918,tracking,tealium,html,,wayback_output/expedia.com/html/7f4cb5952a4fd5172f3e.html
+20170115233918,tracking,tealium,inline,,wayback_output/expedia.com/inline/7f4cb5952a4fd5172f3e_095_fd662342d525113c5f53.js
+20171215233817,tracking,tealium,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-c4b1d78bd9eac7ef6909554c0e2bd267-min.js,wayback_output/expedia.com/external/20ff2c732e081c242cfd_2db9bd9314a71c20cd3c.js
+20180116012856,tracking,tealium,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-60a8da82673c90666740b4b3372f681f-min.js,wayback_output/expedia.com/external/b732dbb8bad0ffd102f6_e0b5c108ff88d99662c1.js
+20181215232630,tracking,tealium,html,,wayback_output/expedia.com/html/186396a8b3b02d8ffaba.html
+20181215232630,tracking,tealium,inline,,wayback_output/expedia.com/inline/186396a8b3b02d8ffaba_045_e8919aaf045d44547cf6.js
+20181215232630,tracking,tealium,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-758981060704416311ce9436a264f202-min.js,wayback_output/expedia.com/external/186396a8b3b02d8ffaba_a9d359313b97d118332b.js
+20190116010742,tracking,tealium,html,,wayback_output/expedia.com/html/a8f727bec24afb3c8bf5.html
+20190116010742,tracking,tealium,inline,,wayback_output/expedia.com/inline/a8f727bec24afb3c8bf5_046_f5917b443a5492111733.js
+20190116010742,tracking,tealium,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-8b9cae6a7ffa0aa84ff82ed1575e9183-min.js,wayback_output/expedia.com/external/a8f727bec24afb3c8bf5_1cb486ad5897eff0f77d.js
+20191215223619,tracking,tealium,html,,wayback_output/expedia.com/html/2adf38e0b632f20655e0.html
+20191215223619,tracking,tealium,inline,,wayback_output/expedia.com/inline/2adf38e0b632f20655e0_005_baaf867d4a98d3bf111f.js
+20191215223619,tracking,tealium,inline,,wayback_output/expedia.com/inline/2adf38e0b632f20655e0_045_ab2cff6001205fca8c7a.js
+20191215223619,tracking,tealium,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b2b164feb9d3a01214ce.js
+20191215223619,tracking,tealium,external,https://a.travel-assets.com/platform-analytics-prime/1/dctk-compatibility-amd.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_b6036da6393c9f5b303d.js
+20191215223619,tracking,tealium,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-73acf3645d426df4e115250d8a031a89-min.js,wayback_output/expedia.com/external/2adf38e0b632f20655e0_8b0569f72dc01c7c1df3.js
+20200116001432,tracking,tealium,html,,wayback_output/expedia.com/html/d22a951a145273213604.html
+20200116001432,tracking,tealium,inline,,wayback_output/expedia.com/inline/d22a951a145273213604_005_9a7bf68288c7c7cb5d8f.js
+20200116001432,tracking,tealium,inline,,wayback_output/expedia.com/inline/d22a951a145273213604_045_bc87d7c31f52b465a84c.js
+20200116001432,tracking,tealium,external,https://a.travel-assets.com/platform-analytics-prime/1/platform-analytics-prime-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b2b164feb9d3a01214ce.js
+20200116001432,tracking,tealium,external,https://a.travel-assets.com/platform-analytics-prime/1/dctk-compatibility-amd.js,wayback_output/expedia.com/external/d22a951a145273213604_b6036da6393c9f5b303d.js
+20200116001432,tracking,tealium,external,https://a.travel-assets.com/bundles/storefront-web/homepage-bundle/homepage-mercury-script-1-en_US-2411fc522fb03edbd9c48339f905602d-min.js,wayback_output/expedia.com/external/d22a951a145273213604_598ce3e92b17ac013a73.js
+20201215214728,tracking,tealium,html,,wayback_output/expedia.com/html/36f8b88950b2f05c01bc.html
+20201215214728,tracking,tealium,inline,,wayback_output/expedia.com/inline/36f8b88950b2f05c01bc_001_881d2db98e2747b11e95.js
+20201215214728,tracking,tealium,external,https://c.travel-assets.com/blossom-flex-ui/app.fa57f9cd9bee8fa9c013.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_4dfc4989531817b12385.js
+20201215214728,tracking,tealium,external,https://c.travel-assets.com/blossom-flex-ui/pap.5a491fa5294c040cfe80.js,wayback_output/expedia.com/external/36f8b88950b2f05c01bc_8a0eeebd282e0a9867be.js
+20210116002422,tracking,tealium,html,,wayback_output/expedia.com/html/c652e93cd28472d4fdc9.html
+20210116002422,tracking,tealium,inline,,wayback_output/expedia.com/inline/c652e93cd28472d4fdc9_001_f2827960e835f0c263b4.js
+20211216003005,tracking,tealium,html,,wayback_output/expedia.com/html/6f678576c32fdb13421c.html
+20211216003005,tracking,tealium,inline,,wayback_output/expedia.com/inline/6f678576c32fdb13421c_001_dbd04c38271067f948ac.js
+20211216003005,tracking,tealium,external,https://c.travel-assets.com/blossom-flex-ui/app.9b8271693fbc1bfb7a73.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_3938628bc03d3d4b99eb.js
+20211216003005,tracking,tealium,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/6f678576c32fdb13421c_444beacfc41a039a67a5.js
+20220115160804,tracking,tealium,html,,wayback_output/expedia.com/html/f3a940992127d4104abc.html
+20220115160804,tracking,tealium,inline,,wayback_output/expedia.com/inline/f3a940992127d4104abc_001_80b56bd995be1159f753.js
+20220115160804,tracking,tealium,external,https://c.travel-assets.com/blossom-flex-ui/app.09e8a15d871d27951769.js,wayback_output/expedia.com/external/f3a940992127d4104abc_4287d2cab40a823bd9d3.js
+20220115160804,tracking,tealium,external,https://c.travel-assets.com/blossom-flex-ui/pap.dcbdd08aedd6348a9801.js,wayback_output/expedia.com/external/f3a940992127d4104abc_444beacfc41a039a67a5.js
+20221216014958,tracking,tealium,html,,wayback_output/expedia.com/html/edb1ba4efa1a0fed62d3.html
+20221216014958,tracking,tealium,inline,,wayback_output/expedia.com/inline/edb1ba4efa1a0fed62d3_001_99cd35e87eaa659e92cb.js
+20221216014958,tracking,tealium,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/edb1ba4efa1a0fed62d3_10209e262f69537962a3.js
+20230115184947,tracking,tealium,html,,wayback_output/expedia.com/html/8427737f431d7e76172e.html
+20230115184947,tracking,tealium,inline,,wayback_output/expedia.com/inline/8427737f431d7e76172e_001_8e1577f3389e538861de.js
+20230115184947,tracking,tealium,external,https://c.travel-assets.com/blossom-flex-ui/pap.8fbc3b3273abc274047d.js,wayback_output/expedia.com/external/8427737f431d7e76172e_10209e262f69537962a3.js
+20231216000720,tracking,tealium,html,,wayback_output/expedia.com/html/f284ede886eb646a7bd6.html
+20231216000720,tracking,tealium,inline,,wayback_output/expedia.com/inline/f284ede886eb646a7bd6_001_c69268b56d4b38830ad5.js
+20240116044550,tracking,tealium,html,,wayback_output/expedia.com/html/c7393e46531bcc7aa5c7.html
+20240116044550,tracking,tealium,inline,,wayback_output/expedia.com/inline/c7393e46531bcc7aa5c7_001_a1e200a1727db4fdeeaf.js
+20241217004722,tracking,tealium,html,,wayback_output/expedia.com/html/0f60dee47080e9f547ff.html
+20241217004722,tracking,tealium,inline,,wayback_output/expedia.com/inline/0f60dee47080e9f547ff_001_f46e34dd52c5ec62715e.js
+20241217004722,tracking,tealium,external,https://c.travel-assets.com/lotus-home-ui/pap.026a3d618eca5bb9f11a.js,wayback_output/expedia.com/external/0f60dee47080e9f547ff_dde20d26b68d0e290d93.js
+20251025164722,tracking,tealium,html,,wayback_output/expedia.com/html/7f8999af40e5185bcbef.html
+20251025164722,tracking,tealium,inline,,wayback_output/expedia.com/inline/7f8999af40e5185bcbef_001_6a2835e949b511a52fec.js
+20251025164722,tracking,tealium,external,https://c.travel-assets.com/lotus-home-ui/pap.71dd88c423cfc0077fba.js,wayback_output/expedia.com/external/7f8999af40e5185bcbef_17e5e3e6fd1a6a2b4dc4.js

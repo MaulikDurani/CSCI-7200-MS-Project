@@ -1,0 +1,1 @@
+window._sf_async_config = window._sf_async_config || {};window._sf_async_config.uid = 37612;window._sf_async_config.domain = 'http://www.cnn.com'.substr(7);window._sf_async_config.flickerControl = false;window._sf_async_config.useCanonical = true;var _sf_startpt=Date.now();

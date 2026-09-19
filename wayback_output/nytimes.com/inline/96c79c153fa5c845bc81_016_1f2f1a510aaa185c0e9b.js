@@ -1,0 +1,1 @@
+{"showDuration":true,"share":{"url":"https://www.nytimes.com/video/us/100000010587635/rob-reiner-director-dead.html","text":"Share this video"},"controls":["scrubber","play","fullscreen","mute","share","captions"]}

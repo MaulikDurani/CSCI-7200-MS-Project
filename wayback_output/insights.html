@@ -1,0 +1,384 @@
+<!doctype html>
+<title>Fingerprinting &amp; Tracking Insights &mdash; Cross-domain</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface-1: #fcfcfb; --page: #f9f9f7; --text-primary: #0b0b0b;
+  --text-secondary: #52514e; --text-muted: #898781; --gridline: #e1e0d9;
+  --border: rgba(11,11,11,0.10); --cell-empty: #eeede8;
+  --series-vendor: #2a78d6; --series-vendor-wash: #cde2fb;
+  --series-property: #1baf7a; --series-property-wash: #c8ecdf;
+  --series-tracking: #eb6834; --series-tracking-wash: #fbdcc9;
+  --seq-1: #cde2fb; --seq-2: #9ec5f4; --seq-3: #6da7ec; --seq-4: #3987e5;
+  --seq-5: #256abf; --seq-6: #184f95; --seq-7: #0d366b;
+  /* Status is fixed -- never themed, same steps in light and dark. */
+  --status-low: #0ca30c; --status-medium: #fab219; --status-high: #ec835a; --status-critical: #d03b3b;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --surface-1: #1a1a19; --page: #0d0d0d; --text-primary: #ffffff;
+    --text-secondary: #c3c2b7; --text-muted: #898781; --gridline: #2c2c2a;
+    --border: rgba(255,255,255,0.10); --cell-empty: #242422;
+    --series-vendor: #3987e5; --series-vendor-wash: #1c3552;
+    --series-property: #199e70; --series-property-wash: #163f31;
+    --series-tracking: #d95926; --series-tracking-wash: #4a2c1a;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-1: #1a1a19; --page: #0d0d0d; --text-primary: #ffffff;
+  --text-secondary: #c3c2b7; --text-muted: #898781; --gridline: #2c2c2a;
+  --border: rgba(255,255,255,0.10); --cell-empty: #242422;
+  --series-vendor: #3987e5; --series-vendor-wash: #1c3552;
+  --series-property: #199e70; --series-property-wash: #163f31;
+  --series-tracking: #d95926; --series-tracking-wash: #4a2c1a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--page); color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding: 32px 20px 80px;
+}
+.wrap { max-width: 1180px; margin: 0 auto; }
+h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+.sub { color: var(--text-secondary); font-size: 13.5px; margin: 0 0 24px; max-width: 80ch; }
+section {
+  background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px;
+  padding: 20px 22px; margin-bottom: 22px;
+}
+h2 { font-size: 15px; font-weight: 600; margin: 0 0 3px; }
+.chart-note { color: var(--text-muted); font-size: 12px; margin: 0 0 16px; }
+
+/* column chart */
+.columns { display: flex; align-items: flex-end; gap: 10px; height: 160px; padding: 0 4px; }
+.col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+.col .bar { width: 100%; max-width: 40px; background: var(--series-vendor); border-radius: 4px 4px 0 0; position: relative; cursor: default; }
+.col .val { font-size: 11px; color: var(--text-secondary); margin-bottom: 4px; font-variant-numeric: tabular-nums; }
+.col .yr { font-size: 11px; color: var(--text-muted); margin-top: 6px; }
+
+/* horizontal bar list */
+.hbars { display: flex; flex-direction: column; gap: 7px; }
+.hbar-row { display: grid; grid-template-columns: 200px 1fr 34px; align-items: center; gap: 10px; font-size: 12.5px; }
+.hbar-label { color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rowlabel-sev { font-size: 10.5px; font-weight: 500; }
+.hbar-track { background: var(--cell-empty); border-radius: 4px; height: 14px; overflow: hidden; }
+.hbar-fill { height: 100%; border-radius: 4px; cursor: default; }
+.hbar-val { text-align: right; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+
+/* heatmap */
+.scroller { overflow-x: auto; }
+table.heat { border-collapse: separate; border-spacing: 0; font-size: 11.5px; width: max-content; min-width: 100%; }
+table.heat th { padding: 4px 6px; color: var(--text-secondary); font-weight: 500; text-align: center; white-space: nowrap; }
+table.heat th.rl { text-align: left; padding-right: 10px; position: sticky; left: 0; background: var(--surface-1); }
+table.heat td { padding: 0; text-align: center; }
+table.heat td .cell { width: 30px; height: 22px; margin: 1px; border-radius: 3px; background: var(--cell-empty); cursor: default; }
+table.heat th.rowlabel { text-align: left; padding: 3px 10px 3px 0; white-space: nowrap; position: sticky; left: 0; background: var(--surface-1); font-weight: 400; }
+
+/* domain mix stacked bars */
+.mix-row { display: grid; grid-template-columns: 140px 1fr; align-items: center; gap: 10px; font-size: 12px; margin-bottom: 6px; }
+.mix-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mix-stack { display: flex; height: 14px; border-radius: 4px; overflow: hidden; background: var(--cell-empty); }
+.mix-seg { height: 100%; cursor: default; }
+.legend { display: flex; gap: 16px; font-size: 12px; color: var(--text-secondary); margin-bottom: 14px; flex-wrap: wrap; }
+.legend .item { display: flex; align-items: center; gap: 6px; }
+.swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+
+/* severity pies */
+.pies { display: flex; gap: 22px; flex-wrap: wrap; margin-bottom: 18px; }
+.pie-cell { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.pie { width: 64px; height: 64px; border-radius: 50%; cursor: default; }
+.pie-year { font-size: 11px; color: var(--text-muted); }
+table.severity { border-collapse: collapse; font-size: 12px; width: 100%; }
+table.severity th, table.severity td { text-align: right; padding: 5px 10px; border-bottom: 1px solid var(--gridline); }
+table.severity th:first-child, table.severity td:first-child { text-align: left; }
+table.severity th { color: var(--text-secondary); font-weight: 500; }
+table.severity tr:last-child td { border-bottom: none; }
+
+#tooltip {
+  position: fixed; pointer-events: none; background: var(--text-primary); color: var(--page);
+  padding: 8px 10px; border-radius: 6px; font-size: 12px; line-height: 1.4; max-width: 320px;
+  z-index: 10; opacity: 0; transition: opacity 0.08s ease; box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+}
+#tooltip.show { opacity: 1; }
+#tooltip .tt-title { font-weight: 600; margin-bottom: 3px; }
+#tooltip .tt-meta { opacity: 0.8; }
+</style>
+
+<div class="wrap">
+  <h1>Fingerprinting &amp; tracking insights &mdash; cross-domain</h1>
+  <p class="sub">Aggregated across every domain analyzed so far. Source: each domain's
+  <code>signal_matrix.json</code> (from <code>analyze_signals.py</code>). Same caveats apply as on
+  each per-domain timeline &mdash; this is a keyword screening tool, not a verified classifier.</p>
+
+  <section>
+    <h2>Fingerprinting vendor adoption by year</h2>
+    <p class="chart-note">Distinct (domain, vendor) pairs detected per year, summed across the corpus.</p>
+    <div class="columns" id="chart-vendor-year"></div>
+  </section>
+
+  <section>
+    <h2>Distinct fingerprint properties per year</h2>
+    <p class="chart-note">Number of distinct property <em>types</em> (canvas, WebGL, screen resolution, ...)
+    detected by any domain that year &mdash; tracks the breadth of techniques in use corpus-wide, independent
+    of how many domains used each one.</p>
+    <div class="columns" id="chart-property-year"></div>
+  </section>
+
+  <section>
+    <h2>Privacy-intrusiveness severity mix, by year</h2>
+    <p class="chart-note">Each property signal is tiered low/medium/high/critical by how privacy-intrusive it is
+    (see <code>PROPERTY_SEVERITY</code> in <code>wayback_collector.py</code> for the full rationale &mdash;
+    this is a judgment call, not an objective ground truth). One pie per year: share of that year's
+    (domain, property) detections falling in each tier. <b>Critical</b> = defeats an explicit privacy
+    mechanism (WebRTC leaking a real IP behind a VPN, the legacy incognito-detection probe) or exposes
+    real-world data rather than just a device identifier (precise geolocation).</p>
+    <div class="legend" id="severity-legend"></div>
+    <div class="pies" id="chart-severity-pies"></div>
+    <table class="severity" id="severity-table"></table>
+  </section>
+
+  <section>
+    <h2>Most common fingerprinting vendors across the corpus</h2>
+    <p class="chart-note">Number of distinct domains where each vendor was ever detected.</p>
+    <div class="hbars" id="chart-vendor-pop"></div>
+  </section>
+
+  <section>
+    <h2>Most common fingerprint properties across the corpus</h2>
+    <p class="chart-note">Top 15 by number of distinct domains where detected. Bars colored by privacy-severity
+    tier (see the pies above), not a flat color &mdash; same tiers as the per-domain timeline pages.</p>
+    <div class="hbars" id="chart-property-pop"></div>
+  </section>
+
+  <section>
+    <h2>Property popularity by year</h2>
+    <p class="chart-note">Top 15 properties &times; year. Cell shade = number of distinct domains with that
+    property detected that year (darker = more). Hover a cell for the exact count and which domains. Row labels
+    are colored by privacy-severity tier.</p>
+    <div class="scroller"><table class="heat" id="chart-property-heatmap"></table></div>
+  </section>
+
+  <section>
+    <h2>Most common tracking/analytics signals across the corpus</h2>
+    <p class="chart-note">Top 15 by number of distinct domains where detected.</p>
+    <div class="hbars" id="chart-tracking-pop"></div>
+  </section>
+
+  <section>
+    <h2>Signal mix by domain</h2>
+    <div class="legend">
+      <div class="item"><span class="swatch" style="background:var(--series-vendor)"></span>Vendors</div>
+      <div class="item"><span class="swatch" style="background:var(--series-property)"></span>Properties</div>
+      <div class="item"><span class="swatch" style="background:var(--series-tracking)"></span>Tracking</div>
+    </div>
+    <div id="chart-domain-mix"></div>
+  </section>
+</div>
+
+<div id="tooltip" role="tooltip"></div>
+
+<script>
+const DATA = {"years": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025"], "vendor_year_counts": [{"year": "2015", "count": 0}, {"year": "2016", "count": 5}, {"year": "2017", "count": 8}, {"year": "2018", "count": 9}, {"year": "2019", "count": 14}, {"year": "2020", "count": 15}, {"year": "2021", "count": 13}, {"year": "2022", "count": 11}, {"year": "2023", "count": 12}, {"year": "2024", "count": 17}, {"year": "2025", "count": 15}], "property_year_counts": [{"year": "2015", "count": 5}, {"year": "2016", "count": 18}, {"year": "2017", "count": 18}, {"year": "2018", "count": 22}, {"year": "2019", "count": 26}, {"year": "2020", "count": 26}, {"year": "2021", "count": 24}, {"year": "2022", "count": 26}, {"year": "2023", "count": 26}, {"year": "2024", "count": 30}, {"year": "2025", "count": 30}], "severity_year_counts": [{"year": "2015", "low": 0, "medium": 2, "high": 3, "critical": 0}, {"year": "2016", "low": 15, "medium": 23, "high": 26, "critical": 2}, {"year": "2017", "low": 15, "medium": 24, "high": 28, "critical": 4}, {"year": "2018", "low": 15, "medium": 26, "high": 30, "critical": 4}, {"year": "2019", "low": 21, "medium": 56, "high": 54, "critical": 8}, {"year": "2020", "low": 23, "medium": 57, "high": 51, "critical": 7}, {"year": "2021", "low": 21, "medium": 41, "high": 37, "critical": 6}, {"year": "2022", "low": 24, "medium": 42, "high": 38, "critical": 7}, {"year": "2023", "low": 21, "medium": 41, "high": 38, "critical": 7}, {"year": "2024", "low": 18, "medium": 41, "high": 41, "critical": 7}, {"year": "2025", "low": 18, "medium": 36, "high": 35, "critical": 5}], "vendor_popularity": [{"label": "Akamai Bot Manager", "count": 11, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "expedia.com", "irs.gov", "linkedin.com", "match.com", "nike.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, {"label": "FingerprintJS", "count": 6, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "paypal.com/signin", "ticketmaster.com"]}, {"label": "Arkose Labs", "count": 4, "domains": ["cnn.com", "expedia.com", "paypal.com", "paypal.com/signin"]}, {"label": "ThreatMetrix", "count": 3, "domains": ["cnn.com", "coinbase.com", "draftkings.com"]}, {"label": "DataDome", "count": 2, "domains": ["nytimes.com", "paypal.com/signin"]}, {"label": "Forter", "count": 2, "domains": ["cnn.com", "linkedin.com"]}, {"label": "PerimeterX / HUMAN Security", "count": 2, "domains": ["coinbase.com", "ticketmaster.com"]}, {"label": "Rollbar (error monitoring)", "count": 2, "domains": ["draftkings.com", "nike.com"]}, {"label": "Distil Networks / Imperva", "count": 1, "domains": ["ticketmaster.com"]}, {"label": "Sardine", "count": 1, "domains": ["coinbase.com"]}, {"label": "Sift Science", "count": 1, "domains": ["coinbase.com/signin"]}], "property_popularity": [{"label": "Keystroke-timing listener", "count": 14, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "match.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"], "severity": "high"}, {"label": "Browser language(s)", "count": 13, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "irs.gov", "linkedin.com", "match.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"], "severity": "low"}, {"label": "Device pixel ratio", "count": 13, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"], "severity": "medium"}, {"label": "OS platform string", "count": 13, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "linkedin.com", "match.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"], "severity": "low"}, {"label": "Screen resolution", "count": 13, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"], "severity": "medium"}, {"label": "Touch/scroll listener", "count": 13, "domains": ["chase.com", "cnn.com", "coinbase.com", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "match.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"], "severity": "high"}, {"label": "Installed browser plugins", "count": 11, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "linkedin.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"], "severity": "high"}, {"label": "Screen color depth", "count": 11, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "linkedin.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin"], "severity": "medium"}, {"label": "Do-Not-Track flag", "count": 10, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "nytimes.com", "ticketmaster.com"], "severity": "low"}, {"label": "Timezone (Intl API)", "count": 10, "domains": ["cnn.com", "coinbase.com", "draftkings.com", "expedia.com", "linkedin.com", "match.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin"], "severity": "medium"}, {"label": "Mouse-movement listener", "count": 9, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "nike.com", "nytimes.com", "paypal.com", "ticketmaster.com"], "severity": "high"}, {"label": "Network connection type", "count": 9, "domains": ["cnn.com", "coinbase.com", "draftkings.com", "irs.gov", "linkedin.com", "nike.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"], "severity": "medium"}, {"label": "Supported MIME types", "count": 9, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "linkedin.com", "nike.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"], "severity": "high"}, {"label": "Touch points supported", "count": 9, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "linkedin.com", "match.com", "nike.com", "nytimes.com", "paypal.com"], "severity": "medium"}, {"label": "Client Hints (UA platform/version)", "count": 8, "domains": ["chase.com", "cnn.com", "coinbase.com", "match.com", "nike.com", "nytimes.com", "paypal.com/signin", "ticketmaster.com"], "severity": "low"}], "tracking_popularity": [{"label": "document.cookie=", "count": 14, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "match.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, {"label": "localstorage.setitem", "count": 12, "domains": ["chase.com", "cnn.com", "coinbase.com", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, {"label": "datalayer", "count": 11, "domains": ["chase.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "irs.gov", "match.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, {"label": "doubleclick.net", "count": 10, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "expedia.com", "match.com", "nike.com", "nytimes.com", "paypal.com", "ticketmaster.com"]}, {"label": "gtag(", "count": 10, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "irs.gov", "match.com", "nike.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, {"label": "_gaq", "count": 9, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov", "match.com", "nytimes.com", "ticketmaster.com"]}, {"label": "google-analytics.com", "count": 9, "domains": ["chase.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "match.com", "nytimes.com", "paypal.com", "paypal.com/signin"]}, {"label": "navigator.sendbeacon", "count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "expedia.com", "linkedin.com", "nike.com", "nytimes.com", "paypal.com/signin"]}, {"label": "googletagmanager.com", "count": 8, "domains": ["chase.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "irs.gov", "match.com", "nytimes.com", "ticketmaster.com"]}, {"label": "omniture", "count": 7, "domains": ["chase.com", "cnn.com", "expedia.com", "nike.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, {"label": "fbevents", "count": 6, "domains": ["cnn.com", "draftkings.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin"]}, {"label": "mixpanel", "count": 6, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "nytimes.com"]}, {"label": "comscore", "count": 5, "domains": ["cnn.com", "draftkings.com", "linkedin.com", "nytimes.com", "ticketmaster.com"]}, {"label": "criteo", "count": 5, "domains": ["cnn.com", "nike.com", "nytimes.com", "paypal.com/signin", "ticketmaster.com"]}, {"label": "fbq(", "count": 5, "domains": ["cnn.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin"]}], "property_heatmap": {"rows": ["Keystroke-timing listener", "Browser language(s)", "Device pixel ratio", "OS platform string", "Screen resolution", "Touch/scroll listener", "Installed browser plugins", "Screen color depth", "Do-Not-Track flag", "Timezone (Intl API)", "Mouse-movement listener", "Network connection type", "Supported MIME types", "Touch points supported", "Client Hints (UA platform/version)"], "cols": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025"], "cells": {"Keystroke-timing listener|2016": {"count": 3, "domains": ["draftkings.com", "expedia.com", "nytimes.com"]}, "Keystroke-timing listener|2017": {"count": 5, "domains": ["chase.com", "draftkings.com", "expedia.com", "linkedin.com", "nytimes.com"]}, "Keystroke-timing listener|2018": {"count": 6, "domains": ["chase.com", "draftkings.com", "expedia.com", "linkedin.com", "nytimes.com", "ticketmaster.com"]}, "Keystroke-timing listener|2019": {"count": 11, "domains": ["chase.com", "cnn.com", "coinbase.com", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "nike.com", "nytimes.com", "paypal.com/signin", "ticketmaster.com"]}, "Keystroke-timing listener|2020": {"count": 9, "domains": ["cnn.com", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "nike.com", "nytimes.com", "paypal.com/signin", "ticketmaster.com"]}, "Keystroke-timing listener|2021": {"count": 10, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "expedia.com", "irs.gov", "linkedin.com", "nike.com", "nytimes.com", "paypal.com/signin", "ticketmaster.com"]}, "Keystroke-timing listener|2022": {"count": 11, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "expedia.com", "irs.gov", "linkedin.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Keystroke-timing listener|2023": {"count": 9, "domains": ["cnn.com", "coinbase.com", "expedia.com", "linkedin.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Keystroke-timing listener|2024": {"count": 10, "domains": ["cnn.com", "coinbase.com", "expedia.com", "irs.gov", "linkedin.com", "match.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin"]}, "Keystroke-timing listener|2025": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com", "expedia.com", "irs.gov", "linkedin.com", "match.com", "nytimes.com", "paypal.com/signin"]}, "Browser language(s)|2016": {"count": 5, "domains": ["cnn.com", "coinbase.com/signin", "draftkings.com", "nytimes.com", "paypal.com/signin"]}, "Browser language(s)|2017": {"count": 5, "domains": ["cnn.com", "coinbase.com/signin", "draftkings.com", "irs.gov", "nytimes.com"]}, "Browser language(s)|2018": {"count": 6, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "irs.gov", "nytimes.com", "ticketmaster.com"]}, "Browser language(s)|2019": {"count": 7, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "irs.gov", "nytimes.com", "ticketmaster.com"]}, "Browser language(s)|2020": {"count": 9, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "irs.gov", "match.com", "nike.com", "nytimes.com", "ticketmaster.com"]}, "Browser language(s)|2021": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "match.com", "nike.com", "nytimes.com", "paypal.com", "ticketmaster.com"]}, "Browser language(s)|2022": {"count": 7, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "nike.com", "nytimes.com", "paypal.com"]}, "Browser language(s)|2023": {"count": 4, "domains": ["chase.com", "cnn.com", "nike.com", "nytimes.com"]}, "Browser language(s)|2024": {"count": 5, "domains": ["cnn.com", "coinbase.com", "nike.com", "nytimes.com", "paypal.com/signin"]}, "Browser language(s)|2025": {"count": 5, "domains": ["chase.com", "cnn.com", "coinbase.com", "linkedin.com", "nytimes.com"]}, "Device pixel ratio|2016": {"count": 3, "domains": ["cnn.com", "coinbase.com/signin", "nytimes.com"]}, "Device pixel ratio|2017": {"count": 4, "domains": ["cnn.com", "coinbase.com/signin", "irs.gov", "paypal.com/signin"]}, "Device pixel ratio|2018": {"count": 6, "domains": ["cnn.com", "coinbase.com/signin", "irs.gov", "nytimes.com", "paypal.com/signin", "ticketmaster.com"]}, "Device pixel ratio|2019": {"count": 11, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "nike.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Device pixel ratio|2020": {"count": 12, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "nike.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Device pixel ratio|2021": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "draftkings.com", "irs.gov", "linkedin.com", "nike.com", "paypal.com", "paypal.com/signin"]}, "Device pixel ratio|2022": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "expedia.com", "linkedin.com", "nike.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Device pixel ratio|2023": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com", "expedia.com", "linkedin.com", "nike.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Device pixel ratio|2024": {"count": 7, "domains": ["coinbase.com", "expedia.com", "linkedin.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin"]}, "Device pixel ratio|2025": {"count": 7, "domains": ["chase.com", "coinbase.com", "expedia.com", "linkedin.com", "nike.com", "nytimes.com", "paypal.com/signin"]}, "OS platform string|2016": {"count": 8, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "nike.com", "nytimes.com", "paypal.com/signin"]}, "OS platform string|2017": {"count": 8, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "nike.com", "nytimes.com", "paypal.com/signin"]}, "OS platform string|2018": {"count": 6, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "expedia.com", "nike.com", "nytimes.com"]}, "OS platform string|2019": {"count": 8, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "linkedin.com", "nike.com"]}, "OS platform string|2020": {"count": 7, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "linkedin.com"]}, "OS platform string|2021": {"count": 7, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "draftkings.com", "linkedin.com", "nytimes.com", "paypal.com"]}, "OS platform string|2022": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "linkedin.com", "nytimes.com", "paypal.com", "ticketmaster.com"]}, "OS platform string|2023": {"count": 6, "domains": ["chase.com", "cnn.com", "coinbase.com", "draftkings.com", "linkedin.com", "nytimes.com"]}, "OS platform string|2024": {"count": 5, "domains": ["coinbase.com", "linkedin.com", "match.com", "nytimes.com", "paypal.com/signin"]}, "OS platform string|2025": {"count": 5, "domains": ["chase.com", "coinbase.com", "linkedin.com", "match.com", "nytimes.com"]}, "Screen resolution|2015": {"count": 1, "domains": ["paypal.com"]}, "Screen resolution|2016": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "draftkings.com", "linkedin.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin"]}, "Screen resolution|2017": {"count": 10, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "nytimes.com", "paypal.com", "paypal.com/signin"]}, "Screen resolution|2018": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "expedia.com", "irs.gov", "linkedin.com", "nytimes.com", "paypal.com/signin", "ticketmaster.com"]}, "Screen resolution|2019": {"count": 12, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "nike.com", "nytimes.com", "paypal.com/signin", "ticketmaster.com"]}, "Screen resolution|2020": {"count": 13, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Screen resolution|2021": {"count": 11, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "linkedin.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Screen resolution|2022": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "linkedin.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Screen resolution|2023": {"count": 7, "domains": ["chase.com", "cnn.com", "draftkings.com", "expedia.com", "linkedin.com", "paypal.com/signin", "ticketmaster.com"]}, "Screen resolution|2024": {"count": 6, "domains": ["expedia.com", "linkedin.com", "nike.com", "nytimes.com", "paypal.com/signin", "ticketmaster.com"]}, "Screen resolution|2025": {"count": 6, "domains": ["chase.com", "linkedin.com", "nike.com", "nytimes.com", "paypal.com/signin", "ticketmaster.com"]}, "Touch/scroll listener|2015": {"count": 1, "domains": ["paypal.com"]}, "Touch/scroll listener|2016": {"count": 7, "domains": ["chase.com", "cnn.com", "expedia.com", "linkedin.com", "nytimes.com", "paypal.com", "paypal.com/signin"]}, "Touch/scroll listener|2017": {"count": 7, "domains": ["chase.com", "cnn.com", "draftkings.com", "expedia.com", "linkedin.com", "nytimes.com", "paypal.com"]}, "Touch/scroll listener|2018": {"count": 7, "domains": ["chase.com", "cnn.com", "draftkings.com", "irs.gov", "linkedin.com", "nytimes.com", "ticketmaster.com"]}, "Touch/scroll listener|2019": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com", "draftkings.com", "irs.gov", "linkedin.com", "nike.com", "nytimes.com", "ticketmaster.com"]}, "Touch/scroll listener|2020": {"count": 9, "domains": ["chase.com", "cnn.com", "draftkings.com", "expedia.com", "irs.gov", "linkedin.com", "nike.com", "nytimes.com", "ticketmaster.com"]}, "Touch/scroll listener|2021": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com", "draftkings.com", "expedia.com", "linkedin.com", "nike.com", "nytimes.com", "ticketmaster.com"]}, "Touch/scroll listener|2022": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com", "draftkings.com", "expedia.com", "linkedin.com", "nike.com", "nytimes.com", "ticketmaster.com"]}, "Touch/scroll listener|2023": {"count": 10, "domains": ["chase.com", "cnn.com", "coinbase.com", "draftkings.com", "expedia.com", "linkedin.com", "nike.com", "nytimes.com", "paypal.com", "ticketmaster.com"]}, "Touch/scroll listener|2024": {"count": 8, "domains": ["cnn.com", "coinbase.com", "expedia.com", "linkedin.com", "match.com", "nike.com", "nytimes.com", "paypal.com"]}, "Touch/scroll listener|2025": {"count": 8, "domains": ["chase.com", "cnn.com", "coinbase.com", "expedia.com", "irs.gov", "linkedin.com", "match.com", "nytimes.com"]}, "Installed browser plugins|2015": {"count": 1, "domains": ["paypal.com"]}, "Installed browser plugins|2016": {"count": 7, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "draftkings.com", "nike.com", "paypal.com", "paypal.com/signin"]}, "Installed browser plugins|2017": {"count": 7, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "draftkings.com", "nike.com", "paypal.com", "paypal.com/signin"]}, "Installed browser plugins|2018": {"count": 7, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "nike.com", "nytimes.com", "paypal.com/signin", "ticketmaster.com"]}, "Installed browser plugins|2019": {"count": 10, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "nike.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Installed browser plugins|2020": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "nytimes.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Installed browser plugins|2021": {"count": 6, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Installed browser plugins|2022": {"count": 6, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Installed browser plugins|2023": {"count": 4, "domains": ["chase.com", "cnn.com", "linkedin.com", "ticketmaster.com"]}, "Installed browser plugins|2024": {"count": 3, "domains": ["linkedin.com", "paypal.com/signin", "ticketmaster.com"]}, "Installed browser plugins|2025": {"count": 2, "domains": ["linkedin.com", "ticketmaster.com"]}, "Screen color depth|2015": {"count": 1, "domains": ["paypal.com"]}, "Screen color depth|2016": {"count": 7, "domains": ["cnn.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "nike.com", "paypal.com", "paypal.com/signin"]}, "Screen color depth|2017": {"count": 6, "domains": ["cnn.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "paypal.com", "paypal.com/signin"]}, "Screen color depth|2018": {"count": 4, "domains": ["cnn.com", "coinbase.com/signin", "nytimes.com", "paypal.com/signin"]}, "Screen color depth|2019": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "nytimes.com", "paypal.com", "paypal.com/signin"]}, "Screen color depth|2020": {"count": 9, "domains": ["chase.com", "cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "nytimes.com", "paypal.com", "paypal.com/signin"]}, "Screen color depth|2021": {"count": 6, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "expedia.com", "paypal.com", "paypal.com/signin"]}, "Screen color depth|2022": {"count": 6, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "expedia.com", "paypal.com", "paypal.com/signin"]}, "Screen color depth|2023": {"count": 5, "domains": ["chase.com", "cnn.com", "expedia.com", "paypal.com", "paypal.com/signin"]}, "Screen color depth|2024": {"count": 3, "domains": ["expedia.com", "paypal.com", "paypal.com/signin"]}, "Screen color depth|2025": {"count": 3, "domains": ["chase.com", "linkedin.com", "paypal.com/signin"]}, "Do-Not-Track flag|2016": {"count": 1, "domains": ["draftkings.com"]}, "Do-Not-Track flag|2017": {"count": 1, "domains": ["draftkings.com"]}, "Do-Not-Track flag|2018": {"count": 2, "domains": ["coinbase.com/signin", "irs.gov"]}, "Do-Not-Track flag|2019": {"count": 6, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov"]}, "Do-Not-Track flag|2020": {"count": 7, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "draftkings.com", "expedia.com", "irs.gov", "nytimes.com"]}, "Do-Not-Track flag|2021": {"count": 5, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "expedia.com", "nytimes.com"]}, "Do-Not-Track flag|2022": {"count": 5, "domains": ["chase.com", "cnn.com", "coinbase.com/signin", "expedia.com", "ticketmaster.com"]}, "Do-Not-Track flag|2023": {"count": 4, "domains": ["chase.com", "cnn.com", "expedia.com", "ticketmaster.com"]}, "Do-Not-Track flag|2024": {"count": 3, "domains": ["draftkings.com", "expedia.com", "linkedin.com"]}, "Do-Not-Track flag|2025": {"count": 3, "domains": ["draftkings.com", "expedia.com", "linkedin.com"]}, "Timezone (Intl API)|2016": {"count": 1, "domains": ["linkedin.com"]}, "Timezone (Intl API)|2017": {"count": 2, "domains": ["draftkings.com", "linkedin.com"]}, "Timezone (Intl API)|2018": {"count": 3, "domains": ["draftkings.com", "linkedin.com", "nytimes.com"]}, "Timezone (Intl API)|2019": {"count": 5, "domains": ["coinbase.com", "draftkings.com", "linkedin.com", "nike.com", "nytimes.com"]}, "Timezone (Intl API)|2020": {"count": 4, "domains": ["coinbase.com", "draftkings.com", "nike.com", "nytimes.com"]}, "Timezone (Intl API)|2021": {"count": 3, "domains": ["coinbase.com", "draftkings.com", "nytimes.com"]}, "Timezone (Intl API)|2022": {"count": 3, "domains": ["coinbase.com", "nike.com", "nytimes.com"]}, "Timezone (Intl API)|2023": {"count": 5, "domains": ["cnn.com", "coinbase.com", "nike.com", "nytimes.com", "paypal.com"]}, "Timezone (Intl API)|2024": {"count": 8, "domains": ["cnn.com", "coinbase.com", "expedia.com", "linkedin.com", "match.com", "nytimes.com", "paypal.com", "paypal.com/signin"]}, "Timezone (Intl API)|2025": {"count": 6, "domains": ["cnn.com", "coinbase.com", "expedia.com", "linkedin.com", "match.com", "nytimes.com"]}, "Mouse-movement listener|2016": {"count": 1, "domains": ["coinbase.com/signin"]}, "Mouse-movement listener|2017": {"count": 2, "domains": ["coinbase.com/signin", "nytimes.com"]}, "Mouse-movement listener|2018": {"count": 2, "domains": ["coinbase.com/signin", "ticketmaster.com"]}, "Mouse-movement listener|2019": {"count": 5, "domains": ["cnn.com", "coinbase.com", "coinbase.com/signin", "nike.com", "ticketmaster.com"]}, "Mouse-movement listener|2020": {"count": 6, "domains": ["cnn.com", "coinbase.com/signin", "draftkings.com", "nike.com", "nytimes.com", "ticketmaster.com"]}, "Mouse-movement listener|2021": {"count": 3, "domains": ["coinbase.com", "draftkings.com", "nytimes.com"]}, "Mouse-movement listener|2022": {"count": 2, "domains": ["coinbase.com", "ticketmaster.com"]}, "Mouse-movement listener|2023": {"count": 6, "domains": ["cnn.com", "coinbase.com", "nike.com", "nytimes.com", "paypal.com", "ticketmaster.com"]}, "Mouse-movement listener|2024": {"count": 6, "domains": ["cnn.com", "coinbase.com", "expedia.com", "nike.com", "nytimes.com", "paypal.com"]}, "Mouse-movement listener|2025": {"count": 4, "domains": ["coinbase.com", "expedia.com", "nike.com", "nytimes.com"]}, "Network connection type|2018": {"count": 1, "domains": ["ticketmaster.com"]}, "Network connection type|2019": {"count": 6, "domains": ["cnn.com", "draftkings.com", "linkedin.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Network connection type|2020": {"count": 6, "domains": ["cnn.com", "draftkings.com", "linkedin.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Network connection type|2021": {"count": 4, "domains": ["cnn.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Network connection type|2022": {"count": 7, "domains": ["cnn.com", "irs.gov", "linkedin.com", "nike.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Network connection type|2023": {"count": 7, "domains": ["cnn.com", "irs.gov", "linkedin.com", "nike.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Network connection type|2024": {"count": 5, "domains": ["coinbase.com", "linkedin.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Network connection type|2025": {"count": 4, "domains": ["coinbase.com", "linkedin.com", "paypal.com/signin", "ticketmaster.com"]}, "Supported MIME types|2015": {"count": 1, "domains": ["paypal.com"]}, "Supported MIME types|2016": {"count": 6, "domains": ["cnn.com", "coinbase.com/signin", "draftkings.com", "nike.com", "paypal.com", "paypal.com/signin"]}, "Supported MIME types|2017": {"count": 5, "domains": ["cnn.com", "coinbase.com/signin", "nike.com", "paypal.com", "paypal.com/signin"]}, "Supported MIME types|2018": {"count": 4, "domains": ["cnn.com", "nike.com", "paypal.com/signin", "ticketmaster.com"]}, "Supported MIME types|2019": {"count": 6, "domains": ["cnn.com", "coinbase.com", "nike.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Supported MIME types|2020": {"count": 5, "domains": ["cnn.com", "coinbase.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Supported MIME types|2021": {"count": 5, "domains": ["cnn.com", "coinbase.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Supported MIME types|2022": {"count": 5, "domains": ["cnn.com", "coinbase.com", "paypal.com", "paypal.com/signin", "ticketmaster.com"]}, "Supported MIME types|2023": {"count": 4, "domains": ["cnn.com", "coinbase.com", "linkedin.com", "ticketmaster.com"]}, "Supported MIME types|2024": {"count": 4, "domains": ["coinbase.com", "linkedin.com", "paypal.com/signin", "ticketmaster.com"]}, "Supported MIME types|2025": {"count": 4, "domains": ["cnn.com", "coinbase.com", "linkedin.com", "ticketmaster.com"]}, "Touch points supported|2018": {"count": 1, "domains": ["coinbase.com/signin"]}, "Touch points supported|2019": {"count": 4, "domains": ["coinbase.com", "coinbase.com/signin", "draftkings.com", "nike.com"]}, "Touch points supported|2020": {"count": 4, "domains": ["coinbase.com", "coinbase.com/signin", "draftkings.com", "nike.com"]}, "Touch points supported|2021": {"count": 2, "domains": ["coinbase.com/signin", "draftkings.com"]}, "Touch points supported|2022": {"count": 2, "domains": ["cnn.com", "coinbase.com/signin"]}, "Touch points supported|2023": {"count": 4, "domains": ["cnn.com", "coinbase.com", "linkedin.com", "paypal.com"]}, "Touch points supported|2024": {"count": 5, "domains": ["coinbase.com", "linkedin.com", "match.com", "nike.com", "paypal.com"]}, "Touch points supported|2025": {"count": 4, "domains": ["linkedin.com", "match.com", "nike.com", "nytimes.com"]}, "Client Hints (UA platform/version)|2022": {"count": 3, "domains": ["match.com", "nytimes.com", "ticketmaster.com"]}, "Client Hints (UA platform/version)|2023": {"count": 7, "domains": ["chase.com", "cnn.com", "coinbase.com", "match.com", "nike.com", "nytimes.com", "ticketmaster.com"]}, "Client Hints (UA platform/version)|2024": {"count": 5, "domains": ["cnn.com", "coinbase.com", "match.com", "nytimes.com", "paypal.com/signin"]}, "Client Hints (UA platform/version)|2025": {"count": 5, "domains": ["chase.com", "cnn.com", "coinbase.com", "nytimes.com", "ticketmaster.com"]}}, "row_severity": {"Keystroke-timing listener": "high", "Browser language(s)": "low", "Device pixel ratio": "medium", "OS platform string": "low", "Screen resolution": "medium", "Touch/scroll listener": "high", "Installed browser plugins": "high", "Screen color depth": "medium", "Do-Not-Track flag": "low", "Timezone (Intl API)": "medium", "Mouse-movement listener": "high", "Network connection type": "medium", "Supported MIME types": "high", "Touch points supported": "medium", "Client Hints (UA platform/version)": "low"}}, "domain_mix": [{"domain": "cnn.com", "vendors": 5, "properties": 17, "tracking": 21}, {"domain": "coinbase.com", "vendors": 4, "properties": 22, "tracking": 11}, {"domain": "paypal.com/signin", "vendors": 4, "properties": 22, "tracking": 12}, {"domain": "ticketmaster.com", "vendors": 4, "properties": 14, "tracking": 13}, {"domain": "draftkings.com", "vendors": 3, "properties": 24, "tracking": 14}, {"domain": "coinbase.com/signin", "vendors": 3, "properties": 17, "tracking": 9}, {"domain": "linkedin.com", "vendors": 2, "properties": 25, "tracking": 7}, {"domain": "paypal.com", "vendors": 2, "properties": 19, "tracking": 10}, {"domain": "nike.com", "vendors": 2, "properties": 16, "tracking": 13}, {"domain": "expedia.com", "vendors": 2, "properties": 10, "tracking": 9}, {"domain": "nytimes.com", "vendors": 1, "properties": 16, "tracking": 17}, {"domain": "chase.com", "vendors": 1, "properties": 11, "tracking": 12}, {"domain": "match.com", "vendors": 1, "properties": 9, "tracking": 7}, {"domain": "irs.gov", "vendors": 1, "properties": 7, "tracking": 6}], "domain_count": 14, "severity_meta": [{"key": "low", "label": "Low", "color": "var(--status-low)"}, {"key": "medium", "label": "Medium", "color": "var(--status-medium)"}, {"key": "high", "label": "High", "color": "var(--status-high)"}, {"key": "critical", "label": "Critical", "color": "var(--status-critical)"}]};
+const SEQ = ["var(--seq-1)","var(--seq-2)","var(--seq-3)","var(--seq-4)","var(--seq-5)","var(--seq-6)","var(--seq-7)"];
+const SEVERITY_BY_KEY = Object.fromEntries(DATA.severity_meta.map(s => [s.key, s]));
+
+function seqColor(value, max) {
+  if (!value) return null;
+  const idx = Math.min(SEQ.length - 1, Math.floor((value / max) * (SEQ.length - 1)));
+  return SEQ[idx];
+}
+
+const tooltip = document.getElementById("tooltip");
+function showTooltip(e, title, meta) {
+  tooltip.innerHTML = "";
+  const t = document.createElement("div"); t.className = "tt-title"; t.textContent = title;
+  const m = document.createElement("div"); m.className = "tt-meta"; m.textContent = meta;
+  tooltip.appendChild(t); tooltip.appendChild(m);
+  tooltip.classList.add("show");
+  const x = e.clientX + 14, y = e.clientY + 14;
+  tooltip.style.left = Math.min(x, window.innerWidth - 340) + "px";
+  tooltip.style.top = y + "px";
+}
+function hideTooltip() { tooltip.classList.remove("show"); }
+function wireHover(el, title, meta) {
+  const show = (e) => showTooltip(e, title, meta);
+  el.addEventListener("pointerenter", show);
+  el.addEventListener("pointermove", show);
+  el.addEventListener("pointerleave", hideTooltip);
+}
+
+function renderColumns(containerId, rows, tooltipSuffix, color) {
+  const el = document.getElementById(containerId);
+  const max = Math.max(1, ...rows.map(d => d.count));
+  for (const d of rows) {
+    const col = document.createElement("div"); col.className = "col";
+    const val = document.createElement("div"); val.className = "val"; val.textContent = d.count;
+    const bar = document.createElement("div"); bar.className = "bar";
+    bar.style.height = Math.max(2, (d.count / max) * 100) + "%";
+    bar.style.background = color;
+    const yr = document.createElement("div"); yr.className = "yr"; yr.textContent = "'" + d.year.slice(2);
+    wireHover(bar, d.year, `${d.count} ${tooltipSuffix}`);
+    col.appendChild(val); col.appendChild(bar); col.appendChild(yr);
+    el.appendChild(col);
+  }
+}
+
+function renderHBars(containerId, rows, color) {
+  const el = document.getElementById(containerId);
+  const max = Math.max(1, ...rows.map(r => r.count));
+  for (const r of rows) {
+    const sev = r.severity ? SEVERITY_BY_KEY[r.severity] : null;
+    const row = document.createElement("div"); row.className = "hbar-row";
+    const label = document.createElement("div"); label.className = "hbar-label";
+    label.appendChild(document.createTextNode(r.label));
+    if (sev) {
+      const sevSpan = document.createElement("span");
+      sevSpan.className = "rowlabel-sev";
+      sevSpan.style.color = sev.color;
+      sevSpan.textContent = " " + sev.label;
+      label.appendChild(sevSpan);
+    }
+    const track = document.createElement("div"); track.className = "hbar-track";
+    const fill = document.createElement("div"); fill.className = "hbar-fill";
+    fill.style.width = Math.max(3, (r.count / max) * 100) + "%";
+    fill.style.background = sev ? sev.color : color;
+    const sevSuffix = sev ? ` · ${sev.label} severity` : "";
+    wireHover(fill, r.label, `${r.count} domain(s)${sevSuffix}: ${r.domains.join(", ")}`);
+    track.appendChild(fill);
+    const val = document.createElement("div"); val.className = "hbar-val"; val.textContent = r.count;
+    row.appendChild(label); row.appendChild(track); row.appendChild(val);
+    el.appendChild(row);
+  }
+}
+
+function renderHeatmap() {
+  const table = document.getElementById("chart-property-heatmap");
+  const {rows, cols, cells, row_severity} = DATA.property_heatmap;
+  let maxVal = 1;
+  for (const k in cells) maxVal = Math.max(maxVal, cells[k].count);
+
+  let thead = "<thead><tr><th class=\"rl\">Property</th>";
+  for (const c of cols) thead += `<th>${c}</th>`;
+  thead += "</tr></thead>";
+  table.innerHTML = thead;
+
+  const tbody = document.createElement("tbody");
+  for (const row of rows) {
+    const sev = SEVERITY_BY_KEY[row_severity[row]];
+    const tr = document.createElement("tr");
+    const th = document.createElement("th"); th.className = "rowlabel";
+    th.appendChild(document.createTextNode(row));
+    if (sev) {
+      const sevSpan = document.createElement("span");
+      sevSpan.className = "rowlabel-sev";
+      sevSpan.style.color = sev.color;
+      sevSpan.textContent = " " + sev.label;
+      th.appendChild(sevSpan);
+    }
+    tr.appendChild(th);
+    for (const col of cols) {
+      const td = document.createElement("td");
+      const div = document.createElement("div"); div.className = "cell";
+      const info = cells[row + "|" + col];
+      if (info) {
+        div.style.background = seqColor(info.count, maxVal);
+        wireHover(div, `${row} · ${col}`, `${info.count} domain(s): ${info.domains.join(", ")}`);
+      }
+      td.appendChild(div);
+      tr.appendChild(td);
+    }
+    tbody.appendChild(tr);
+  }
+  table.appendChild(tbody);
+}
+
+function renderSeverityLegend() {
+  const el = document.getElementById("severity-legend");
+  for (const s of DATA.severity_meta) {
+    const item = document.createElement("div"); item.className = "item";
+    const sw = document.createElement("span"); sw.className = "swatch"; sw.style.background = s.color;
+    const label = document.createElement("span"); label.textContent = s.label;
+    item.appendChild(sw); item.appendChild(label);
+    el.appendChild(item);
+  }
+}
+
+function renderSeverityPies() {
+  const el = document.getElementById("chart-severity-pies");
+  for (const row of DATA.severity_year_counts) {
+    const total = DATA.severity_meta.reduce((sum, s) => sum + row[s.key], 0);
+    const cell = document.createElement("div"); cell.className = "pie-cell";
+    const pie = document.createElement("div"); pie.className = "pie";
+    if (total > 0) {
+      let acc = 0;
+      const stops = [];
+      for (const s of DATA.severity_meta) {
+        const count = row[s.key];
+        if (!count) continue;
+        const start = (acc / total) * 100;
+        acc += count;
+        const end = (acc / total) * 100;
+        stops.push(`${s.color} ${start}% ${end}%`);
+      }
+      pie.style.background = `conic-gradient(${stops.join(", ")})`;
+      const meta = DATA.severity_meta.map(s => `${s.label}: ${row[s.key]}`).join(" · ");
+      wireHover(pie, row.year, meta);
+    } else {
+      pie.style.background = "var(--cell-empty)";
+    }
+    const yr = document.createElement("div"); yr.className = "pie-year"; yr.textContent = row.year;
+    cell.appendChild(pie); cell.appendChild(yr);
+    el.appendChild(cell);
+  }
+}
+
+function renderSeverityTable() {
+  const table = document.getElementById("severity-table");
+  let thead = "<thead><tr><th>Year</th>";
+  for (const s of DATA.severity_meta) thead += `<th>${s.label}</th>`;
+  thead += "</tr></thead>";
+  let tbody = "<tbody>";
+  for (const row of DATA.severity_year_counts) {
+    tbody += `<tr><td>${row.year}</td>`;
+    for (const s of DATA.severity_meta) tbody += `<td>${row[s.key]}</td>`;
+    tbody += "</tr>";
+  }
+  tbody += "</tbody>";
+  table.innerHTML = thead + tbody;
+}
+
+function renderDomainMix() {
+  const el = document.getElementById("chart-domain-mix");
+  const max = Math.max(1, ...DATA.domain_mix.map(d => d.vendors + d.properties + d.tracking));
+  for (const d of DATA.domain_mix) {
+    const row = document.createElement("div"); row.className = "mix-row";
+    const label = document.createElement("div"); label.className = "mix-label"; label.textContent = d.domain;
+    const stack = document.createElement("div"); stack.className = "mix-stack";
+    const total = d.vendors + d.properties + d.tracking;
+    const segs = [["vendors", d.vendors, "var(--series-vendor)"], ["properties", d.properties, "var(--series-property)"],
+                  ["tracking", d.tracking, "var(--series-tracking)"]];
+    for (const [name, count, color] of segs) {
+      if (!count) continue;
+      const seg = document.createElement("div"); seg.className = "mix-seg";
+      seg.style.width = ((count / max) * 100) + "%";
+      seg.style.background = color;
+      wireHover(seg, d.domain, `${name}: ${count}`);
+      stack.appendChild(seg);
+    }
+    row.appendChild(label); row.appendChild(stack);
+    el.appendChild(row);
+  }
+}
+
+renderColumns("chart-vendor-year", DATA.vendor_year_counts, "vendor-domain detections", "var(--series-vendor)");
+renderColumns("chart-property-year", DATA.property_year_counts, "distinct properties in use", "var(--series-property)");
+renderSeverityLegend();
+renderSeverityPies();
+renderSeverityTable();
+renderHBars("chart-vendor-pop", DATA.vendor_popularity, "var(--series-vendor)");
+renderHBars("chart-property-pop", DATA.property_popularity, "var(--series-property)");
+renderHBars("chart-tracking-pop", DATA.tracking_popularity, "var(--series-tracking)");
+renderHeatmap();
+renderDomainMix();
+</script>

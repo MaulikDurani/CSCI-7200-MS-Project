@@ -1,0 +1,1154 @@
+{
+  "domain": "coinbase.com",
+  "start_year": 2016,
+  "end_year": 2024,
+  "years": [
+    {
+      "year": 2017,
+      "start_snapshot_date": "2017-01-15",
+      "end_snapshot_date": "2017-12-15",
+      "features_available": 273,
+      "changes": [
+        {
+          "category": "tracking",
+          "signal_name": "localstorage.setitem",
+          "change_type": "added",
+          "year": 2017,
+          "classification": "unlinked_change",
+          "matched_features": []
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "start_snapshot_date": "2018-01-16",
+      "end_snapshot_date": "2018-12-16",
+      "features_available": 223,
+      "changes": [
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Browser language(s)",
+          "change_type": "added",
+          "year": 2018,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "datalayer",
+          "change_type": "added",
+          "year": 2018,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "document.cookie=",
+          "change_type": "added",
+          "year": 2018,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "doubleclick.net",
+          "change_type": "added",
+          "year": 2018,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "googletagmanager.com",
+          "change_type": "added",
+          "year": 2018,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "gtag(",
+          "change_type": "added",
+          "year": 2018,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "navigator.sendbeacon",
+          "change_type": "added",
+          "year": 2018,
+          "classification": "opportunistic_adoption",
+          "matched_features": [
+            {
+              "feature_name": "Fetch API: keepalive",
+              "milestone": "66",
+              "push_date": "2018-04-17",
+              "chromestatus_url": "https://chromestatus.com/feature/5760375567941632",
+              "nature": "additive",
+              "reasoning": "The Fetch API: keepalive feature, by supporting non-blocking event reporting and the Beacon API, enhances the ability to send signals like 'navigator.sendbeacon'."
+            },
+            {
+              "feature_name": "ReportingObserver",
+              "milestone": "69",
+              "push_date": "2018-09-04",
+              "chromestatus_url": "https://chromestatus.com/feature/4691191559880704",
+              "nature": "additive",
+              "reasoning": "The ReportingObserver API allows capturing reports in JavaScript callbacks which can be used for analytics, potentially including beacon signals."
+            }
+          ]
+        },
+        {
+          "category": "tracking",
+          "signal_name": "mixpanel",
+          "change_type": "removed",
+          "year": 2018,
+          "classification": "tracker_script",
+          "matched_features": []
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "start_snapshot_date": "2019-01-15",
+      "end_snapshot_date": "2020-01-15",
+      "features_available": 212,
+      "changes": [
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Audio stack signature",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "linked_uncertain",
+          "matched_features": [
+            {
+              "feature_name": "RTCRtpReceiver.getSynchronizationSources()",
+              "milestone": "73",
+              "push_date": "2019-03-12",
+              "chromestatus_url": "https://chromestatus.com/feature/6208698208747520",
+              "nature": "unknown",
+              "reasoning": "Access to playout timestamps of RTP packets could be used to infer active audio streams, which might contribute to a more detailed audio stack signature."
+            },
+            {
+              "feature_name": "WebRTC relative packet arrival delay statistic",
+              "milestone": "75",
+              "push_date": "2019-06-04",
+              "chromestatus_url": "https://chromestatus.com/feature/5200093890215936",
+              "nature": "unknown",
+              "reasoning": "Adding a metric to estimate packet arrival delay could provide additional information for tracking audio timing patterns."
+            },
+            {
+              "feature_name": "Add RTP timestamp to RTCRtpReceiver.RTCRtpContributingSource",
+              "milestone": "76",
+              "push_date": "2019-07-30",
+              "chromestatus_url": "https://chromestatus.com/feature/5192069339414528",
+              "nature": "unknown",
+              "reasoning": "Additional metadata for RTP sources could contribute to a more detailed audio stack signature by providing more tracking points."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Automation/webdriver flag",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "CPU core count",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Device memory (RAM)",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "opportunistic_adoption",
+          "matched_features": [
+            {
+              "feature_name": "Crash Reports",
+              "milestone": "72",
+              "push_date": "2019-01-29",
+              "chromestatus_url": "https://chromestatus.com/feature/6683949661159424",
+              "nature": "additive",
+              "reasoning": "Crash reports via the Reporting API can now indicate if a crash is due to out of memory, indirectly providing information about device memory."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Do-Not-Track flag",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "mixed_evidence",
+          "matched_features": [
+            {
+              "feature_name": "Support noreferrer attribute for window.open()",
+              "milestone": "75",
+              "push_date": "2019-06-04",
+              "chromestatus_url": "https://chromestatus.com/feature/4811343616016384",
+              "nature": "additive",
+              "reasoning": "This feature prevents referrer information leakage, which could help in maintaining user privacy and aligning with the Do-Not-Track signal."
+            },
+            {
+              "feature_name": "Feature Policy control over document.domain",
+              "milestone": "77",
+              "push_date": "2019-09-10",
+              "chromestatus_url": "https://chromestatus.com/feature/5341992867332096",
+              "nature": "restrictive",
+              "reasoning": "This security feature restricts access to document.domain, which could prevent certain tracking mechanisms."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Installed browser plugins",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Media device enumeration (camera/mic)",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "mixed_evidence",
+          "matched_features": [
+            {
+              "feature_name": "Make MediaDevices and related functions and types secure context only",
+              "milestone": "74",
+              "push_date": "2019-04-23",
+              "chromestatus_url": "https://chromestatus.com/feature/4924861776396288",
+              "nature": "restrictive",
+              "reasoning": "This change restricts access to media devices to secure contexts, which may limit tracking through insecure contexts."
+            },
+            {
+              "feature_name": "MediaStream.getDisplayMedia()",
+              "milestone": "72",
+              "push_date": "2019-01-29",
+              "chromestatus_url": "https://chromestatus.com/feature/6744724455030784",
+              "nature": "additive",
+              "reasoning": "Introduces new capabilities for capturing screen or application windows, which can be used for tracking."
+            },
+            {
+              "feature_name": "MediaStreamTrack.getCapabilities() support for audio device-related constrainable properties.",
+              "milestone": "75",
+              "push_date": "2019-06-04",
+              "chromestatus_url": "https://chromestatus.com/feature/5727520001359872",
+              "nature": "additive",
+              "reasoning": "Provides more detailed information about audio devices, potentially enhancing tracking capabilities."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "OS platform string",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "opportunistic_adoption",
+          "matched_features": [
+            {
+              "feature_name": "Web Bluetooth getAvailability()",
+              "milestone": "78",
+              "push_date": "2019-10-22",
+              "chromestatus_url": "https://chromestatus.com/feature/6229592081694720",
+              "nature": "additive",
+              "reasoning": "Web Bluetooth getAvailability() provides information about the system's Bluetooth radio, which could be related to the OS platform string."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Screen color depth",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "opportunistic_adoption",
+          "matched_features": [
+            {
+              "feature_name": "Media Queries: prefers-color-scheme feature",
+              "milestone": "76",
+              "push_date": "2019-07-30",
+              "chromestatus_url": "https://chromestatus.com/feature/5109758977638400",
+              "nature": "additive",
+              "reasoning": "The 'prefers-color-scheme' feature allows websites to adapt to light or dark themes, which can influence the screen color depth."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "System font enumeration (probe-list side channel)",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Touch points supported",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "WebGL renderer/vendor string",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "linked_uncertain",
+          "matched_features": [
+            {
+              "feature_name": "CanvasRenderingContext2D.getContextAttributes()",
+              "milestone": "73",
+              "push_date": "2019-03-12",
+              "chromestatus_url": "https://chromestatus.com/feature/6545516187877376",
+              "nature": "unknown",
+              "reasoning": "CanvasRenderingContext2D.getContextAttributes() may allow reading attributes that could potentially reveal WebGL context information."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Keystroke-timing listener",
+          "change_type": "removed",
+          "year": 2019,
+          "classification": "linked_uncertain",
+          "matched_features": [
+            {
+              "feature_name": "Pointerrawupdate",
+              "milestone": "77",
+              "push_date": "2019-09-10",
+              "chromestatus_url": "https://chromestatus.com/feature/6041426311774208",
+              "nature": "unknown",
+              "reasoning": "Pointerrawupdate sends raw pointer move events, potentially including keyboard movements, but its exact relation to keystroke timing is unclear."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Mouse-movement listener",
+          "change_type": "removed",
+          "year": 2019,
+          "classification": "reactive_substitution",
+          "matched_features": [
+            {
+              "feature_name": "Do not apply hover when mouse does not move",
+              "milestone": "77",
+              "push_date": "2019-09-10",
+              "chromestatus_url": "https://chromestatus.com/feature/6058736774807552",
+              "nature": "restrictive",
+              "reasoning": "Eliminates fake mouse events which could be used for tracking mouse movement."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Touch/scroll listener",
+          "change_type": "removed",
+          "year": 2019,
+          "classification": "reactive_substitution",
+          "matched_features": [
+            {
+              "feature_name": "Treat Document Level Wheel/Mousewheel Event Listeners as Passive",
+              "milestone": "73",
+              "push_date": "2019-03-12",
+              "chromestatus_url": "https://chromestatus.com/feature/6662647093133312",
+              "nature": "restrictive",
+              "reasoning": "The Chrome feature treats document-level wheel/mousewheel event listeners as passive, which aligns with the signal of removing touch/scroll listeners, implying a restriction on these types of listeners."
+            }
+          ]
+        },
+        {
+          "category": "fingerprinting_vendor",
+          "signal_name": "FingerprintJS",
+          "change_type": "added",
+          "year": 2019,
+          "classification": "fingerprint_vendor_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "_gaq",
+          "change_type": "removed",
+          "year": 2019,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "doubleclick.net",
+          "change_type": "removed",
+          "year": 2019,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "google-analytics.com",
+          "change_type": "removed",
+          "year": 2019,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "navigator.sendbeacon",
+          "change_type": "removed",
+          "year": 2019,
+          "classification": "reactive_substitution",
+          "matched_features": [
+            {
+              "feature_name": "Support noreferrer attribute for window.open()",
+              "milestone": "75",
+              "push_date": "2019-06-04",
+              "chromestatus_url": "https://chromestatus.com/feature/4811343616016384",
+              "nature": "restrictive",
+              "reasoning": "Supporting noreferrer attribute restricts the sharing of referrer information, which can limit tracking."
+            },
+            {
+              "feature_name": "Service worker: FetchEvent.resultingClientId",
+              "milestone": "72",
+              "push_date": "2019-01-29",
+              "chromestatus_url": "https://chromestatus.com/feature/4846038800138240",
+              "nature": "unknown",
+              "reasoning": "FetchEvent.resultingClientId can be used for both logging and tracking, but it's unclear if it's restrictive or additive for tracking purposes."
+            },
+            {
+              "feature_name": "Disallow opener navigation downloads from cross origin popups ",
+              "milestone": "74",
+              "push_date": "2019-04-23",
+              "chromestatus_url": "https://chromestatus.com/feature/5742188281462784",
+              "nature": "restrictive",
+              "reasoning": "Disallowing opener navigation downloads from cross-origin popups restricts cross-site tracking methods."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "start_snapshot_date": "2020-01-15",
+      "end_snapshot_date": "2020-12-16",
+      "features_available": 166,
+      "changes": [
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Audio stack signature",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "linked_uncertain",
+          "matched_features": [
+            {
+              "feature_name": "WebAudio: Refine BiquadFilterNode AudioParam limits",
+              "milestone": "81",
+              "push_date": "2020-04-07",
+              "chromestatus_url": "https://chromestatus.com/feature/6567195645575168",
+              "nature": "unknown",
+              "reasoning": "Refinement of BiquadFilterNode limits may affect audio processing but the exact impact on audio stack signatures is unclear."
+            },
+            {
+              "feature_name": "WebAudio: ConvolverNode.channelCount and channelCountMode",
+              "milestone": "81",
+              "push_date": "2020-04-07",
+              "chromestatus_url": "https://chromestatus.com/feature/6248507407073280",
+              "nature": "unknown",
+              "reasoning": "Changes to ConvolverNode channelCount and mode could affect audio processing and thus possibly audio stack signatures, but the exact impact is not clear."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Automation/webdriver flag",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "CPU core count",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Device memory (RAM)",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Device pixel ratio",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Do-Not-Track flag",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "mixed_evidence",
+          "matched_features": [
+            {
+              "feature_name": "Split HTTP auth cache by NetworkIsolationKey",
+              "milestone": "80",
+              "push_date": "2020-02-04",
+              "chromestatus_url": "https://chromestatus.com/feature/5739996117991424",
+              "nature": "restrictive",
+              "reasoning": "Splitting the HTTP auth cache by NetworkIsolationKey prevents cross-site tracking, which indirectly supports user privacy but does not change the Do-Not-Track signal."
+            },
+            {
+              "feature_name": "Fetch Metadata Destination header",
+              "milestone": "80",
+              "push_date": "2020-02-04",
+              "chromestatus_url": "https://chromestatus.com/feature/5206259592593408",
+              "nature": "additive",
+              "reasoning": "Introducing the Sec-Fetch-Dest header provides more metadata to servers about the request, which could potentially be used for more sophisticated tracking but does not directly change the Do-Not-Track signal."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Installed browser plugins",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Media device enumeration (camera/mic)",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "OS platform string",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Screen color depth",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Screen resolution",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "System font enumeration (probe-list side channel)",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "linked_uncertain",
+          "matched_features": [
+            {
+              "feature_name": "@font-face descriptors to override font metrics",
+              "milestone": "87",
+              "push_date": "2020-11-17",
+              "chromestatus_url": "https://chromestatus.com/feature/5651198621253632",
+              "nature": "additive",
+              "reasoning": "The addition of @font-face descriptors can influence how fonts are displayed and could potentially impact font enumeration techniques."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Touch points supported",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "WebGL renderer/vendor string",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprinting_vendor",
+          "signal_name": "FingerprintJS",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "fingerprint_vendor_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "mixpanel",
+          "change_type": "added",
+          "year": 2020,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "navigator.sendbeacon",
+          "change_type": "added",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "amplitude.com",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "localstorage.setitem",
+          "change_type": "removed",
+          "year": 2020,
+          "classification": "unlinked_change",
+          "matched_features": []
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "start_snapshot_date": "2021-01-15",
+      "end_snapshot_date": "2021-12-16",
+      "features_available": 160,
+      "changes": [
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Keystroke-timing listener",
+          "change_type": "added",
+          "year": 2021,
+          "classification": "opportunistic_adoption",
+          "matched_features": [
+            {
+              "feature_name": "Delegated ink trail",
+              "milestone": "92",
+              "push_date": "2021-07-20",
+              "chromestatus_url": "https://chromestatus.com/feature/5961434129235968",
+              "nature": "additive",
+              "reasoning": "Delegated ink trail allows more detailed tracking of user input, which could be used to infer typing patterns."
+            },
+            {
+              "feature_name": "InteractionID in EventTiming",
+              "milestone": "96",
+              "push_date": "2021-11-15",
+              "chromestatus_url": "https://chromestatus.com/feature/5674224959094784",
+              "nature": "additive",
+              "reasoning": "InteractionID helps link user interaction events, potentially allowing for more precise tracking of user behavior."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Mouse-movement listener",
+          "change_type": "added",
+          "year": 2021,
+          "classification": "look_into",
+          "matched_features": [
+            {
+              "feature_name": "Delegated ink trail",
+              "milestone": "92",
+              "push_date": "2021-07-20",
+              "chromestatus_url": "https://chromestatus.com/feature/5961434129235968",
+              "nature": "additive",
+              "reasoning": "Delegated ink trail enables more detailed tracking of user input which could be used to monitor mouse movements."
+            }
+          ],
+          "rollback_evidence": {
+            "original_restriction": {
+              "feature_name": "Do not apply hover when mouse does not move",
+              "milestone": "77",
+              "push_date": "2019-09-10",
+              "chromestatus_url": "https://chromestatus.com/feature/6058736774807552",
+              "nature": "restrictive",
+              "reasoning": "Eliminates fake mouse events which could be used for tracking mouse movement.",
+              "lost_in_year": 2019
+            },
+            "confirmed_candidates": [],
+            "uncertain_candidates": [
+              "Delegated ink trail"
+            ],
+            "competing_additive_match": true
+          }
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Touch/scroll listener",
+          "change_type": "added",
+          "year": 2021,
+          "classification": "mixed_evidence",
+          "matched_features": [
+            {
+              "feature_name": "Change click, auxclick and contextmenu event types to PointerEvent",
+              "milestone": "92",
+              "push_date": "2021-07-20",
+              "chromestatus_url": "https://chromestatus.com/feature/5670732015075328",
+              "nature": "additive",
+              "reasoning": "Introducing PointerEvent for user input provides more detailed touch information that could be used in touch/scroll listeners."
+            },
+            {
+              "feature_name": "Delegated ink trail",
+              "milestone": "92",
+              "push_date": "2021-07-20",
+              "chromestatus_url": "https://chromestatus.com/feature/5961434129235968",
+              "nature": "additive",
+              "reasoning": "Enabling web applications to describe the last input pointer can enhance touch tracking and interaction."
+            },
+            {
+              "feature_name": "aria-touchpassthrough",
+              "milestone": "92",
+              "push_date": "2021-07-20",
+              "chromestatus_url": "https://chromestatus.com/feature/5169564486729728",
+              "nature": "additive",
+              "reasoning": "Setting aria-touchpassthrough can directly affect how touch events are handled, impacting touch listeners."
+            },
+            {
+              "feature_name": "Add support for CSS properties \"overflow: clip\" and \"overflow-clip-margin\"",
+              "milestone": "90",
+              "push_date": "2021-04-14",
+              "chromestatus_url": "https://chromestatus.com/feature/5638444178997248",
+              "nature": "restrictive",
+              "reasoning": "Adding support for overflow clipping could limit the visibility and usability of touch/scroll interactions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "start_snapshot_date": "2022-01-15",
+      "end_snapshot_date": "2022-12-16",
+      "features_available": 177,
+      "changes": [
+        {
+          "category": "fingerprint_property",
+          "signal_name": "OS platform string",
+          "change_type": "added",
+          "year": 2022,
+          "classification": "mixed_evidence",
+          "matched_features": [
+            {
+              "feature_name": "Sec-CH-UA-WoW64 Client Hint",
+              "milestone": "100",
+              "push_date": "2022-03-29",
+              "chromestatus_url": "https://chromestatus.com/feature/5682026601512960",
+              "nature": "additive",
+              "reasoning": "The Sec-CH-UA-WoW64 Client Hint introduces a new signal for websites to determine if a 32-bit application is running on a 64-bit Windows system, which could be used to infer additional details about the OS platform string."
+            },
+            {
+              "feature_name": "User-Agent Reduction Phase 5",
+              "milestone": "107",
+              "push_date": "2022-10-25",
+              "chromestatus_url": "https://chromestatus.com/feature/5098783126323200",
+              "nature": "restrictive",
+              "reasoning": "The feature restricts the information available in the User-Agent string and navigator.platform, which directly affects the OS platform string signal, making it less detailed."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Browser language(s)",
+          "change_type": "removed",
+          "year": 2022,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Mouse-movement listener",
+          "change_type": "removed",
+          "year": 2022,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Supported MIME types",
+          "change_type": "removed",
+          "year": 2022,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Timezone (Intl API)",
+          "change_type": "removed",
+          "year": 2022,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "document.cookie=",
+          "change_type": "removed",
+          "year": 2022,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "googletagmanager.com",
+          "change_type": "removed",
+          "year": 2022,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "gtag(",
+          "change_type": "removed",
+          "year": 2022,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "mixpanel",
+          "change_type": "removed",
+          "year": 2022,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "navigator.sendbeacon",
+          "change_type": "removed",
+          "year": 2022,
+          "classification": "unlinked_change",
+          "matched_features": []
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "start_snapshot_date": "2023-01-15",
+      "end_snapshot_date": "2024-01-15",
+      "features_available": 244,
+      "changes": [
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Browser language(s)",
+          "change_type": "added",
+          "year": 2023,
+          "classification": "linked_uncertain",
+          "matched_features": [
+            {
+              "feature_name": "Storage Access API with Prompts",
+              "milestone": "117",
+              "push_date": "2023-09-06",
+              "chromestatus_url": "https://chromestatus.com/feature/5085655327047680",
+              "nature": "unknown",
+              "reasoning": "This API change could potentially impact how third-party storage access is managed, which might affect tracking signals, but the nature of the change is unclear without more context."
+            },
+            {
+              "feature_name": "Storage Access API",
+              "milestone": "115",
+              "push_date": "2023-07-12",
+              "chromestatus_url": "https://chromestatus.com/feature/5612590694662144",
+              "nature": "unknown",
+              "reasoning": "This API could impact how storage access is managed, potentially affecting tracking signals, but the specific impact is not clear from the description."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Client Hints (UA platform/version)",
+          "change_type": "added",
+          "year": 2023,
+          "classification": "mixed_evidence",
+          "matched_features": [
+            {
+              "feature_name": "Sec-CH-Prefers-Reduced-Transparency User Preference Media Features Client Hints Header",
+              "milestone": "119",
+              "push_date": "2023-10-26",
+              "chromestatus_url": "https://chromestatus.com/feature/6242983812268032",
+              "nature": "additive",
+              "reasoning": "This feature introduces the Sec-CH-Prefers-Reduced-Transparency header, which is a new client hint related to user preference media features."
+            },
+            {
+              "feature_name": "Clear Client Hints via Clear-Site-Data header",
+              "milestone": "117",
+              "push_date": "2023-09-06",
+              "chromestatus_url": "https://chromestatus.com/feature/5105030738214912",
+              "nature": "restrictive",
+              "reasoning": "This feature allows clearing client hints, potentially removing or limiting information that could be used for tracking."
+            },
+            {
+              "feature_name": "Media Queries: prefers-reduced-transparency feature",
+              "milestone": "118",
+              "push_date": "2023-10-05",
+              "chromestatus_url": "https://chromestatus.com/feature/5191066147356672",
+              "nature": "additive",
+              "reasoning": "This CSS feature introduces the prefers-reduced-transparency media query, which is related to the new client hint signal."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Device pixel ratio",
+          "change_type": "added",
+          "year": 2023,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Mouse-movement listener",
+          "change_type": "added",
+          "year": 2023,
+          "classification": "look_into",
+          "matched_features": [],
+          "rollback_evidence": {
+            "original_restriction": {
+              "feature_name": "Do not apply hover when mouse does not move",
+              "milestone": "77",
+              "push_date": "2019-09-10",
+              "chromestatus_url": "https://chromestatus.com/feature/6058736774807552",
+              "nature": "restrictive",
+              "reasoning": "Eliminates fake mouse events which could be used for tracking mouse movement.",
+              "lost_in_year": 2019
+            },
+            "confirmed_candidates": [],
+            "uncertain_candidates": [
+              "Generic Sensors WebDriver extension commands"
+            ],
+            "competing_additive_match": false
+          }
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Supported MIME types",
+          "change_type": "added",
+          "year": 2023,
+          "classification": "opportunistic_adoption",
+          "matched_features": [
+            {
+              "feature_name": "Media Queries: scripting feature",
+              "milestone": "120",
+              "push_date": "2023-11-29",
+              "chromestatus_url": "https://chromestatus.com/feature/5075009105559552",
+              "nature": "additive",
+              "reasoning": "Introducing the ability to query for scripting support might indirectly influence MIME types used or tracked."
+            },
+            {
+              "feature_name": "CSS \"update\" media feature",
+              "milestone": "113",
+              "push_date": "2023-04-26",
+              "chromestatus_url": "https://chromestatus.com/feature/5154424982339584",
+              "nature": "additive",
+              "reasoning": "Introducing a new media feature that distinguishes between different output types can affect MIME type handling."
+            }
+          ]
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Timezone (Intl API)",
+          "change_type": "added",
+          "year": 2023,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Touch points supported",
+          "change_type": "added",
+          "year": 2023,
+          "classification": "opportunistic_adoption",
+          "matched_features": [
+            {
+              "feature_name": "WebXR enabledFeatures attribute",
+              "milestone": "111",
+              "push_date": "2023-03-01",
+              "chromestatus_url": "https://chromestatus.com/feature/5082665189900288",
+              "nature": "additive",
+              "reasoning": "The WebXR enabledFeatures attribute can provide information on whether touch interaction is supported, indirectly affecting tracking signals."
+            }
+          ]
+        },
+        {
+          "category": "fingerprinting_vendor",
+          "signal_name": "Sardine",
+          "change_type": "added",
+          "year": 2023,
+          "classification": "fingerprint_vendor_script",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprinting_vendor",
+          "signal_name": "ThreatMetrix",
+          "change_type": "added",
+          "year": 2023,
+          "classification": "fingerprint_vendor_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "document.cookie=",
+          "change_type": "added",
+          "year": 2023,
+          "classification": "mixed_evidence",
+          "matched_features": [
+            {
+              "feature_name": "Storage Access API with Prompts",
+              "milestone": "117",
+              "push_date": "2023-09-06",
+              "chromestatus_url": "https://chromestatus.com/feature/5085655327047680",
+              "nature": "unknown",
+              "reasoning": "The Storage Access API with Prompts feature involves managing cookie access, which could plausibly affect the document.cookie signal, but the exact nature of the change (restrictive or additive) cannot be determined without more details."
+            },
+            {
+              "feature_name": "Clear-Site-Data header wildcard syntax",
+              "milestone": "117",
+              "push_date": "2023-09-06",
+              "chromestatus_url": "https://chromestatus.com/feature/5074132743487488",
+              "nature": "restrictive",
+              "reasoning": "The Clear-Site-Data header wildcard syntax allows websites to clear all storage, including cookies, which could result in the signal 'document.cookie=' being added as a site may need to re-set cookies after clearing them."
+            },
+            {
+              "feature_name": "Fetch: Headers.getSetCookie()",
+              "milestone": "113",
+              "push_date": "2023-04-26",
+              "chromestatus_url": "https://chromestatus.com/feature/5184534394437632",
+              "nature": "additive",
+              "reasoning": "The new Fetch: Headers.getSetCookie() feature allows retrieval of multiple Set-Cookie headers, which could impact how cookies are managed and accessed, potentially affecting website fingerprinting/tracking signals."
+            }
+          ]
+        },
+        {
+          "category": "tracking",
+          "signal_name": "mixpanel",
+          "change_type": "added",
+          "year": 2023,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "navigator.sendbeacon",
+          "change_type": "added",
+          "year": 2023,
+          "classification": "compensatory_adoption",
+          "matched_features": [
+            {
+              "feature_name": "Network State Partitioning",
+              "milestone": "114",
+              "push_date": "2023-05-24",
+              "chromestatus_url": "https://chromestatus.com/feature/6713488334389248",
+              "nature": "restrictive",
+              "reasoning": "The Network State Partitioning feature aims to protect against cross-site tracking, which might restrict the ability of websites to track users through side channels, including the use of the 'navigator.sendbeacon' signal for tracking purposes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "start_snapshot_date": "2024-01-15",
+      "end_snapshot_date": "2024-12-15",
+      "features_available": 245,
+      "changes": [
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Network connection type",
+          "change_type": "added",
+          "year": 2024,
+          "classification": "unlinked_change",
+          "matched_features": []
+        },
+        {
+          "category": "fingerprint_property",
+          "signal_name": "Touch points supported",
+          "change_type": "removed",
+          "year": 2024,
+          "classification": "linked_uncertain",
+          "matched_features": [
+            {
+              "feature_name": "PointerEvent.persistentDeviceId for Multi-Pen Inking",
+              "milestone": "128",
+              "push_date": "2024-08-14",
+              "chromestatus_url": "https://chromestatus.com/feature/5114132234240000",
+              "nature": "additive",
+              "reasoning": "Adds persistentDeviceId for multi-pen inking, which could potentially enhance tracking."
+            }
+          ]
+        },
+        {
+          "category": "fingerprinting_vendor",
+          "signal_name": "ThreatMetrix",
+          "change_type": "removed",
+          "year": 2024,
+          "classification": "fingerprint_vendor_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "doubleclick.net",
+          "change_type": "added",
+          "year": 2024,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "googletagmanager.com",
+          "change_type": "added",
+          "year": 2024,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "gtag(",
+          "change_type": "added",
+          "year": 2024,
+          "classification": "tracker_script",
+          "matched_features": []
+        },
+        {
+          "category": "tracking",
+          "signal_name": "localstorage.setitem",
+          "change_type": "added",
+          "year": 2024,
+          "classification": "opportunistic_adoption",
+          "matched_features": [
+            {
+              "feature_name": "Extending Storage Access API (SAA) to non-cookie storage",
+              "milestone": "125",
+              "push_date": "2024-05-08",
+              "chromestatus_url": "https://chromestatus.com/feature/5175585823522816",
+              "nature": "additive",
+              "reasoning": "The feature introduces the ability to access non-cookie storage like localStorage in a third-party context, which directly relates to the signal of adding 'localStorage.setItem'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

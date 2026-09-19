@@ -1,0 +1,344 @@
+timestamp,category,signal,source,script_url,saved_file
+20191216000917,fingerprint_property,Audio stack signature,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,Audio stack signature,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Audio stack signature,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20200115171144,fingerprint_property,Audio stack signature,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20191216000917,fingerprint_property,Automation/webdriver flag,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Automation/webdriver flag,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20160116012007,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_fe8114c49e32b9a6a4e8.js
+20160116012007,fingerprint_property,Browser language(s),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_bdbe099f0040ed797fcb.js
+20160116012007,fingerprint_property,Browser language(s),external,https://cdn.transifex.com/live.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_c9d5f5ee5bd8985fb078.js
+20161212180548,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_fe8114c49e32b9a6a4e8.js
+20161212180548,fingerprint_property,Browser language(s),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_bdbe099f0040ed797fcb.js
+20161212180548,fingerprint_property,Browser language(s),external,https://cdn.transifex.com/live.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_c9d5f5ee5bd8985fb078.js
+20170118231625,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_fe8114c49e32b9a6a4e8.js
+20170118231625,fingerprint_property,Browser language(s),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_bdbe099f0040ed797fcb.js
+20170118231625,fingerprint_property,Browser language(s),external,https://cdn.transifex.com/live.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_c9d5f5ee5bd8985fb078.js
+20191216000917,fingerprint_property,Browser language(s),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Browser language(s),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20160116012007,fingerprint_property,CPU core count,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_bdbe099f0040ed797fcb.js
+20161212180548,fingerprint_property,CPU core count,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_bdbe099f0040ed797fcb.js
+20170118231625,fingerprint_property,CPU core count,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,CPU core count,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,CPU core count,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20191216000917,fingerprint_property,Device memory (RAM),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Device memory (RAM),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20191216000917,fingerprint_property,Device pixel ratio,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,Device pixel ratio,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Device pixel ratio,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20200115171144,fingerprint_property,Device pixel ratio,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20201215221215,fingerprint_property,Device pixel ratio,external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_21a8ce8e37e370ae9828.js
+20201215221215,fingerprint_property,Device pixel ratio,external,https://www.Draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_abaf4d03c0a9c950eb03.js
+20210115230703,fingerprint_property,Device pixel ratio,external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_21a8ce8e37e370ae9828.js
+20210115230703,fingerprint_property,Device pixel ratio,external,https://www.draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_7a685bf4028fe75179cc.js
+20160116012007,fingerprint_property,Do-Not-Track flag,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_bdbe099f0040ed797fcb.js
+20161212180548,fingerprint_property,Do-Not-Track flag,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_bdbe099f0040ed797fcb.js
+20170118231625,fingerprint_property,Do-Not-Track flag,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,Do-Not-Track flag,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Do-Not-Track flag,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20241217185313,fingerprint_property,Do-Not-Track flag,external,https://consent.trustarc.com/notice?domain=draftkings.com&c=teconsent&js=nj&noticeType=bb&type=true&irmc=irmlink&pn=1&gtm=1&text=true,wayback_output/draftkings.com/external/232cf22c9e885f5b3bbe_a4e09f24bdb34e51c155.js
+20250116173424,fingerprint_property,Do-Not-Track flag,external,https://consent.trustarc.com/notice?domain=draftkings.com&c=teconsent&js=nj&noticeType=bb&type=true&irmc=irmlink&pn=1&gtm=1&text=true,wayback_output/draftkings.com/external/f450508faacd158fd4f5_a4e09f24bdb34e51c155.js
+20160116012007,fingerprint_property,Geolocation (GPS/network),external,https://www.draftkings.com/_assets/js/modernizer/modernizr.js?hash=9497772caa897a857c1971d8b735be6a&revision=914,wayback_output/draftkings.com/external/21bf3442df17de54e661_befddb436b94cce8d240.js
+20160116012007,fingerprint_property,Geolocation (GPS/network),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_bdbe099f0040ed797fcb.js
+20161212180548,fingerprint_property,Geolocation (GPS/network),external,https://www.draftkings.com/_assets/js/modernizer/modernizr.js?hash=9497772caa897a857c1971d8b735be6a&revision=1193,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_e93a34bf01df8fea384b.js
+20161212180548,fingerprint_property,Geolocation (GPS/network),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_bdbe099f0040ed797fcb.js
+20170118231625,fingerprint_property,Geolocation (GPS/network),external,https://www.draftkings.com/_assets/js/modernizer/modernizr.js?hash=9497772caa897a857c1971d8b735be6a&revision=1208,wayback_output/draftkings.com/external/f690e144e44a422848ef_80d664528cd3fd4bb3bd.js
+20170118231625,fingerprint_property,Geolocation (GPS/network),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,Geolocation (GPS/network),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20200115171144,fingerprint_property,Geolocation (GPS/network),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20160116012007,fingerprint_property,Installed browser plugins,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_bdbe099f0040ed797fcb.js
+20161212180548,fingerprint_property,Installed browser plugins,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_bdbe099f0040ed797fcb.js
+20170118231625,fingerprint_property,Installed browser plugins,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,Installed browser plugins,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,Installed browser plugins,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Installed browser plugins,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20200115171144,fingerprint_property,Installed browser plugins,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20161212180548,fingerprint_property,Keystroke-timing listener,external,https://cdn.transifex.com/live.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_c9d5f5ee5bd8985fb078.js
+20170118231625,fingerprint_property,Keystroke-timing listener,external,https://cdn.transifex.com/live.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_c9d5f5ee5bd8985fb078.js
+20180117023816,fingerprint_property,Keystroke-timing listener,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1401,wayback_output/draftkings.com/external/486105a0a767e28fcba2_fba6f2ce2576ae22675d.js
+20181215214203,fingerprint_property,Keystroke-timing listener,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1556,wayback_output/draftkings.com/external/5b6ab0ee335bc1e2a8da_b30057a66a5204741926.js
+20191216000917,fingerprint_property,Keystroke-timing listener,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Keystroke-timing listener,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20191216000917,fingerprint_property,Media device enumeration (camera/mic),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Media device enumeration (camera/mic),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20201215221215,fingerprint_property,Mouse-movement listener,external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_21a8ce8e37e370ae9828.js
+20201215221215,fingerprint_property,Mouse-movement listener,external,https://www.Draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_abaf4d03c0a9c950eb03.js
+20210115230703,fingerprint_property,Mouse-movement listener,external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_21a8ce8e37e370ae9828.js
+20210115230703,fingerprint_property,Mouse-movement listener,external,https://www.draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_7a685bf4028fe75179cc.js
+20191216000917,fingerprint_property,Network connection type,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20200115171144,fingerprint_property,Network connection type,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20160116012007,fingerprint_property,OS platform string,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_bdbe099f0040ed797fcb.js
+20161212180548,fingerprint_property,OS platform string,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_bdbe099f0040ed797fcb.js
+20170118231625,fingerprint_property,OS platform string,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,OS platform string,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,OS platform string,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20201215221215,fingerprint_property,OS platform string,external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_21a8ce8e37e370ae9828.js
+20201215221215,fingerprint_property,OS platform string,external,https://www.Draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_abaf4d03c0a9c950eb03.js
+20210115230703,fingerprint_property,OS platform string,external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_21a8ce8e37e370ae9828.js
+20210115230703,fingerprint_property,OS platform string,external,https://www.draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_7a685bf4028fe75179cc.js
+20211215232538,fingerprint_property,OS platform string,external,https://www.draftkings.com/landingpages/59434de4d610f21c3a8964b0b0f0c064af47a829-d7ea7f4bf9efc57c7ae9.js,wayback_output/draftkings.com/external/621869e3d45a101a29cc_c1c589c15f3538ba5da0.js
+20220115223008,fingerprint_property,OS platform string,external,https://www.draftkings.com/landingpages/59434de4d610f21c3a8964b0b0f0c064af47a829-d7ea7f4bf9efc57c7ae9.js,wayback_output/draftkings.com/external/6da736c578bee40dd232_c1c589c15f3538ba5da0.js
+20221215214727,fingerprint_property,OS platform string,external,https://www.draftkings.com/landingpages/eee92c7e0c3fcfd86eba0dc874b5a08fa3cccb5e-56f0028e7c2ce409d022.js,wayback_output/draftkings.com/external/f3b1032a5229ae10bf07_7b0240f9e2d476a4335b.js
+20230116012146,fingerprint_property,OS platform string,external,https://www.draftkings.com/landingpages/eee92c7e0c3fcfd86eba0dc874b5a08fa3cccb5e-56f0028e7c2ce409d022.js,wayback_output/draftkings.com/external/77d090f1506120682fa8_7b0240f9e2d476a4335b.js
+20191216000917,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20200115171144,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20160116012007,fingerprint_property,Screen color depth,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_bdbe099f0040ed797fcb.js
+20161212180548,fingerprint_property,Screen color depth,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_bdbe099f0040ed797fcb.js
+20170118231625,fingerprint_property,Screen color depth,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,Screen color depth,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,Screen color depth,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Screen color depth,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20200115171144,fingerprint_property,Screen color depth,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20160116012007,fingerprint_property,Screen resolution,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_bdbe099f0040ed797fcb.js
+20161212180548,fingerprint_property,Screen resolution,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_bdbe099f0040ed797fcb.js
+20170118231625,fingerprint_property,Screen resolution,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_bdbe099f0040ed797fcb.js
+20190116073439,fingerprint_property,Screen resolution,external,https://connect.facebook.net/en_US/sdk.js,wayback_output/draftkings.com/external/3d6c8ed4fdd3ffded5c0_e8277492766d66add4e4.js
+20191216000917,fingerprint_property,Screen resolution,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,Screen resolution,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Screen resolution,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20200115171144,fingerprint_property,Screen resolution,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20201215221215,fingerprint_property,Screen resolution,external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_21a8ce8e37e370ae9828.js
+20201215221215,fingerprint_property,Screen resolution,external,https://www.Draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_abaf4d03c0a9c950eb03.js
+20210115230703,fingerprint_property,Screen resolution,external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_21a8ce8e37e370ae9828.js
+20210115230703,fingerprint_property,Screen resolution,external,https://www.draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_7a685bf4028fe75179cc.js
+20211215232538,fingerprint_property,Screen resolution,external,https://www.draftkings.com/landingpages/59434de4d610f21c3a8964b0b0f0c064af47a829-d7ea7f4bf9efc57c7ae9.js,wayback_output/draftkings.com/external/621869e3d45a101a29cc_c1c589c15f3538ba5da0.js
+20220115223008,fingerprint_property,Screen resolution,external,https://www.draftkings.com/landingpages/59434de4d610f21c3a8964b0b0f0c064af47a829-d7ea7f4bf9efc57c7ae9.js,wayback_output/draftkings.com/external/6da736c578bee40dd232_c1c589c15f3538ba5da0.js
+20221215214727,fingerprint_property,Screen resolution,external,https://www.draftkings.com/landingpages/eee92c7e0c3fcfd86eba0dc874b5a08fa3cccb5e-56f0028e7c2ce409d022.js,wayback_output/draftkings.com/external/f3b1032a5229ae10bf07_7b0240f9e2d476a4335b.js
+20230116012146,fingerprint_property,Screen resolution,external,https://www.draftkings.com/landingpages/eee92c7e0c3fcfd86eba0dc874b5a08fa3cccb5e-56f0028e7c2ce409d022.js,wayback_output/draftkings.com/external/77d090f1506120682fa8_7b0240f9e2d476a4335b.js
+20160116012007,fingerprint_property,Supported MIME types,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,System font enumeration (probe-list side channel),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,System font enumeration (probe-list side channel),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20171211133622,fingerprint_property,Timezone (Intl API),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1385,wayback_output/draftkings.com/external/86b9a96e1a44888546a0_657bc48e17d6e90f978c.js
+20180117023816,fingerprint_property,Timezone (Intl API),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1401,wayback_output/draftkings.com/external/486105a0a767e28fcba2_fba6f2ce2576ae22675d.js
+20181215214203,fingerprint_property,Timezone (Intl API),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1556,wayback_output/draftkings.com/external/5b6ab0ee335bc1e2a8da_b30057a66a5204741926.js
+20181215214203,fingerprint_property,Timezone (Intl API),external,https://www.draftkings.com/dkjs/header/v1/web/header.0df22677d12937aa862d.js,wayback_output/draftkings.com/external/5b6ab0ee335bc1e2a8da_585e5d007cbb1a695775.js
+20190116073439,fingerprint_property,Timezone (Intl API),external,https://www.draftkings.com/dkjs/header/v1/web/header.56d1da8f3d2dab829984.js,wayback_output/draftkings.com/external/3d6c8ed4fdd3ffded5c0_cddc6257a0bc65560ddb.js
+20191216000917,fingerprint_property,Timezone (Intl API),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,Timezone (Intl API),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20191216000917,fingerprint_property,Timezone (Intl API),external,https://www.draftkings.com/dkjs/header/v1/web/header.1bd7126514f222bd4bf9.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_2196cf3b375c5f35eda8.js
+20200115171144,fingerprint_property,Timezone (Intl API),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20200115171144,fingerprint_property,Timezone (Intl API),external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20200115171144,fingerprint_property,Timezone (Intl API),external,https://www.draftkings.com/dkjs/header/v1/web/header.8f6b35010704804fce2f.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_e6ef8ff0a8b4eef20fef.js
+20201215221215,fingerprint_property,Timezone (Intl API),external,https://www.Draftkings.com/landingpages/19893ed7-41dce92d44b4f8d0aa19.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_0f9f8a165e08a8a0c259.js
+20210115230703,fingerprint_property,Timezone (Intl API),external,https://www.draftkings.com/landingpages/19893ed7-41dce92d44b4f8d0aa19.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_d41f8adf360771190e1d.js
+20191216000917,fingerprint_property,Touch points supported,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,Touch points supported,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Touch points supported,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20200115171144,fingerprint_property,Touch points supported,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20201215221215,fingerprint_property,Touch points supported,external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_21a8ce8e37e370ae9828.js
+20201215221215,fingerprint_property,Touch points supported,external,https://www.Draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_abaf4d03c0a9c950eb03.js
+20210115230703,fingerprint_property,Touch points supported,external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_21a8ce8e37e370ae9828.js
+20210115230703,fingerprint_property,Touch points supported,external,https://www.draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_7a685bf4028fe75179cc.js
+20171211133622,fingerprint_property,Touch/scroll listener,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1385,wayback_output/draftkings.com/external/86b9a96e1a44888546a0_657bc48e17d6e90f978c.js
+20180117023816,fingerprint_property,Touch/scroll listener,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1401,wayback_output/draftkings.com/external/486105a0a767e28fcba2_fba6f2ce2576ae22675d.js
+20181215214203,fingerprint_property,Touch/scroll listener,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1556,wayback_output/draftkings.com/external/5b6ab0ee335bc1e2a8da_b30057a66a5204741926.js
+20191216000917,fingerprint_property,Touch/scroll listener,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,Touch/scroll listener,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20201215221215,fingerprint_property,Touch/scroll listener,external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_21a8ce8e37e370ae9828.js
+20201215221215,fingerprint_property,Touch/scroll listener,external,https://www.Draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_abaf4d03c0a9c950eb03.js
+20201215221215,fingerprint_property,Touch/scroll listener,external,https://www.Draftkings.com/landingpages/component---src-templates-dti-page-js-f7e51b60ffeb58f86bea.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_70cbe349a5bd404a1668.js
+20210115230703,fingerprint_property,Touch/scroll listener,external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_21a8ce8e37e370ae9828.js
+20210115230703,fingerprint_property,Touch/scroll listener,external,https://www.draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_7a685bf4028fe75179cc.js
+20210115230703,fingerprint_property,Touch/scroll listener,external,https://www.draftkings.com/landingpages/component---src-templates-dti-page-js-32b4582981665613435b.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_8e55f7538bae602a226b.js
+20211215232538,fingerprint_property,Touch/scroll listener,external,https://www.draftkings.com/landingpages/59434de4d610f21c3a8964b0b0f0c064af47a829-d7ea7f4bf9efc57c7ae9.js,wayback_output/draftkings.com/external/621869e3d45a101a29cc_c1c589c15f3538ba5da0.js
+20220115223008,fingerprint_property,Touch/scroll listener,external,https://www.draftkings.com/landingpages/59434de4d610f21c3a8964b0b0f0c064af47a829-d7ea7f4bf9efc57c7ae9.js,wayback_output/draftkings.com/external/6da736c578bee40dd232_c1c589c15f3538ba5da0.js
+20221215214727,fingerprint_property,Touch/scroll listener,external,https://www.draftkings.com/landingpages/eee92c7e0c3fcfd86eba0dc874b5a08fa3cccb5e-56f0028e7c2ce409d022.js,wayback_output/draftkings.com/external/f3b1032a5229ae10bf07_7b0240f9e2d476a4335b.js
+20230116012146,fingerprint_property,Touch/scroll listener,external,https://www.draftkings.com/landingpages/eee92c7e0c3fcfd86eba0dc874b5a08fa3cccb5e-56f0028e7c2ce409d022.js,wayback_output/draftkings.com/external/77d090f1506120682fa8_7b0240f9e2d476a4335b.js
+20191216000917,fingerprint_property,WebGL renderer/vendor string,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,WebGL renderer/vendor string,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprint_property,WebGL renderer/vendor string,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20200115171144,fingerprint_property,WebGL renderer/vendor string,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20160116012007,fingerprint_property,WebRTC local IP (ICE candidates),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_bdbe099f0040ed797fcb.js
+20161212180548,fingerprint_property,WebRTC local IP (ICE candidates),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_bdbe099f0040ed797fcb.js
+20170118231625,fingerprint_property,WebRTC local IP (ICE candidates),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_bdbe099f0040ed797fcb.js
+20191216000917,fingerprint_property,WebRTC local IP (ICE candidates),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20200115171144,fingerprint_property,WebRTC local IP (ICE candidates),external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20191216000917,fingerprinting_vendor,FingerprintJS,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprinting_vendor,FingerprintJS,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20201215221215,fingerprinting_vendor,Rollbar (error monitoring),external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_21a8ce8e37e370ae9828.js
+20201215221215,fingerprinting_vendor,Rollbar (error monitoring),external,https://www.Draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_abaf4d03c0a9c950eb03.js
+20210115230703,fingerprinting_vendor,Rollbar (error monitoring),external,https://unpkg.com/swiper@5.3.7/js/swiper.min.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_21a8ce8e37e370ae9828.js
+20210115230703,fingerprinting_vendor,Rollbar (error monitoring),external,https://www.draftkings.com/landingpages/a4c92b5b-b6f9af961d66a1566721.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_7a685bf4028fe75179cc.js
+20160116012007,fingerprinting_vendor,ThreatMetrix,html,,wayback_output/draftkings.com/html/21bf3442df17de54e661.html
+20160116012007,fingerprinting_vendor,ThreatMetrix,inline,,wayback_output/draftkings.com/inline/21bf3442df17de54e661_014_b81ccf4fa50f8d7b1e58.js
+20161212180548,fingerprinting_vendor,ThreatMetrix,html,,wayback_output/draftkings.com/html/32e39aa69bfb37c04db6.html
+20161212180548,fingerprinting_vendor,ThreatMetrix,inline,,wayback_output/draftkings.com/inline/32e39aa69bfb37c04db6_012_72ced7a9f06a9ab015da.js
+20170118231625,fingerprinting_vendor,ThreatMetrix,html,,wayback_output/draftkings.com/html/f690e144e44a422848ef.html
+20170118231625,fingerprinting_vendor,ThreatMetrix,inline,,wayback_output/draftkings.com/inline/f690e144e44a422848ef_012_72ced7a9f06a9ab015da.js
+20181215214203,fingerprinting_vendor,ThreatMetrix,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1556,wayback_output/draftkings.com/external/5b6ab0ee335bc1e2a8da_b30057a66a5204741926.js
+20191216000917,fingerprinting_vendor,ThreatMetrix,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,fingerprinting_vendor,ThreatMetrix,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20160116012007,tracking,_gaq,html,,wayback_output/draftkings.com/html/21bf3442df17de54e661.html
+20160116012007,tracking,_gaq,inline,,wayback_output/draftkings.com/inline/21bf3442df17de54e661_002_8dd923d2f162586d425b.js
+20160116012007,tracking,_gaq,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_fe8114c49e32b9a6a4e8.js
+20161212180548,tracking,_gaq,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_fe8114c49e32b9a6a4e8.js
+20170118231625,tracking,_gaq,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_fe8114c49e32b9a6a4e8.js
+20160116012007,tracking,chartbeat,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_fe8114c49e32b9a6a4e8.js
+20161212180548,tracking,chartbeat,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_fe8114c49e32b9a6a4e8.js
+20170118231625,tracking,chartbeat,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_fe8114c49e32b9a6a4e8.js
+20160116012007,tracking,comscore,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_fe8114c49e32b9a6a4e8.js
+20161212180548,tracking,comscore,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_fe8114c49e32b9a6a4e8.js
+20170118231625,tracking,comscore,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_fe8114c49e32b9a6a4e8.js
+20160116012007,tracking,datalayer,html,,wayback_output/draftkings.com/html/21bf3442df17de54e661.html
+20160116012007,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/21bf3442df17de54e661_004_6390ba86d53c4a5eb0e3.js
+20160116012007,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/21bf3442df17de54e661_005_89c3276cbd4b1264a311.js
+20160116012007,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/21bf3442df17de54e661_006_14626e87349cff43d3b8.js
+20161212180548,tracking,datalayer,html,,wayback_output/draftkings.com/html/32e39aa69bfb37c04db6.html
+20161212180548,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/32e39aa69bfb37c04db6_004_77993e7b5ce6e3cf13b0.js
+20161212180548,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/32e39aa69bfb37c04db6_005_73f679f12f40caf7f2f4.js
+20161212180548,tracking,datalayer,external,https://www.draftkings.com/_assets/js/gtm-pixel.js?hash=0f65ce16088dd220b96adf80ae5be0a4&revision=1193,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_da98900a0cd02374ca6b.js
+20170118231625,tracking,datalayer,html,,wayback_output/draftkings.com/html/f690e144e44a422848ef.html
+20170118231625,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/f690e144e44a422848ef_004_77993e7b5ce6e3cf13b0.js
+20170118231625,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/f690e144e44a422848ef_005_73f679f12f40caf7f2f4.js
+20170118231625,tracking,datalayer,external,https://www.draftkings.com/_assets/js/gtm-pixel.js?hash=0f65ce16088dd220b96adf80ae5be0a4&revision=1208,wayback_output/draftkings.com/external/f690e144e44a422848ef_c5d35759bb02628a621b.js
+20171211133622,tracking,datalayer,html,,wayback_output/draftkings.com/html/86b9a96e1a44888546a0.html
+20171211133622,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/86b9a96e1a44888546a0_000_6f084ffe2362864ca1cc.js
+20171211133622,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/86b9a96e1a44888546a0_003_73f679f12f40caf7f2f4.js
+20171211133622,tracking,datalayer,external,https://www.draftkings.com/_assets/js/gtm-pixel.js?hash=0f65ce16088dd220b96adf80ae5be0a4&revision=1385,wayback_output/draftkings.com/external/86b9a96e1a44888546a0_8558903d8fff839d7aa7.js
+20171211133622,tracking,datalayer,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1385,wayback_output/draftkings.com/external/86b9a96e1a44888546a0_657bc48e17d6e90f978c.js
+20180117023816,tracking,datalayer,html,,wayback_output/draftkings.com/html/486105a0a767e28fcba2.html
+20180117023816,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/486105a0a767e28fcba2_000_c73dc20c157b36dde5e7.js
+20180117023816,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/486105a0a767e28fcba2_003_73f679f12f40caf7f2f4.js
+20180117023816,tracking,datalayer,external,https://www.draftkings.com/_static/_assets/js/gtm-pixel.js?hash=0f65ce16088dd220b96adf80ae5be0a4&revision=1401,wayback_output/draftkings.com/external/486105a0a767e28fcba2_3bcb81b6c835f0f1e76e.js
+20180117023816,tracking,datalayer,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1401,wayback_output/draftkings.com/external/486105a0a767e28fcba2_fba6f2ce2576ae22675d.js
+20181215214203,tracking,datalayer,html,,wayback_output/draftkings.com/html/5b6ab0ee335bc1e2a8da.html
+20181215214203,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/5b6ab0ee335bc1e2a8da_000_1ec7046beeb0d13f2153.js
+20181215214203,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/5b6ab0ee335bc1e2a8da_005_73f679f12f40caf7f2f4.js
+20181215214203,tracking,datalayer,external,https://www.draftkings.com/_static/_assets/js/gtm-pixel.js?hash=0f65ce16088dd220b96adf80ae5be0a4&revision=1556,wayback_output/draftkings.com/external/5b6ab0ee335bc1e2a8da_58584de008ccfb96543a.js
+20181215214203,tracking,datalayer,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1556,wayback_output/draftkings.com/external/5b6ab0ee335bc1e2a8da_b30057a66a5204741926.js
+20190116073439,tracking,datalayer,html,,wayback_output/draftkings.com/html/3d6c8ed4fdd3ffded5c0.html
+20190116073439,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/3d6c8ed4fdd3ffded5c0_000_5b357fce0523e7c88e93.js
+20190116073439,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/3d6c8ed4fdd3ffded5c0_005_73f679f12f40caf7f2f4.js
+20190116073439,tracking,datalayer,external,https://www.draftkings.com/_static/_assets/js/gtm-pixel.js?hash=0f65ce16088dd220b96adf80ae5be0a4&revision=1565,wayback_output/draftkings.com/external/3d6c8ed4fdd3ffded5c0_87622801facd6af5e45e.js
+20191216000917,tracking,datalayer,html,,wayback_output/draftkings.com/html/26d547623e6dedad9c2f.html
+20191216000917,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/26d547623e6dedad9c2f_000_bb33d35aa34ebcf54cfa.js
+20191216000917,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/26d547623e6dedad9c2f_005_73f679f12f40caf7f2f4.js
+20191216000917,tracking,datalayer,external,https://www.draftkings.com/_static/_assets/js/gtm-pixel.js?hash=0c0f29a3f5c18cbafe04a1140042076b&revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_1ab50c5b06a2c4babdc6.js
+20191216000917,tracking,datalayer,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,tracking,datalayer,html,,wayback_output/draftkings.com/html/40939cd55343bb98f174.html
+20200115171144,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/40939cd55343bb98f174_000_bb33d35aa34ebcf54cfa.js
+20200115171144,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/40939cd55343bb98f174_005_73f679f12f40caf7f2f4.js
+20200115171144,tracking,datalayer,external,https://www.draftkings.com/_static/_assets/js/gtm-pixel.js?hash=0c0f29a3f5c18cbafe04a1140042076b&revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_833ef1bb84d6a677b9c1.js
+20200115171144,tracking,datalayer,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20201215221215,tracking,datalayer,html,,wayback_output/draftkings.com/html/c9e9476c8bb6ebb8da1b.html
+20201215221215,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/c9e9476c8bb6ebb8da1b_000_9645fb761b0903f8b71d.js
+20210115230703,tracking,datalayer,html,,wayback_output/draftkings.com/html/471645e8f6ec0185768f.html
+20210115230703,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/471645e8f6ec0185768f_000_9645fb761b0903f8b71d.js
+20211215232538,tracking,datalayer,html,,wayback_output/draftkings.com/html/621869e3d45a101a29cc.html
+20211215232538,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/621869e3d45a101a29cc_000_9645fb761b0903f8b71d.js
+20220115223008,tracking,datalayer,html,,wayback_output/draftkings.com/html/6da736c578bee40dd232.html
+20220115223008,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/6da736c578bee40dd232_000_9645fb761b0903f8b71d.js
+20221215214727,tracking,datalayer,html,,wayback_output/draftkings.com/html/f3b1032a5229ae10bf07.html
+20221215214727,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/f3b1032a5229ae10bf07_001_ebf4697dcc78b56c6d28.js
+20230116012146,tracking,datalayer,html,,wayback_output/draftkings.com/html/77d090f1506120682fa8.html
+20230116012146,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/77d090f1506120682fa8_001_ebf4697dcc78b56c6d28.js
+20231216000032,tracking,datalayer,html,,wayback_output/draftkings.com/html/69a835079f6d89afbe8c.html
+20231216000032,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/69a835079f6d89afbe8c_001_675a88bc2fdcc829c1e0.js
+20240116025404,tracking,datalayer,html,,wayback_output/draftkings.com/html/684478b428a37824997d.html
+20240116025404,tracking,datalayer,inline,,wayback_output/draftkings.com/inline/684478b428a37824997d_001_675a88bc2fdcc829c1e0.js
+20241217185313,tracking,datalayer,external,https://www.draftkings.com/landingpages-public-assets/scripts/google-tag-manager.js,wayback_output/draftkings.com/external/232cf22c9e885f5b3bbe_de06fa2de2efecd5d37b.js
+20250116173424,tracking,datalayer,external,https://www.draftkings.com/landingpages-public-assets/scripts/google-tag-manager.js,wayback_output/draftkings.com/external/f450508faacd158fd4f5_de06fa2de2efecd5d37b.js
+20160116012007,tracking,document.cookie=,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_fe8114c49e32b9a6a4e8.js
+20160116012007,tracking,document.cookie=,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_bdbe099f0040ed797fcb.js
+20160116012007,tracking,document.cookie=,external,https://cdn.transifex.com/live.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_c9d5f5ee5bd8985fb078.js
+20161212180548,tracking,document.cookie=,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_fe8114c49e32b9a6a4e8.js
+20161212180548,tracking,document.cookie=,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_bdbe099f0040ed797fcb.js
+20161212180548,tracking,document.cookie=,external,https://cdn.transifex.com/live.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_c9d5f5ee5bd8985fb078.js
+20161212180548,tracking,document.cookie=,external,https://d3oztknnwfahr3.cloudfront.net/dkjs2/app.js?revision=1193,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_c845153eb05f6b4f9d6d.js
+20170118231625,tracking,document.cookie=,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_fe8114c49e32b9a6a4e8.js
+20170118231625,tracking,document.cookie=,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_bdbe099f0040ed797fcb.js
+20170118231625,tracking,document.cookie=,external,https://cdn.transifex.com/live.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_c9d5f5ee5bd8985fb078.js
+20170118231625,tracking,document.cookie=,external,https://d3oztknnwfahr3.cloudfront.net/dkjs2/app.js?revision=1208,wayback_output/draftkings.com/external/f690e144e44a422848ef_595a552ac9b470e751a4.js
+20171211133622,tracking,document.cookie=,external,https://www.draftkings.com/_assets/js/jquery/jquery.cookie.js,wayback_output/draftkings.com/external/86b9a96e1a44888546a0_10480044b76eb446dba2.js
+20171211133622,tracking,document.cookie=,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1385,wayback_output/draftkings.com/external/86b9a96e1a44888546a0_657bc48e17d6e90f978c.js
+20180117023816,tracking,document.cookie=,external,https://www.draftkings.com/_assets/js/jquery/jquery.cookie.js,wayback_output/draftkings.com/external/486105a0a767e28fcba2_10480044b76eb446dba2.js
+20180117023816,tracking,document.cookie=,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1401,wayback_output/draftkings.com/external/486105a0a767e28fcba2_fba6f2ce2576ae22675d.js
+20181215214203,tracking,document.cookie=,external,https://www.draftkings.com/_assets/js/jquery/jquery.cookie.js,wayback_output/draftkings.com/external/5b6ab0ee335bc1e2a8da_10480044b76eb446dba2.js
+20181215214203,tracking,document.cookie=,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1556,wayback_output/draftkings.com/external/5b6ab0ee335bc1e2a8da_b30057a66a5204741926.js
+20181215214203,tracking,document.cookie=,external,https://www.draftkings.com/dkjs/header/v1/web/header.0df22677d12937aa862d.js,wayback_output/draftkings.com/external/5b6ab0ee335bc1e2a8da_585e5d007cbb1a695775.js
+20190116073439,tracking,document.cookie=,external,https://www.draftkings.com/_assets/js/jquery/jquery.cookie.js,wayback_output/draftkings.com/external/3d6c8ed4fdd3ffded5c0_10480044b76eb446dba2.js
+20190116073439,tracking,document.cookie=,external,https://www.draftkings.com/dkjs/header/v1/web/header.56d1da8f3d2dab829984.js,wayback_output/draftkings.com/external/3d6c8ed4fdd3ffded5c0_cddc6257a0bc65560ddb.js
+20190116073439,tracking,document.cookie=,external,https://connect.facebook.net/en_US/sdk.js,wayback_output/draftkings.com/external/3d6c8ed4fdd3ffded5c0_e8277492766d66add4e4.js
+20191216000917,tracking,document.cookie=,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20191216000917,tracking,document.cookie=,external,https://www.draftkings.com/_assets/js/jquery/jquery.cookie.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_10480044b76eb446dba2.js
+20191216000917,tracking,document.cookie=,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20191216000917,tracking,document.cookie=,external,https://www.draftkings.com/dkjs/header/v1/web/header.1bd7126514f222bd4bf9.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_2196cf3b375c5f35eda8.js
+20200115171144,tracking,document.cookie=,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20200115171144,tracking,document.cookie=,external,https://www.draftkings.com/_assets/js/jquery/jquery.cookie.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_10480044b76eb446dba2.js
+20200115171144,tracking,document.cookie=,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20200115171144,tracking,document.cookie=,external,https://www.draftkings.com/dkjs/header/v1/web/header.8f6b35010704804fce2f.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_e6ef8ff0a8b4eef20fef.js
+20201215221215,tracking,document.cookie=,external,https://www.Draftkings.com/landingpages/19893ed7-41dce92d44b4f8d0aa19.js,wayback_output/draftkings.com/external/c9e9476c8bb6ebb8da1b_0f9f8a165e08a8a0c259.js
+20210115230703,tracking,document.cookie=,external,https://www.draftkings.com/landingpages/19893ed7-41dce92d44b4f8d0aa19.js,wayback_output/draftkings.com/external/471645e8f6ec0185768f_d41f8adf360771190e1d.js
+20241217185313,tracking,document.cookie=,external,https://consent.trustarc.com/notice?domain=draftkings.com&c=teconsent&js=nj&noticeType=bb&type=true&irmc=irmlink&pn=1&gtm=1&text=true,wayback_output/draftkings.com/external/232cf22c9e885f5b3bbe_a4e09f24bdb34e51c155.js
+20250116173424,tracking,document.cookie=,external,https://consent.trustarc.com/notice?domain=draftkings.com&c=teconsent&js=nj&noticeType=bb&type=true&irmc=irmlink&pn=1&gtm=1&text=true,wayback_output/draftkings.com/external/f450508faacd158fd4f5_a4e09f24bdb34e51c155.js
+20190116073439,tracking,fbevents,external,https://connect.facebook.net/en_US/sdk.js,wayback_output/draftkings.com/external/3d6c8ed4fdd3ffded5c0_e8277492766d66add4e4.js
+20160116012007,tracking,google-analytics.com,html,,wayback_output/draftkings.com/html/21bf3442df17de54e661.html
+20160116012007,tracking,google-analytics.com,inline,,wayback_output/draftkings.com/inline/21bf3442df17de54e661_002_8dd923d2f162586d425b.js
+20160116012007,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/21bf3442df17de54e661.html
+20160116012007,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/21bf3442df17de54e661_006_14626e87349cff43d3b8.js
+20161212180548,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/32e39aa69bfb37c04db6.html
+20161212180548,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/32e39aa69bfb37c04db6_005_73f679f12f40caf7f2f4.js
+20170118231625,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/f690e144e44a422848ef.html
+20170118231625,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/f690e144e44a422848ef_005_73f679f12f40caf7f2f4.js
+20171211133622,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/86b9a96e1a44888546a0.html
+20171211133622,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/86b9a96e1a44888546a0_003_73f679f12f40caf7f2f4.js
+20180117023816,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/486105a0a767e28fcba2.html
+20180117023816,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/486105a0a767e28fcba2_003_73f679f12f40caf7f2f4.js
+20181215214203,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/5b6ab0ee335bc1e2a8da.html
+20181215214203,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/5b6ab0ee335bc1e2a8da_005_73f679f12f40caf7f2f4.js
+20190116073439,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/3d6c8ed4fdd3ffded5c0.html
+20190116073439,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/3d6c8ed4fdd3ffded5c0_005_73f679f12f40caf7f2f4.js
+20191216000917,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/26d547623e6dedad9c2f.html
+20191216000917,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/26d547623e6dedad9c2f_005_73f679f12f40caf7f2f4.js
+20200115171144,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/40939cd55343bb98f174.html
+20200115171144,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/40939cd55343bb98f174_005_73f679f12f40caf7f2f4.js
+20201215221215,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/c9e9476c8bb6ebb8da1b.html
+20201215221215,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/c9e9476c8bb6ebb8da1b_000_9645fb761b0903f8b71d.js
+20210115230703,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/471645e8f6ec0185768f.html
+20210115230703,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/471645e8f6ec0185768f_000_9645fb761b0903f8b71d.js
+20211215232538,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/621869e3d45a101a29cc.html
+20211215232538,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/621869e3d45a101a29cc_000_9645fb761b0903f8b71d.js
+20220115223008,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/6da736c578bee40dd232.html
+20220115223008,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/6da736c578bee40dd232_000_9645fb761b0903f8b71d.js
+20221215214727,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/f3b1032a5229ae10bf07.html
+20221215214727,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/f3b1032a5229ae10bf07_001_ebf4697dcc78b56c6d28.js
+20230116012146,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/77d090f1506120682fa8.html
+20230116012146,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/77d090f1506120682fa8_001_ebf4697dcc78b56c6d28.js
+20231216000032,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/69a835079f6d89afbe8c.html
+20231216000032,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/69a835079f6d89afbe8c_001_675a88bc2fdcc829c1e0.js
+20240116025404,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/684478b428a37824997d.html
+20240116025404,tracking,googletagmanager.com,inline,,wayback_output/draftkings.com/inline/684478b428a37824997d_001_675a88bc2fdcc829c1e0.js
+20241217185313,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/232cf22c9e885f5b3bbe.html
+20241217185313,tracking,googletagmanager.com,external,https://www.draftkings.com/landingpages-public-assets/scripts/google-tag-manager.js,wayback_output/draftkings.com/external/232cf22c9e885f5b3bbe_de06fa2de2efecd5d37b.js
+20250116173424,tracking,googletagmanager.com,html,,wayback_output/draftkings.com/html/f450508faacd158fd4f5.html
+20250116173424,tracking,googletagmanager.com,external,https://www.draftkings.com/landingpages-public-assets/scripts/google-tag-manager.js,wayback_output/draftkings.com/external/f450508faacd158fd4f5_de06fa2de2efecd5d37b.js
+20160116012007,tracking,localstorage.setitem,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_bdbe099f0040ed797fcb.js
+20160116012007,tracking,localstorage.setitem,external,https://cdn.transifex.com/live.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_c9d5f5ee5bd8985fb078.js
+20161212180548,tracking,localstorage.setitem,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_bdbe099f0040ed797fcb.js
+20161212180548,tracking,localstorage.setitem,external,https://cdn.transifex.com/live.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_c9d5f5ee5bd8985fb078.js
+20161212180548,tracking,localstorage.setitem,external,https://d3oztknnwfahr3.cloudfront.net/dkjs2/app.js?revision=1193,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_c845153eb05f6b4f9d6d.js
+20170118231625,tracking,localstorage.setitem,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_bdbe099f0040ed797fcb.js
+20170118231625,tracking,localstorage.setitem,external,https://cdn.transifex.com/live.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_c9d5f5ee5bd8985fb078.js
+20170118231625,tracking,localstorage.setitem,external,https://d3oztknnwfahr3.cloudfront.net/dkjs2/app.js?revision=1208,wayback_output/draftkings.com/external/f690e144e44a422848ef_595a552ac9b470e751a4.js
+20171211133622,tracking,localstorage.setitem,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1385,wayback_output/draftkings.com/external/86b9a96e1a44888546a0_657bc48e17d6e90f978c.js
+20171211133622,tracking,localstorage.setitem,external,https://www.draftkings.com/_assets/js/notifications.js?hash=e1feeeb1bad6d1d0d9bd0f5e6da6f6eb&revision=1385,wayback_output/draftkings.com/external/86b9a96e1a44888546a0_1fc46724f576e66a7c1c.js
+20180117023816,tracking,localstorage.setitem,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1401,wayback_output/draftkings.com/external/486105a0a767e28fcba2_fba6f2ce2576ae22675d.js
+20180117023816,tracking,localstorage.setitem,external,https://www.draftkings.com/_static/_assets/js/notifications.js?hash=e1feeeb1bad6d1d0d9bd0f5e6da6f6eb&revision=1401,wayback_output/draftkings.com/external/486105a0a767e28fcba2_2517bf60eff93f257004.js
+20181215214203,tracking,localstorage.setitem,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1556,wayback_output/draftkings.com/external/5b6ab0ee335bc1e2a8da_b30057a66a5204741926.js
+20191216000917,tracking,localstorage.setitem,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_bdbe099f0040ed797fcb.js
+20191216000917,tracking,localstorage.setitem,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1730,wayback_output/draftkings.com/external/26d547623e6dedad9c2f_c1f99efc828c3a9525dd.js
+20200115171144,tracking,localstorage.setitem,external,https://cdn.geocomply.com/101/gc-html5.js,wayback_output/draftkings.com/external/40939cd55343bb98f174_bdbe099f0040ed797fcb.js
+20200115171144,tracking,localstorage.setitem,external,https://d9sojbwwxq62r.cloudfront.net/dkjs/app.js?revision=1746,wayback_output/draftkings.com/external/40939cd55343bb98f174_2f5d33927a0165b2ae08.js
+20160116012007,tracking,mixpanel,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_fe8114c49e32b9a6a4e8.js
+20161212180548,tracking,mixpanel,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_fe8114c49e32b9a6a4e8.js
+20170118231625,tracking,mixpanel,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_fe8114c49e32b9a6a4e8.js
+20160116012007,tracking,outbrain,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_fe8114c49e32b9a6a4e8.js
+20161212180548,tracking,outbrain,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_fe8114c49e32b9a6a4e8.js
+20170118231625,tracking,outbrain,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_fe8114c49e32b9a6a4e8.js
+20160116012007,tracking,quantserve,html,,wayback_output/draftkings.com/html/21bf3442df17de54e661.html
+20160116012007,tracking,quantserve,inline,,wayback_output/draftkings.com/inline/21bf3442df17de54e661_017_7c6c6fcbc921ec7b20fa.js
+20160116012007,tracking,segment.com/analytics,html,,wayback_output/draftkings.com/html/21bf3442df17de54e661.html
+20160116012007,tracking,segment.com/analytics,inline,,wayback_output/draftkings.com/inline/21bf3442df17de54e661_018_b16d31ad49649e9a9094.js
+20160116012007,tracking,taboola,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/21bf3442df17de54e661_fe8114c49e32b9a6a4e8.js
+20161212180548,tracking,taboola,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/32e39aa69bfb37c04db6_fe8114c49e32b9a6a4e8.js
+20170118231625,tracking,taboola,external,https://cdn.optimizely.com/js/211630468.js,wayback_output/draftkings.com/external/f690e144e44a422848ef_fe8114c49e32b9a6a4e8.js

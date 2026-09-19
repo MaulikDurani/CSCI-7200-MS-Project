@@ -1,0 +1,1 @@
+fs.config({"failureRedirect":"http://www.linkedin.com/","uniEscape":true,"xhrHeaders":{"X-FS-Origin-Request":"/hp/","X-FS-Page-Id":""}});

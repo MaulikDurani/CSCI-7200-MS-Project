@@ -1,0 +1,1 @@
+(function(w) { try { w.expads = w.expads || {}; w.expads.slots = w.expads.slots || {}; w.expads.slots["ACTIVITIES-CENTERMIDDLE2"] = { height : 250, width : 300, path : "/23171577/expedia.us_en/activities/search/CM2", sizeMap : {}, slotTargeting : {"placementId":"ACTIVITIES-CENTERMIDDLE2"} }; } catch (e) { console.log(e.message); } })(window);

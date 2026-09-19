@@ -1,0 +1,124 @@
+var vs = {
+        overridenMobileDevice: false,
+        pusherKey: '3f6baac53b2747c2588c',
+        pusherWsHost: 'ws-draftkings.pusher.com',
+        pusherHttpHost: 'sockjs-draftkings.pusher.com',
+        channelSuffix: '',
+        
+        abacusChannelPrefix: "",
+        pusherEnabled: true,
+        pusherClientLogging: false,
+        pusherInitialDelay: 200,
+        pusherToppsChannelEnable: true,
+        loadTimeoutMs: 3000,
+        recaptchaSiteKey: '6Lfq3A0TAAAAAHdhp5VB82yKBp-gmi6R-fRvwHZN',
+        enableCaptcha: 'True',
+        userName: '',
+        userKey: '',
+        userId: null,
+        iv: false,
+        scoreserver: false,
+        tmxProfilingEnabled: true,
+        tmxServer: 'https://tmximg.draftkings.com/',
+        cacheBuster: 1385,
+        cookieDomain: '.draftkings.com',
+        restrictedStates: [{"StateAbbreviation":"AL","StateId":1,"IsRestricted":false,"IsPayPalRestricted":false,"IsCreditCardRestricted":false,"IsRegistrationRestricted":false,"IsAddressRestricted":false,"IsoRegionCode":"US-AL","CountryId":1,"Name":"Alabama","IsInTerms":true},{"StateAbbreviation":"AZ","StateId":4,"IsRestricted":false,"IsPayPalRestricted":true,"IsCreditCardRestricted":false,"IsRegistrationRestricted":false,"IsAddressRestricted":true,"IsoRegionCode":"US-AZ","CountryId":1,"Name":"Arizona","IsInTerms":true},{"StateAbbreviation":"DE","StateId":10,"IsRestricted":false,"IsPayPalRestricted":false,"IsCreditCardRestricted":false,"IsRegistrationRestricted":false,"IsAddressRestricted":false,"IsoRegionCode":"US-DE","CountryId":1,"Name":"Delaware","IsInTerms":true},{"StateAbbreviation":"HI","StateId":15,"IsRestricted":false,"IsPayPalRestricted":true,"IsCreditCardRestricted":false,"IsRegistrationRestricted":false,"IsAddressRestricted":true,"IsoRegionCode":"US-HI","CountryId":1,"Name":"Hawaii","IsInTerms":true},{"StateAbbreviation":"IA","StateId":19,"IsRestricted":false,"IsPayPalRestricted":true,"IsCreditCardRestricted":false,"IsRegistrationRestricted":false,"IsAddressRestricted":true,"IsoRegionCode":"US-IA","CountryId":1,"Name":"Iowa","IsInTerms":true},{"StateAbbreviation":"ID","StateId":16,"IsRestricted":false,"IsPayPalRestricted":false,"IsCreditCardRestricted":false,"IsRegistrationRestricted":false,"IsAddressRestricted":false,"IsoRegionCode":"US-ID","CountryId":1,"Name":"Idaho","IsInTerms":true},{"StateAbbreviation":"LA","StateId":22,"IsRestricted":false,"IsPayPalRestricted":true,"IsCreditCardRestricted":false,"IsRegistrationRestricted":false,"IsAddressRestricted":true,"IsoRegionCode":"US-LA","CountryId":1,"Name":"Louisiana","IsInTerms":true},{"StateAbbreviation":"MT","StateId":30,"IsRestricted":false,"IsPayPalRestricted":true,"IsCreditCardRestricted":false,"IsRegistrationRestricted":false,"IsAddressRestricted":true,"IsoRegionCode":"US-MT","CountryId":1,"Name":"Montana","IsInTerms":true},{"StateAbbreviation":"NV","StateId":32,"IsRestricted":false,"IsPayPalRestricted":true,"IsCreditCardRestricted":false,"IsRegistrationRestricted":false,"IsAddressRestricted":true,"IsoRegionCode":"US-NV","CountryId":1,"Name":"Nevada","IsInTerms":true},{"StateAbbreviation":"WA","StateId":53,"IsRestricted":false,"IsPayPalRestricted":true,"IsCreditCardRestricted":false,"IsRegistrationRestricted":false,"IsAddressRestricted":true,"IsoRegionCode":"US-WA","CountryId":1,"Name":"Washington","IsInTerms":true}],
+        locale: {"US":true,"UK":false,"LocaleId":1,"AmericanFootballName":"Football","SoccerName":"Soccer","SoccerAbbreviation":"SOC","GolfName":"PGA","CurrencySymbol":"$","MaxDepositBonus":600,"UserLanguage":"en-US"},
+        geoComplyMaxRetries: 350,
+        geoComplyClientMaxRetries: 10,
+        userVerifiedDeposit: false,
+        isUserIdentityVerified: true,
+        forceUserToVerify: true,
+        forceUserToVerifyOnDeposit: true,
+        forceUserToVerifyOnEntry: true,
+        forceUserToVerifyOnWithdraw: true,
+        spinodalJSHost: 'https://d9sojbwwxq62r.cloudfront.net/dkjs',
+        usSiteUrl: 'www.draftkings.com',
+        ukSiteUrl: 'www.draftkings.co.uk',
+        geoComplySuppressLoad: false,
+        locationCaptureSuppressLoad: false,
+        geoTokenMinRefreshMs: 3000,
+        geoComplyTimeoutMs: 15000,
+        geolocationLowAccuracyTimeout: 5000,
+        geolocationHighAccuracyTimeout: 5000,
+        geolocationHighAccuracyEnabled: false,
+        useUpdatedGameSetFilters: false,
+        showFacebookLogin: true,
+        formatSportDisplayName: function(sport) {
+            // maps the sport.cs enum descriptions to their display names
+            var sportDisplayNames = {
+                        
+                             "NFL" : "NFL",
+                        
+                        
+                             "MLB" : "MLB",
+                        
+                        
+                             "NHL" : "NHL",
+                        
+                        
+                             "NBA" : "NBA",
+                        
+                        
+                             "CFB" : "CFB",
+                        
+                        
+                             "CBB" : "CBB",
+                        
+                        
+                             "PGA" : "GOLF",
+                        
+                        
+                             "SOCC" : "SOC",
+                        
+                        
+                             "MMA" : "MMA",
+                        
+                        
+                             "NAS" : "NAS",
+                        
+                        
+                             "LOL" : "LOL",
+                        
+                        
+                             "SOC" : "SOC",
+                        
+                        
+                             "GOLF" : "GOLF",
+                        
+                        
+                             "CFL" : "CFL",
+                        
+                        
+                             "EL" : "EL",
+                        
+
+            };
+
+            return sportDisplayNames[sport.toUpperCase()];
+        },
+        initialBalance: null,
+        
+        isMobile: false
+        };
+
+    
+    window.mvcVars = window.mvcVars || {};
+    window.mvcVars.meta = window.mvcVars.meta || {};
+    window.mvcVars.meta.controller = 'Home';
+    window.mvcVars.meta.action = 'Index';
+    
+
+    window.mvcVars.avatarUrl = 'UserProfile';
+    window.mvcVars.emp = false;
+
+    window.mvcVars.killswitches = window.mvcVars.killswitches || {};
+    window.mvcVars.killswitches.useDKVerification = true;
+    window.mvcVars.killswitches.newDraftMode = true;
+        
+    window.mvcVars.siteUrl = 'www.draftkings.com';
+    window.mvcVars.apiHost = 'api.draftkings.com';
+    window.mvcVars.secureApiHost = 'secure.draftkings.com';
+    
+    
+    window.mvcVars.siteRegionConfig = {"code":"us","showCookieOverlay":false,"allowPromoCode":true,"reverseDOBInput":false,"showTermsOfAgreement":true,"checkTermsOfAgreement":false,"showEmailRegistration":false,"checkEmailRegistration":true,"termsUrl":"{DRAFTKINGS_HOST}/terms-of-use","privacyPolicyUrl":"{DRAFTKINGS_HOST}/help/privacy/us","showMyContestsTopAd":true,"showMyContestsBottomAd":true,"showOnlyDepositUserLimits":false,"displayAccountTimeoutSection":false,"displayBlockedStatesDisclaimerCopy":true,"zenDeskFaqIds":[204100047,204098668,204098648,204098708,204100147,204100167,204186068,204100207,204098788,204100127,115001726648],"footerSports":[{"name":"NFL","url":"{DRAFTKINGS_HOST}/fantasy-football"},{"name":"NBA","url":"{DRAFTKINGS_HOST}/fantasy-basketball"},{"name":"MLB","url":"{DRAFTKINGS_HOST}/fantasy-baseball"},{"name":"GOLF","url":"{DRAFTKINGS_HOST}/fantasy-golf"},{"name":"NHL","url":"{DRAFTKINGS_HOST}/fantasy-hockey"},{"name":"NAS","url":"{DRAFTKINGS_HOST}/how-to-play-nascar"},{"name":"MMA","url":"{DRAFTKINGS_HOST}/mma"},{"name":"SOC","url":"{DRAFTKINGS_HOST}/dkfc"},{"name":"CFL","url":"{DRAFTKINGS_HOST}/lp/cfl-how-to-play"},{"name":"LOL","url":"{DRAFTKINGS_HOST}/how-to-play-lol"},{"name":"EL","url":"{DRAFTKINGS_HOST}/lp/euroleague-how-to-play"}],"aboutUrl":"https://about.draftkings.com","contactUsUrl":"{DRAFTKINGS_HOST}/help/contact-us","accountSecurityUrl":"{DRAFTKINGS_HOST}/account-security/US","legalityUrl":"{DRAFTKINGS_HOST}/legality","careersUrl":"http://careers.draftkings.com","mobileAppsUrl":"{DRAFTKINGS_HOST}/mobileapps","affiliatesUrl":"{DRAFTKINGS_HOST}/affiliates","referAFriendUrl":"{DRAFTKINGS_HOST}/refer-a-friend","responsibleGamingUrl":"{DRAFTKINGS_HOST}/responsible-gaming","averageResultsUrl":"{DRAFTKINGS_HOST}/average-results","playbookUrl":"https://playbook.draftkings.com","cookiePolicyUrl":"","draftkingsFCUrl":"","legalMessageId":"","showVisaIcon":true,"showAmexIcon":true,"showMastercardIcon":true,"showDiscoverIcon":true,"showPayPalIcon":true,"showNmiIcon":false,"showGamblingCommissionIcon":false,"showProblemGamblingIcon":false,"showAgeRestrictionBadgeIcon":false,"showMaltaLicenseIcon":false,"showLiverpoolIcon":false,"showArsenalIcon":false,"showGamCareIcon":false,"showGamblingTherapyIcon":false,"showSponsorLogos":false,"responsibilityMessageId":"","useBigFooterIcons":false,"facebookUrl":"http://www.facebook.com/DraftKings","twitterUrl":"http://www.twitter.com/#!/DraftKings","instagramUrl":"https://www.instagram.com/draftkings/","flagIconCode":"us","sportDisplayNames":[{"key":"1","name":"NFL"},{"key":"2","name":"MLB"},{"key":"3","name":"NHL"},{"key":"4","name":"NBA"},{"key":"5","name":"CFB"},{"key":"6","name":"CBB"},{"key":"7","name":"GOLF"},{"key":"8","name":"SOC"},{"key":"9","name":"MMA"},{"key":"10","name":"NAS"},{"key":"11","name":"LOL"},{"key":"12","name":"SOC"},{"key":"13","name":"GOLF"},{"key":"14","name":"CFL"},{"key":"15","name":"EL"}],"howToPlayUrl":"{DRAFTKINGS_HOST}/how-to-play","hour24Format":false,"dayMonthFormat":false,"defaultTimezone":"America/New_York","storeUrl":"{DRAFTKINGS_HOST}/store","showContactUsPhoneNumber":false,"adsEnabled":true,"showMobileAppUpsell":true,"rafModalEnabled":false,"rafEmailInviteEnabled":true,"adZones":[{"zone":"GameCenterTopAd","enabled":true},{"zone":"GameCenterBottomAd","enabled":false},{"zone":"GameCenterSideAd","enabled":true},{"zone":"GameCenterHeadToHeadAd","enabled":false},{"zone":"MyContestsTopAd","enabled":true},{"zone":"MyContestsBottomAd","enabled":true}],"bankTransferDepositText":"","dkShopUrl":"https://shop.draftkings.com?utm_source=DK%20website&utm_medium=Site%20Link&utm_campaign=My%20Account_Desktop","dkCompanyNameTitleId":"draftkings","dkCompanyNameSubTextId":"locationDefault","footerAddresses":["US","UK","MT"],"VERSION":"1749.1.1-2"};

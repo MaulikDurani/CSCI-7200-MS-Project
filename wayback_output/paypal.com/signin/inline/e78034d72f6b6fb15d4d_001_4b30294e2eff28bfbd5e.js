@@ -1,0 +1,1 @@
+var require = {baseUrl: 'https://www.paypalobjects.com/web/res/6b1/e0bbd73fa423a553fe92196b63a9f/js/'};

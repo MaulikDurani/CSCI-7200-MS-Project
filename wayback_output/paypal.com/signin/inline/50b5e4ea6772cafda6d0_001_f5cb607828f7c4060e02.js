@@ -1,0 +1,1 @@
+var PAYPAL = PAYPAL || {};PAYPAL.dfpData = {clientMetaDataId: '75a815823dd6453c88cb03dc1a03b558',fppAPIKey: 'QBzalmMuDFJIiZNebIWt',dfpChannel: 'UL',csrfNonce: '9Zp8YK8HAUlaakvlmrDA4NFY0VPsscn/vjZp4=',isQA: ''};

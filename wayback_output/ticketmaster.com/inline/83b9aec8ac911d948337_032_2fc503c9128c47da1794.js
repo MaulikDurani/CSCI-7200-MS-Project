@@ -1,0 +1,3 @@
+if (writeCapture) {
+        writeCapture.autoAsync();
+    }

@@ -1,0 +1,1 @@
+window.WSN_VERSION = "6.5.1";

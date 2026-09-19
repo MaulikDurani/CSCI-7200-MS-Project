@@ -1,0 +1,1067 @@
+timestamp,category,signal,source,script_url,saved_file
+20160116001303,fingerprint_property,Browser language(s),external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_4845993d180dda25c0f6.js
+20161215235056,fingerprint_property,Browser language(s),external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_4845993d180dda25c0f6.js
+20170116000357,fingerprint_property,Browser language(s),external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_4845993d180dda25c0f6.js
+20171216000001,fingerprint_property,Browser language(s),external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_4845993d180dda25c0f6.js
+20180116000001,fingerprint_property,Browser language(s),external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4845993d180dda25c0f6.js
+20181216002701,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_cca8fb02da5101a24259.js
+20190115235700,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_cca8fb02da5101a24259.js
+20191216000118,fingerprint_property,Browser language(s),external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_769e4bdffcb3d9cd124c.js
+20191216000118,fingerprint_property,Browser language(s),external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,fingerprint_property,Browser language(s),external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_769e4bdffcb3d9cd124c.js
+20200116001209,fingerprint_property,Browser language(s),external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20201216000921,fingerprint_property,Browser language(s),external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20201216000921,fingerprint_property,Browser language(s),external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_769e4bdffcb3d9cd124c.js
+20210116004728,fingerprint_property,Browser language(s),external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20210116004728,fingerprint_property,Browser language(s),external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_769e4bdffcb3d9cd124c.js
+20211216003053,fingerprint_property,Browser language(s),external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_769e4bdffcb3d9cd124c.js
+20211216003053,fingerprint_property,Browser language(s),external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,fingerprint_property,Browser language(s),external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/67db21b761f1a486de05_769e4bdffcb3d9cd124c.js
+20220116001035,fingerprint_property,Browser language(s),external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,fingerprint_property,Browser language(s),external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20221216000636,fingerprint_property,Browser language(s),external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_769e4bdffcb3d9cd124c.js
+20230116000554,fingerprint_property,Browser language(s),external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/485447f718105f09ad34_769e4bdffcb3d9cd124c.js
+20230116000554,fingerprint_property,Browser language(s),external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20231216000001,fingerprint_property,Browser language(s),html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,fingerprint_property,Browser language(s),inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_004_8c8018f4386d626a0c3b.js
+20231216000001,fingerprint_property,Browser language(s),inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20231216000001,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/1d74b0165466c6ff26c0_be162dae51f65717a7d7.js
+20240115235505,fingerprint_property,Browser language(s),html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,fingerprint_property,Browser language(s),inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_004_8c8018f4386d626a0c3b.js
+20240115235505,fingerprint_property,Browser language(s),inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20240115235505,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/3379d236a15922226f67_be162dae51f65717a7d7.js
+20241215235746,fingerprint_property,Browser language(s),html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,fingerprint_property,Browser language(s),inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_004_ec6cbf252508ad8fb294.js
+20241215235746,fingerprint_property,Browser language(s),inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_009_69ab8d863aec3ed92722.js
+20241215235746,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/b4f9033aacf5d1c2d3dc_be162dae51f65717a7d7.js
+20250116003537,fingerprint_property,Browser language(s),html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,fingerprint_property,Browser language(s),inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_004_ec6cbf252508ad8fb294.js
+20250116003537,fingerprint_property,Browser language(s),inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_009_ca5cea33568636a0a613.js
+20250116003537,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/a506d542ddf814093245_be162dae51f65717a7d7.js
+20251216004433,fingerprint_property,Browser language(s),html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,fingerprint_property,Browser language(s),inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_004_6d1a929212ad3320ef8a.js
+20251216004433,fingerprint_property,Browser language(s),inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20251216004433,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/30c2d64de51ee14eb7ee_be162dae51f65717a7d7.js
+20231216000001,fingerprint_property,Client Hints (UA platform/version),external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/1d74b0165466c6ff26c0_be162dae51f65717a7d7.js
+20240115235505,fingerprint_property,Client Hints (UA platform/version),external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/3379d236a15922226f67_be162dae51f65717a7d7.js
+20241215235746,fingerprint_property,Client Hints (UA platform/version),external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/b4f9033aacf5d1c2d3dc_be162dae51f65717a7d7.js
+20250116003537,fingerprint_property,Client Hints (UA platform/version),external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/a506d542ddf814093245_be162dae51f65717a7d7.js
+20251216004433,fingerprint_property,Client Hints (UA platform/version),external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/30c2d64de51ee14eb7ee_be162dae51f65717a7d7.js
+20191216000118,fingerprint_property,Device memory (RAM),external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,fingerprint_property,Device memory (RAM),external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20160116001303,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_372a79e11eae4bbfb46b.js
+20160116001303,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_3fc4943a4500b5dec940.js
+20161215235056,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.d61e732750a243d25d86-first-bundle.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_48eadaf93ac1dc6a0447.js
+20161215235056,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_50189d12d10def56e1cd.js
+20161215235056,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-header-second.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_b2208c2c0aad59aaef4a.js
+20170116000357,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-header-second.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_27e6515490a867ed935c.js
+20170116000357,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_28b344a381b5daa485bb.js
+20170116000357,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.cf68cf54d22d98a1ba38-first-bundle.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_ef5c6b7ac539ac6a35c8.js
+20171216000001,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_2b6256ecfa51e7a6cd19.js
+20171216000001,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.bb0d864591f5bdfc609e-first-bundle.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_9971f19aa12abad7a00b.js
+20171216000001,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_afb6a032be5fc33bc799.js
+20180116000001,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-header-second.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4ec2c0c107be6491a4d2.js
+20180116000001,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.bb0d864591f5bdfc609e-first-bundle.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_9971f19aa12abad7a00b.js
+20180116000001,fingerprint_property,Device pixel ratio,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_bdaedc37c9f5dd925b74.js
+20181216002701,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/bundles/cnn-header.b424d2d820f5a7b0e2fc-first-bundle.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_6b30ec7845d3aa6e6fbb.js
+20181216002701,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.128.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_c32d6c04dc62a0b214b1.js
+20181216002701,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.128.1/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_d387259c6cc13aa6d0e4.js
+20190115235700,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.133.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c1b185c005d973d4868b.js
+20190115235700,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.133.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c242eff2bebdf0501d2d.js
+20190115235700,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/bundles/header.4f3435e3ce2cfc6246da.bundle.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_f15108b267ebe4909589.js
+20191216000118,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/bundles/header.478e58da4c2f0b75ba6f.bundle.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_ad1f4b8e00c0e5d6f414.js
+20191216000118,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.178.3/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_c561d49fb3f6a871a1dd.js
+20191216000118,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20200116001209,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.183.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_c183b08ad6e9a71d106b.js
+20200116001209,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/bundles/header.a548f6378b7d84cc83ab.bundle.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_cfe44c372f7315da4ecd.js
+20201216000921,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/bundles/header.b91f4ee4dce62af19e65.bundle.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_05722ff5eff39e766239.js
+20201216000921,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.249.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_4ecca4f7d7e75e933da5.js
+20210116004728,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.252.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_5859e20667bd9722157c.js
+20210116004728,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/bundles/header.ef59e0d53ceac7eb48bd.bundle.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_c84c8f85d10774acf9dc.js
+20211216003053,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20211216003053,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/bundles/header.a0d60917dd50c3c97c87.bundle.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_a5b87ae4bef579c9aaf7.js
+20220116001035,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20220116001035,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/bundles/header.82f0a1272663c09179fe.bundle.js,wayback_output/cnn.com/external/67db21b761f1a486de05_ea37378e79d6dabce557.js
+20221216000636,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20221216000636,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/bundles/header.a08d286bea3922ee8f5f.bundle.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_8dada360219ef5e996de.js
+20221216000636,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20230116000554,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/bundles/header.a08d286bea3922ee8f5f.bundle.js,wayback_output/cnn.com/external/485447f718105f09ad34_8dada360219ef5e996de.js
+20230116000554,fingerprint_property,Device pixel ratio,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20190115235700,fingerprint_property,Do-Not-Track flag,html,,wayback_output/cnn.com/html/6a3a685cfda712028fa0.html
+20190115235700,fingerprint_property,Do-Not-Track flag,inline,,wayback_output/cnn.com/inline/6a3a685cfda712028fa0_004_3e682828f0eb2cdd9b62.js
+20191216000118,fingerprint_property,Do-Not-Track flag,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,fingerprint_property,Do-Not-Track flag,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20201216000921,fingerprint_property,Do-Not-Track flag,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20210116004728,fingerprint_property,Do-Not-Track flag,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20211216003053,fingerprint_property,Do-Not-Track flag,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,fingerprint_property,Do-Not-Track flag,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,fingerprint_property,Do-Not-Track flag,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20230116000554,fingerprint_property,Do-Not-Track flag,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20160116001303,fingerprint_property,Installed browser plugins,external,http://z.cdn.turner.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_2f03f681eaac717353b5.js
+20160116001303,fingerprint_property,Installed browser plugins,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_3fc4943a4500b5dec940.js
+20161215235056,fingerprint_property,Installed browser plugins,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20161215235056,fingerprint_property,Installed browser plugins,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.d61e732750a243d25d86-first-bundle.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_48eadaf93ac1dc6a0447.js
+20170116000357,fingerprint_property,Installed browser plugins,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20170116000357,fingerprint_property,Installed browser plugins,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.cf68cf54d22d98a1ba38-first-bundle.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_ef5c6b7ac539ac6a35c8.js
+20171216000001,fingerprint_property,Installed browser plugins,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.bb0d864591f5bdfc609e-first-bundle.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_9971f19aa12abad7a00b.js
+20171216000001,fingerprint_property,Installed browser plugins,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20171216000001,fingerprint_property,Installed browser plugins,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-analytics.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_c19f0944a8f43f99e0a6.js
+20180116000001,fingerprint_property,Installed browser plugins,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-analytics.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_023fc16eb3f05ae33b52.js
+20180116000001,fingerprint_property,Installed browser plugins,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.bb0d864591f5bdfc609e-first-bundle.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_9971f19aa12abad7a00b.js
+20180116000001,fingerprint_property,Installed browser plugins,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20181216002701,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/2.128.1/js/cnn-analytics.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_0f6c213b8bebf414d146.js
+20181216002701,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/bundles/cnn-header.b424d2d820f5a7b0e2fc-first-bundle.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_6b30ec7845d3aa6e6fbb.js
+20190115235700,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/2.133.0/js/cnn-analytics.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_ca75d61571458d82612c.js
+20190115235700,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/bundles/header.4f3435e3ce2cfc6246da.bundle.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_f15108b267ebe4909589.js
+20191216000118,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/bundles/header.478e58da4c2f0b75ba6f.bundle.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_ad1f4b8e00c0e5d6f414.js
+20191216000118,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/2.178.3/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_c561d49fb3f6a871a1dd.js
+20200116001209,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/2.183.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_c183b08ad6e9a71d106b.js
+20200116001209,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/bundles/header.a548f6378b7d84cc83ab.bundle.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_cfe44c372f7315da4ecd.js
+20201216000921,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/bundles/header.b91f4ee4dce62af19e65.bundle.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_05722ff5eff39e766239.js
+20201216000921,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/2.249.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_4ecca4f7d7e75e933da5.js
+20210116004728,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/2.252.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_5859e20667bd9722157c.js
+20210116004728,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/bundles/header.ef59e0d53ceac7eb48bd.bundle.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_c84c8f85d10774acf9dc.js
+20211216003053,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20211216003053,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/bundles/header.a0d60917dd50c3c97c87.bundle.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_a5b87ae4bef579c9aaf7.js
+20220116001035,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20220116001035,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/bundles/header.82f0a1272663c09179fe.bundle.js,wayback_output/cnn.com/external/67db21b761f1a486de05_ea37378e79d6dabce557.js
+20221216000636,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/bundles/header.a08d286bea3922ee8f5f.bundle.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_8dada360219ef5e996de.js
+20221216000636,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/bundles/header.a08d286bea3922ee8f5f.bundle.js,wayback_output/cnn.com/external/485447f718105f09ad34_8dada360219ef5e996de.js
+20230116000554,fingerprint_property,Installed browser plugins,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20191216000118,fingerprint_property,Keystroke-timing listener,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,fingerprint_property,Keystroke-timing listener,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20211216003053,fingerprint_property,Keystroke-timing listener,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,fingerprint_property,Keystroke-timing listener,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,fingerprint_property,Keystroke-timing listener,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20230116000554,fingerprint_property,Keystroke-timing listener,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20231216000001,fingerprint_property,Keystroke-timing listener,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,fingerprint_property,Keystroke-timing listener,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20240115235505,fingerprint_property,Keystroke-timing listener,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,fingerprint_property,Keystroke-timing listener,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20241215235746,fingerprint_property,Keystroke-timing listener,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,fingerprint_property,Keystroke-timing listener,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_009_69ab8d863aec3ed92722.js
+20250116003537,fingerprint_property,Keystroke-timing listener,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,fingerprint_property,Keystroke-timing listener,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_009_ca5cea33568636a0a613.js
+20251216004433,fingerprint_property,Keystroke-timing listener,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,fingerprint_property,Keystroke-timing listener,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_004_6d1a929212ad3320ef8a.js
+20251216004433,fingerprint_property,Keystroke-timing listener,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20191216000118,fingerprint_property,Mouse-movement listener,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,fingerprint_property,Mouse-movement listener,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20231216000001,fingerprint_property,Mouse-movement listener,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,fingerprint_property,Mouse-movement listener,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20240115235505,fingerprint_property,Mouse-movement listener,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,fingerprint_property,Mouse-movement listener,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20191216000118,fingerprint_property,Network connection type,external,https://www.cnn.com/.a/2.178.3/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_c561d49fb3f6a871a1dd.js
+20191216000118,fingerprint_property,Network connection type,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,fingerprint_property,Network connection type,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20200116001209,fingerprint_property,Network connection type,external,https://www.cnn.com/.a/2.183.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_c183b08ad6e9a71d106b.js
+20201216000921,fingerprint_property,Network connection type,external,https://www.cnn.com/.a/2.249.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_4ecca4f7d7e75e933da5.js
+20210116004728,fingerprint_property,Network connection type,external,https://www.cnn.com/.a/2.252.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_5859e20667bd9722157c.js
+20211216003053,fingerprint_property,Network connection type,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20220116001035,fingerprint_property,Network connection type,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20221216000636,fingerprint_property,Network connection type,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,fingerprint_property,Network connection type,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20160116001303,fingerprint_property,OS platform string,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_3fc4943a4500b5dec940.js
+20161215235056,fingerprint_property,OS platform string,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-header-second.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_b2208c2c0aad59aaef4a.js
+20170116000357,fingerprint_property,OS platform string,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-header-second.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_27e6515490a867ed935c.js
+20171216000001,fingerprint_property,OS platform string,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_afb6a032be5fc33bc799.js
+20180116000001,fingerprint_property,OS platform string,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-header-second.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4ec2c0c107be6491a4d2.js
+20181216002701,fingerprint_property,OS platform string,external,https://www.cnn.com/.a/2.128.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_c32d6c04dc62a0b214b1.js
+20190115235700,fingerprint_property,OS platform string,external,https://www.cnn.com/.a/2.133.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c1b185c005d973d4868b.js
+20191216000118,fingerprint_property,OS platform string,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,fingerprint_property,OS platform string,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20201216000921,fingerprint_property,OS platform string,external,https://www.cnn.com/.a/bundles/header.b91f4ee4dce62af19e65.bundle.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_05722ff5eff39e766239.js
+20201216000921,fingerprint_property,OS platform string,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20210116004728,fingerprint_property,OS platform string,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20210116004728,fingerprint_property,OS platform string,external,https://www.cnn.com/.a/bundles/header.ef59e0d53ceac7eb48bd.bundle.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_c84c8f85d10774acf9dc.js
+20211216003053,fingerprint_property,OS platform string,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20220116001035,fingerprint_property,OS platform string,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20221216000636,fingerprint_property,OS platform string,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,fingerprint_property,OS platform string,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20171216000001,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_2b6256ecfa51e7a6cd19.js
+20180116000001,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_bdaedc37c9f5dd925b74.js
+20181216002701,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.cnn.com/.a/2.128.1/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_d387259c6cc13aa6d0e4.js
+20190115235700,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.cnn.com/.a/2.133.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c242eff2bebdf0501d2d.js
+20191216000118,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.cnn.com/.a/2.178.3/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_c561d49fb3f6a871a1dd.js
+20200116001209,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.cnn.com/.a/2.183.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_c183b08ad6e9a71d106b.js
+20201216000921,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.cnn.com/.a/2.249.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_4ecca4f7d7e75e933da5.js
+20210116004728,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.cnn.com/.a/2.252.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_5859e20667bd9722157c.js
+20211216003053,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20220116001035,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20221216000636,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20160116001303,fingerprint_property,Screen color depth,external,http://z.cdn.turner.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_2f03f681eaac717353b5.js
+20161215235056,fingerprint_property,Screen color depth,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20170116000357,fingerprint_property,Screen color depth,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20171216000001,fingerprint_property,Screen color depth,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20171216000001,fingerprint_property,Screen color depth,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_afb6a032be5fc33bc799.js
+20180116000001,fingerprint_property,Screen color depth,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-header-second.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4ec2c0c107be6491a4d2.js
+20180116000001,fingerprint_property,Screen color depth,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20181216002701,fingerprint_property,Screen color depth,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_412ad1fdf9e9cfdb53a5.js
+20181216002701,fingerprint_property,Screen color depth,external,https://www.cnn.com/.a/2.128.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_c32d6c04dc62a0b214b1.js
+20190115235700,fingerprint_property,Screen color depth,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_412ad1fdf9e9cfdb53a5.js
+20190115235700,fingerprint_property,Screen color depth,external,https://www.cnn.com/.a/2.133.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c1b185c005d973d4868b.js
+20191216000118,fingerprint_property,Screen color depth,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,fingerprint_property,Screen color depth,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20201216000921,fingerprint_property,Screen color depth,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20210116004728,fingerprint_property,Screen color depth,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20211216003053,fingerprint_property,Screen color depth,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20220116001035,fingerprint_property,Screen color depth,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20221216000636,fingerprint_property,Screen color depth,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,fingerprint_property,Screen color depth,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20160116001303,fingerprint_property,Screen resolution,external,http://z.cdn.turner.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_2f03f681eaac717353b5.js
+20160116001303,fingerprint_property,Screen resolution,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_3fc4943a4500b5dec940.js
+20160116001303,fingerprint_property,Screen resolution,external,http://a.postrelease.com/serve/load.js?async=true,wayback_output/cnn.com/external/65cecffd054268b1fa95_b12fce15af5dec032e6c.js
+20161215235056,fingerprint_property,Screen resolution,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20161215235056,fingerprint_property,Screen resolution,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.d61e732750a243d25d86-first-bundle.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_48eadaf93ac1dc6a0447.js
+20161215235056,fingerprint_property,Screen resolution,external,http://s.ntv.io/serve/load.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_aecaa441ed35ade933c3.js
+20161215235056,fingerprint_property,Screen resolution,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-header-second.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_b2208c2c0aad59aaef4a.js
+20170116000357,fingerprint_property,Screen resolution,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-header-second.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_27e6515490a867ed935c.js
+20170116000357,fingerprint_property,Screen resolution,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20170116000357,fingerprint_property,Screen resolution,external,http://s.ntv.io/serve/load.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_aecaa441ed35ade933c3.js
+20170116000357,fingerprint_property,Screen resolution,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.cf68cf54d22d98a1ba38-first-bundle.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_ef5c6b7ac539ac6a35c8.js
+20171216000001,fingerprint_property,Screen resolution,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.bb0d864591f5bdfc609e-first-bundle.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_9971f19aa12abad7a00b.js
+20171216000001,fingerprint_property,Screen resolution,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20171216000001,fingerprint_property,Screen resolution,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_afb6a032be5fc33bc799.js
+20180116000001,fingerprint_property,Screen resolution,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-header-second.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4ec2c0c107be6491a4d2.js
+20180116000001,fingerprint_property,Screen resolution,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.bb0d864591f5bdfc609e-first-bundle.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_9971f19aa12abad7a00b.js
+20180116000001,fingerprint_property,Screen resolution,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20181216002701,fingerprint_property,Screen resolution,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_412ad1fdf9e9cfdb53a5.js
+20181216002701,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/bundles/cnn-header.b424d2d820f5a7b0e2fc-first-bundle.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_6b30ec7845d3aa6e6fbb.js
+20181216002701,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.128.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_c32d6c04dc62a0b214b1.js
+20190115235700,fingerprint_property,Screen resolution,html,,wayback_output/cnn.com/html/6a3a685cfda712028fa0.html
+20190115235700,fingerprint_property,Screen resolution,inline,,wayback_output/cnn.com/inline/6a3a685cfda712028fa0_004_3e682828f0eb2cdd9b62.js
+20190115235700,fingerprint_property,Screen resolution,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_412ad1fdf9e9cfdb53a5.js
+20190115235700,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.133.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c1b185c005d973d4868b.js
+20190115235700,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/bundles/header.4f3435e3ce2cfc6246da.bundle.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_f15108b267ebe4909589.js
+20191216000118,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/bundles/header.478e58da4c2f0b75ba6f.bundle.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_ad1f4b8e00c0e5d6f414.js
+20191216000118,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20200116001209,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/bundles/header.a548f6378b7d84cc83ab.bundle.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_cfe44c372f7315da4ecd.js
+20201216000921,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/bundles/header.b91f4ee4dce62af19e65.bundle.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_05722ff5eff39e766239.js
+20201216000921,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20210116004728,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20210116004728,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/bundles/header.ef59e0d53ceac7eb48bd.bundle.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_c84c8f85d10774acf9dc.js
+20211216003053,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20211216003053,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/bundles/header.a0d60917dd50c3c97c87.bundle.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_a5b87ae4bef579c9aaf7.js
+20211216003053,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20220116001035,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20220116001035,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/bundles/header.82f0a1272663c09179fe.bundle.js,wayback_output/cnn.com/external/67db21b761f1a486de05_ea37378e79d6dabce557.js
+20221216000636,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20221216000636,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/bundles/header.a08d286bea3922ee8f5f.bundle.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_8dada360219ef5e996de.js
+20221216000636,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20230116000554,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/bundles/header.a08d286bea3922ee8f5f.bundle.js,wayback_output/cnn.com/external/485447f718105f09ad34_8dada360219ef5e996de.js
+20230116000554,fingerprint_property,Screen resolution,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20160116001303,fingerprint_property,Supported MIME types,external,http://z.cdn.turner.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_2f03f681eaac717353b5.js
+20160116001303,fingerprint_property,Supported MIME types,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_3fc4943a4500b5dec940.js
+20160116001303,fingerprint_property,Supported MIME types,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-video-api.min.js?version=latest&client=expansion,wayback_output/cnn.com/external/65cecffd054268b1fa95_982d792860113f2ce68d.js
+20161215235056,fingerprint_property,Supported MIME types,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20170116000357,fingerprint_property,Supported MIME types,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20171216000001,fingerprint_property,Supported MIME types,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20171216000001,fingerprint_property,Supported MIME types,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-analytics.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_c19f0944a8f43f99e0a6.js
+20180116000001,fingerprint_property,Supported MIME types,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-analytics.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_023fc16eb3f05ae33b52.js
+20180116000001,fingerprint_property,Supported MIME types,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20181216002701,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.128.1/js/cnn-analytics.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_0f6c213b8bebf414d146.js
+20190115235700,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.133.0/js/cnn-analytics.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_ca75d61571458d82612c.js
+20191216000118,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.178.3/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_c561d49fb3f6a871a1dd.js
+20200116001209,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.183.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_c183b08ad6e9a71d106b.js
+20201216000921,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20201216000921,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.249.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_4ecca4f7d7e75e933da5.js
+20210116004728,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20210116004728,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.252.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_5859e20667bd9722157c.js
+20211216003053,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20211216003053,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20220116001035,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20221216000636,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20230116000554,fingerprint_property,Supported MIME types,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20251216004433,fingerprint_property,Supported MIME types,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,fingerprint_property,Supported MIME types,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20231216000001,fingerprint_property,Timezone (Intl API),html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,fingerprint_property,Timezone (Intl API),inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20240115235505,fingerprint_property,Timezone (Intl API),html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,fingerprint_property,Timezone (Intl API),inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20241215235746,fingerprint_property,Timezone (Intl API),html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,fingerprint_property,Timezone (Intl API),inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_009_69ab8d863aec3ed92722.js
+20250116003537,fingerprint_property,Timezone (Intl API),html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,fingerprint_property,Timezone (Intl API),inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_009_ca5cea33568636a0a613.js
+20251216004433,fingerprint_property,Timezone (Intl API),html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,fingerprint_property,Timezone (Intl API),inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20221216000636,fingerprint_property,Touch points supported,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20230116000554,fingerprint_property,Touch points supported,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20160116001303,fingerprint_property,Touch/scroll listener,external,http://z.cdn.turner.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_2f03f681eaac717353b5.js
+20161215235056,fingerprint_property,Touch/scroll listener,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20170116000357,fingerprint_property,Touch/scroll listener,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20171216000001,fingerprint_property,Touch/scroll listener,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20180116000001,fingerprint_property,Touch/scroll listener,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20181216002701,fingerprint_property,Touch/scroll listener,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_412ad1fdf9e9cfdb53a5.js
+20181216002701,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/.a/2.128.1/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_d387259c6cc13aa6d0e4.js
+20190115235700,fingerprint_property,Touch/scroll listener,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_412ad1fdf9e9cfdb53a5.js
+20190115235700,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/.a/2.133.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c242eff2bebdf0501d2d.js
+20191216000118,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/.a/2.178.3/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_c561d49fb3f6a871a1dd.js
+20191216000118,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20200116001209,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/.a/2.183.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_c183b08ad6e9a71d106b.js
+20201216000921,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/.a/2.249.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_4ecca4f7d7e75e933da5.js
+20210116004728,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/.a/2.252.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_5859e20667bd9722157c.js
+20211216003053,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20220116001035,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20221216000636,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_769e4bdffcb3d9cd124c.js
+20221216000636,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/485447f718105f09ad34_769e4bdffcb3d9cd124c.js
+20230116000554,fingerprint_property,Touch/scroll listener,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20231216000001,fingerprint_property,Touch/scroll listener,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,fingerprint_property,Touch/scroll listener,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20231216000001,fingerprint_property,Touch/scroll listener,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/1d74b0165466c6ff26c0_be162dae51f65717a7d7.js
+20240115235505,fingerprint_property,Touch/scroll listener,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,fingerprint_property,Touch/scroll listener,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20240115235505,fingerprint_property,Touch/scroll listener,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/3379d236a15922226f67_be162dae51f65717a7d7.js
+20241215235746,fingerprint_property,Touch/scroll listener,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,fingerprint_property,Touch/scroll listener,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_009_69ab8d863aec3ed92722.js
+20241215235746,fingerprint_property,Touch/scroll listener,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/b4f9033aacf5d1c2d3dc_be162dae51f65717a7d7.js
+20250116003537,fingerprint_property,Touch/scroll listener,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,fingerprint_property,Touch/scroll listener,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_009_ca5cea33568636a0a613.js
+20250116003537,fingerprint_property,Touch/scroll listener,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/a506d542ddf814093245_be162dae51f65717a7d7.js
+20251216004433,fingerprint_property,Touch/scroll listener,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,fingerprint_property,Touch/scroll listener,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20251216004433,fingerprint_property,Touch/scroll listener,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/30c2d64de51ee14eb7ee_be162dae51f65717a7d7.js
+20160116001303,fingerprinting_vendor,Akamai Bot Manager,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_3fc4943a4500b5dec940.js
+20160116001303,fingerprinting_vendor,Akamai Bot Manager,external,http://a.postrelease.com/serve/load.js?async=true,wayback_output/cnn.com/external/65cecffd054268b1fa95_b12fce15af5dec032e6c.js
+20161215235056,fingerprinting_vendor,Akamai Bot Manager,external,http://s.ntv.io/serve/load.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_aecaa441ed35ade933c3.js
+20170116000357,fingerprinting_vendor,Akamai Bot Manager,external,http://s.ntv.io/serve/load.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_aecaa441ed35ade933c3.js
+20181216002701,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/cnn.com/html/37a9b90022fa28c5b051.html
+20181216002701,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/cnn.com/inline/37a9b90022fa28c5b051_002_2d7fb746de89875addf1.js
+20190115235700,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/cnn.com/html/6a3a685cfda712028fa0.html
+20190115235700,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/cnn.com/inline/6a3a685cfda712028fa0_002_b04271e43b48bcc650f0.js
+20191216000118,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/cnn.com/html/58f3ac862fe0a6ee5050.html
+20191216000118,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/cnn.com/inline/58f3ac862fe0a6ee5050_002_33a484c337d5eb10ccd8.js
+20200116001209,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/cnn.com/html/2b802de438c803bcea7c.html
+20200116001209,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/cnn.com/inline/2b802de438c803bcea7c_002_24479bcb1440b9c3ba24.js
+20201216000921,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/cnn.com/html/ad9c5ce16b9d24c9c11a.html
+20201216000921,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/cnn.com/inline/ad9c5ce16b9d24c9c11a_002_b7d3cd1e970a9e95208c.js
+20201216000921,fingerprinting_vendor,Akamai Bot Manager,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20210116004728,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/cnn.com/html/a4d04c9a891913c80565.html
+20210116004728,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/cnn.com/inline/a4d04c9a891913c80565_002_7b20a4eccc92cc171883.js
+20210116004728,fingerprinting_vendor,Akamai Bot Manager,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20211216003053,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/cnn.com/html/a516097f54ffdbc642b0.html
+20211216003053,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/cnn.com/inline/a516097f54ffdbc642b0_002_5fe42a32dbef5054ea49.js
+20211216003053,fingerprinting_vendor,Akamai Bot Manager,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/cnn.com/html/67db21b761f1a486de05.html
+20220116001035,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/cnn.com/inline/67db21b761f1a486de05_002_f1a3e37e88039564aa88.js
+20220116001035,fingerprinting_vendor,Akamai Bot Manager,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,fingerprinting_vendor,Akamai Bot Manager,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20230116000554,fingerprinting_vendor,Akamai Bot Manager,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20231216000001,fingerprinting_vendor,Arkose Labs,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,fingerprinting_vendor,Arkose Labs,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_000_bc3cef0684e347c3d5ad.js
+20231216000001,fingerprinting_vendor,Arkose Labs,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20240115235505,fingerprinting_vendor,Arkose Labs,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,fingerprinting_vendor,Arkose Labs,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_000_97038a51283cf5c0b452.js
+20240115235505,fingerprinting_vendor,Arkose Labs,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20241215235746,fingerprinting_vendor,Arkose Labs,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,fingerprinting_vendor,Arkose Labs,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_000_f4f2318fcbd79f39cb61.js
+20241215235746,fingerprinting_vendor,Arkose Labs,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_009_69ab8d863aec3ed92722.js
+20250116003537,fingerprinting_vendor,Arkose Labs,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,fingerprinting_vendor,Arkose Labs,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_000_f06d8f6ff7748326978a.js
+20250116003537,fingerprinting_vendor,Arkose Labs,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_009_ca5cea33568636a0a613.js
+20251216004433,fingerprinting_vendor,Arkose Labs,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,fingerprinting_vendor,Arkose Labs,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_000_69608c4693c9611d0c8f.js
+20251216004433,fingerprinting_vendor,Arkose Labs,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20231216000001,fingerprinting_vendor,FingerprintJS,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,fingerprinting_vendor,FingerprintJS,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20240115235505,fingerprinting_vendor,FingerprintJS,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,fingerprinting_vendor,FingerprintJS,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20241215235746,fingerprinting_vendor,FingerprintJS,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,fingerprinting_vendor,FingerprintJS,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_009_69ab8d863aec3ed92722.js
+20250116003537,fingerprinting_vendor,FingerprintJS,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,fingerprinting_vendor,FingerprintJS,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_009_ca5cea33568636a0a613.js
+20251216004433,fingerprinting_vendor,FingerprintJS,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,fingerprinting_vendor,FingerprintJS,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20211216003053,fingerprinting_vendor,Forter,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_769e4bdffcb3d9cd124c.js
+20220116001035,fingerprinting_vendor,Forter,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/67db21b761f1a486de05_769e4bdffcb3d9cd124c.js
+20241215235746,fingerprinting_vendor,ThreatMetrix,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20160116001303,tracking,_gaq,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_4845993d180dda25c0f6.js
+20160116001303,tracking,chartbeat,html,,wayback_output/cnn.com/html/65cecffd054268b1fa95.html
+20160116001303,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/65cecffd054268b1fa95_003_5e4e93f00c9971b3afdd.js
+20160116001303,tracking,chartbeat,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_372a79e11eae4bbfb46b.js
+20160116001303,tracking,chartbeat,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_4845993d180dda25c0f6.js
+20161215235056,tracking,chartbeat,html,,wayback_output/cnn.com/html/92ff6d9e392b4ca1314d.html
+20161215235056,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/92ff6d9e392b4ca1314d_001_11119a432c7f420aece9.js
+20161215235056,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/92ff6d9e392b4ca1314d_005_d179a87853e6391280fe.js
+20161215235056,tracking,chartbeat,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_50189d12d10def56e1cd.js
+20161215235056,tracking,chartbeat,external,http://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_cbe102b85acbb86a5f1e.js
+20170116000357,tracking,chartbeat,html,,wayback_output/cnn.com/html/af3ffcef077b63fa6be7.html
+20170116000357,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/af3ffcef077b63fa6be7_001_35df6d80b8a272911228.js
+20170116000357,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/af3ffcef077b63fa6be7_005_e81ebb3b43c14db963b2.js
+20170116000357,tracking,chartbeat,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_28b344a381b5daa485bb.js
+20170116000357,tracking,chartbeat,external,http://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_cbe102b85acbb86a5f1e.js
+20171216000001,tracking,chartbeat,html,,wayback_output/cnn.com/html/8b301739b7eadf30b063.html
+20171216000001,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/8b301739b7eadf30b063_003_f655d3e35bb0e73feb8b.js
+20171216000001,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/8b301739b7eadf30b063_007_a0e007bbc9c0545e47a1.js
+20171216000001,tracking,chartbeat,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_2b6256ecfa51e7a6cd19.js
+20171216000001,tracking,chartbeat,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_4845993d180dda25c0f6.js
+20171216000001,tracking,chartbeat,external,http://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_cbe102b85acbb86a5f1e.js
+20180116000001,tracking,chartbeat,html,,wayback_output/cnn.com/html/f50dd8aa3243e60d5cb3.html
+20180116000001,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/f50dd8aa3243e60d5cb3_003_165c22792575efc1d656.js
+20180116000001,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/f50dd8aa3243e60d5cb3_007_de235c7a9995bf321244.js
+20180116000001,tracking,chartbeat,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4845993d180dda25c0f6.js
+20180116000001,tracking,chartbeat,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_bdaedc37c9f5dd925b74.js
+20180116000001,tracking,chartbeat,external,http://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_cbe102b85acbb86a5f1e.js
+20181216002701,tracking,chartbeat,html,,wayback_output/cnn.com/html/37a9b90022fa28c5b051.html
+20181216002701,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/37a9b90022fa28c5b051_002_2d7fb746de89875addf1.js
+20181216002701,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/37a9b90022fa28c5b051_011_4a7fcc67c73ff21dabe9.js
+20181216002701,tracking,chartbeat,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_98ffe427158a1b977c8d.js
+20181216002701,tracking,chartbeat,external,https://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_cca8fb02da5101a24259.js
+20181216002701,tracking,chartbeat,external,https://www.cnn.com/.a/2.128.1/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_d387259c6cc13aa6d0e4.js
+20190115235700,tracking,chartbeat,html,,wayback_output/cnn.com/html/6a3a685cfda712028fa0.html
+20190115235700,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/6a3a685cfda712028fa0_002_b04271e43b48bcc650f0.js
+20190115235700,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/6a3a685cfda712028fa0_012_4a7fcc67c73ff21dabe9.js
+20190115235700,tracking,chartbeat,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_98ffe427158a1b977c8d.js
+20190115235700,tracking,chartbeat,external,https://www.cnn.com/.a/2.133.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c242eff2bebdf0501d2d.js
+20190115235700,tracking,chartbeat,external,https://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_cca8fb02da5101a24259.js
+20191216000118,tracking,chartbeat,html,,wayback_output/cnn.com/html/58f3ac862fe0a6ee5050.html
+20191216000118,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/58f3ac862fe0a6ee5050_002_33a484c337d5eb10ccd8.js
+20191216000118,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/58f3ac862fe0a6ee5050_016_5c55ed5730354a0469a5.js
+20191216000118,tracking,chartbeat,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_769e4bdffcb3d9cd124c.js
+20191216000118,tracking,chartbeat,external,https://www.cnn.com/.a/2.178.3/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_c561d49fb3f6a871a1dd.js
+20200116001209,tracking,chartbeat,html,,wayback_output/cnn.com/html/2b802de438c803bcea7c.html
+20200116001209,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/2b802de438c803bcea7c_002_24479bcb1440b9c3ba24.js
+20200116001209,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/2b802de438c803bcea7c_016_5c55ed5730354a0469a5.js
+20200116001209,tracking,chartbeat,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_769e4bdffcb3d9cd124c.js
+20200116001209,tracking,chartbeat,external,https://www.cnn.com/.a/2.183.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_c183b08ad6e9a71d106b.js
+20201216000921,tracking,chartbeat,html,,wayback_output/cnn.com/html/ad9c5ce16b9d24c9c11a.html
+20201216000921,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/ad9c5ce16b9d24c9c11a_002_b7d3cd1e970a9e95208c.js
+20201216000921,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/ad9c5ce16b9d24c9c11a_016_ad57eaa1d8711d086d4b.js
+20201216000921,tracking,chartbeat,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20201216000921,tracking,chartbeat,external,https://www.cnn.com/.a/2.249.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_4ecca4f7d7e75e933da5.js
+20201216000921,tracking,chartbeat,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_769e4bdffcb3d9cd124c.js
+20210116004728,tracking,chartbeat,html,,wayback_output/cnn.com/html/a4d04c9a891913c80565.html
+20210116004728,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/a4d04c9a891913c80565_002_7b20a4eccc92cc171883.js
+20210116004728,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/a4d04c9a891913c80565_016_ad57eaa1d8711d086d4b.js
+20210116004728,tracking,chartbeat,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20210116004728,tracking,chartbeat,external,https://www.cnn.com/.a/2.252.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_5859e20667bd9722157c.js
+20210116004728,tracking,chartbeat,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_769e4bdffcb3d9cd124c.js
+20211216003053,tracking,chartbeat,html,,wayback_output/cnn.com/html/a516097f54ffdbc642b0.html
+20211216003053,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/a516097f54ffdbc642b0_002_5fe42a32dbef5054ea49.js
+20211216003053,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/a516097f54ffdbc642b0_016_ad57eaa1d8711d086d4b.js
+20211216003053,tracking,chartbeat,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20211216003053,tracking,chartbeat,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_769e4bdffcb3d9cd124c.js
+20211216003053,tracking,chartbeat,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,tracking,chartbeat,html,,wayback_output/cnn.com/html/67db21b761f1a486de05.html
+20220116001035,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/67db21b761f1a486de05_002_f1a3e37e88039564aa88.js
+20220116001035,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/67db21b761f1a486de05_016_ad57eaa1d8711d086d4b.js
+20220116001035,tracking,chartbeat,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20220116001035,tracking,chartbeat,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/67db21b761f1a486de05_769e4bdffcb3d9cd124c.js
+20220116001035,tracking,chartbeat,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,tracking,chartbeat,html,,wayback_output/cnn.com/html/e5416ef53b832baeda46.html
+20221216000636,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/e5416ef53b832baeda46_002_da17036cf7c9e074f015.js
+20221216000636,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/e5416ef53b832baeda46_017_ad57eaa1d8711d086d4b.js
+20221216000636,tracking,chartbeat,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20221216000636,tracking,chartbeat,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_769e4bdffcb3d9cd124c.js
+20221216000636,tracking,chartbeat,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,tracking,chartbeat,html,,wayback_output/cnn.com/html/485447f718105f09ad34.html
+20230116000554,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/485447f718105f09ad34_002_2b4f3f38dad939dac20f.js
+20230116000554,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/485447f718105f09ad34_017_ad57eaa1d8711d086d4b.js
+20230116000554,tracking,chartbeat,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/485447f718105f09ad34_769e4bdffcb3d9cd124c.js
+20230116000554,tracking,chartbeat,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20230116000554,tracking,chartbeat,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20231216000001,tracking,chartbeat,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_000_bc3cef0684e347c3d5ad.js
+20231216000001,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_001_e4c7757327dc2ba1e570.js
+20231216000001,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20231216000001,tracking,chartbeat,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/1d74b0165466c6ff26c0_98ffe427158a1b977c8d.js
+20231216000001,tracking,chartbeat,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/1d74b0165466c6ff26c0_be162dae51f65717a7d7.js
+20240115235505,tracking,chartbeat,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_000_97038a51283cf5c0b452.js
+20240115235505,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_001_5a0e4bae9b456c1e5105.js
+20240115235505,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20240115235505,tracking,chartbeat,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/3379d236a15922226f67_98ffe427158a1b977c8d.js
+20240115235505,tracking,chartbeat,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/3379d236a15922226f67_be162dae51f65717a7d7.js
+20241215235746,tracking,chartbeat,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_000_f4f2318fcbd79f39cb61.js
+20241215235746,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_001_675dda8db56b468c4ff8.js
+20241215235746,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_009_69ab8d863aec3ed92722.js
+20241215235746,tracking,chartbeat,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/b4f9033aacf5d1c2d3dc_98ffe427158a1b977c8d.js
+20241215235746,tracking,chartbeat,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/b4f9033aacf5d1c2d3dc_be162dae51f65717a7d7.js
+20250116003537,tracking,chartbeat,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_000_f06d8f6ff7748326978a.js
+20250116003537,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_001_3954de8f2fb410063a5c.js
+20250116003537,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_009_ca5cea33568636a0a613.js
+20250116003537,tracking,chartbeat,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/a506d542ddf814093245_98ffe427158a1b977c8d.js
+20250116003537,tracking,chartbeat,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/a506d542ddf814093245_be162dae51f65717a7d7.js
+20251216004433,tracking,chartbeat,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_000_69608c4693c9611d0c8f.js
+20251216004433,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_001_dd6023372296799ec3a5.js
+20251216004433,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_007_274dad085c75d0e34301.js
+20251216004433,tracking,chartbeat,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20251216004433,tracking,chartbeat,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/30c2d64de51ee14eb7ee_be162dae51f65717a7d7.js
+20160116001303,tracking,comscore,external,http://z.cdn.turner.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_2f03f681eaac717353b5.js
+20160116001303,tracking,comscore,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_4845993d180dda25c0f6.js
+20161215235056,tracking,comscore,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20161215235056,tracking,comscore,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-header-second.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_b2208c2c0aad59aaef4a.js
+20170116000357,tracking,comscore,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-header-second.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_27e6515490a867ed935c.js
+20170116000357,tracking,comscore,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20171216000001,tracking,comscore,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20171216000001,tracking,comscore,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_afb6a032be5fc33bc799.js
+20180116000001,tracking,comscore,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-header-second.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4ec2c0c107be6491a4d2.js
+20180116000001,tracking,comscore,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20181216002701,tracking,comscore,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_412ad1fdf9e9cfdb53a5.js
+20190115235700,tracking,comscore,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_412ad1fdf9e9cfdb53a5.js
+20201216000921,tracking,comscore,external,https://www.cnn.com/.a/bundles/header.b91f4ee4dce62af19e65.bundle.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_05722ff5eff39e766239.js
+20210116004728,tracking,comscore,external,https://www.cnn.com/.a/bundles/header.ef59e0d53ceac7eb48bd.bundle.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_c84c8f85d10774acf9dc.js
+20160116001303,tracking,criteo,html,,wayback_output/cnn.com/html/65cecffd054268b1fa95.html
+20160116001303,tracking,criteo,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/vendor/criteo.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_5fcefc36c07285d876fa.js
+20161215235056,tracking,criteo,html,,wayback_output/cnn.com/html/92ff6d9e392b4ca1314d.html
+20161215235056,tracking,criteo,inline,,wayback_output/cnn.com/inline/92ff6d9e392b4ca1314d_001_11119a432c7f420aece9.js
+20161215235056,tracking,criteo,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-header-second.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_b2208c2c0aad59aaef4a.js
+20170116000357,tracking,criteo,html,,wayback_output/cnn.com/html/af3ffcef077b63fa6be7.html
+20170116000357,tracking,criteo,inline,,wayback_output/cnn.com/inline/af3ffcef077b63fa6be7_001_35df6d80b8a272911228.js
+20170116000357,tracking,criteo,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-header-second.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_27e6515490a867ed935c.js
+20171216000001,tracking,criteo,html,,wayback_output/cnn.com/html/8b301739b7eadf30b063.html
+20171216000001,tracking,criteo,inline,,wayback_output/cnn.com/inline/8b301739b7eadf30b063_003_f655d3e35bb0e73feb8b.js
+20171216000001,tracking,criteo,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_afb6a032be5fc33bc799.js
+20180116000001,tracking,criteo,html,,wayback_output/cnn.com/html/f50dd8aa3243e60d5cb3.html
+20180116000001,tracking,criteo,inline,,wayback_output/cnn.com/inline/f50dd8aa3243e60d5cb3_003_165c22792575efc1d656.js
+20180116000001,tracking,criteo,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-header-second.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4ec2c0c107be6491a4d2.js
+20181216002701,tracking,criteo,html,,wayback_output/cnn.com/html/37a9b90022fa28c5b051.html
+20181216002701,tracking,criteo,inline,,wayback_output/cnn.com/inline/37a9b90022fa28c5b051_002_2d7fb746de89875addf1.js
+20181216002701,tracking,criteo,external,https://www.cnn.com/.a/2.128.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_c32d6c04dc62a0b214b1.js
+20190115235700,tracking,criteo,html,,wayback_output/cnn.com/html/6a3a685cfda712028fa0.html
+20190115235700,tracking,criteo,inline,,wayback_output/cnn.com/inline/6a3a685cfda712028fa0_002_b04271e43b48bcc650f0.js
+20190115235700,tracking,criteo,inline,,wayback_output/cnn.com/inline/6a3a685cfda712028fa0_004_3e682828f0eb2cdd9b62.js
+20190115235700,tracking,criteo,external,https://www.cnn.com/.a/2.133.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c1b185c005d973d4868b.js
+20191216000118,tracking,criteo,html,,wayback_output/cnn.com/html/58f3ac862fe0a6ee5050.html
+20191216000118,tracking,criteo,inline,,wayback_output/cnn.com/inline/58f3ac862fe0a6ee5050_002_33a484c337d5eb10ccd8.js
+20191216000118,tracking,criteo,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,tracking,criteo,html,,wayback_output/cnn.com/html/2b802de438c803bcea7c.html
+20200116001209,tracking,criteo,inline,,wayback_output/cnn.com/inline/2b802de438c803bcea7c_002_24479bcb1440b9c3ba24.js
+20200116001209,tracking,criteo,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20201216000921,tracking,criteo,html,,wayback_output/cnn.com/html/ad9c5ce16b9d24c9c11a.html
+20201216000921,tracking,criteo,inline,,wayback_output/cnn.com/inline/ad9c5ce16b9d24c9c11a_002_b7d3cd1e970a9e95208c.js
+20201216000921,tracking,criteo,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20210116004728,tracking,criteo,html,,wayback_output/cnn.com/html/a4d04c9a891913c80565.html
+20210116004728,tracking,criteo,inline,,wayback_output/cnn.com/inline/a4d04c9a891913c80565_002_7b20a4eccc92cc171883.js
+20210116004728,tracking,criteo,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20211216003053,tracking,criteo,html,,wayback_output/cnn.com/html/a516097f54ffdbc642b0.html
+20211216003053,tracking,criteo,inline,,wayback_output/cnn.com/inline/a516097f54ffdbc642b0_002_5fe42a32dbef5054ea49.js
+20211216003053,tracking,criteo,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20211216003053,tracking,criteo,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,tracking,criteo,html,,wayback_output/cnn.com/html/67db21b761f1a486de05.html
+20220116001035,tracking,criteo,inline,,wayback_output/cnn.com/inline/67db21b761f1a486de05_002_f1a3e37e88039564aa88.js
+20220116001035,tracking,criteo,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20220116001035,tracking,criteo,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,tracking,criteo,html,,wayback_output/cnn.com/html/e5416ef53b832baeda46.html
+20221216000636,tracking,criteo,inline,,wayback_output/cnn.com/inline/e5416ef53b832baeda46_002_da17036cf7c9e074f015.js
+20221216000636,tracking,criteo,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20221216000636,tracking,criteo,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,tracking,criteo,html,,wayback_output/cnn.com/html/485447f718105f09ad34.html
+20230116000554,tracking,criteo,inline,,wayback_output/cnn.com/inline/485447f718105f09ad34_002_2b4f3f38dad939dac20f.js
+20230116000554,tracking,criteo,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20230116000554,tracking,criteo,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20241215235746,tracking,criteo,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,tracking,criteo,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_000_f4f2318fcbd79f39cb61.js
+20250116003537,tracking,criteo,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,tracking,criteo,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_000_f06d8f6ff7748326978a.js
+20251216004433,tracking,criteo,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,tracking,criteo,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_000_69608c4693c9611d0c8f.js
+20160116001303,tracking,document.cookie=,external,http://cdn.clicktale.net/www04/phc/342da402-a44b-4b59-aba4-8fc2310e4478.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_01eac49348f7317cb86e.js
+20160116001303,tracking,document.cookie=,external,http://z.cdn.turner.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_2f03f681eaac717353b5.js
+20160116001303,tracking,document.cookie=,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_3fc4943a4500b5dec940.js
+20160116001303,tracking,document.cookie=,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_4845993d180dda25c0f6.js
+20160116001303,tracking,document.cookie=,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_4845993d180dda25c0f6.js
+20160116001303,tracking,document.cookie=,external,http://cdn.clicktale.net/www04/ptc/342da402-a44b-4b59-aba4-8fc2310e4478.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_4dee172bfa06a2198a6e.js
+20161215235056,tracking,document.cookie=,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20161215235056,tracking,document.cookie=,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_4845993d180dda25c0f6.js
+20161215235056,tracking,document.cookie=,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-analytics.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_4f42ac5f6a16a5fa46f0.js
+20161215235056,tracking,document.cookie=,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-header-second.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_b2208c2c0aad59aaef4a.js
+20161215235056,tracking,document.cookie=,external,http://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_cbe102b85acbb86a5f1e.js
+20170116000357,tracking,document.cookie=,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-header-second.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_27e6515490a867ed935c.js
+20170116000357,tracking,document.cookie=,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20170116000357,tracking,document.cookie=,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_4845993d180dda25c0f6.js
+20170116000357,tracking,document.cookie=,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-analytics.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_b3f6c803c470a82cd4cc.js
+20170116000357,tracking,document.cookie=,external,http://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_cbe102b85acbb86a5f1e.js
+20171216000001,tracking,document.cookie=,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_2b6256ecfa51e7a6cd19.js
+20171216000001,tracking,document.cookie=,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_4845993d180dda25c0f6.js
+20171216000001,tracking,document.cookie=,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20171216000001,tracking,document.cookie=,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_afb6a032be5fc33bc799.js
+20171216000001,tracking,document.cookie=,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-analytics.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_c19f0944a8f43f99e0a6.js
+20171216000001,tracking,document.cookie=,external,http://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_cbe102b85acbb86a5f1e.js
+20180116000001,tracking,document.cookie=,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-analytics.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_023fc16eb3f05ae33b52.js
+20180116000001,tracking,document.cookie=,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4845993d180dda25c0f6.js
+20180116000001,tracking,document.cookie=,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-header-second.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4ec2c0c107be6491a4d2.js
+20180116000001,tracking,document.cookie=,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20180116000001,tracking,document.cookie=,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_bdaedc37c9f5dd925b74.js
+20180116000001,tracking,document.cookie=,external,http://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_cbe102b85acbb86a5f1e.js
+20181216002701,tracking,document.cookie=,external,https://www.cnn.com/.a/2.128.1/js/cnn-analytics.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_0f6c213b8bebf414d146.js
+20181216002701,tracking,document.cookie=,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_412ad1fdf9e9cfdb53a5.js
+20181216002701,tracking,document.cookie=,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_98ffe427158a1b977c8d.js
+20181216002701,tracking,document.cookie=,external,https://www.cnn.com/.a/2.128.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_c32d6c04dc62a0b214b1.js
+20181216002701,tracking,document.cookie=,external,https://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_cca8fb02da5101a24259.js
+20181216002701,tracking,document.cookie=,external,https://www.cnn.com/.a/2.128.1/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_d387259c6cc13aa6d0e4.js
+20190115235700,tracking,document.cookie=,html,,wayback_output/cnn.com/html/6a3a685cfda712028fa0.html
+20190115235700,tracking,document.cookie=,inline,,wayback_output/cnn.com/inline/6a3a685cfda712028fa0_004_3e682828f0eb2cdd9b62.js
+20190115235700,tracking,document.cookie=,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_412ad1fdf9e9cfdb53a5.js
+20190115235700,tracking,document.cookie=,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_98ffe427158a1b977c8d.js
+20190115235700,tracking,document.cookie=,external,https://www.cnn.com/.a/2.133.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c242eff2bebdf0501d2d.js
+20190115235700,tracking,document.cookie=,external,https://www.cnn.com/.a/2.133.0/js/cnn-analytics.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_ca75d61571458d82612c.js
+20190115235700,tracking,document.cookie=,external,https://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_cca8fb02da5101a24259.js
+20191216000118,tracking,document.cookie=,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_769e4bdffcb3d9cd124c.js
+20191216000118,tracking,document.cookie=,external,https://www.cnn.com/.a/2.178.3/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_c561d49fb3f6a871a1dd.js
+20191216000118,tracking,document.cookie=,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20191216000118,tracking,document.cookie=,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,tracking,document.cookie=,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_769e4bdffcb3d9cd124c.js
+20200116001209,tracking,document.cookie=,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20200116001209,tracking,document.cookie=,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20200116001209,tracking,document.cookie=,external,https://www.cnn.com/.a/2.183.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_c183b08ad6e9a71d106b.js
+20201216000921,tracking,document.cookie=,external,https://www.cnn.com/.a/bundles/header.b91f4ee4dce62af19e65.bundle.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_05722ff5eff39e766239.js
+20201216000921,tracking,document.cookie=,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20201216000921,tracking,document.cookie=,external,https://www.cnn.com/.a/2.249.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_4ecca4f7d7e75e933da5.js
+20201216000921,tracking,document.cookie=,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_769e4bdffcb3d9cd124c.js
+20210116004728,tracking,document.cookie=,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20210116004728,tracking,document.cookie=,external,https://www.cnn.com/.a/2.252.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_5859e20667bd9722157c.js
+20210116004728,tracking,document.cookie=,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_769e4bdffcb3d9cd124c.js
+20210116004728,tracking,document.cookie=,external,https://www.cnn.com/.a/bundles/header.ef59e0d53ceac7eb48bd.bundle.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_c84c8f85d10774acf9dc.js
+20211216003053,tracking,document.cookie=,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20211216003053,tracking,document.cookie=,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_769e4bdffcb3d9cd124c.js
+20211216003053,tracking,document.cookie=,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,tracking,document.cookie=,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20220116001035,tracking,document.cookie=,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/67db21b761f1a486de05_769e4bdffcb3d9cd124c.js
+20220116001035,tracking,document.cookie=,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,tracking,document.cookie=,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20221216000636,tracking,document.cookie=,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_769e4bdffcb3d9cd124c.js
+20221216000636,tracking,document.cookie=,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_769e4bdffcb3d9cd124c.js
+20221216000636,tracking,document.cookie=,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,tracking,document.cookie=,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/485447f718105f09ad34_769e4bdffcb3d9cd124c.js
+20230116000554,tracking,document.cookie=,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/485447f718105f09ad34_769e4bdffcb3d9cd124c.js
+20230116000554,tracking,document.cookie=,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20230116000554,tracking,document.cookie=,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20231216000001,tracking,document.cookie=,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,tracking,document.cookie=,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20231216000001,tracking,document.cookie=,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/1d74b0165466c6ff26c0_98ffe427158a1b977c8d.js
+20231216000001,tracking,document.cookie=,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/1d74b0165466c6ff26c0_be162dae51f65717a7d7.js
+20231216000001,tracking,document.cookie=,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/1d74b0165466c6ff26c0_be162dae51f65717a7d7.js
+20240115235505,tracking,document.cookie=,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,tracking,document.cookie=,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20240115235505,tracking,document.cookie=,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/3379d236a15922226f67_98ffe427158a1b977c8d.js
+20240115235505,tracking,document.cookie=,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/3379d236a15922226f67_be162dae51f65717a7d7.js
+20240115235505,tracking,document.cookie=,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/3379d236a15922226f67_be162dae51f65717a7d7.js
+20241215235746,tracking,document.cookie=,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,tracking,document.cookie=,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_009_69ab8d863aec3ed92722.js
+20241215235746,tracking,document.cookie=,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/b4f9033aacf5d1c2d3dc_98ffe427158a1b977c8d.js
+20241215235746,tracking,document.cookie=,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/b4f9033aacf5d1c2d3dc_be162dae51f65717a7d7.js
+20241215235746,tracking,document.cookie=,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/b4f9033aacf5d1c2d3dc_be162dae51f65717a7d7.js
+20250116003537,tracking,document.cookie=,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,tracking,document.cookie=,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_009_ca5cea33568636a0a613.js
+20250116003537,tracking,document.cookie=,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/cnn.com/external/a506d542ddf814093245_98ffe427158a1b977c8d.js
+20250116003537,tracking,document.cookie=,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/a506d542ddf814093245_be162dae51f65717a7d7.js
+20250116003537,tracking,document.cookie=,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/a506d542ddf814093245_be162dae51f65717a7d7.js
+20251216004433,tracking,document.cookie=,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,tracking,document.cookie=,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20251216004433,tracking,document.cookie=,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/30c2d64de51ee14eb7ee_be162dae51f65717a7d7.js
+20160116001303,tracking,doubleclick.net,external,http://z.cdn.turner.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_2f03f681eaac717353b5.js
+20161215235056,tracking,doubleclick.net,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20170116000357,tracking,doubleclick.net,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20171216000001,tracking,doubleclick.net,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20180116000001,tracking,doubleclick.net,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20181216002701,tracking,doubleclick.net,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_412ad1fdf9e9cfdb53a5.js
+20190115235700,tracking,doubleclick.net,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_412ad1fdf9e9cfdb53a5.js
+20201216000921,tracking,doubleclick.net,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20210116004728,tracking,doubleclick.net,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20211216003053,tracking,doubleclick.net,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,tracking,doubleclick.net,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,tracking,doubleclick.net,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20230116000554,tracking,doubleclick.net,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20231216000001,tracking,doubleclick.net,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20240115235505,tracking,doubleclick.net,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20241215235746,tracking,doubleclick.net,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,tracking,doubleclick.net,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_000_f4f2318fcbd79f39cb61.js
+20250116003537,tracking,doubleclick.net,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,tracking,doubleclick.net,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_000_f06d8f6ff7748326978a.js
+20251216004433,tracking,doubleclick.net,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,tracking,doubleclick.net,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_000_69608c4693c9611d0c8f.js
+20161215235056,tracking,fbevents,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_4845993d180dda25c0f6.js
+20170116000357,tracking,fbevents,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_4845993d180dda25c0f6.js
+20161215235056,tracking,fbq(,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_4845993d180dda25c0f6.js
+20170116000357,tracking,fbq(,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_4845993d180dda25c0f6.js
+20160116001303,tracking,gtag(,external,http://z.cdn.turner.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_2f03f681eaac717353b5.js
+20161215235056,tracking,gtag(,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20170116000357,tracking,gtag(,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20171216000001,tracking,gtag(,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20180116000001,tracking,gtag(,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20181216002701,tracking,gtag(,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_412ad1fdf9e9cfdb53a5.js
+20190115235700,tracking,gtag(,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_412ad1fdf9e9cfdb53a5.js
+20200116001209,tracking,gtag(,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20201216000921,tracking,gtag(,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20210116004728,tracking,gtag(,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20211216003053,tracking,gtag(,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,tracking,gtag(,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,tracking,gtag(,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20230116000554,tracking,gtag(,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20231216000001,tracking,gtag(,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,tracking,gtag(,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20240115235505,tracking,gtag(,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,tracking,gtag(,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20160116001303,tracking,krxd.net,html,,wayback_output/cnn.com/html/65cecffd054268b1fa95.html
+20160116001303,tracking,krxd.net,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_3fc4943a4500b5dec940.js
+20161215235056,tracking,krxd.net,html,,wayback_output/cnn.com/html/92ff6d9e392b4ca1314d.html
+20161215235056,tracking,krxd.net,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-header-second.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_b2208c2c0aad59aaef4a.js
+20170116000357,tracking,krxd.net,html,,wayback_output/cnn.com/html/af3ffcef077b63fa6be7.html
+20170116000357,tracking,krxd.net,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-header-second.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_27e6515490a867ed935c.js
+20171216000001,tracking,krxd.net,html,,wayback_output/cnn.com/html/8b301739b7eadf30b063.html
+20171216000001,tracking,krxd.net,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_afb6a032be5fc33bc799.js
+20180116000001,tracking,krxd.net,html,,wayback_output/cnn.com/html/f50dd8aa3243e60d5cb3.html
+20180116000001,tracking,krxd.net,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-header-second.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4ec2c0c107be6491a4d2.js
+20181216002701,tracking,krxd.net,html,,wayback_output/cnn.com/html/37a9b90022fa28c5b051.html
+20181216002701,tracking,krxd.net,external,https://www.cnn.com/.a/2.128.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_c32d6c04dc62a0b214b1.js
+20190115235700,tracking,krxd.net,html,,wayback_output/cnn.com/html/6a3a685cfda712028fa0.html
+20190115235700,tracking,krxd.net,external,https://www.cnn.com/.a/2.133.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c1b185c005d973d4868b.js
+20191216000118,tracking,krxd.net,html,,wayback_output/cnn.com/html/58f3ac862fe0a6ee5050.html
+20191216000118,tracking,krxd.net,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,tracking,krxd.net,html,,wayback_output/cnn.com/html/2b802de438c803bcea7c.html
+20200116001209,tracking,krxd.net,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20201216000921,tracking,krxd.net,html,,wayback_output/cnn.com/html/ad9c5ce16b9d24c9c11a.html
+20201216000921,tracking,krxd.net,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20210116004728,tracking,krxd.net,html,,wayback_output/cnn.com/html/a4d04c9a891913c80565.html
+20210116004728,tracking,krxd.net,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20211216003053,tracking,krxd.net,html,,wayback_output/cnn.com/html/a516097f54ffdbc642b0.html
+20211216003053,tracking,krxd.net,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,tracking,krxd.net,html,,wayback_output/cnn.com/html/67db21b761f1a486de05.html
+20220116001035,tracking,krxd.net,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,tracking,krxd.net,html,,wayback_output/cnn.com/html/e5416ef53b832baeda46.html
+20221216000636,tracking,krxd.net,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20230116000554,tracking,krxd.net,html,,wayback_output/cnn.com/html/485447f718105f09ad34.html
+20230116000554,tracking,krxd.net,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20160116001303,tracking,localstorage.setitem,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_3fc4943a4500b5dec940.js
+20160116001303,tracking,localstorage.setitem,external,http://cdn.clicktale.net/www04/ptc/342da402-a44b-4b59-aba4-8fc2310e4478.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_4dee172bfa06a2198a6e.js
+20161215235056,tracking,localstorage.setitem,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20161215235056,tracking,localstorage.setitem,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.d61e732750a243d25d86-first-bundle.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_48eadaf93ac1dc6a0447.js
+20161215235056,tracking,localstorage.setitem,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-header-second.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_b2208c2c0aad59aaef4a.js
+20170116000357,tracking,localstorage.setitem,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-header-second.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_27e6515490a867ed935c.js
+20170116000357,tracking,localstorage.setitem,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20170116000357,tracking,localstorage.setitem,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.cf68cf54d22d98a1ba38-first-bundle.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_ef5c6b7ac539ac6a35c8.js
+20171216000001,tracking,localstorage.setitem,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_2b6256ecfa51e7a6cd19.js
+20171216000001,tracking,localstorage.setitem,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.bb0d864591f5bdfc609e-first-bundle.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_9971f19aa12abad7a00b.js
+20171216000001,tracking,localstorage.setitem,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20171216000001,tracking,localstorage.setitem,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_afb6a032be5fc33bc799.js
+20180116000001,tracking,localstorage.setitem,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-header-second.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4ec2c0c107be6491a4d2.js
+20180116000001,tracking,localstorage.setitem,external,http://www.i.cdn.cnn.com/.a/bundles/cnn-header.bb0d864591f5bdfc609e-first-bundle.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_9971f19aa12abad7a00b.js
+20180116000001,tracking,localstorage.setitem,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20180116000001,tracking,localstorage.setitem,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_bdaedc37c9f5dd925b74.js
+20181216002701,tracking,localstorage.setitem,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_412ad1fdf9e9cfdb53a5.js
+20181216002701,tracking,localstorage.setitem,external,https://www.cnn.com/.a/bundles/cnn-header.b424d2d820f5a7b0e2fc-first-bundle.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_6b30ec7845d3aa6e6fbb.js
+20181216002701,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.128.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_c32d6c04dc62a0b214b1.js
+20181216002701,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.128.1/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_d387259c6cc13aa6d0e4.js
+20190115235700,tracking,localstorage.setitem,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_412ad1fdf9e9cfdb53a5.js
+20190115235700,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.133.0/js/cnn-header-second.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c1b185c005d973d4868b.js
+20190115235700,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.133.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c242eff2bebdf0501d2d.js
+20190115235700,tracking,localstorage.setitem,external,https://www.cnn.com/.a/bundles/header.4f3435e3ce2cfc6246da.bundle.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_f15108b267ebe4909589.js
+20191216000118,tracking,localstorage.setitem,external,https://www.cnn.com/.a/bundles/header.478e58da4c2f0b75ba6f.bundle.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_ad1f4b8e00c0e5d6f414.js
+20191216000118,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.178.3/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_c561d49fb3f6a871a1dd.js
+20191216000118,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20200116001209,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.183.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_c183b08ad6e9a71d106b.js
+20200116001209,tracking,localstorage.setitem,external,https://www.cnn.com/.a/bundles/header.a548f6378b7d84cc83ab.bundle.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_cfe44c372f7315da4ecd.js
+20201216000921,tracking,localstorage.setitem,external,https://www.cnn.com/.a/bundles/header.b91f4ee4dce62af19e65.bundle.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_05722ff5eff39e766239.js
+20201216000921,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20201216000921,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.249.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_4ecca4f7d7e75e933da5.js
+20210116004728,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20210116004728,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.252.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_5859e20667bd9722157c.js
+20210116004728,tracking,localstorage.setitem,external,https://www.cnn.com/.a/bundles/header.ef59e0d53ceac7eb48bd.bundle.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_c84c8f85d10774acf9dc.js
+20211216003053,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20211216003053,tracking,localstorage.setitem,external,https://www.cnn.com/.a/bundles/header.a0d60917dd50c3c97c87.bundle.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_a5b87ae4bef579c9aaf7.js
+20211216003053,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20220116001035,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20220116001035,tracking,localstorage.setitem,external,https://www.cnn.com/.a/bundles/header.82f0a1272663c09179fe.bundle.js,wayback_output/cnn.com/external/67db21b761f1a486de05_ea37378e79d6dabce557.js
+20221216000636,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20221216000636,tracking,localstorage.setitem,external,https://www.cnn.com/.a/bundles/header.a08d286bea3922ee8f5f.bundle.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_8dada360219ef5e996de.js
+20221216000636,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20230116000554,tracking,localstorage.setitem,external,https://www.cnn.com/.a/bundles/header.a08d286bea3922ee8f5f.bundle.js,wayback_output/cnn.com/external/485447f718105f09ad34_8dada360219ef5e996de.js
+20230116000554,tracking,localstorage.setitem,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20231216000001,tracking,localstorage.setitem,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,tracking,localstorage.setitem,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20231216000001,tracking,localstorage.setitem,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/1d74b0165466c6ff26c0_be162dae51f65717a7d7.js
+20240115235505,tracking,localstorage.setitem,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,tracking,localstorage.setitem,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20240115235505,tracking,localstorage.setitem,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/3379d236a15922226f67_be162dae51f65717a7d7.js
+20241215235746,tracking,localstorage.setitem,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,tracking,localstorage.setitem,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_009_69ab8d863aec3ed92722.js
+20241215235746,tracking,localstorage.setitem,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/b4f9033aacf5d1c2d3dc_be162dae51f65717a7d7.js
+20250116003537,tracking,localstorage.setitem,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,tracking,localstorage.setitem,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_009_ca5cea33568636a0a613.js
+20250116003537,tracking,localstorage.setitem,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/a506d542ddf814093245_be162dae51f65717a7d7.js
+20251216004433,tracking,localstorage.setitem,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,tracking,localstorage.setitem,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_004_6d1a929212ad3320ef8a.js
+20251216004433,tracking,localstorage.setitem,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20251216004433,tracking,localstorage.setitem,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/30c2d64de51ee14eb7ee_be162dae51f65717a7d7.js
+20211216003053,tracking,lotame,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,tracking,lotame,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,tracking,lotame,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20230116000554,tracking,lotame,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20160116001303,tracking,mixpanel,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_4845993d180dda25c0f6.js
+20171216000001,tracking,navigator.sendbeacon,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_2b6256ecfa51e7a6cd19.js
+20210116004728,tracking,navigator.sendbeacon,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20211216003053,tracking,navigator.sendbeacon,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,tracking,navigator.sendbeacon,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20221216000636,tracking,navigator.sendbeacon,external,https://www.cnn.com/.a/2.307.2/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_1d901af34f6a6dfc9029.js
+20230116000554,tracking,navigator.sendbeacon,external,https://www.cnn.com/.a/2.308.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_8b9b963bfffe002063f5.js
+20231216000001,tracking,navigator.sendbeacon,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,tracking,navigator.sendbeacon,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20240115235505,tracking,navigator.sendbeacon,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,tracking,navigator.sendbeacon,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20241215235746,tracking,navigator.sendbeacon,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,tracking,navigator.sendbeacon,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_009_69ab8d863aec3ed92722.js
+20250116003537,tracking,navigator.sendbeacon,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,tracking,navigator.sendbeacon,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_009_ca5cea33568636a0a613.js
+20251216004433,tracking,navigator.sendbeacon,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,tracking,navigator.sendbeacon,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20251216004433,tracking,navigator.sendbeacon,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/30c2d64de51ee14eb7ee_be162dae51f65717a7d7.js
+20160116001303,tracking,omniture,html,,wayback_output/cnn.com/html/65cecffd054268b1fa95.html
+20160116001303,tracking,omniture,inline,,wayback_output/cnn.com/inline/65cecffd054268b1fa95_001_dcf45ea383e2d4f56f8a.js
+20160116001303,tracking,omniture,external,http://z.cdn.turner.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_2f03f681eaac717353b5.js
+20160116001303,tracking,omniture,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_372a79e11eae4bbfb46b.js
+20160116001303,tracking,omniture,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_3fc4943a4500b5dec940.js
+20161215235056,tracking,omniture,html,,wayback_output/cnn.com/html/92ff6d9e392b4ca1314d.html
+20161215235056,tracking,omniture,inline,,wayback_output/cnn.com/inline/92ff6d9e392b4ca1314d_001_11119a432c7f420aece9.js
+20161215235056,tracking,omniture,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20161215235056,tracking,omniture,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_4845993d180dda25c0f6.js
+20161215235056,tracking,omniture,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-analytics.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_4f42ac5f6a16a5fa46f0.js
+20170116000357,tracking,omniture,html,,wayback_output/cnn.com/html/af3ffcef077b63fa6be7.html
+20170116000357,tracking,omniture,inline,,wayback_output/cnn.com/inline/af3ffcef077b63fa6be7_001_35df6d80b8a272911228.js
+20170116000357,tracking,omniture,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20170116000357,tracking,omniture,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_4845993d180dda25c0f6.js
+20170116000357,tracking,omniture,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-analytics.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_b3f6c803c470a82cd4cc.js
+20171216000001,tracking,omniture,html,,wayback_output/cnn.com/html/8b301739b7eadf30b063.html
+20171216000001,tracking,omniture,inline,,wayback_output/cnn.com/inline/8b301739b7eadf30b063_003_f655d3e35bb0e73feb8b.js
+20171216000001,tracking,omniture,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_4845993d180dda25c0f6.js
+20171216000001,tracking,omniture,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20171216000001,tracking,omniture,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-analytics.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_c19f0944a8f43f99e0a6.js
+20180116000001,tracking,omniture,html,,wayback_output/cnn.com/html/f50dd8aa3243e60d5cb3.html
+20180116000001,tracking,omniture,inline,,wayback_output/cnn.com/inline/f50dd8aa3243e60d5cb3_003_165c22792575efc1d656.js
+20180116000001,tracking,omniture,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-analytics.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_023fc16eb3f05ae33b52.js
+20180116000001,tracking,omniture,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4845993d180dda25c0f6.js
+20180116000001,tracking,omniture,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20181216002701,tracking,omniture,html,,wayback_output/cnn.com/html/37a9b90022fa28c5b051.html
+20181216002701,tracking,omniture,inline,,wayback_output/cnn.com/inline/37a9b90022fa28c5b051_002_2d7fb746de89875addf1.js
+20181216002701,tracking,omniture,external,https://www.cnn.com/.a/2.128.1/js/cnn-analytics.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_0f6c213b8bebf414d146.js
+20181216002701,tracking,omniture,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_412ad1fdf9e9cfdb53a5.js
+20181216002701,tracking,omniture,external,https://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_cca8fb02da5101a24259.js
+20181216002701,tracking,omniture,external,https://www.cnn.com/.a/2.128.1/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_d387259c6cc13aa6d0e4.js
+20190115235700,tracking,omniture,html,,wayback_output/cnn.com/html/6a3a685cfda712028fa0.html
+20190115235700,tracking,omniture,inline,,wayback_output/cnn.com/inline/6a3a685cfda712028fa0_002_b04271e43b48bcc650f0.js
+20190115235700,tracking,omniture,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_412ad1fdf9e9cfdb53a5.js
+20190115235700,tracking,omniture,external,https://www.cnn.com/.a/2.133.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c242eff2bebdf0501d2d.js
+20190115235700,tracking,omniture,external,https://www.cnn.com/.a/2.133.0/js/cnn-analytics.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_ca75d61571458d82612c.js
+20190115235700,tracking,omniture,external,https://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_cca8fb02da5101a24259.js
+20191216000118,tracking,omniture,html,,wayback_output/cnn.com/html/58f3ac862fe0a6ee5050.html
+20191216000118,tracking,omniture,inline,,wayback_output/cnn.com/inline/58f3ac862fe0a6ee5050_002_33a484c337d5eb10ccd8.js
+20191216000118,tracking,omniture,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_769e4bdffcb3d9cd124c.js
+20191216000118,tracking,omniture,external,https://www.cnn.com/.a/2.178.3/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_c561d49fb3f6a871a1dd.js
+20200116001209,tracking,omniture,html,,wayback_output/cnn.com/html/2b802de438c803bcea7c.html
+20200116001209,tracking,omniture,inline,,wayback_output/cnn.com/inline/2b802de438c803bcea7c_002_24479bcb1440b9c3ba24.js
+20200116001209,tracking,omniture,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_769e4bdffcb3d9cd124c.js
+20200116001209,tracking,omniture,external,https://www.cnn.com/.a/2.183.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_c183b08ad6e9a71d106b.js
+20201216000921,tracking,omniture,html,,wayback_output/cnn.com/html/ad9c5ce16b9d24c9c11a.html
+20201216000921,tracking,omniture,inline,,wayback_output/cnn.com/inline/ad9c5ce16b9d24c9c11a_002_b7d3cd1e970a9e95208c.js
+20201216000921,tracking,omniture,external,https://www.cnn.com/.a/2.249.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_4ecca4f7d7e75e933da5.js
+20201216000921,tracking,omniture,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_769e4bdffcb3d9cd124c.js
+20210116004728,tracking,omniture,html,,wayback_output/cnn.com/html/a4d04c9a891913c80565.html
+20210116004728,tracking,omniture,inline,,wayback_output/cnn.com/inline/a4d04c9a891913c80565_002_7b20a4eccc92cc171883.js
+20210116004728,tracking,omniture,external,https://www.cnn.com/.a/2.252.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_5859e20667bd9722157c.js
+20210116004728,tracking,omniture,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_769e4bdffcb3d9cd124c.js
+20211216003053,tracking,omniture,html,,wayback_output/cnn.com/html/a516097f54ffdbc642b0.html
+20211216003053,tracking,omniture,inline,,wayback_output/cnn.com/inline/a516097f54ffdbc642b0_002_5fe42a32dbef5054ea49.js
+20211216003053,tracking,omniture,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20211216003053,tracking,omniture,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_769e4bdffcb3d9cd124c.js
+20220116001035,tracking,omniture,html,,wayback_output/cnn.com/html/67db21b761f1a486de05.html
+20220116001035,tracking,omniture,inline,,wayback_output/cnn.com/inline/67db21b761f1a486de05_002_f1a3e37e88039564aa88.js
+20220116001035,tracking,omniture,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20220116001035,tracking,omniture,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/67db21b761f1a486de05_769e4bdffcb3d9cd124c.js
+20221216000636,tracking,omniture,html,,wayback_output/cnn.com/html/e5416ef53b832baeda46.html
+20221216000636,tracking,omniture,inline,,wayback_output/cnn.com/inline/e5416ef53b832baeda46_002_da17036cf7c9e074f015.js
+20221216000636,tracking,omniture,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_769e4bdffcb3d9cd124c.js
+20221216000636,tracking,omniture,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,tracking,omniture,html,,wayback_output/cnn.com/html/485447f718105f09ad34.html
+20230116000554,tracking,omniture,inline,,wayback_output/cnn.com/inline/485447f718105f09ad34_002_2b4f3f38dad939dac20f.js
+20230116000554,tracking,omniture,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/485447f718105f09ad34_769e4bdffcb3d9cd124c.js
+20230116000554,tracking,omniture,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20231216000001,tracking,omniture,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,tracking,omniture,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_001_e4c7757327dc2ba1e570.js
+20231216000001,tracking,omniture,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_006_63b8cc0718233666be9b.js
+20231216000001,tracking,omniture,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20231216000001,tracking,omniture,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/1d74b0165466c6ff26c0_be162dae51f65717a7d7.js
+20240115235505,tracking,omniture,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,tracking,omniture,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_001_5a0e4bae9b456c1e5105.js
+20240115235505,tracking,omniture,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_006_63b8cc0718233666be9b.js
+20240115235505,tracking,omniture,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20240115235505,tracking,omniture,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/3379d236a15922226f67_be162dae51f65717a7d7.js
+20241215235746,tracking,omniture,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,tracking,omniture,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_001_675dda8db56b468c4ff8.js
+20241215235746,tracking,omniture,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_006_4ebe85a95f8d3012ce41.js
+20241215235746,tracking,omniture,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_009_69ab8d863aec3ed92722.js
+20241215235746,tracking,omniture,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/b4f9033aacf5d1c2d3dc_be162dae51f65717a7d7.js
+20250116003537,tracking,omniture,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,tracking,omniture,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_001_3954de8f2fb410063a5c.js
+20250116003537,tracking,omniture,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_006_4ebe85a95f8d3012ce41.js
+20250116003537,tracking,omniture,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_009_ca5cea33568636a0a613.js
+20250116003537,tracking,omniture,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/a506d542ddf814093245_be162dae51f65717a7d7.js
+20251216004433,tracking,omniture,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,tracking,omniture,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_001_dd6023372296799ec3a5.js
+20251216004433,tracking,omniture,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_006_4ebe85a95f8d3012ce41.js
+20251216004433,tracking,omniture,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20251216004433,tracking,omniture,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/30c2d64de51ee14eb7ee_be162dae51f65717a7d7.js
+20160116001303,tracking,outbrain,html,,wayback_output/cnn.com/html/65cecffd054268b1fa95.html
+20160116001303,tracking,outbrain,inline,,wayback_output/cnn.com/inline/65cecffd054268b1fa95_001_dcf45ea383e2d4f56f8a.js
+20160116001303,tracking,outbrain,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_372a79e11eae4bbfb46b.js
+20160116001303,tracking,outbrain,external,http://www.i.cdn.cnn.com/.a/1.235.1/js/cnn-header-second.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_3fc4943a4500b5dec940.js
+20160116001303,tracking,outbrain,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_4845993d180dda25c0f6.js
+20161215235056,tracking,outbrain,html,,wayback_output/cnn.com/html/92ff6d9e392b4ca1314d.html
+20161215235056,tracking,outbrain,inline,,wayback_output/cnn.com/inline/92ff6d9e392b4ca1314d_001_11119a432c7f420aece9.js
+20161215235056,tracking,outbrain,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_4845993d180dda25c0f6.js
+20161215235056,tracking,outbrain,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_50189d12d10def56e1cd.js
+20161215235056,tracking,outbrain,external,http://www.i.cdn.cnn.com/.a/1.314.3/js/cnn-header-second.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_b2208c2c0aad59aaef4a.js
+20170116000357,tracking,outbrain,html,,wayback_output/cnn.com/html/af3ffcef077b63fa6be7.html
+20170116000357,tracking,outbrain,inline,,wayback_output/cnn.com/inline/af3ffcef077b63fa6be7_001_35df6d80b8a272911228.js
+20170116000357,tracking,outbrain,external,http://www.i.cdn.cnn.com/.a/1.318.2/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_28b344a381b5daa485bb.js
+20170116000357,tracking,outbrain,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_4845993d180dda25c0f6.js
+20171216000001,tracking,outbrain,html,,wayback_output/cnn.com/html/8b301739b7eadf30b063.html
+20171216000001,tracking,outbrain,inline,,wayback_output/cnn.com/inline/8b301739b7eadf30b063_003_f655d3e35bb0e73feb8b.js
+20171216000001,tracking,outbrain,inline,,wayback_output/cnn.com/inline/8b301739b7eadf30b063_017_ed84f8bb701caada6235.js
+20171216000001,tracking,outbrain,external,http://www.i.cdn.cnn.com/.a/2.55.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_2b6256ecfa51e7a6cd19.js
+20171216000001,tracking,outbrain,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_4845993d180dda25c0f6.js
+20180116000001,tracking,outbrain,html,,wayback_output/cnn.com/html/f50dd8aa3243e60d5cb3.html
+20180116000001,tracking,outbrain,inline,,wayback_output/cnn.com/inline/f50dd8aa3243e60d5cb3_003_165c22792575efc1d656.js
+20180116000001,tracking,outbrain,inline,,wayback_output/cnn.com/inline/f50dd8aa3243e60d5cb3_017_ed84f8bb701caada6235.js
+20180116000001,tracking,outbrain,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4845993d180dda25c0f6.js
+20180116000001,tracking,outbrain,external,http://www.i.cdn.cnn.com/.a/2.58.4/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_bdaedc37c9f5dd925b74.js
+20181216002701,tracking,outbrain,html,,wayback_output/cnn.com/html/37a9b90022fa28c5b051.html
+20181216002701,tracking,outbrain,inline,,wayback_output/cnn.com/inline/37a9b90022fa28c5b051_002_2d7fb746de89875addf1.js
+20181216002701,tracking,outbrain,inline,,wayback_output/cnn.com/inline/37a9b90022fa28c5b051_016_d7f4ec8a4a2265ddb833.js
+20181216002701,tracking,outbrain,external,https://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_cca8fb02da5101a24259.js
+20181216002701,tracking,outbrain,external,https://www.cnn.com/.a/2.128.1/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_d387259c6cc13aa6d0e4.js
+20190115235700,tracking,outbrain,html,,wayback_output/cnn.com/html/6a3a685cfda712028fa0.html
+20190115235700,tracking,outbrain,inline,,wayback_output/cnn.com/inline/6a3a685cfda712028fa0_002_b04271e43b48bcc650f0.js
+20190115235700,tracking,outbrain,inline,,wayback_output/cnn.com/inline/6a3a685cfda712028fa0_016_d7f4ec8a4a2265ddb833.js
+20190115235700,tracking,outbrain,external,https://www.cnn.com/.a/2.133.0/js/cnn-footer-lib.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_c242eff2bebdf0501d2d.js
+20190115235700,tracking,outbrain,external,https://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_cca8fb02da5101a24259.js
+20191216000118,tracking,outbrain,html,,wayback_output/cnn.com/html/58f3ac862fe0a6ee5050.html
+20191216000118,tracking,outbrain,inline,,wayback_output/cnn.com/inline/58f3ac862fe0a6ee5050_002_33a484c337d5eb10ccd8.js
+20191216000118,tracking,outbrain,inline,,wayback_output/cnn.com/inline/58f3ac862fe0a6ee5050_003_dbd824d4b941eb0ee20c.js
+20191216000118,tracking,outbrain,inline,,wayback_output/cnn.com/inline/58f3ac862fe0a6ee5050_020_ff09764e64c2b4f949e6.js
+20191216000118,tracking,outbrain,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_769e4bdffcb3d9cd124c.js
+20191216000118,tracking,outbrain,external,https://www.cnn.com/.a/2.178.3/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_c561d49fb3f6a871a1dd.js
+20200116001209,tracking,outbrain,html,,wayback_output/cnn.com/html/2b802de438c803bcea7c.html
+20200116001209,tracking,outbrain,inline,,wayback_output/cnn.com/inline/2b802de438c803bcea7c_002_24479bcb1440b9c3ba24.js
+20200116001209,tracking,outbrain,inline,,wayback_output/cnn.com/inline/2b802de438c803bcea7c_003_dbd824d4b941eb0ee20c.js
+20200116001209,tracking,outbrain,inline,,wayback_output/cnn.com/inline/2b802de438c803bcea7c_020_ff09764e64c2b4f949e6.js
+20200116001209,tracking,outbrain,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_769e4bdffcb3d9cd124c.js
+20200116001209,tracking,outbrain,external,https://www.cnn.com/.a/2.183.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_c183b08ad6e9a71d106b.js
+20201216000921,tracking,outbrain,html,,wayback_output/cnn.com/html/ad9c5ce16b9d24c9c11a.html
+20201216000921,tracking,outbrain,inline,,wayback_output/cnn.com/inline/ad9c5ce16b9d24c9c11a_002_b7d3cd1e970a9e95208c.js
+20201216000921,tracking,outbrain,inline,,wayback_output/cnn.com/inline/ad9c5ce16b9d24c9c11a_003_d289c7f6e2899680e0c0.js
+20201216000921,tracking,outbrain,inline,,wayback_output/cnn.com/inline/ad9c5ce16b9d24c9c11a_019_98d4fc0ca514d0a492f1.js
+20201216000921,tracking,outbrain,external,https://www.cnn.com/.a/2.249.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_4ecca4f7d7e75e933da5.js
+20201216000921,tracking,outbrain,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_769e4bdffcb3d9cd124c.js
+20210116004728,tracking,outbrain,html,,wayback_output/cnn.com/html/a4d04c9a891913c80565.html
+20210116004728,tracking,outbrain,inline,,wayback_output/cnn.com/inline/a4d04c9a891913c80565_002_7b20a4eccc92cc171883.js
+20210116004728,tracking,outbrain,inline,,wayback_output/cnn.com/inline/a4d04c9a891913c80565_003_d289c7f6e2899680e0c0.js
+20210116004728,tracking,outbrain,inline,,wayback_output/cnn.com/inline/a4d04c9a891913c80565_019_98d4fc0ca514d0a492f1.js
+20210116004728,tracking,outbrain,external,https://www.cnn.com/.a/2.252.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_5859e20667bd9722157c.js
+20210116004728,tracking,outbrain,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_769e4bdffcb3d9cd124c.js
+20211216003053,tracking,outbrain,html,,wayback_output/cnn.com/html/a516097f54ffdbc642b0.html
+20211216003053,tracking,outbrain,inline,,wayback_output/cnn.com/inline/a516097f54ffdbc642b0_002_5fe42a32dbef5054ea49.js
+20211216003053,tracking,outbrain,inline,,wayback_output/cnn.com/inline/a516097f54ffdbc642b0_003_d289c7f6e2899680e0c0.js
+20211216003053,tracking,outbrain,inline,,wayback_output/cnn.com/inline/a516097f54ffdbc642b0_019_98d4fc0ca514d0a492f1.js
+20211216003053,tracking,outbrain,external,https://www.cnn.com/.a/2.282.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_13d97bf1e8764ffad48c.js
+20211216003053,tracking,outbrain,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_769e4bdffcb3d9cd124c.js
+20220116001035,tracking,outbrain,html,,wayback_output/cnn.com/html/67db21b761f1a486de05.html
+20220116001035,tracking,outbrain,inline,,wayback_output/cnn.com/inline/67db21b761f1a486de05_002_f1a3e37e88039564aa88.js
+20220116001035,tracking,outbrain,inline,,wayback_output/cnn.com/inline/67db21b761f1a486de05_003_d289c7f6e2899680e0c0.js
+20220116001035,tracking,outbrain,inline,,wayback_output/cnn.com/inline/67db21b761f1a486de05_019_98d4fc0ca514d0a492f1.js
+20220116001035,tracking,outbrain,external,https://www.cnn.com/.a/2.283.0/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_03341fdffc6df5705d3f.js
+20220116001035,tracking,outbrain,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/67db21b761f1a486de05_769e4bdffcb3d9cd124c.js
+20221216000636,tracking,outbrain,html,,wayback_output/cnn.com/html/e5416ef53b832baeda46.html
+20221216000636,tracking,outbrain,inline,,wayback_output/cnn.com/inline/e5416ef53b832baeda46_002_da17036cf7c9e074f015.js
+20221216000636,tracking,outbrain,inline,,wayback_output/cnn.com/inline/e5416ef53b832baeda46_003_d289c7f6e2899680e0c0.js
+20221216000636,tracking,outbrain,inline,,wayback_output/cnn.com/inline/e5416ef53b832baeda46_020_98d4fc0ca514d0a492f1.js
+20221216000636,tracking,outbrain,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_769e4bdffcb3d9cd124c.js
+20221216000636,tracking,outbrain,external,https://www.cnn.com/.a/2.307.2/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/e5416ef53b832baeda46_dde50cb10f3bd4ed23e6.js
+20230116000554,tracking,outbrain,html,,wayback_output/cnn.com/html/485447f718105f09ad34.html
+20230116000554,tracking,outbrain,inline,,wayback_output/cnn.com/inline/485447f718105f09ad34_002_2b4f3f38dad939dac20f.js
+20230116000554,tracking,outbrain,inline,,wayback_output/cnn.com/inline/485447f718105f09ad34_003_d289c7f6e2899680e0c0.js
+20230116000554,tracking,outbrain,inline,,wayback_output/cnn.com/inline/485447f718105f09ad34_020_98d4fc0ca514d0a492f1.js
+20230116000554,tracking,outbrain,external,https://www.cnn.com/optimizelyjs/131788053.js,wayback_output/cnn.com/external/485447f718105f09ad34_769e4bdffcb3d9cd124c.js
+20230116000554,tracking,outbrain,external,https://www.cnn.com/.a/2.308.1/js/cnn-footer-lib-react.min.js,wayback_output/cnn.com/external/485447f718105f09ad34_ef63856b19c4fbfe5093.js
+20231216000001,tracking,outbrain,html,,wayback_output/cnn.com/html/1d74b0165466c6ff26c0.html
+20231216000001,tracking,outbrain,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_000_bc3cef0684e347c3d5ad.js
+20231216000001,tracking,outbrain,inline,,wayback_output/cnn.com/inline/1d74b0165466c6ff26c0_009_10b1ee854f5b6f7e85c9.js
+20231216000001,tracking,outbrain,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/1d74b0165466c6ff26c0_be162dae51f65717a7d7.js
+20240115235505,tracking,outbrain,html,,wayback_output/cnn.com/html/3379d236a15922226f67.html
+20240115235505,tracking,outbrain,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_000_97038a51283cf5c0b452.js
+20240115235505,tracking,outbrain,inline,,wayback_output/cnn.com/inline/3379d236a15922226f67_010_10a66e7e00a6591cbe1a.js
+20240115235505,tracking,outbrain,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/3379d236a15922226f67_be162dae51f65717a7d7.js
+20241215235746,tracking,outbrain,html,,wayback_output/cnn.com/html/b4f9033aacf5d1c2d3dc.html
+20241215235746,tracking,outbrain,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_000_f4f2318fcbd79f39cb61.js
+20241215235746,tracking,outbrain,inline,,wayback_output/cnn.com/inline/b4f9033aacf5d1c2d3dc_009_69ab8d863aec3ed92722.js
+20241215235746,tracking,outbrain,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/b4f9033aacf5d1c2d3dc_be162dae51f65717a7d7.js
+20250116003537,tracking,outbrain,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,tracking,outbrain,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_000_f06d8f6ff7748326978a.js
+20250116003537,tracking,outbrain,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_009_ca5cea33568636a0a613.js
+20250116003537,tracking,outbrain,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/a506d542ddf814093245_be162dae51f65717a7d7.js
+20251216004433,tracking,outbrain,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,tracking,outbrain,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_000_69608c4693c9611d0c8f.js
+20251216004433,tracking,outbrain,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_010_bcc8c18f0259fef96c3b.js
+20251216004433,tracking,outbrain,external,https://cdn.optimizely.com/public/125375509/s/landingprod.js,wayback_output/cnn.com/external/30c2d64de51ee14eb7ee_be162dae51f65717a7d7.js
+20211216003053,tracking,permutive,external,https://www.cnn.com/.a/2.282.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a516097f54ffdbc642b0_ab7383a5e3e09543be88.js
+20220116001035,tracking,permutive,external,https://www.cnn.com/.a/2.283.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/67db21b761f1a486de05_9a87f610d33c6c6272f6.js
+20250116003537,tracking,permutive,html,,wayback_output/cnn.com/html/a506d542ddf814093245.html
+20250116003537,tracking,permutive,inline,,wayback_output/cnn.com/inline/a506d542ddf814093245_000_f06d8f6ff7748326978a.js
+20251216004433,tracking,permutive,html,,wayback_output/cnn.com/html/30c2d64de51ee14eb7ee.html
+20251216004433,tracking,permutive,inline,,wayback_output/cnn.com/inline/30c2d64de51ee14eb7ee_000_69608c4693c9611d0c8f.js
+20160116001303,tracking,s_code,external,http://z.cdn.turner.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_2f03f681eaac717353b5.js
+20161215235056,tracking,s_code,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20170116000357,tracking,s_code,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20171216000001,tracking,s_code,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20180116000001,tracking,s_code,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20181216002701,tracking,s_code,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_412ad1fdf9e9cfdb53a5.js
+20190115235700,tracking,s_code,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_412ad1fdf9e9cfdb53a5.js
+20160116001303,tracking,scorecardresearch,external,http://z.cdn.turner.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/65cecffd054268b1fa95_2f03f681eaac717353b5.js
+20161215235056,tracking,scorecardresearch,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/92ff6d9e392b4ca1314d_2dbebbdf88172e00bcb6.js
+20170116000357,tracking,scorecardresearch,external,http://z.cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/af3ffcef077b63fa6be7_2dbebbdf88172e00bcb6.js
+20171216000001,tracking,scorecardresearch,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_a5866207c0ba48497983.js
+20180116000001,tracking,scorecardresearch,external,http://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_a5866207c0ba48497983.js
+20181216002701,tracking,scorecardresearch,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/37a9b90022fa28c5b051_412ad1fdf9e9cfdb53a5.js
+20190115235700,tracking,scorecardresearch,external,https://cdn.cnn.com/analytics/cnnexpan/jsmd.min.js,wayback_output/cnn.com/external/6a3a685cfda712028fa0_412ad1fdf9e9cfdb53a5.js
+20181216002701,tracking,segment.com/analytics,html,,wayback_output/cnn.com/html/37a9b90022fa28c5b051.html
+20181216002701,tracking,segment.com/analytics,inline,,wayback_output/cnn.com/inline/37a9b90022fa28c5b051_002_2d7fb746de89875addf1.js
+20190115235700,tracking,segment.com/analytics,html,,wayback_output/cnn.com/html/6a3a685cfda712028fa0.html
+20190115235700,tracking,segment.com/analytics,inline,,wayback_output/cnn.com/inline/6a3a685cfda712028fa0_002_b04271e43b48bcc650f0.js
+20191216000118,tracking,segment.com/analytics,html,,wayback_output/cnn.com/html/58f3ac862fe0a6ee5050.html
+20191216000118,tracking,segment.com/analytics,inline,,wayback_output/cnn.com/inline/58f3ac862fe0a6ee5050_002_33a484c337d5eb10ccd8.js
+20191216000118,tracking,segment.com/analytics,external,https://www.cnn.com/.a/2.178.3/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/58f3ac862fe0a6ee5050_f7872f356f4c46ade244.js
+20200116001209,tracking,segment.com/analytics,html,,wayback_output/cnn.com/html/2b802de438c803bcea7c.html
+20200116001209,tracking,segment.com/analytics,inline,,wayback_output/cnn.com/inline/2b802de438c803bcea7c_002_24479bcb1440b9c3ba24.js
+20200116001209,tracking,segment.com/analytics,external,https://www.cnn.com/.a/2.183.1/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/2b802de438c803bcea7c_a6e81029a333c1a6def2.js
+20201216000921,tracking,segment.com/analytics,html,,wayback_output/cnn.com/html/ad9c5ce16b9d24c9c11a.html
+20201216000921,tracking,segment.com/analytics,inline,,wayback_output/cnn.com/inline/ad9c5ce16b9d24c9c11a_002_b7d3cd1e970a9e95208c.js
+20201216000921,tracking,segment.com/analytics,external,https://www.cnn.com/.a/2.249.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/ad9c5ce16b9d24c9c11a_1dda80db9cd3030abe2d.js
+20210116004728,tracking,segment.com/analytics,html,,wayback_output/cnn.com/html/a4d04c9a891913c80565.html
+20210116004728,tracking,segment.com/analytics,inline,,wayback_output/cnn.com/inline/a4d04c9a891913c80565_002_7b20a4eccc92cc171883.js
+20210116004728,tracking,segment.com/analytics,external,https://www.cnn.com/.a/2.252.0/js/cnn-header-second-react.min.js,wayback_output/cnn.com/external/a4d04c9a891913c80565_4349fa8afe52b6ce5cd8.js
+20211216003053,tracking,segment.com/analytics,html,,wayback_output/cnn.com/html/a516097f54ffdbc642b0.html
+20211216003053,tracking,segment.com/analytics,inline,,wayback_output/cnn.com/inline/a516097f54ffdbc642b0_002_5fe42a32dbef5054ea49.js
+20220116001035,tracking,segment.com/analytics,html,,wayback_output/cnn.com/html/67db21b761f1a486de05.html
+20220116001035,tracking,segment.com/analytics,inline,,wayback_output/cnn.com/inline/67db21b761f1a486de05_002_f1a3e37e88039564aa88.js
+20221216000636,tracking,segment.com/analytics,html,,wayback_output/cnn.com/html/e5416ef53b832baeda46.html
+20221216000636,tracking,segment.com/analytics,inline,,wayback_output/cnn.com/inline/e5416ef53b832baeda46_002_da17036cf7c9e074f015.js
+20230116000554,tracking,segment.com/analytics,html,,wayback_output/cnn.com/html/485447f718105f09ad34.html
+20230116000554,tracking,segment.com/analytics,inline,,wayback_output/cnn.com/inline/485447f718105f09ad34_002_2b4f3f38dad939dac20f.js
+20171216000001,tracking,taboola,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/8b301739b7eadf30b063_4845993d180dda25c0f6.js
+20180116000001,tracking,taboola,external,http://cdn.optimizely.com/js/131788053.js,wayback_output/cnn.com/external/f50dd8aa3243e60d5cb3_4845993d180dda25c0f6.js

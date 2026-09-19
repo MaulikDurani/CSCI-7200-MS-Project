@@ -1,0 +1,1 @@
+var uitkformatter = { dependency: ['uitk_localized_dateApi'] };

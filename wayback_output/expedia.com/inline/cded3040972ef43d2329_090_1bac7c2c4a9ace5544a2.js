@@ -1,0 +1,1 @@
+$LAB.queueScript('//tags.tiqcdn.com/utag/expedia/main/prod/utag.js');

@@ -1,0 +1,1 @@
+(function(w) { try { w.expads = w.expads || {}; w.expads.slots = w.expads.slots || {}; w.expads.slots["DEFAULT-CENTERMIDDLE5"] = { height : 250, width : 300, path : "/23171577/expedia.us_en/home/all/CM5", sizeMap : {}, slotTargeting : {"placementId":"DEFAULT-CENTERMIDDLE5"} }; } catch (e) { console.log(e.message); } })(window);

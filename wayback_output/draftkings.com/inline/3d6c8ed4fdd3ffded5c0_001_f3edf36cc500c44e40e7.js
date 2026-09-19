@@ -1,0 +1,1 @@
+var DKAuthModal = "True".toLowerCase() === "true";

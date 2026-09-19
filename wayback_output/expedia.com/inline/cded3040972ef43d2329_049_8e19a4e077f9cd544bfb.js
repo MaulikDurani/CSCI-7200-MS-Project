@@ -1,0 +1,1 @@
+(function(w) { try { w.expads = w.expads || {}; w.expads.slots = w.expads.slots || {}; w.expads.slots["CRUISES-CENTERTOP2"] = { height : 90, width : 728, path : "/23171577/expedia.us_en/cruises/search/CT2", sizeMap : {}, slotTargeting : {"placementId":"CRUISES-CENTERTOP2"} }; } catch (e) { console.log(e.message); } })(window);

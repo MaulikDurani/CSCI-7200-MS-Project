@@ -1,0 +1,220 @@
+timestamp,category,signal,source,script_url,saved_file
+20171215232826,fingerprint_property,Browser language(s),external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/13388e13a5a1b7394063_aa975d2982cebc1e9915.js
+20180116030727,fingerprint_property,Browser language(s),external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/284a2011c2595cc19176_aa975d2982cebc1e9915.js
+20181216010009,fingerprint_property,Browser language(s),external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_aa975d2982cebc1e9915.js
+20190116011654,fingerprint_property,Browser language(s),external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_aa975d2982cebc1e9915.js
+20191215215906,fingerprint_property,Browser language(s),external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_aa975d2982cebc1e9915.js
+20200115215614,fingerprint_property,Browser language(s),external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/a2358798412e9a013889_aa975d2982cebc1e9915.js
+20171215232826,fingerprint_property,Device pixel ratio,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/13388e13a5a1b7394063_176756fe6e5a7d6fd11c.js
+20180116030727,fingerprint_property,Device pixel ratio,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/284a2011c2595cc19176_176756fe6e5a7d6fd11c.js
+20181216010009,fingerprint_property,Device pixel ratio,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_176756fe6e5a7d6fd11c.js
+20190116011654,fingerprint_property,Device pixel ratio,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_176756fe6e5a7d6fd11c.js
+20191215215906,fingerprint_property,Device pixel ratio,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_176756fe6e5a7d6fd11c.js
+20200115215614,fingerprint_property,Device pixel ratio,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/a2358798412e9a013889_176756fe6e5a7d6fd11c.js
+20210116004150,fingerprint_property,Device pixel ratio,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/9aa6ea084f63d784cdbe_176756fe6e5a7d6fd11c.js
+20181216010009,fingerprint_property,Do-Not-Track flag,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_aa975d2982cebc1e9915.js
+20190116011654,fingerprint_property,Do-Not-Track flag,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_aa975d2982cebc1e9915.js
+20191215215906,fingerprint_property,Do-Not-Track flag,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_aa975d2982cebc1e9915.js
+20200115215614,fingerprint_property,Do-Not-Track flag,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/a2358798412e9a013889_aa975d2982cebc1e9915.js
+20191215215906,fingerprint_property,Keystroke-timing listener,external,https://www.irs.gov/pub/js/js_6Lj9-TAbnXx8KbdcLvKIipp3cBYQ4m_dmywvpQtGEVk.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_c02b0eb53ec59acebc3e.js
+20200115215614,fingerprint_property,Keystroke-timing listener,external,https://www.irs.gov/pub/js/js_6Lj9-TAbnXx8KbdcLvKIipp3cBYQ4m_dmywvpQtGEVk.js,wayback_output/irs.gov/external/a2358798412e9a013889_c02b0eb53ec59acebc3e.js
+20210116004150,fingerprint_property,Keystroke-timing listener,external,https://www.irs.gov/pub/js/js_Ty-IbhC1YIkLJN2PhscKVqi16wxsk9Zb-cj9iYB8hFo.js,wayback_output/irs.gov/external/9aa6ea084f63d784cdbe_3c4927e71cae1c9047bf.js
+20211215232533,fingerprint_property,Keystroke-timing listener,external,https://www.irs.gov/pub/js/js_4hvZPinKcpDgmZXNcMmYXEn12lqgCLCkvw9aOnt7YlQ.js,wayback_output/irs.gov/external/288bc8bc451c1bd18ed5_d971b8cecb2d0b3b8aac.js
+20221215231334,fingerprint_property,Keystroke-timing listener,external,https://www.irs.gov/pub/js/js_Jhb9Tdtt0NbKQfSPViJS3mXNG8MGbPjZW8TjY_K5qds.js,wayback_output/irs.gov/external/c5fb7c93ee9f70b889f2_d5994483665377047820.js
+20240116000827,fingerprint_property,Keystroke-timing listener,external,https://www.irs.gov/pub/js/js_Z1BJYWnm6xKNCQuQA3K2_wrppFOEnl6wXT1MHTNCFYc.js?scope=footer&delta=2&language=en&theme=pup_irs&include=eJxtk22WqyAMQDcksiRPhBTTIuGR0Bl3_9Babaf9Rbgh3wG8V4a0WNiF_lI4aedBIcKCxY44wZ24SCeLKM52BMHOcUF7_VexLF2ueVihDZFHiEZI0VwQtBaUbmRW0QLZ6oQzbq-pyPFYl0gpfGBXKKt84DfXTyUkiIuSkw-zGQOYGVM9iCAUN50-tkI4OXyxSfUzxgzazCakMGmHv9qSvllfaobY79cuMIeIg0KwQef3K4RHqN0kFw7N_R5fYRxhjHtbI4O_yl_zHq7w--bjwmXe8nM39KRchhxroCT2G3wZRObMdyyvo2GOSrnLUCA0MMmR6EH6mnIdI8mE_my9c60KarkbieRuxkHhKhiPF-00E8-YIeCpfazOUMlSUixtgH3LSIjTN9UNF8cev6lqogYN-W_KH_IB1bjW51P7gCcYWg1cfAttD6k7pGFdB7F_7sPuxPNPWsc1rPMfIowY25d5UrNSs1Nzrr_QnNtk12WeW_Pfr8M6mkL-Zfe2L2lyaXVt7PEZBsFyp9Z--4V1bmLB1PIa7UPcyXOub_DlWd-a9R9DyZoC,wayback_output/irs.gov/external/125bdbbf634153fcc4f0_279c09de7b0dfc530680.js
+20241216000226,fingerprint_property,Keystroke-timing listener,external,https://www.irs.gov/pub/js/js_wbc0VNihbjGvVrggbcMV-L2oBuOXTCvjjaWnjFi9xM8.js?scope=footer&delta=5&language=en&theme=pup_irs&include=eJxtkGtywyAMhC-EzZE8a1CwGowYIafx7Wvn4TZNfsF-K2mkRYwmKKvH49OfVIq5CEPGSupHmnBh0ebqUgeEQK3xyJltb5q5DCaSR-jNH9HIpywjctfYqDsRbFG6d7O2wwzK1X4xCvJqHNqbM1NCN1NZDtIIGqb30XvRBwrbiifiNJmjq2UuZx91qcj9Q7okkjINhuSTza8S6b_u8YXrbX44U2QTHWpeEpfmP0E3ilgzRfVVqlxI_5A9PON6bLu93SQzVSTqAlSWRtltsYtGljLsN25pverhm2Mic2GSRuV53F39AGMTvZI,wayback_output/irs.gov/external/51b9b20ad0f6fc3963d9_222362b4534f09a96541.js
+20250116004619,fingerprint_property,Keystroke-timing listener,external,https://www.irs.gov/pub/js/js_wbc0VNihbjGvVrggbcMV-L2oBuOXTCvjjaWnjFi9xM8.js?scope=footer&delta=5&language=en&theme=pup_irs&include=eJxtkGtywyAMhC-EzZE8a1CwGowYIafx7Wvn4TZNfsF-K2mkRYwmKKvH49OfVIq5CEPGSupHmnBh0ebqUgeEQK3xyJltb5q5DCaSR-jNH9HIpywjctfYqDsRbFG6d7O2wwzK1X4xCvJqHNqbM1NCN1NZDtIIGqb30XvRBwrbiifiNJmjq2UuZx91qcj9Q7okkjINhuSTza8S6b_u8YXrbX44U2QTHWpeEpfmP0E3ilgzRfVVqlxI_5A9PON6bLu93SQzVSTqAlSWRtltsYtGljLsN25pverhm2Mic2GSRuV53F39AGMTvZI,wayback_output/irs.gov/external/55f03d50fa470b0e31a0_222362b4534f09a96541.js
+20221215231334,fingerprint_property,Network connection type,html,,wayback_output/irs.gov/html/c5fb7c93ee9f70b889f2.html
+20221215231334,fingerprint_property,Network connection type,inline,,wayback_output/irs.gov/inline/c5fb7c93ee9f70b889f2_000_b8d77fb5e80088ed18d0.js
+20230115223805,fingerprint_property,Network connection type,html,,wayback_output/irs.gov/html/7e586119cb540848a3a2.html
+20230115223805,fingerprint_property,Network connection type,inline,,wayback_output/irs.gov/inline/7e586119cb540848a3a2_000_3ba08831c49f5db8bdd9.js
+20171215232826,fingerprint_property,Screen resolution,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/13388e13a5a1b7394063_176756fe6e5a7d6fd11c.js
+20171215232826,fingerprint_property,Screen resolution,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/13388e13a5a1b7394063_aa975d2982cebc1e9915.js
+20180116030727,fingerprint_property,Screen resolution,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/284a2011c2595cc19176_176756fe6e5a7d6fd11c.js
+20180116030727,fingerprint_property,Screen resolution,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/284a2011c2595cc19176_aa975d2982cebc1e9915.js
+20181216010009,fingerprint_property,Screen resolution,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_176756fe6e5a7d6fd11c.js
+20181216010009,fingerprint_property,Screen resolution,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_aa975d2982cebc1e9915.js
+20190116011654,fingerprint_property,Screen resolution,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_176756fe6e5a7d6fd11c.js
+20190116011654,fingerprint_property,Screen resolution,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_aa975d2982cebc1e9915.js
+20191215215906,fingerprint_property,Screen resolution,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_176756fe6e5a7d6fd11c.js
+20191215215906,fingerprint_property,Screen resolution,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_aa975d2982cebc1e9915.js
+20200115215614,fingerprint_property,Screen resolution,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/a2358798412e9a013889_176756fe6e5a7d6fd11c.js
+20200115215614,fingerprint_property,Screen resolution,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/a2358798412e9a013889_aa975d2982cebc1e9915.js
+20181216010009,fingerprint_property,Touch/scroll listener,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_aa975d2982cebc1e9915.js
+20190116011654,fingerprint_property,Touch/scroll listener,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_aa975d2982cebc1e9915.js
+20191215215906,fingerprint_property,Touch/scroll listener,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_aa975d2982cebc1e9915.js
+20200115215614,fingerprint_property,Touch/scroll listener,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/a2358798412e9a013889_aa975d2982cebc1e9915.js
+20251215201753,fingerprint_property,Touch/scroll listener,external,https://www.irs.gov/pub/js/js_RJykPAH6Ib5uXH_Ph4UwUGra-RpU54i_sKo9wlE4bPM.js?scope=footer&delta=2&language=en&theme=pup_irs&include=eJx1kWGSwyAIhS9k4pEcVGrYGnEQu-3tN2k3abLT_SO876GCQggskbi4GUtvFs7afVNMqAZiVIbysFsyXoSLGs-sTQWq3TNXBR0VOpqVK99QDkSZs1I1YeKGxb7C6PGykSi9Qh5fykRQyPBAsR4nuBFLM3jXTOW6Vf5Kk5hTRqeQbFqWv3qEL7if4Wxqr26ZHFsjT5l0nXOm4tYuPcjT99DQpswe8tBIcbggaBdsTzdcMZKyuJp7onJ4yM_2J_isJGn7LUGo6hvPoGEaJqQ06RtigmH9qwMp_dzcSpc4TDxjhYRDAOHeMO9uQ5Dl7H3XSzuo5KArB55rRkX7D_8Bj-nlkA,wayback_output/irs.gov/external/850baa2250237dc140f1_380c386744dc5e75e965.js
+20191215215906,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/irs.gov/html/bf9033fee036b3cb89af.html
+20191215215906,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/irs.gov/inline/bf9033fee036b3cb89af_005_70c0b56126405a3f2591.js
+20200115215614,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/irs.gov/html/a2358798412e9a013889.html
+20200115215614,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/irs.gov/inline/a2358798412e9a013889_005_aa031fc0fde559b670a2.js
+20210116004150,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/irs.gov/html/9aa6ea084f63d784cdbe.html
+20210116004150,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/irs.gov/inline/9aa6ea084f63d784cdbe_004_fd631fde6aa38b2e1bd2.js
+20211215232533,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/irs.gov/html/288bc8bc451c1bd18ed5.html
+20211215232533,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/irs.gov/inline/288bc8bc451c1bd18ed5_004_9fcb9a457ddc827208cd.js
+20220115231123,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/irs.gov/html/4bdcf88948069734daf3.html
+20220115231123,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/irs.gov/inline/4bdcf88948069734daf3_004_e3cf2c43f9540f934830.js
+20221215231334,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/irs.gov/html/c5fb7c93ee9f70b889f2.html
+20221215231334,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/irs.gov/inline/c5fb7c93ee9f70b889f2_004_c14c6deaea6b2997a1a6.js
+20230115223805,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/irs.gov/html/7e586119cb540848a3a2.html
+20230115223805,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/irs.gov/inline/7e586119cb540848a3a2_004_e8799c80db36d7a34c0b.js
+20231216000729,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/irs.gov/html/193dd85ab4d34b95ff70.html
+20231216000729,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/irs.gov/inline/193dd85ab4d34b95ff70_003_a10627d5e1c9a1107386.js
+20240116000827,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/irs.gov/html/125bdbbf634153fcc4f0.html
+20240116000827,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/irs.gov/inline/125bdbbf634153fcc4f0_003_27ef61d799ea9f37fe23.js
+20241216000226,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/irs.gov/html/51b9b20ad0f6fc3963d9.html
+20241216000226,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/irs.gov/inline/51b9b20ad0f6fc3963d9_002_18f4eb85711cc1d198f3.js
+20250116004619,fingerprinting_vendor,Akamai Bot Manager,html,,wayback_output/irs.gov/html/55f03d50fa470b0e31a0.html
+20250116004619,fingerprinting_vendor,Akamai Bot Manager,inline,,wayback_output/irs.gov/inline/55f03d50fa470b0e31a0_002_483287dc3bb9733e3376.js
+20160116041415,tracking,_gaq,external,https://www.irs.gov/static_assets/js/reporting/AutoTracker.js,wayback_output/irs.gov/external/39429557653e9934b788_f38ab348833749138c7d.js
+20161215224644,tracking,_gaq,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/df70d69faf9c4b74179e_61fe019e87ba99f7a416.js
+20170115230143,tracking,_gaq,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/fae320f0cac54a8aa666_61fe019e87ba99f7a416.js
+20171215232826,tracking,_gaq,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/13388e13a5a1b7394063_aa975d2982cebc1e9915.js
+20180116030727,tracking,_gaq,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/284a2011c2595cc19176_61fe019e87ba99f7a416.js
+20180116030727,tracking,_gaq,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/284a2011c2595cc19176_aa975d2982cebc1e9915.js
+20181216010009,tracking,_gaq,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_61fe019e87ba99f7a416.js
+20181216010009,tracking,_gaq,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_aa975d2982cebc1e9915.js
+20190116011654,tracking,_gaq,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_61fe019e87ba99f7a416.js
+20190116011654,tracking,_gaq,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_aa975d2982cebc1e9915.js
+20191215215906,tracking,_gaq,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_61fe019e87ba99f7a416.js
+20191215215906,tracking,_gaq,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_aa975d2982cebc1e9915.js
+20200115215614,tracking,_gaq,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/a2358798412e9a013889_61fe019e87ba99f7a416.js
+20200115215614,tracking,_gaq,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/a2358798412e9a013889_aa975d2982cebc1e9915.js
+20211215232533,tracking,_gaq,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/288bc8bc451c1bd18ed5_61fe019e87ba99f7a416.js
+20221215231334,tracking,_gaq,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/c5fb7c93ee9f70b889f2_61fe019e87ba99f7a416.js
+20161215224644,tracking,datalayer,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/df70d69faf9c4b74179e_61fe019e87ba99f7a416.js
+20170115230143,tracking,datalayer,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/fae320f0cac54a8aa666_61fe019e87ba99f7a416.js
+20171215232826,tracking,datalayer,html,,wayback_output/irs.gov/html/13388e13a5a1b7394063.html
+20171215232826,tracking,datalayer,inline,,wayback_output/irs.gov/inline/13388e13a5a1b7394063_001_901ec31663907273fe52.js
+20171215232826,tracking,datalayer,inline,,wayback_output/irs.gov/inline/13388e13a5a1b7394063_004_c4216e995958bd2268a9.js
+20171215232826,tracking,datalayer,external,https://www.irs.gov/pub/js/js_TMZHaAwpvdPQ84pBCkrh_pMo92hUOc1z3sZls7ghm0A.js,wayback_output/irs.gov/external/13388e13a5a1b7394063_7f442fd342f2d0de62a6.js
+20180116030727,tracking,datalayer,html,,wayback_output/irs.gov/html/284a2011c2595cc19176.html
+20180116030727,tracking,datalayer,inline,,wayback_output/irs.gov/inline/284a2011c2595cc19176_001_97c1abf21de10ba1440f.js
+20180116030727,tracking,datalayer,inline,,wayback_output/irs.gov/inline/284a2011c2595cc19176_004_7e49ce2ac32b8a14875b.js
+20180116030727,tracking,datalayer,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/284a2011c2595cc19176_61fe019e87ba99f7a416.js
+20180116030727,tracking,datalayer,external,https://www.irs.gov/pub/js/js_aIZv3X46asV1P2vC5wOHHKJgGtV_PA6MTbTj2DJyrxo.js,wayback_output/irs.gov/external/284a2011c2595cc19176_af4e5585ace5d5d93dc6.js
+20181216010009,tracking,datalayer,html,,wayback_output/irs.gov/html/8964d9644fc745df82d2.html
+20181216010009,tracking,datalayer,inline,,wayback_output/irs.gov/inline/8964d9644fc745df82d2_001_153a0528b7d4bea15f91.js
+20181216010009,tracking,datalayer,inline,,wayback_output/irs.gov/inline/8964d9644fc745df82d2_004_5b6196ed65d49ae4e0ec.js
+20181216010009,tracking,datalayer,external,https://www.irs.gov/pub/js/js_zNywgJsGDw4_P9oP_HuysAchAdp-0ish-tNU3JYron4.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_5f4b99cf3708645087be.js
+20181216010009,tracking,datalayer,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_61fe019e87ba99f7a416.js
+20181216010009,tracking,datalayer,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_aa975d2982cebc1e9915.js
+20190116011654,tracking,datalayer,html,,wayback_output/irs.gov/html/876fb8dce42b1566ca67.html
+20190116011654,tracking,datalayer,inline,,wayback_output/irs.gov/inline/876fb8dce42b1566ca67_001_a7247659585b97e85d58.js
+20190116011654,tracking,datalayer,inline,,wayback_output/irs.gov/inline/876fb8dce42b1566ca67_004_daf5d01271f6918d6de7.js
+20190116011654,tracking,datalayer,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_61fe019e87ba99f7a416.js
+20190116011654,tracking,datalayer,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_aa975d2982cebc1e9915.js
+20190116011654,tracking,datalayer,external,https://www.irs.gov/pub/js/js_aVIqRHHZRqCEA3k2do-jzCjyz12s0o0Y7_HWOw_wVXo.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_cd1196c7fd7dfee7e9da.js
+20191215215906,tracking,datalayer,html,,wayback_output/irs.gov/html/bf9033fee036b3cb89af.html
+20191215215906,tracking,datalayer,inline,,wayback_output/irs.gov/inline/bf9033fee036b3cb89af_001_8579ba0d25711d134c04.js
+20191215215906,tracking,datalayer,inline,,wayback_output/irs.gov/inline/bf9033fee036b3cb89af_007_e9a3a05130e61fac384f.js
+20191215215906,tracking,datalayer,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_61fe019e87ba99f7a416.js
+20191215215906,tracking,datalayer,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_aa975d2982cebc1e9915.js
+20191215215906,tracking,datalayer,external,https://www.irs.gov/pub/js/js_6Lj9-TAbnXx8KbdcLvKIipp3cBYQ4m_dmywvpQtGEVk.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_c02b0eb53ec59acebc3e.js
+20200115215614,tracking,datalayer,html,,wayback_output/irs.gov/html/a2358798412e9a013889.html
+20200115215614,tracking,datalayer,inline,,wayback_output/irs.gov/inline/a2358798412e9a013889_001_19c3155ed1100bbe9c0d.js
+20200115215614,tracking,datalayer,inline,,wayback_output/irs.gov/inline/a2358798412e9a013889_007_e9a3a05130e61fac384f.js
+20200115215614,tracking,datalayer,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/a2358798412e9a013889_61fe019e87ba99f7a416.js
+20200115215614,tracking,datalayer,external,https://static.addtoany.com/menu/page.js,wayback_output/irs.gov/external/a2358798412e9a013889_aa975d2982cebc1e9915.js
+20200115215614,tracking,datalayer,external,https://www.irs.gov/pub/js/js_6Lj9-TAbnXx8KbdcLvKIipp3cBYQ4m_dmywvpQtGEVk.js,wayback_output/irs.gov/external/a2358798412e9a013889_c02b0eb53ec59acebc3e.js
+20210116004150,tracking,datalayer,html,,wayback_output/irs.gov/html/9aa6ea084f63d784cdbe.html
+20210116004150,tracking,datalayer,inline,,wayback_output/irs.gov/inline/9aa6ea084f63d784cdbe_001_f2f18db7fc461b3ecf23.js
+20210116004150,tracking,datalayer,inline,,wayback_output/irs.gov/inline/9aa6ea084f63d784cdbe_006_0c44e9286797735b2e48.js
+20210116004150,tracking,datalayer,external,https://www.irs.gov/pub/js/js_Ty-IbhC1YIkLJN2PhscKVqi16wxsk9Zb-cj9iYB8hFo.js,wayback_output/irs.gov/external/9aa6ea084f63d784cdbe_3c4927e71cae1c9047bf.js
+20211215232533,tracking,datalayer,html,,wayback_output/irs.gov/html/288bc8bc451c1bd18ed5.html
+20211215232533,tracking,datalayer,inline,,wayback_output/irs.gov/inline/288bc8bc451c1bd18ed5_001_a028eee9debb8abd50ec.js
+20211215232533,tracking,datalayer,inline,,wayback_output/irs.gov/inline/288bc8bc451c1bd18ed5_007_63a0ebca55084f567259.js
+20211215232533,tracking,datalayer,external,https://www.irs.gov/pub/google_tag/gtm_container/google_tag.script.js?r3xfjg,wayback_output/irs.gov/external/288bc8bc451c1bd18ed5_589d859004f0b4f16bd5.js
+20211215232533,tracking,datalayer,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/288bc8bc451c1bd18ed5_61fe019e87ba99f7a416.js
+20211215232533,tracking,datalayer,external,https://www.irs.gov/pub/js/js_4hvZPinKcpDgmZXNcMmYXEn12lqgCLCkvw9aOnt7YlQ.js,wayback_output/irs.gov/external/288bc8bc451c1bd18ed5_d971b8cecb2d0b3b8aac.js
+20220115231123,tracking,datalayer,html,,wayback_output/irs.gov/html/4bdcf88948069734daf3.html
+20220115231123,tracking,datalayer,inline,,wayback_output/irs.gov/inline/4bdcf88948069734daf3_001_6b9aaf7b118c616b87e7.js
+20220115231123,tracking,datalayer,inline,,wayback_output/irs.gov/inline/4bdcf88948069734daf3_007_63a0ebca55084f567259.js
+20221215231334,tracking,datalayer,html,,wayback_output/irs.gov/html/c5fb7c93ee9f70b889f2.html
+20221215231334,tracking,datalayer,inline,,wayback_output/irs.gov/inline/c5fb7c93ee9f70b889f2_001_a8ed90a64830d70f4666.js
+20221215231334,tracking,datalayer,inline,,wayback_output/irs.gov/inline/c5fb7c93ee9f70b889f2_007_1a5ee68c1ad2c717b697.js
+20221215231334,tracking,datalayer,external,https://www.irs.gov/static_assets/js/reporting/autotracker.js,wayback_output/irs.gov/external/c5fb7c93ee9f70b889f2_61fe019e87ba99f7a416.js
+20221215231334,tracking,datalayer,external,https://www.irs.gov/pub/js/js_Jhb9Tdtt0NbKQfSPViJS3mXNG8MGbPjZW8TjY_K5qds.js,wayback_output/irs.gov/external/c5fb7c93ee9f70b889f2_d5994483665377047820.js
+20230115223805,tracking,datalayer,html,,wayback_output/irs.gov/html/7e586119cb540848a3a2.html
+20230115223805,tracking,datalayer,inline,,wayback_output/irs.gov/inline/7e586119cb540848a3a2_001_5e4a51e1721f39b17f1a.js
+20230115223805,tracking,datalayer,inline,,wayback_output/irs.gov/inline/7e586119cb540848a3a2_007_1a5ee68c1ad2c717b697.js
+20231216000729,tracking,datalayer,html,,wayback_output/irs.gov/html/193dd85ab4d34b95ff70.html
+20231216000729,tracking,datalayer,inline,,wayback_output/irs.gov/inline/193dd85ab4d34b95ff70_006_3a2ac5f2d84a32b04456.js
+20231216000729,tracking,datalayer,inline,,wayback_output/irs.gov/inline/193dd85ab4d34b95ff70_007_2e56bbe26df6cda76b23.js
+20231216000729,tracking,datalayer,external,https://www.irs.gov/modules/contrib/google_tag/js/gtm.js?s5ibnf,wayback_output/irs.gov/external/193dd85ab4d34b95ff70_253206558b853b2f39f7.js
+20240116000827,tracking,datalayer,html,,wayback_output/irs.gov/html/125bdbbf634153fcc4f0.html
+20240116000827,tracking,datalayer,inline,,wayback_output/irs.gov/inline/125bdbbf634153fcc4f0_006_6ea1667ca3b269007d5a.js
+20240116000827,tracking,datalayer,inline,,wayback_output/irs.gov/inline/125bdbbf634153fcc4f0_007_c71aceb1b764db179ce9.js
+20240116000827,tracking,datalayer,external,https://www.irs.gov/pub/js/js_Z1BJYWnm6xKNCQuQA3K2_wrppFOEnl6wXT1MHTNCFYc.js?scope=footer&delta=2&language=en&theme=pup_irs&include=eJxtk22WqyAMQDcksiRPhBTTIuGR0Bl3_9Babaf9Rbgh3wG8V4a0WNiF_lI4aedBIcKCxY44wZ24SCeLKM52BMHOcUF7_VexLF2ueVihDZFHiEZI0VwQtBaUbmRW0QLZ6oQzbq-pyPFYl0gpfGBXKKt84DfXTyUkiIuSkw-zGQOYGVM9iCAUN50-tkI4OXyxSfUzxgzazCakMGmHv9qSvllfaobY79cuMIeIg0KwQef3K4RHqN0kFw7N_R5fYRxhjHtbI4O_yl_zHq7w--bjwmXe8nM39KRchhxroCT2G3wZRObMdyyvo2GOSrnLUCA0MMmR6EH6mnIdI8mE_my9c60KarkbieRuxkHhKhiPF-00E8-YIeCpfazOUMlSUixtgH3LSIjTN9UNF8cev6lqogYN-W_KH_IB1bjW51P7gCcYWg1cfAttD6k7pGFdB7F_7sPuxPNPWsc1rPMfIowY25d5UrNSs1Nzrr_QnNtk12WeW_Pfr8M6mkL-Zfe2L2lyaXVt7PEZBsFyp9Z--4V1bmLB1PIa7UPcyXOub_DlWd-a9R9DyZoC,wayback_output/irs.gov/external/125bdbbf634153fcc4f0_279c09de7b0dfc530680.js
+20241216000226,tracking,datalayer,html,,wayback_output/irs.gov/html/51b9b20ad0f6fc3963d9.html
+20241216000226,tracking,datalayer,inline,,wayback_output/irs.gov/inline/51b9b20ad0f6fc3963d9_004_d6d66fefe0934e0eea71.js
+20241216000226,tracking,datalayer,inline,,wayback_output/irs.gov/inline/51b9b20ad0f6fc3963d9_005_d31a0464c303c70348bd.js
+20241216000226,tracking,datalayer,external,https://www.irs.gov/modules/contrib/google_tag/js/gtm.js?so3iqa,wayback_output/irs.gov/external/51b9b20ad0f6fc3963d9_4cc1904b0e62c833fbba.js
+20241216000226,tracking,datalayer,external,https://www.irs.gov/modules/contrib/google_tag/js/gtag.js?so3iqa,wayback_output/irs.gov/external/51b9b20ad0f6fc3963d9_534bbb01156018156364.js
+20241216000226,tracking,datalayer,external,https://www.irs.gov/pub/js/js_n126fhFG1BB_t76g8C7-Xz8RwRmOPeWZMUi6n-r8ljo.js?scope=footer&delta=2&language=en&theme=pup_irs&include=eJxtkGtywyAMhC-EzZE8a1CwGowYIafx7Wvn4TZNfsF-K2mkRYwmKKvH49OfVIq5CEPGSupHmnBh0ebqUgeEQK3xyJltb5q5DCaSR-jNH9HIpywjctfYqDsRbFG6d7O2wwzK1X4xCvJqHNqbM1NCN1NZDtIIGqb30XvRBwrbiifiNJmjq2UuZx91qcj9Q7okkjINhuSTza8S6b_u8YXrbX44U2QTHWpeEpfmP0E3ilgzRfVVqlxI_5A9PON6bLu93SQzVSTqAlSWRtltsYtGljLsN25pverhm2Mic2GSRuV53F39AGMTvZI,wayback_output/irs.gov/external/51b9b20ad0f6fc3963d9_e26648f917fa18a7d7d2.js
+20250116004619,tracking,datalayer,html,,wayback_output/irs.gov/html/55f03d50fa470b0e31a0.html
+20250116004619,tracking,datalayer,inline,,wayback_output/irs.gov/inline/55f03d50fa470b0e31a0_004_412c0b017e64b3f61ccd.js
+20250116004619,tracking,datalayer,inline,,wayback_output/irs.gov/inline/55f03d50fa470b0e31a0_005_d31a0464c303c70348bd.js
+20250116004619,tracking,datalayer,external,https://www.irs.gov/modules/contrib/google_tag/js/gtm.js?so3iqa,wayback_output/irs.gov/external/55f03d50fa470b0e31a0_4cc1904b0e62c833fbba.js
+20250116004619,tracking,datalayer,external,https://www.irs.gov/modules/contrib/google_tag/js/gtag.js?so3iqa,wayback_output/irs.gov/external/55f03d50fa470b0e31a0_534bbb01156018156364.js
+20250116004619,tracking,datalayer,external,https://www.irs.gov/pub/js/js_n126fhFG1BB_t76g8C7-Xz8RwRmOPeWZMUi6n-r8ljo.js?scope=footer&delta=2&language=en&theme=pup_irs&include=eJxtkGtywyAMhC-EzZE8a1CwGowYIafx7Wvn4TZNfsF-K2mkRYwmKKvH49OfVIq5CEPGSupHmnBh0ebqUgeEQK3xyJltb5q5DCaSR-jNH9HIpywjctfYqDsRbFG6d7O2wwzK1X4xCvJqHNqbM1NCN1NZDtIIGqb30XvRBwrbiifiNJmjq2UuZx91qcj9Q7okkjINhuSTza8S6b_u8YXrbX44U2QTHWpeEpfmP0E3ilgzRfVVqlxI_5A9PON6bLu93SQzVSTqAlSWRtltsYtGljLsN25pverhm2Mic2GSRuV53F39AGMTvZI,wayback_output/irs.gov/external/55f03d50fa470b0e31a0_e26648f917fa18a7d7d2.js
+20251215201753,tracking,datalayer,html,,wayback_output/irs.gov/html/850baa2250237dc140f1.html
+20251215201753,tracking,datalayer,inline,,wayback_output/irs.gov/inline/850baa2250237dc140f1_001_24579270140bb7752b71.js
+20251215201753,tracking,datalayer,inline,,wayback_output/irs.gov/inline/850baa2250237dc140f1_002_a9ec6611d4075442b872.js
+20251215201753,tracking,datalayer,external,https://www.irs.gov/pub/js/js_RJykPAH6Ib5uXH_Ph4UwUGra-RpU54i_sKo9wlE4bPM.js?scope=footer&delta=2&language=en&theme=pup_irs&include=eJx1kWGSwyAIhS9k4pEcVGrYGnEQu-3tN2k3abLT_SO876GCQggskbi4GUtvFs7afVNMqAZiVIbysFsyXoSLGs-sTQWq3TNXBR0VOpqVK99QDkSZs1I1YeKGxb7C6PGykSi9Qh5fykRQyPBAsR4nuBFLM3jXTOW6Vf5Kk5hTRqeQbFqWv3qEL7if4Wxqr26ZHFsjT5l0nXOm4tYuPcjT99DQpswe8tBIcbggaBdsTzdcMZKyuJp7onJ4yM_2J_isJGn7LUGo6hvPoGEaJqQ06RtigmH9qwMp_dzcSpc4TDxjhYRDAOHeMO9uQ5Dl7H3XSzuo5KArB55rRkX7D_8Bj-nlkA,wayback_output/irs.gov/external/850baa2250237dc140f1_380c386744dc5e75e965.js
+20251215201753,tracking,datalayer,external,https://www.irs.gov/modules/contrib/google_tag/js/gtm.js?t6t4rs,wayback_output/irs.gov/external/850baa2250237dc140f1_8bb0baadf336f9e50eac.js
+20251215201753,tracking,datalayer,external,https://www.irs.gov/modules/contrib/google_tag/js/gtag.js?t6t4rs,wayback_output/irs.gov/external/850baa2250237dc140f1_9bd12435e9a7ce9f6dcc.js
+20181216010009,tracking,document.cookie=,external,https://www.irs.gov/pub/js/js_zNywgJsGDw4_P9oP_HuysAchAdp-0ish-tNU3JYron4.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_5f4b99cf3708645087be.js
+20190116011654,tracking,document.cookie=,external,https://www.irs.gov/pub/js/js_aVIqRHHZRqCEA3k2do-jzCjyz12s0o0Y7_HWOw_wVXo.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_cd1196c7fd7dfee7e9da.js
+20191215215906,tracking,document.cookie=,external,https://www.irs.gov/pub/js/js_6Lj9-TAbnXx8KbdcLvKIipp3cBYQ4m_dmywvpQtGEVk.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_c02b0eb53ec59acebc3e.js
+20200115215614,tracking,document.cookie=,external,https://www.irs.gov/pub/js/js_6Lj9-TAbnXx8KbdcLvKIipp3cBYQ4m_dmywvpQtGEVk.js,wayback_output/irs.gov/external/a2358798412e9a013889_c02b0eb53ec59acebc3e.js
+20171215232826,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/13388e13a5a1b7394063.html
+20180116030727,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/284a2011c2595cc19176.html
+20181216010009,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/8964d9644fc745df82d2.html
+20190116011654,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/876fb8dce42b1566ca67.html
+20191215215906,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/bf9033fee036b3cb89af.html
+20200115215614,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/a2358798412e9a013889.html
+20210116004150,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/9aa6ea084f63d784cdbe.html
+20211215232533,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/288bc8bc451c1bd18ed5.html
+20211215232533,tracking,googletagmanager.com,external,https://www.irs.gov/pub/google_tag/gtm_container/google_tag.script.js?r3xfjg,wayback_output/irs.gov/external/288bc8bc451c1bd18ed5_589d859004f0b4f16bd5.js
+20220115231123,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/4bdcf88948069734daf3.html
+20221215231334,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/c5fb7c93ee9f70b889f2.html
+20230115223805,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/7e586119cb540848a3a2.html
+20231216000729,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/193dd85ab4d34b95ff70.html
+20231216000729,tracking,googletagmanager.com,external,https://www.irs.gov/modules/contrib/google_tag/js/gtm.js?s5ibnf,wayback_output/irs.gov/external/193dd85ab4d34b95ff70_253206558b853b2f39f7.js
+20240116000827,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/125bdbbf634153fcc4f0.html
+20241216000226,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/51b9b20ad0f6fc3963d9.html
+20241216000226,tracking,googletagmanager.com,external,https://www.irs.gov/modules/contrib/google_tag/js/gtm.js?so3iqa,wayback_output/irs.gov/external/51b9b20ad0f6fc3963d9_4cc1904b0e62c833fbba.js
+20241216000226,tracking,googletagmanager.com,external,https://www.irs.gov/modules/contrib/google_tag/js/gtag.js?so3iqa,wayback_output/irs.gov/external/51b9b20ad0f6fc3963d9_534bbb01156018156364.js
+20250116004619,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/55f03d50fa470b0e31a0.html
+20250116004619,tracking,googletagmanager.com,external,https://www.irs.gov/modules/contrib/google_tag/js/gtm.js?so3iqa,wayback_output/irs.gov/external/55f03d50fa470b0e31a0_4cc1904b0e62c833fbba.js
+20250116004619,tracking,googletagmanager.com,external,https://www.irs.gov/modules/contrib/google_tag/js/gtag.js?so3iqa,wayback_output/irs.gov/external/55f03d50fa470b0e31a0_534bbb01156018156364.js
+20251215201753,tracking,googletagmanager.com,html,,wayback_output/irs.gov/html/850baa2250237dc140f1.html
+20251215201753,tracking,googletagmanager.com,external,https://www.irs.gov/modules/contrib/google_tag/js/gtm.js?t6t4rs,wayback_output/irs.gov/external/850baa2250237dc140f1_8bb0baadf336f9e50eac.js
+20251215201753,tracking,googletagmanager.com,external,https://www.irs.gov/modules/contrib/google_tag/js/gtag.js?t6t4rs,wayback_output/irs.gov/external/850baa2250237dc140f1_9bd12435e9a7ce9f6dcc.js
+20231216000729,tracking,gtag(,external,https://www.irs.gov/pub/js/js_UOjOxNTUuCz4VIycbApQEsC40El_yH7wjw_owiURPeg.js?scope=footer&delta=5&language=en&theme=pup_irs&include=eJxtk2uaqyAMhjcksiSeCCmmBcIh0Bl3f9Babaf9BbwhN74AzlWGtGjYN-OlcKqDgwoBFix6whnuxEUGWaRi1BMIDpYL6uu_hmUZcstmhdoHniAooYrqglBbQRkm5iq1QNZ1xojbbSpyXK5LoOQ_sC2Uq3zgt9BPIyQISyUrH24RPaiIqR1EEIqdzxhbI5wsvvik9pkjQu1uM5Kf64C_tRd90660DGHcj4Nn9gFNBa99je9H8I9Uu0su7Hv4PX-FaYIp7M8aGNxV_rqPcIXftxgXLnGrz97QUeVicmiekuhv8EWIzJnvWF6lYQ6V8pChgO9glqPQg4wt5TYFkhndcCeHbDBO6MyFMDjdu8mchO6oNuOpjrW9UertKQlkb8pC4SYYjht9VTNHzODxtD6myzTSlCqWrvHYixbi9M10w8Wyw2-mlqhDRe6b8Yecx6psl-K0PuAJTO-Bi-up9bEbjp1ZJ0b0n7PZgzj-SauiZh0RE2DC0H_Vk6qVqp2q84cIxdzFX-c9dn3ej2ZVr_RHPsdz-7Uql97Xxh7_xQiWO_Xn11_YYGcWTL2uST-2O3lK_wZfro39sf4DLlenxQ,wayback_output/irs.gov/external/193dd85ab4d34b95ff70_f86623a87fe867398c98.js
+20240116000827,tracking,gtag(,external,https://www.irs.gov/pub/js/js_UOjOxNTUuCz4VIycbApQEsC40El_yH7wjw_owiURPeg.js?scope=footer&delta=5&language=en&theme=pup_irs&include=eJxtk22WqyAMQDcksiRPhBTTIuGR0Bl3_9Babaf9Rbgh3wG8V4a0WNiF_lI4aedBIcKCxY44wZ24SCeLKM52BMHOcUF7_VexLF2ueVihDZFHiEZI0VwQtBaUbmRW0QLZ6oQzbq-pyPFYl0gpfGBXKKt84DfXTyUkiIuSkw-zGQOYGVM9iCAUN50-tkI4OXyxSfUzxgzazCakMGmHv9qSvllfaobY79cuMIeIg0KwQef3K4RHqN0kFw7N_R5fYRxhjHtbI4O_yl_zHq7w--bjwmXe8nM39KRchhxroCT2G3wZRObMdyyvo2GOSrnLUCA0MMmR6EH6mnIdI8mE_my9c60KarkbieRuxkHhKhiPF-00E8-YIeCpfazOUMlSUixtgH3LSIjTN9UNF8cev6lqogYN-W_KH_IB1bjW51P7gCcYWg1cfAttD6k7pGFdB7F_7sPuxPNPWsc1rPMfIowY25d5UrNSs1Nzrr_QnNtk12WeW_Pfr8M6mkL-Zfe2L2lyaXVt7PEZBsFyp9Z--4V1bmLB1PIa7UPcyXOub_DlWd-a9R9DyZoC,wayback_output/irs.gov/external/125bdbbf634153fcc4f0_cb47931e12de3ad5e898.js
+20241216000226,tracking,gtag(,external,https://www.irs.gov/pub/js/js_wbc0VNihbjGvVrggbcMV-L2oBuOXTCvjjaWnjFi9xM8.js?scope=footer&delta=5&language=en&theme=pup_irs&include=eJxtkGtywyAMhC-EzZE8a1CwGowYIafx7Wvn4TZNfsF-K2mkRYwmKKvH49OfVIq5CEPGSupHmnBh0ebqUgeEQK3xyJltb5q5DCaSR-jNH9HIpywjctfYqDsRbFG6d7O2wwzK1X4xCvJqHNqbM1NCN1NZDtIIGqb30XvRBwrbiifiNJmjq2UuZx91qcj9Q7okkjINhuSTza8S6b_u8YXrbX44U2QTHWpeEpfmP0E3ilgzRfVVqlxI_5A9PON6bLu93SQzVSTqAlSWRtltsYtGljLsN25pverhm2Mic2GSRuV53F39AGMTvZI,wayback_output/irs.gov/external/51b9b20ad0f6fc3963d9_222362b4534f09a96541.js
+20241216000226,tracking,gtag(,external,https://www.irs.gov/modules/contrib/google_tag/js/gtag.js?so3iqa,wayback_output/irs.gov/external/51b9b20ad0f6fc3963d9_534bbb01156018156364.js
+20250116004619,tracking,gtag(,external,https://www.irs.gov/pub/js/js_wbc0VNihbjGvVrggbcMV-L2oBuOXTCvjjaWnjFi9xM8.js?scope=footer&delta=5&language=en&theme=pup_irs&include=eJxtkGtywyAMhC-EzZE8a1CwGowYIafx7Wvn4TZNfsF-K2mkRYwmKKvH49OfVIq5CEPGSupHmnBh0ebqUgeEQK3xyJltb5q5DCaSR-jNH9HIpywjctfYqDsRbFG6d7O2wwzK1X4xCvJqHNqbM1NCN1NZDtIIGqb30XvRBwrbiifiNJmjq2UuZx91qcj9Q7okkjINhuSTza8S6b_u8YXrbX44U2QTHWpeEpfmP0E3ilgzRfVVqlxI_5A9PON6bLu93SQzVSTqAlSWRtltsYtGljLsN25pverhm2Mic2GSRuV53F39AGMTvZI,wayback_output/irs.gov/external/55f03d50fa470b0e31a0_222362b4534f09a96541.js
+20250116004619,tracking,gtag(,external,https://www.irs.gov/modules/contrib/google_tag/js/gtag.js?so3iqa,wayback_output/irs.gov/external/55f03d50fa470b0e31a0_534bbb01156018156364.js
+20251215201753,tracking,gtag(,external,https://www.irs.gov/pub/js/js_RJykPAH6Ib5uXH_Ph4UwUGra-RpU54i_sKo9wlE4bPM.js?scope=footer&delta=2&language=en&theme=pup_irs&include=eJx1kWGSwyAIhS9k4pEcVGrYGnEQu-3tN2k3abLT_SO876GCQggskbi4GUtvFs7afVNMqAZiVIbysFsyXoSLGs-sTQWq3TNXBR0VOpqVK99QDkSZs1I1YeKGxb7C6PGykSi9Qh5fykRQyPBAsR4nuBFLM3jXTOW6Vf5Kk5hTRqeQbFqWv3qEL7if4Wxqr26ZHFsjT5l0nXOm4tYuPcjT99DQpswe8tBIcbggaBdsTzdcMZKyuJp7onJ4yM_2J_isJGn7LUGo6hvPoGEaJqQ06RtigmH9qwMp_dzcSpc4TDxjhYRDAOHeMO9uQ5Dl7H3XSzuo5KArB55rRkX7D_8Bj-nlkA,wayback_output/irs.gov/external/850baa2250237dc140f1_380c386744dc5e75e965.js
+20251215201753,tracking,gtag(,external,https://www.irs.gov/modules/contrib/google_tag/js/gtag.js?t6t4rs,wayback_output/irs.gov/external/850baa2250237dc140f1_9bd12435e9a7ce9f6dcc.js
+20181216010009,tracking,localstorage.setitem,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_176756fe6e5a7d6fd11c.js
+20181216010009,tracking,localstorage.setitem,external,https://www.irs.gov/pub/js/js_zNywgJsGDw4_P9oP_HuysAchAdp-0ish-tNU3JYron4.js,wayback_output/irs.gov/external/8964d9644fc745df82d2_5f4b99cf3708645087be.js
+20190116011654,tracking,localstorage.setitem,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_176756fe6e5a7d6fd11c.js
+20190116011654,tracking,localstorage.setitem,external,https://www.irs.gov/pub/js/js_aVIqRHHZRqCEA3k2do-jzCjyz12s0o0Y7_HWOw_wVXo.js,wayback_output/irs.gov/external/876fb8dce42b1566ca67_cd1196c7fd7dfee7e9da.js
+20191215215906,tracking,localstorage.setitem,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_176756fe6e5a7d6fd11c.js
+20191215215906,tracking,localstorage.setitem,external,https://www.irs.gov/pub/js/js_6Lj9-TAbnXx8KbdcLvKIipp3cBYQ4m_dmywvpQtGEVk.js,wayback_output/irs.gov/external/bf9033fee036b3cb89af_c02b0eb53ec59acebc3e.js
+20200115215614,tracking,localstorage.setitem,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/a2358798412e9a013889_176756fe6e5a7d6fd11c.js
+20200115215614,tracking,localstorage.setitem,external,https://www.irs.gov/pub/js/js_6Lj9-TAbnXx8KbdcLvKIipp3cBYQ4m_dmywvpQtGEVk.js,wayback_output/irs.gov/external/a2358798412e9a013889_c02b0eb53ec59acebc3e.js
+20210116004150,tracking,localstorage.setitem,external,https://platform.twitter.com/widgets.js,wayback_output/irs.gov/external/9aa6ea084f63d784cdbe_176756fe6e5a7d6fd11c.js
+20210116004150,tracking,localstorage.setitem,external,https://www.irs.gov/pub/js/js_Ty-IbhC1YIkLJN2PhscKVqi16wxsk9Zb-cj9iYB8hFo.js,wayback_output/irs.gov/external/9aa6ea084f63d784cdbe_3c4927e71cae1c9047bf.js
+20211215232533,tracking,localstorage.setitem,external,https://www.irs.gov/pub/js/js_4hvZPinKcpDgmZXNcMmYXEn12lqgCLCkvw9aOnt7YlQ.js,wayback_output/irs.gov/external/288bc8bc451c1bd18ed5_d971b8cecb2d0b3b8aac.js
+20221215231334,tracking,localstorage.setitem,external,https://www.irs.gov/pub/js/js_Jhb9Tdtt0NbKQfSPViJS3mXNG8MGbPjZW8TjY_K5qds.js,wayback_output/irs.gov/external/c5fb7c93ee9f70b889f2_d5994483665377047820.js
+20231216000729,tracking,localstorage.setitem,external,https://www.irs.gov/pub/js/js_UOjOxNTUuCz4VIycbApQEsC40El_yH7wjw_owiURPeg.js?scope=footer&delta=5&language=en&theme=pup_irs&include=eJxtk2uaqyAMhjcksiSeCCmmBcIh0Bl3f9Babaf9BbwhN74AzlWGtGjYN-OlcKqDgwoBFix6whnuxEUGWaRi1BMIDpYL6uu_hmUZcstmhdoHniAooYrqglBbQRkm5iq1QNZ1xojbbSpyXK5LoOQ_sC2Uq3zgt9BPIyQISyUrH24RPaiIqR1EEIqdzxhbI5wsvvik9pkjQu1uM5Kf64C_tRd90660DGHcj4Nn9gFNBa99je9H8I9Uu0su7Hv4PX-FaYIp7M8aGNxV_rqPcIXftxgXLnGrz97QUeVicmiekuhv8EWIzJnvWF6lYQ6V8pChgO9glqPQg4wt5TYFkhndcCeHbDBO6MyFMDjdu8mchO6oNuOpjrW9UertKQlkb8pC4SYYjht9VTNHzODxtD6myzTSlCqWrvHYixbi9M10w8Wyw2-mlqhDRe6b8Yecx6psl-K0PuAJTO-Bi-up9bEbjp1ZJ0b0n7PZgzj-SauiZh0RE2DC0H_Vk6qVqp2q84cIxdzFX-c9dn3ej2ZVr_RHPsdz-7Uql97Xxh7_xQiWO_Xn11_YYGcWTL2uST-2O3lK_wZfro39sf4DLlenxQ,wayback_output/irs.gov/external/193dd85ab4d34b95ff70_f86623a87fe867398c98.js
+20240116000827,tracking,localstorage.setitem,external,https://www.irs.gov/pub/js/js_UOjOxNTUuCz4VIycbApQEsC40El_yH7wjw_owiURPeg.js?scope=footer&delta=5&language=en&theme=pup_irs&include=eJxtk22WqyAMQDcksiRPhBTTIuGR0Bl3_9Babaf9Rbgh3wG8V4a0WNiF_lI4aedBIcKCxY44wZ24SCeLKM52BMHOcUF7_VexLF2ueVihDZFHiEZI0VwQtBaUbmRW0QLZ6oQzbq-pyPFYl0gpfGBXKKt84DfXTyUkiIuSkw-zGQOYGVM9iCAUN50-tkI4OXyxSfUzxgzazCakMGmHv9qSvllfaobY79cuMIeIg0KwQef3K4RHqN0kFw7N_R5fYRxhjHtbI4O_yl_zHq7w--bjwmXe8nM39KRchhxroCT2G3wZRObMdyyvo2GOSrnLUCA0MMmR6EH6mnIdI8mE_my9c60KarkbieRuxkHhKhiPF-00E8-YIeCpfazOUMlSUixtgH3LSIjTN9UNF8cev6lqogYN-W_KH_IB1bjW51P7gCcYWg1cfAttD6k7pGFdB7F_7sPuxPNPWsc1rPMfIowY25d5UrNSs1Nzrr_QnNtk12WeW_Pfr8M6mkL-Zfe2L2lyaXVt7PEZBsFyp9Z--4V1bmLB1PIa7UPcyXOub_DlWd-a9R9DyZoC,wayback_output/irs.gov/external/125bdbbf634153fcc4f0_cb47931e12de3ad5e898.js
+20241216000226,tracking,localstorage.setitem,external,https://www.irs.gov/pub/js/js_wbc0VNihbjGvVrggbcMV-L2oBuOXTCvjjaWnjFi9xM8.js?scope=footer&delta=5&language=en&theme=pup_irs&include=eJxtkGtywyAMhC-EzZE8a1CwGowYIafx7Wvn4TZNfsF-K2mkRYwmKKvH49OfVIq5CEPGSupHmnBh0ebqUgeEQK3xyJltb5q5DCaSR-jNH9HIpywjctfYqDsRbFG6d7O2wwzK1X4xCvJqHNqbM1NCN1NZDtIIGqb30XvRBwrbiifiNJmjq2UuZx91qcj9Q7okkjINhuSTza8S6b_u8YXrbX44U2QTHWpeEpfmP0E3ilgzRfVVqlxI_5A9PON6bLu93SQzVSTqAlSWRtltsYtGljLsN25pverhm2Mic2GSRuV53F39AGMTvZI,wayback_output/irs.gov/external/51b9b20ad0f6fc3963d9_222362b4534f09a96541.js
+20250116004619,tracking,localstorage.setitem,external,https://www.irs.gov/pub/js/js_wbc0VNihbjGvVrggbcMV-L2oBuOXTCvjjaWnjFi9xM8.js?scope=footer&delta=5&language=en&theme=pup_irs&include=eJxtkGtywyAMhC-EzZE8a1CwGowYIafx7Wvn4TZNfsF-K2mkRYwmKKvH49OfVIq5CEPGSupHmnBh0ebqUgeEQK3xyJltb5q5DCaSR-jNH9HIpywjctfYqDsRbFG6d7O2wwzK1X4xCvJqHNqbM1NCN1NZDtIIGqb30XvRBwrbiifiNJmjq2UuZx91qcj9Q7okkjINhuSTza8S6b_u8YXrbX44U2QTHWpeEpfmP0E3ilgzRfVVqlxI_5A9PON6bLu93SQzVSTqAlSWRtltsYtGljLsN25pverhm2Mic2GSRuV53F39AGMTvZI,wayback_output/irs.gov/external/55f03d50fa470b0e31a0_222362b4534f09a96541.js
+20251215201753,tracking,localstorage.setitem,external,https://www.irs.gov/pub/js/js_RJykPAH6Ib5uXH_Ph4UwUGra-RpU54i_sKo9wlE4bPM.js?scope=footer&delta=2&language=en&theme=pup_irs&include=eJx1kWGSwyAIhS9k4pEcVGrYGnEQu-3tN2k3abLT_SO876GCQggskbi4GUtvFs7afVNMqAZiVIbysFsyXoSLGs-sTQWq3TNXBR0VOpqVK99QDkSZs1I1YeKGxb7C6PGykSi9Qh5fykRQyPBAsR4nuBFLM3jXTOW6Vf5Kk5hTRqeQbFqWv3qEL7if4Wxqr26ZHFsjT5l0nXOm4tYuPcjT99DQpswe8tBIcbggaBdsTzdcMZKyuJp7onJ4yM_2J_isJGn7LUGo6hvPoGEaJqQ06RtigmH9qwMp_dzcSpc4TDxjhYRDAOHeMO9uQ5Dl7H3XSzuo5KArB55rRkX7D_8Bj-nlkA,wayback_output/irs.gov/external/850baa2250237dc140f1_380c386744dc5e75e965.js

@@ -1,0 +1,469 @@
+<!doctype html>
+<title>Fingerprinting, Data Properties &amp; Tracking on nytimes.com, 2016-2025</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface-1:      #fcfcfb;
+  --page:           #f9f9f7;
+  --text-primary:   #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted:     #898781;
+  --gridline:       #e1e0d9;
+  --baseline:       #c3c2b7;
+  --border:         rgba(11,11,11,0.10);
+  --series-vendor:      #2a78d6;
+  --series-vendor-wash: #cde2fb;
+  --series-property:      #1baf7a;
+  --series-property-wash: #c8ecdf;
+  --series-tracking:      #eb6834;
+  --series-tracking-wash: #fbdcc9;
+  --cell-empty:     #eeede8;
+  /* Status is fixed -- never themed, same steps in light and dark. */
+  --status-low:      #0ca30c;
+  --status-medium:   #fab219;
+  --status-high:     #ec835a;
+  --status-critical: #d03b3b;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --surface-1:      #1a1a19;
+    --page:           #0d0d0d;
+    --text-primary:   #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted:     #898781;
+    --gridline:       #2c2c2a;
+    --baseline:       #383835;
+    --border:         rgba(255,255,255,0.10);
+    --series-vendor:      #3987e5;
+    --series-vendor-wash: #1c3552;
+    --series-property:      #199e70;
+    --series-property-wash: #163f31;
+    --series-tracking:      #d95926;
+    --series-tracking-wash: #4a2c1a;
+    --cell-empty:     #242422;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-1:      #1a1a19;
+  --page:           #0d0d0d;
+  --text-primary:   #ffffff;
+  --text-secondary: #c3c2b7;
+  --text-muted:     #898781;
+  --gridline:       #2c2c2a;
+  --baseline:       #383835;
+  --border:         rgba(255,255,255,0.10);
+  --series-vendor:      #3987e5;
+  --series-vendor-wash: #1c3552;
+  --series-property:      #199e70;
+  --series-property-wash: #163f31;
+  --series-tracking:      #d95926;
+  --series-tracking-wash: #4a2c1a;
+  --cell-empty:     #242422;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding: 32px 20px 64px;
+}
+.wrap { max-width: 1180px; margin: 0 auto; }
+h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+.sub { color: var(--text-secondary); font-size: 13.5px; margin: 0 0 18px; max-width: 78ch; }
+.note {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  margin-bottom: 20px;
+  max-width: 88ch;
+}
+.note b { color: var(--text-primary); font-weight: 600; }
+
+.legend {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 14px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  flex-wrap: wrap;
+}
+.legend .item { display: flex; align-items: center; gap: 6px; }
+.swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.sev-legend { margin-bottom: 16px; }
+.rowlabel-sev { font-size: 10.5px; margin-left: 6px; font-weight: 500; }
+.controls { margin-left: auto; display: flex; gap: 8px; }
+button.toggle {
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--text-primary);
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+button.toggle[aria-pressed="true"] { background: var(--series-vendor-wash); border-color: var(--series-vendor); }
+
+.scroller {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-1);
+}
+table.grid {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 12px;
+  width: max-content;
+  min-width: 100%;
+}
+thead th {
+  position: sticky;
+  top: 0;
+  background: var(--surface-1);
+  z-index: 3;
+  padding: 6px 4px 8px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-weight: 500;
+  border-bottom: 1px solid var(--gridline);
+  white-space: nowrap;
+}
+thead th.rowlabel-head {
+  position: sticky;
+  left: 0;
+  top: 0;
+  z-index: 4;
+  text-align: left;
+  padding-left: 12px;
+  background: var(--surface-1);
+}
+tbody th.rowlabel {
+  position: sticky;
+  left: 0;
+  background: var(--surface-1);
+  z-index: 2;
+  text-align: left;
+  font-weight: 400;
+  color: var(--text-primary);
+  padding: 0 10px;
+  white-space: nowrap;
+  border-right: 1px solid var(--gridline);
+  font-size: 12px;
+}
+tr.group-header th {
+  text-align: left;
+  padding: 10px 10px 5px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  background: var(--surface-1);
+  position: sticky;
+  left: 0;
+  border-top: 2px solid var(--gridline);
+}
+td.cell {
+  width: 30px;
+  height: 26px;
+  text-align: center;
+  vertical-align: middle;
+  padding: 0;
+  border-bottom: 1px solid var(--gridline);
+}
+td.cell .dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  margin: 0 auto;
+  background: var(--cell-empty);
+  cursor: default;
+}
+td.cell .dot.on.vendor { background: var(--series-vendor); }
+td.cell .dot.on.property { background: var(--series-property); }
+td.cell .dot.on.tracking { background: var(--series-tracking); }
+td.cell .dot.on { cursor: pointer; }
+td.cell .dot:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 2px; }
+tbody tr:hover td.cell { background: color-mix(in oklab, var(--gridline) 40%, transparent); }
+tbody tr:last-child td.cell, tbody tr:last-child th.rowlabel { border-bottom: none; }
+
+.completeness { font-size: 10.5px; color: var(--text-muted); white-space: nowrap; }
+
+#tooltip {
+  position: fixed;
+  pointer-events: none;
+  background: var(--text-primary);
+  color: var(--page);
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  max-width: 340px;
+  z-index: 10;
+  opacity: 0;
+  transition: opacity 0.08s ease;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+}
+#tooltip.show { opacity: 1; }
+#tooltip .tt-title { font-weight: 600; margin-bottom: 3px; }
+#tooltip .tt-meta { opacity: 0.75; margin-bottom: 4px; }
+#tooltip code {
+  display: block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  opacity: 0.9;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.tablewrap { display: none; margin-top: 16px; }
+.tablewrap.show { display: block; }
+.plain-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.plain-table th, .plain-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--gridline); vertical-align: top; }
+.plain-table th { color: var(--text-secondary); font-weight: 500; white-space: nowrap; }
+.tag { display: inline-block; padding: 1px 6px; border-radius: 4px; font-size: 11px; margin: 2px 4px 2px 0; }
+.tag.vendor { background: var(--series-vendor-wash); color: var(--series-vendor); }
+.tag.tracking { background: var(--series-tracking-wash); color: var(--series-tracking); }
+</style>
+
+<div class="wrap">
+  <h1>Fingerprinting, data properties &amp; tracking on nytimes.com, 2016&ndash;2025</h1>
+  <p class="sub">Homepage snapshots pulled from the Wayback Machine. Each cell marks whether a signal was found
+  somewhere in the captured HTML, inline scripts, or fetched external scripts for that snapshot &mdash; split into
+  <b>who</b> is fingerprinting (named vendors), <b>what</b> specific device/browser data is being read for a
+  fingerprint, and separately, general <b>tracking</b>/analytics. Rows in the "data properties" group are colored
+  by privacy-intrusiveness severity (legend below the grid) rather than a single flat color, so you can see at a
+  glance which detected properties matter most.</p>
+
+  <div class="note">
+    <b>Reading this responsibly:</b> this is a keyword screening tool, not a verified classifier &mdash; a hit means
+    the string/pattern showed up in captured code, not that it definitely executes or definitely fingerprints a
+    real visitor (see the false-positive caveats in <code>wayback_collector.py</code>). Vendor hits identify a
+    named product but not which specific properties that vendor's (usually minified/bundled) code reads &mdash;
+    the "data properties" row group is vendor-agnostic and answers that separately, from the same captured code.
+    Severity tiers (<code>PROPERTY_SEVERITY</code> in <code>wayback_collector.py</code>) are a documented judgment
+    call, not an objective standard &mdash; see that file for the full rationale.
+    Absence is also weaker evidence than presence: Wayback captures don't always include every subresource a page
+    loaded live (see the per-column script-fetch counts below), so a blank cell can mean "not present" or
+    "not captured," not always the same thing. The listener rows (mouse/keystroke/touch/scroll/motion) are the
+    weakest signal in the grid: those event names are also just ordinary UI code (dropdowns, carousels, drag
+    handles), so a hit means the capability is wired up, not that behavioral profiling is confirmed. Two things
+    this method structurally cannot see, no matter how the patterns are tuned: IP address (sent automatically at
+    the network layer, never appears in JavaScript) and TLS/JA3 or HTTP-header-order fingerprinting (negotiated
+    before any page script runs).
+  </div>
+
+  <div class="legend">
+    <div class="item"><span class="swatch" style="background:var(--series-vendor)"></span>Fingerprinting vendors (who)</div>
+    <div class="item"><span class="swatch" style="background:var(--series-tracking)"></span>Tracking &amp; analytics</div>
+    <div class="controls">
+      <button class="toggle" id="toggle-table" aria-pressed="false">Table view</button>
+    </div>
+  </div>
+
+  <div class="legend sev-legend" id="severity-legend"></div>
+
+  <div class="scroller">
+    <table class="grid" id="grid"></table>
+  </div>
+
+  <div class="tablewrap" id="tablewrap">
+    <table class="plain-table" id="plaintable">
+      <thead><tr><th>Snapshot</th><th>Fingerprinting vendors</th><th>Data properties read</th><th>Tracking / analytics</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+
+<div id="tooltip" role="tooltip"></div>
+
+<script>
+const DATA = {"timestamps": ["20160116011412", "20161216001017", "20170116002540", "20171216000001", "20180115234502", "20181216000043", "20190115234159", "20191216000601", "20200116000118", "20201216000228", "20210115235956", "20211215234737", "20220115235839", "20221216000102", "20230116000033", "20231215235944", "20240116000339", "20241215235837", "20250115235845", "20251216004015"], "labels": {"20160116011412": "Jan '16", "20161216001017": "Dec '16", "20170116002540": "Jan '17", "20171216000001": "Dec '17", "20180115234502": "Jan '18", "20181216000043": "Dec '18", "20190115234159": "Jan '19", "20191216000601": "Dec '19", "20200116000118": "Jan '20", "20201216000228": "Dec '20", "20210115235956": "Jan '21", "20211215234737": "Dec '21", "20220115235839": "Jan '22", "20221216000102": "Dec '22", "20230116000033": "Jan '23", "20231215235944": "Dec '23", "20240116000339": "Jan '24", "20241215235837": "Dec '24", "20250115235845": "Jan '25", "20251216004015": "Dec '25"}, "vendor_rows": ["DataDome"], "property_rows": ["Touch/scroll listener", "Keystroke-timing listener", "Browser language(s)", "Private-browsing storage probe (legacy FileSystem API)", "Timezone (Intl API)", "Screen resolution", "OS platform string", "Mouse-movement listener", "Client Hints (UA platform/version)", "Device pixel ratio", "Font Loading API probing", "Installed browser plugins", "Screen color depth", "Do-Not-Track flag", "Storage quota estimate", "Touch points supported"], "property_severity": {"Touch/scroll listener": "high", "Keystroke-timing listener": "high", "Browser language(s)": "low", "Private-browsing storage probe (legacy FileSystem API)": "critical", "Timezone (Intl API)": "medium", "Screen resolution": "medium", "OS platform string": "low", "Mouse-movement listener": "high", "Client Hints (UA platform/version)": "low", "Device pixel ratio": "medium", "Font Loading API probing": "low", "Installed browser plugins": "high", "Screen color depth": "medium", "Do-Not-Track flag": "low", "Storage quota estimate": "high", "Touch points supported": "medium"}, "tracking_rows": ["document.cookie=", "localstorage.setitem", "chartbeat", "comscore", "datalayer", "doubleclick.net", "googletagmanager.com", "navigator.sendbeacon", "scorecardresearch", "fbevents", "fbq(", "google-analytics.com", "outbrain", "_gaq", "pintrk(", "criteo", "mixpanel"], "matrix": {"20160116011412": {"fingerprinting_vendor": {}, "fingerprint_property": {"Device pixel ratio": {"sources": ["external"], "ctx": "o.tablet)?false:true;NYTD.NYTMM.iOSInfo.pixelRatio=!!window.devicePixelRatio?window.devicePixelRatio:1;NYTD.NYTMM.iOSInf"}, "OS platform string": {"sources": ["external"], "ctx": "ion(){var t,e,n,i,s,o,r=window.navigator.userAgent,a=window.navigator.platform;return/MSIE/.test(r)?(t=\"Internet Explore"}, "Screen resolution": {"sources": ["external"], "ctx": "rs=yes,resizable=yes,toolbar=no,location=yes\",r=550,a=420,l=screen.height,u=screen.width;return{enable:function(e){var n"}, "Browser language(s)": {"sources": ["external"], "ctx": ",T:function(){var a=\"\";try{a=navigator.userLanguage||window.navigator.language,a=a.toLowerCase()}catch(b){a=\"\"}return a}"}}, "tracking": {"chartbeat": {"sources": ["external", "html", "inline"], "ctx": "   {\n         \"testId\": \"0066\",\n         \"testName\": \"ribbonChartbeatMostEmailed\",\n         \"throttle\": 1,\n         \"all"}, "document.cookie=": {"sources": ["external"], "ctx": ",Ba(b),\"; path=/\",\"; expires=\",(new Date(0)).toUTCString()];document.cookie=c.join(\"\")}function za(){return ma()?xa||na:"}, "comscore": {"sources": ["external"], "ctx": "on N(a,b){return z(\"experiments\",a,b)}function Wb(a){a=N(a,\"comscore\");return G(a)?a.url:l}function Xb(a){return N(a,\"go"}, "_gaq": {"sources": ["external"], "ctx": "on Zc(){if(ra){var a=Uc;if(a!==l)try{x(\"Integrator\",\"Fixing _gaq._setReferrerOverride with %s\",a),_gaq.push([\"_setReferr"}, "mixpanel": {"sources": ["external"], "ctx": "rator\",\"Error sending KISSmetrics data for \"+O(b))}}if(N(b,\"mixpanel\")){e=R(b,a,100,100,15,n);d={};d[e.key]=e.value;try{"}, "localstorage.setitem": {"sources": ["external"], "ctx": "))}catch(d){}return c},s.localstorage=function(){try{return localStorage.setItem(h,h),localStorage.removeItem(h),!0}catc"}}}, "20161216001017": {"fingerprinting_vendor": {}, "fingerprint_property": {"Keystroke-timing listener": {"sources": ["html", "inline"], "ctx": "       }\n\n        if(form !== undefined){\n           notify.addEventListener('keyup',function(){\n            form.setAtt"}, "Browser language(s)": {"sources": ["external"], "ctx": "ion.search},t.getNavigatorLanguage=function(){return window.navigator.language||window.navigator.userLanguage},t.getHref"}, "OS platform string": {"sources": ["external"], "ctx": "peof importScripts,readyRegExp=isBrowser&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,defCon"}, "Font Loading API probing": {"sources": ["external"], "ctx": "se(function(a,b){function e(){(new Date).getTime()-F>=C?b():document.fonts.load(I(c,'\"'+c.family+'\"'),k).then(function(c"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ")}(),function(){function l(a,b){document.addEventListener?a.addEventListener(\"scroll\",b,!1):a.attachEvent(\"scroll\",b)}fu"}}, "tracking": {"_gaq": {"sources": ["html", "inline"], "ctx": "/span><\/a>.<\/h2>\n    <\/div>\n  <\/div>\n<\/div>\n\n<script>\n  var _gaq = _gaq || [];\n  define('_nytg/2016-10-31-tips-hp/assets"}, "document.cookie=": {"sources": ["external"], "ctx": "ction(){return document.cookie||\"\"},t.setCookie=function(e){document.cookie=e},t.querySelector=function(e){return docume"}, "localstorage.setitem": {"sources": ["external"], "ctx": "))}catch(d){}return c},s.localstorage=function(){try{return localStorage.setItem(h,h),localStorage.removeItem(h),!0}catc"}}}, "20170116002540": {"fingerprinting_vendor": {}, "fingerprint_property": {"Keystroke-timing listener": {"sources": ["html", "inline"], "ctx": "       }\n\n        if(form !== undefined){\n           notify.addEventListener('keyup',function(){\n            form.setAtt"}, "OS platform string": {"sources": ["external"], "ctx": "peof importScripts,readyRegExp=isBrowser&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,defCon"}, "Font Loading API probing": {"sources": ["external"], "ctx": "se(function(a,b){function e(){(new Date).getTime()-F>=C?b():document.fonts.load(I(c,'\"'+c.family+'\"'),k).then(function(c"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ")}(),function(){function l(a,b){document.addEventListener?a.addEventListener(\"scroll\",b,!1):a.attachEvent(\"scroll\",b)}fu"}, "Browser language(s)": {"sources": ["external"], "ctx": "ion.search},t.getNavigatorLanguage=function(){return window.navigator.language||window.navigator.userLanguage},t.getHref"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "ntListener?(window.addEventListener(\"load\",this.r,u),window.addEventListener(\"mousemove\",this.s,u)):document.attachEvent"}}, "tracking": {"_gaq": {"sources": ["html", "inline"], "ctx": "/span><\/a>.<\/h2>\n    <\/div>\n  <\/div>\n<\/div>\n\n<script>\n  var _gaq = _gaq || [];\n  define('_nytg/2016-10-31-tips-hp/assets"}, "localstorage.setitem": {"sources": ["external"], "ctx": "))}catch(d){}return c},s.localstorage=function(){try{return localStorage.setItem(h,h),localStorage.removeItem(h),!0}catc"}, "document.cookie=": {"sources": ["external"], "ctx": "ction(){return document.cookie||\"\"},t.setCookie=function(e){document.cookie=e},t.querySelector=function(e){return docume"}}}, "20171216000001": {"fingerprinting_vendor": {}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "peof importScripts,readyRegExp=isBrowser&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,defCon"}, "Font Loading API probing": {"sources": ["external"], "ctx": "se(function(a,b){function e(){(new Date).getTime()-F>=C?b():document.fonts.load(I(c,'\"'+c.family+'\"'),k).then(function(c"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ")}(),function(){function l(a,b){document.addEventListener?a.addEventListener(\"scroll\",b,!1):a.attachEvent(\"scroll\",b)}fu"}, "Browser language(s)": {"sources": ["external"], "ctx": "on.search},t.getNavigatorLanguage=function(){\nreturn window.navigator.language||window.navigator.userLanguage},t.getHref"}, "Screen resolution": {"sources": ["external"], "ctx": "checkUrl('.app.html') && !checkUrl('.embedded.html') && ((!(screen.width < 768)) || checkUrl('/subscription'))){\nif(wind"}}, "tracking": {"_gaq": {"sources": ["external", "html", "inline"], "ctx": "    \n\n      \n\n    <\/div>\n  \n  <\/div>\n  <\/a>\n\n<script>\n  var _gaq = _gaq || [];\n  define(\"_nytg/2017-12-13-chip-funding/a"}, "localstorage.setitem": {"sources": ["external"], "ctx": "))}catch(d){}return c},s.localstorage=function(){try{return localStorage.setItem(h,h),localStorage.removeItem(h),!0}catc"}, "document.cookie=": {"sources": ["external"], "ctx": "Time(expiresDate.getTime() + expires);\n        }\n    }\n\n    document.cookie = name + \"=\" + encodeURIComponent(value) +\n "}, "fbevents": {"sources": ["external"], "ctx": "ow, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');\n\nfbq('init', '1594297750840102');\nfbq('track'"}, "fbq(": {"sources": ["external"], "ctx": "cript', 'https://connect.facebook.net/en_US/fbevents.js');\n\nfbq('init', '1594297750840102');\nfbq('track', 'PageView');\n/"}}}, "20180115234502": {"fingerprinting_vendor": {}, "fingerprint_property": {"Keystroke-timing listener": {"sources": ["html", "inline"], "ctx": "   }\n\n          if(form !== undefined){\n             notify.addEventListener('keyup',function(){\n              form.setA"}, "Device pixel ratio": {"sources": ["external"], "ctx": "o.tablet)?false:true;NYTD.NYTMM.iOSInfo.pixelRatio=!!window.devicePixelRatio?window.devicePixelRatio:1;NYTD.NYTMM.iOSInf"}, "OS platform string": {"sources": ["external"], "ctx": "peof importScripts,readyRegExp=isBrowser&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,defCon"}, "Font Loading API probing": {"sources": ["external"], "ctx": "se(function(a,b){function e(){(new Date).getTime()-F>=C?b():document.fonts.load(I(c,'\"'+c.family+'\"'),k).then(function(c"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ")}(),function(){function l(a,b){document.addEventListener?a.addEventListener(\"scroll\",b,!1):a.attachEvent(\"scroll\",b)}fu"}, "Browser language(s)": {"sources": ["external"], "ctx": "ion.search},t.getNavigatorLanguage=function(){return window.navigator.language||window.navigator.userLanguage},t.getHref"}, "Screen resolution": {"sources": ["external"], "ctx": "checkUrl('.app.html') && !checkUrl('.embedded.html') && ((!(screen.width < 768)) || checkUrl('/subscription'))){\nif(wind"}}, "tracking": {"_gaq": {"sources": ["external", "html", "inline"], "ctx": "/span><\/a>.<\/h2>\n    <\/div>\n  <\/div>\n<\/div>\n\n<script>\n  var _gaq = _gaq || [];\n  define('_nytg/2016-10-31-tips-hp/assets"}, "localstorage.setitem": {"sources": ["external"], "ctx": "))}catch(d){}return c},s.localstorage=function(){try{return localStorage.setItem(h,h),localStorage.removeItem(h),!0}catc"}, "document.cookie=": {"sources": ["external"], "ctx": "Time(expiresDate.getTime() + expires);\n        }\n    }\n\n    document.cookie = name + \"=\" + encodeURIComponent(value) +\n "}, "fbevents": {"sources": ["external"], "ctx": "ow, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');\n\nfbq('init', '1594297750840102');\nfbq('track'"}, "fbq(": {"sources": ["external"], "ctx": "cript', 'https://connect.facebook.net/en_US/fbevents.js');\n\nfbq('init', '1594297750840102');\nfbq('track', 'PageView');\n/"}}}, "20181216000043": {"fingerprinting_vendor": {}, "fingerprint_property": {"Installed browser plugins": {"sources": ["external"], "ctx": "i);data.fi=\\\"Yes\\\";data.fv=i+\\\".0\\\";break}catch(e){}else if(navigator.plugins\\u0026\\u0026navigator.plugins.length)for(i="}, "Browser language(s)": {"sources": ["external"], "ctx": "\\\":function(){var ul;if(navigator.appName===\\\"Netscape\\\")ul=navigator.language;else ul=navigator.userLanguage;return ul}"}, "Screen color depth": {"sources": ["external"], "ctx": "pName===\\\"Netscape\\\")data.cd=screen.pixelDepth;else data.cd=screen.colorDepth;data.sr=screen.width+\\\"x\\\"+screen.height}i"}, "Screen resolution": {"sources": ["external"], "ctx": "cd=screen.pixelDepth;else data.cd=screen.colorDepth;data.sr=screen.width+\\\"x\\\"+screen.height}if(parseInt(navigator.appVe"}, "Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external"], "ctx": "ype=\\\"text\\/gtmscript\\\"\\u003E(function(a){function e(){if(a.webkitRequestFileSystem)return a.webkitRequestFileSystem(a.T"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": ":function(){this.props.a11yEnabled&&(this.setFocus(),window.addEventListener(\"keydown\",this.handleKeyDown,!1)),window.ad"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "lementById(\"app\").setAttribute(\"aria-hidden\",\"true\"),window.addEventListener(\"scroll\",a.handleScroll),a.setState({modalI"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "wnProperty(t)&&a.push(M[t]);return a}function v(){try{var e=Intl.DateTimeFormat().resolvedOptions().timeZone;if(e&&e.len"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external", "html", "inline"], "ctx": " '&_=' + Date.now();\n  if ('sendBeacon' in navigator) {\n    navigator.sendBeacon(etUrl, data);\n  }\n});\n  }<\/script>\n    "}, "localstorage.setitem": {"sources": ["html", "inline"], "ctx": "     addFontFace(xhr.responseText);\n        try {\n          localStorage.setItem('nyt-fontFormat', format);\n          lo"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "Math.round(entry.startTime + entry.duration);\n      (window.dataLayer = window.dataLayer || []).push({\n        event: \"p"}, "googletagmanager.com": {"sources": ["external", "html"], "ctx": "ld(img);\n})();\n<\/script>\n    <script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "comscore": {"sources": ["external"], "ctx": "ro\",55],8,16],\"||\\\"\\\";a=a.toLowerCase();window.nytAnalytics.comScorePage=window.nytAnalytics.comScorePage||1;if(!a||\\\"oa"}, "pintrk(": {"sources": ["external"], "ctx": "tmscript\\\"\\u003Epintrk.tagId\\u0026\\u0026delete pintrk.tagId;pintrk(\\\"load\\\",\\\"2612709798038\\\");pintrk(\\\"page\\\");delete p"}, "fbq(": {"sources": ["external"], "ctx": "ction e(a){a=a||{};var b=a.pixelName||\\\"PageView\\\";a=h(a,c);fbq(\\\"track\\\",b,a)}function h(a,b){a=a||{};b=b||{};for(p in "}, "fbevents": {"sources": ["external"], "ctx": "ocument,\\\"script\\\",\\\"https:\\/\\/connect.facebook.net\\/en_US\\/fbevents.js\\\");fbq(\\\"init\\\",\\\"592202027582499\\\")}());(functi"}, "chartbeat": {"sources": ["external"], "ctx": "sf_async_config={uid:16698,domain:c(),pingServer:\\\"pnytimes.chartbeat.net\\\",useCanonical:!0,path:d(),title:\",[\"escape\",["}, "outbrain": {"sources": ["external"], "ctx": "\"pay\\\"===a.smtyp||\\/aud_dev\\/.test(a[\\\"WT.mc_id\\\"])||\\/paid.outbrain.com\\/.test(f)?d=\\\"paid\\\":h?d=\\\"owned\\\":(p.test(d)\\u"}, "document.cookie=": {"sources": ["external"], "ctx": "p}d&&\"none\"!==d&&(m+=\"domain=\"+d+\";\");var A=document.cookie;document.cookie=m;return A!=document.cookie||0<=Gb(a).indexO"}, "doubleclick.net": {"sources": ["external"], "ctx": "+(c?b:$g(b)))}var d=a.fc,\ne=a.protocol;e+=a.Gb?\"//\"+d+\".fls.doubleclick.net/activityi\":\"//ad.doubleclick.net/activity\";e"}, "google-analytics.com": {"sources": ["external"], "ctx": "sion&&\n(pa=\"internal/\"+pa);a=!0;W(J(\"https:\",\"http:\",\"//www.google-analytics.com/\"+pa,e&&e.forceSSL),function(){var a=Ud"}, "scorecardresearch": {"sources": ["external"], "ctx": "=\"&\"+U(l[1])+\"=\"+U(l[2])}return J(\"https://sb\",\"http://b\",\".scorecardresearch.com/b?c1=2&c2=\"+\nU(a)+\"&ns__t=\"+d.valueOf("}}}, "20190115234159": {"fingerprinting_vendor": {}, "fingerprint_property": {"Installed browser plugins": {"sources": ["external"], "ctx": "i);data.fi=\\\"Yes\\\";data.fv=i+\\\".0\\\";break}catch(e){}else if(navigator.plugins\\u0026\\u0026\\nnavigator.plugins.length)for("}, "Browser language(s)": {"sources": ["external"], "ctx": "\\\":function(){var ul;if(navigator.appName===\\\"Netscape\\\")ul=navigator.language;else ul=navigator.userLanguage;return ul}"}, "Screen color depth": {"sources": ["external"], "ctx": "pName===\\\"Netscape\\\")data.cd=screen.pixelDepth;else data.cd=screen.colorDepth;data.sr=screen.width+\\\"x\\\"+screen.height}i"}, "Screen resolution": {"sources": ["external"], "ctx": "cd=screen.pixelDepth;else data.cd=screen.colorDepth;data.sr=screen.width+\\\"x\\\"+screen.height}if(parseInt(navigator.appVe"}, "Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external"], "ctx": "ype=\\\"text\\/gtmscript\\\"\\u003E(function(a){function e(){if(a.webkitRequestFileSystem)return a.webkitRequestFileSystem(a.T"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": ":function(){this.props.a11yEnabled&&(this.setFocus(),window.addEventListener(\"keydown\",this.handleKeyDown,!1)),window.ad"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "lementById(\"app\").setAttribute(\"aria-hidden\",\"true\"),window.addEventListener(\"scroll\",n.handleScroll),n.setState({modalI"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "wnProperty(t)&&a.push(M[t]);return a}function v(){try{var e=Intl.DateTimeFormat().resolvedOptions().timeZone;if(e&&e.len"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external", "html", "inline"], "ctx": " '&_=' + Date.now();\n  if ('sendBeacon' in navigator) {\n    navigator.sendBeacon(etUrl, data);\n  }\n});\n  }<\/script>\n    "}, "localstorage.setitem": {"sources": ["html", "inline"], "ctx": "     addFontFace(xhr.responseText);\n        try {\n          localStorage.setItem('nyt-fontFormat', format);\n          lo"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "Math.round(entry.startTime + entry.duration);\n      (window.dataLayer = window.dataLayer || []).push({\n        event: \"p"}, "googletagmanager.com": {"sources": ["external", "html"], "ctx": "ld(img);\n})();\n<\/script>\n    <script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "comscore": {"sources": ["external"], "ctx": "ro\",55],8,16],\"||\\\"\\\";a=a.toLowerCase();window.nytAnalytics.comScorePage=window.nytAnalytics.comScorePage||1;if(!a||\\\"oa"}, "pintrk(": {"sources": ["external"], "ctx": "tmscript\\\"\\u003Epintrk.tagId\\u0026\\u0026delete pintrk.tagId;pintrk(\\\"load\\\",\\\"2612709798038\\\");pintrk(\\\"page\\\");delete p"}, "fbq(": {"sources": ["external"], "ctx": "ction e(a){a=a||{};var b=a.pixelName||\\\"PageView\\\";a=h(a,c);fbq(\\\"track\\\",b,a)}function h(a,b){a=a||{};b=b||{};for(p in "}, "fbevents": {"sources": ["external"], "ctx": "ocument,\\\"script\\\",\\\"https:\\/\\/connect.facebook.net\\/en_US\\/fbevents.js\\\");fbq(\\\"init\\\",\\\"592202027582499\\\")}());(functi"}, "chartbeat": {"sources": ["external"], "ctx": "sf_async_config={uid:16698,domain:c(),pingServer:\\\"pnytimes.chartbeat.net\\\",useCanonical:!0,path:d(),title:\",[\"escape\",["}, "outbrain": {"sources": ["external"], "ctx": "\"pay\\\"===a.smtyp||\\/aud_dev\\/.test(a[\\\"WT.mc_id\\\"])||\\/paid.outbrain.com\\/.test(f)?d=\\\"paid\\\":h?d=\\\"owned\\\":(p.test(d)\\u"}, "document.cookie=": {"sources": ["external"], "ctx": "?e[0].id:void 0}};\nfunction Fc(a,b,c){var d=document.cookie;document.cookie=a;var e=document.cookie;return d!=e||void 0!"}, "doubleclick.net": {"sources": ["external"], "ctx": "+(c?b:vi(b)))}var d=a.Oc,\ne=a.protocol;e+=a.cc?\"//\"+d+\".fls.doubleclick.net/activityi\":\"//ad.doubleclick.net/activity\";e"}, "google-analytics.com": {"sources": ["external"], "ctx": "sion&&\n(za=\"internal/\"+za);a=!0;S(P(\"https:\",\"http:\",\"//www.google-analytics.com/\"+za,e&&e.forceSSL),function(){var a=af"}, "scorecardresearch": {"sources": ["external"], "ctx": "=\"&\"+Y(l[1])+\"=\"+Y(l[2])}return P(\"https://sb\",\"http://b\",\".scorecardresearch.com/b?c1=2&c2=\"+\nY(a)+\"&ns__t=\"+d.valueOf("}}}, "20191216000601": {"fingerprinting_vendor": {"DataDome": {"sources": ["external"], "ctx": "nsertBefore(a,b)}(window,document,\\\"script\\\",\\\"https:\\/\\/js.datadome.co\\/tags.js\\\",\\\"5F35800FA2155BC5833193CFCB9E4D\\\");\\"}}, "fingerprint_property": {"Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "dEventListener(\"scroll\",this.resetInactivityTimer),document.addEventListener(\"keydown\",this.resetInactivityTimer),docume"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "t.registerOverlay(\"dock\"),this.setDockVisibility(!0),window.addEventListener(\"scroll\",this.handleScroll)}},{key:\"compone"}, "Installed browser plugins": {"sources": ["external"], "ctx": "i);data.fi=\\\"Yes\\\";data.fv=i+\\\".0\\\";break}catch(e){}else if(navigator.plugins\\u0026\\u0026navigator.plugins.length)for(i="}, "Browser language(s)": {"sources": ["external"], "ctx": "\\\":function(){var ul;if(navigator.appName===\\\"Netscape\\\")ul=navigator.language;else ul=navigator.userLanguage;return ul}"}, "Screen color depth": {"sources": ["external"], "ctx": "pName===\\\"Netscape\\\")data.cd=screen.pixelDepth;else data.cd=screen.colorDepth;data.sr=screen.width+\\\"x\\\"+screen.height}i"}, "Screen resolution": {"sources": ["external"], "ctx": "cd=screen.pixelDepth;else data.cd=screen.colorDepth;data.sr=screen.width+\\\"x\\\"+screen.height}if(parseInt(navigator.appVe"}, "Storage quota estimate": {"sources": ["external"], "ctx": "{},Promise.resolve().then((function(){if(navigator.storage&&navigator.storage.estimate)return navigator.storage.estimate"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "wnProperty(t)&&s.push(o[t]);return s}function _(){try{var e=Intl.DateTimeFormat().resolvedOptions().timeZone;if(e&&e.len"}}, "tracking": {"datalayer": {"sources": ["external", "html", "inline"], "ctx": "Math.round(entry.startTime + entry.duration);\n      (window.dataLayer = window.dataLayer || []).push({\n        event: \"p"}, "navigator.sendbeacon": {"sources": ["external", "html", "inline"], "ctx": "t(\ni.navigator.userAgent),f=\"object\"==typeof i.navigator&&i.navigator.sendBeacon,\ny=f?l?\"xhr_ios\":\"beacon\":\"xhr\";functio"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "ge&&(!window.localStorage.getItem(\"nyt-swgOptOut\")&&(window.localStorage.setItem(\"nyt-swgOptOut\",(new Date).getTime()),!"}, "doubleclick.net": {"sources": ["external", "html", "inline"], "ctx": "pt.async = 'async';\n      gptScript.src = '//securepubads.g.doubleclick.net/tag/js/gpt.js';\n      document.head.appendCh"}, "chartbeat": {"sources": ["external", "html", "inline"], "ctx": ",\"initialDeviceType\":\"smartphone\",\"fastlyAbraConfig\":{\"HOME_chartbeat\":\"1_variant\",\"HOME_greatReads\":\"0_control\"},\"servi"}, "googletagmanager.com": {"sources": ["external", "html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "comscore": {"sources": ["external"], "ctx": "ro\",48],8,16],\"||\\\"\\\";a=a.toLowerCase();window.nytAnalytics.comScorePage=window.nytAnalytics.comScorePage||1;if(!a||\\\"oa"}, "fbq(": {"sources": ["external"], "ctx": "ction m(b){b=b||{};var a=b.pixelName||\\\"PageView\\\";b=f(b,e);fbq(\\\"track\\\",a,b)}function f(b,a){var c;b=b||{};a=a||{};for"}, "fbevents": {"sources": ["external"], "ctx": "ocument,\\\"script\\\",\\\"https:\\/\\/connect.facebook.net\\/en_US\\/fbevents.js\\\");fbq(\\\"init\\\",\\\"592202027582499\\\")}());return{"}, "pintrk(": {"sources": ["external"], "ctx": "on(){var a=setInterval(function(){window.pintrk\\u0026\\u0026(pintrk(\\\"track\\\",\\\"signup\\\"),clearInterval(a))},1E3)})();\\u0"}, "outbrain": {"sources": ["external"], "ctx": "\"pay\\\"===a.smtyp||\\/aud_dev\\/.test(a[\\\"WT.mc_id\\\"])||\\/paid.outbrain.com\\/.test(f)?d=\\\"paid\\\":h?d=\\\"owned\\\":(p.test(d)\\u"}, "document.cookie=": {"sources": ["external"], "ctx": "?e[0].id:void 0}};\nfunction Mf(a,b,c){var d=document.cookie;document.cookie=a;var e=document.cookie;return d!=e||void 0!"}, "google-analytics.com": {"sources": ["external"], "ctx": "&&(ta=\"internal/\"+ta);a=!0;var ab=P(\"https:\",\"http:\",\"//www.google-analytics.com/\"+ta,g&&g.forceSSL);T(ab,function(){var"}, "scorecardresearch": {"sources": ["external"], "ctx": "=\"&\"+X(l[1])+\"=\"+X(l[2])}return P(\"https://sb\",\"http://b\",\".scorecardresearch.com/b?c1=2&c2=\"+\nX(d)+\"&ns__t=\"+g.valueOf("}}}, "20200116000118": {"fingerprinting_vendor": {"DataDome": {"sources": ["external"], "ctx": "nsertBefore(a,b)}(window,document,\\\"script\\\",\\\"https:\\/\\/js.datadome.co\\/tags.js\\\",\\\"5F35800FA2155BC5833193CFCB9E4D\\\");\\"}}, "fingerprint_property": {"Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Installed browser plugins": {"sources": ["external"], "ctx": "i);data.fi=\\\"Yes\\\";data.fv=i+\\\".0\\\";break}catch(e){}else if(navigator.plugins\\u0026\\u0026navigator.plugins.length)for(i="}, "Browser language(s)": {"sources": ["external"], "ctx": "\\\":function(){var ul;if(navigator.appName===\\\"Netscape\\\")ul=navigator.language;else ul=navigator.userLanguage;return ul}"}, "Screen color depth": {"sources": ["external"], "ctx": "pName===\\\"Netscape\\\")data.cd=screen.pixelDepth;else data.cd=screen.colorDepth;data.sr=screen.width+\\\"x\\\"+screen.height}i"}, "Screen resolution": {"sources": ["external"], "ctx": "cd=screen.pixelDepth;else data.cd=screen.colorDepth;data.sr=screen.width+\\\"x\\\"+screen.height}if(parseInt(navigator.appVe"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "sed[2], parsed[4], parsed[5], parsed[6]]\n}\n\n// Get a cached Intl.DateTimeFormat instance for the IANA `timeZone`. This c"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "imes.com\") < 0) {\n//   let currentChat = 1;\n//   window.top.addEventListener(\"keydown\", e => {\n//     const directions ="}, "Touch/scroll listener": {"sources": ["external"], "ctx": "t.registerOverlay(\"dock\"),this.setDockVisibility(!0),window.addEventListener(\"scroll\",this.handleScroll)}},{key:\"compone"}, "Storage quota estimate": {"sources": ["external"], "ctx": "{},Promise.resolve().then((function(){if(navigator.storage&&navigator.storage.estimate)return navigator.storage.estimate"}}, "tracking": {"datalayer": {"sources": ["external", "html", "inline"], "ctx": "Math.round(entry.startTime + entry.duration);\n      (window.dataLayer = window.dataLayer || []).push({\n        event: \"p"}, "navigator.sendbeacon": {"sources": ["external", "html", "inline"], "ctx": "t(\ni.navigator.userAgent),f=\"object\"==typeof i.navigator&&i.navigator.sendBeacon,\ny=f?l?\"xhr_ios\":\"beacon\":\"xhr\";functio"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "ge&&(!window.localStorage.getItem(\"nyt-swgOptOut\")&&(window.localStorage.setItem(\"nyt-swgOptOut\",(new Date).getTime()),!"}, "doubleclick.net": {"sources": ["external", "html", "inline"], "ctx": "pt.async = 'async';\n      gptScript.src = '//securepubads.g.doubleclick.net/tag/js/gpt.js';\n      document.head.appendCh"}, "chartbeat": {"sources": ["external", "html", "inline"], "ctx": ",\"initialDeviceType\":\"smartphone\",\"fastlyAbraConfig\":{\"HOME_chartbeat\":\"1_variant\",\"HOME_greatReads\":\"1_variant\"},\"servi"}, "googletagmanager.com": {"sources": ["external", "html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "comscore": {"sources": ["external"], "ctx": "ro\",48],8,16],\"||\\\"\\\";a=a.toLowerCase();window.nytAnalytics.comScorePage=window.nytAnalytics.comScorePage||1;if(!a||\\\"oa"}, "fbq(": {"sources": ["external"], "ctx": "ction m(b){b=b||{};var a=b.pixelName||\\\"PageView\\\";b=f(b,e);fbq(\\\"track\\\",a,b)}function f(b,a){var c;b=b||{};a=a||{};for"}, "fbevents": {"sources": ["external"], "ctx": "ocument,\\\"script\\\",\\\"https:\\/\\/connect.facebook.net\\/en_US\\/fbevents.js\\\");fbq(\\\"init\\\",\\\"592202027582499\\\")}());return{"}, "pintrk(": {"sources": ["external"], "ctx": "on(){var a=setInterval(function(){window.pintrk\\u0026\\u0026(pintrk(\\\"track\\\",\\\"signup\\\"),clearInterval(a))},1E3)})();\\u0"}, "outbrain": {"sources": ["external"], "ctx": "\"pay\\\"===a.smtyp||\\/aud_dev\\/.test(a[\\\"WT.mc_id\\\"])||\\/paid.outbrain.com\\/.test(f)?d=\\\"paid\\\":h?d=\\\"owned\\\":(p.test(d)\\u"}, "document.cookie=": {"sources": ["external"], "ctx": "?e[0].id:void 0}};\nfunction Nf(a,b,c){var d=document.cookie;document.cookie=a;var e=document.cookie;return d!=e||void 0!"}, "google-analytics.com": {"sources": ["external"], "ctx": "&&(ta=\"internal/\"+ta);a=!0;var ab=Q(\"https:\",\"http:\",\"//www.google-analytics.com/\"+ta,g&&g.forceSSL);R(ab,function(){var"}, "scorecardresearch": {"sources": ["external"], "ctx": "=\"&\"+Y(l[1])+\"=\"+Y(l[2])}return Q(\"https://sb\",\"http://b\",\".scorecardresearch.com/b?c1=2&c2=\"+\nY(d)+\"&ns__t=\"+g.valueOf("}}}, "20201216000228": {"fingerprinting_vendor": {}, "fingerprint_property": {"Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "dEventListener(\"scroll\",this.resetInactivityTimer),document.addEventListener(\"keydown\",this.resetInactivityTimer),docume"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "t.registerOverlay(\"dock\"),this.setDockVisibility(!0),window.addEventListener(\"scroll\",this.handleScroll)}},{key:\"compone"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "wnProperty(t)&&u.push(i[t]);return u}function E(){try{var e=Intl.DateTimeFormat().resolvedOptions().timeZone;if(e&&e.len"}, "Do-Not-Track flag": {"sources": ["external"], "ctx": "guments[0]?arguments[0]:window;return(!e.navigator||\"1\"!==e.navigator.doNotTrack)&&((!e.navigator||\"1\"!==e.navigator.msD"}, "Screen resolution": {"sources": ["external"], "ctx": ":function(){this.viewer&&this.viewer.setSize({height:window.screen.height,width:window.screen.width})}},{key:\"onExitFull"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "ntListener(\"mousedown\",this.handleMouseDown),this.container.addEventListener(\"mousemove\",this.handleMouseMove),this.cont"}}, "tracking": {"datalayer": {"sources": ["external", "html", "inline"], "ctx": "h.round(entry.duration || entry.startTime);\n        (window.dataLayer = window.dataLayer || []).push({\n          event: "}, "navigator.sendbeacon": {"sources": ["html", "inline"], "ctx": "t(\nc.navigator.userAgent),f=\"object\"==typeof c.navigator&&c.navigator.sendBeacon,\nv=f?_?\"xhr_ios\":\"beacon\":\"xhr\";functio"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "ge&&(!window.localStorage.getItem(\"nyt-swgOptOut\")&&(window.localStorage.setItem(\"nyt-swgOptOut\",(new Date).getTime()),!"}, "doubleclick.net": {"sources": ["external", "html", "inline"], "ctx": "ript.async = 'async';\n    gptScript.src = '//securepubads.g.doubleclick.net/tag/js/gpt.js';\n    document.head.appendChil"}, "chartbeat": {"sources": ["external", "html", "inline"], "ctx": "lse,\"initialDeviceType\":\"desktop\",\"fastlyAbraConfig\":{\"HOME_chartbeat\":\"0_control\",\"HOME_greatReads\":\"0_control\"},\"servi"}, "googletagmanager.com": {"sources": ["html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "comscore": {"sources": ["external"], "ctx": "(\"PURR_AcceptableTrackers_v2\");if(!1===e.analytics)return e.comscore=!1,e.nytAnalytics=!1,e;if(\"c\"===t)return e;if(\"p\"=="}, "scorecardresearch": {"sources": ["external"], "ctx": "s:\"===document.location.protocol?\"https://sb\":\"http://b\")+\".scorecardresearch.com/beacon.js\";(0,i.default)({url:t,succes"}, "document.cookie=": {"sources": ["external"], "ctx": "==t?\"undefined\":o(t))&&(c[e]=JSON.stringify(t)),s.default||(document.cookie=i.default.serialize(e,c[e],n)),d()&&u.cookie"}}}, "20210115235956": {"fingerprinting_vendor": {}, "fingerprint_property": {"Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "wnProperty(t)&&u.push(i[t]);return u}function E(){try{var e=Intl.DateTimeFormat().resolvedOptions().timeZone;if(e&&e.len"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "dEventListener(\"scroll\",this.resetInactivityTimer),document.addEventListener(\"keydown\",this.resetInactivityTimer),docume"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "t.registerOverlay(\"dock\"),this.setDockVisibility(!0),window.addEventListener(\"scroll\",this.handleScroll)}},{key:\"compone"}, "Do-Not-Track flag": {"sources": ["external"], "ctx": "guments[0]?arguments[0]:window;return(!e.navigator||\"1\"!==e.navigator.doNotTrack)&&((!e.navigator||\"1\"!==e.navigator.msD"}, "Screen resolution": {"sources": ["external"], "ctx": ":function(){this.viewer&&this.viewer.setSize({height:window.screen.height,width:window.screen.width})}},{key:\"onExitFull"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "ntListener(\"mousedown\",this.handleMouseDown),this.container.addEventListener(\"mousemove\",this.handleMouseMove),this.cont"}}, "tracking": {"datalayer": {"sources": ["external", "html", "inline"], "ctx": "h.round(entry.duration || entry.startTime);\n        (window.dataLayer = window.dataLayer || []).push({\n          event: "}, "navigator.sendbeacon": {"sources": ["html", "inline"], "ctx": "t(\nc.navigator.userAgent),_=\"object\"==typeof c.navigator&&c.navigator.sendBeacon,\nv=_?f?\"xhr_ios\":\"beacon\":\"xhr\";functio"}, "chartbeat": {"sources": ["external", "html", "inline"], "ctx": "cP2HQQmbCddBy2y0mEwIDAQAB\",\"x-nyt-programming-abtest\":\"HOME_chartbeat=0_control&HOME_greatReads=0_control\"}}]); })();;(f"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "ge&&(!window.localStorage.getItem(\"nyt-swgOptOut\")&&(window.localStorage.setItem(\"nyt-swgOptOut\",(new Date).getTime()),!"}, "doubleclick.net": {"sources": ["external", "html", "inline"], "ctx": "ript.async = 'async';\n    gptScript.src = '//securepubads.g.doubleclick.net/tag/js/gpt.js';\n    document.head.appendChil"}, "googletagmanager.com": {"sources": ["html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "document.cookie=": {"sources": ["external"], "ctx": "==t?\"undefined\":o(t))&&(c[e]=JSON.stringify(t)),s.default||(document.cookie=i.default.serialize(e,c[e],n)),d()&&u.cookie"}, "comscore": {"sources": ["external"], "ctx": "(\"PURR_AcceptableTrackers_v2\");if(!1===e.analytics)return e.comscore=!1,e.nytAnalytics=!1,e;if(\"c\"===t)return e;if(\"p\"=="}, "scorecardresearch": {"sources": ["external"], "ctx": "s:\"===document.location.protocol?\"https://sb\":\"http://b\")+\".scorecardresearch.com/beacon.js\";(0,i.default)({url:t,succes"}}}, "20211215234737": {"fingerprinting_vendor": {}, "fingerprint_property": {"Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "dEventListener(\"scroll\",this.resetInactivityTimer),document.addEventListener(\"keydown\",this.resetInactivityTimer),docume"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "roll\",q.current),q.current=g()(ae,300,{trailing:!1}),window.addEventListener(\"scroll\",q.current),function(){window.remov"}, "Browser language(s)": {"sources": ["external"], "ctx": "tion=\\\"land\\\"));a.language=\\\"Netscape\\\"===navigator.appName?navigator.language:navigator.userLanguage;b=\\\"undefined\\\"!=="}, "OS platform string": {"sources": ["external"], "ctx": "0!==arguments[0]?arguments[0]:\"undefined\"!=typeof navigator?navigator.platform:\"\",t=arguments.length>1&&void 0!==argumen"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "ult(Intl.NumberFormat,e.number),getDateTimeFormat:i.default(Intl.DateTimeFormat,e.dateTime),getPluralRules:i.default(Int"}}, "tracking": {"chartbeat": {"sources": ["external", "html", "inline"], "ctx": " if (/amazon-adsystem|ads-us|ampproject|amp4ads|pubads|2mdn|chartbeat|gsi|bk_addPageCtx|yimg|BOOMR|boomerang/.test(v.ori"}, "navigator.sendbeacon": {"sources": ["external", "html", "inline"], "ctx": "t(\nc.navigator.userAgent),f=\"object\"==typeof c.navigator&&c.navigator.sendBeacon,\ny=f?_?\"xhr_ios\":\"beacon\":\"xhr\";functio"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "tic = function sendAnalytic(eventName, dataBlob) {\n    root.dataLayer = root.dataLayer || [];\n\n    if (Array.isArray(roo"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "ge&&(!window.localStorage.getItem(\"nyt-swgOptOut\")&&(window.localStorage.setItem(\"nyt-swgOptOut\",(new Date).getTime()),!"}, "doubleclick.net": {"sources": ["external", "html", "inline"], "ctx": "ript.async = 'async';\n    gptScript.src = '//securepubads.g.doubleclick.net/tag/js/gpt.js';\n    document.head.appendChil"}, "googletagmanager.com": {"sources": ["external", "html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "comscore": {"sources": ["external"], "ctx": "cro\",1],8,16],\"||\\\"\\\";a=a.toLowerCase();window.nytAnalytics.comScorePage=window.nytAnalytics.comScorePage||1;if(!a||\\\"oa"}, "fbq(": {"sources": ["external"], "ctx": "ction m(b){b=b||{};var a=b.pixelName||\\\"PageView\\\";b=f(b,e);fbq(\\\"track\\\",a,b)}function f(b,a){var c;b=b||{};a=a||{};for"}, "fbevents": {"sources": ["external"], "ctx": "ocument,\\\"script\\\",\\\"https:\\/\\/connect.facebook.net\\/en_US\\/fbevents.js\\\");fbq(\\\"init\\\",\\\"592202027582499\\\")}());return{"}, "outbrain": {"sources": ["external"], "ctx": "\"pay\\\"===a.smtyp||\\/aud_dev\\/.test(a[\\\"WT.mc_id\\\"])||\\/paid.outbrain.com\\/.test(f)?d=\\\"paid\\\":h?d=\\\"owned\\\":(p.test(d)\\u"}, "scorecardresearch": {"sources": ["external"], "ctx": "]]]]]]],[36,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,\"https://sb.scorecardresearch.com/b?c1=2&c2=\",[\"c\",[15,\"p\"]]],\"&ns__t=\"]"}, "document.cookie=": {"sources": ["external"], "ctx": "oid 0}}};function Zj(a,b,c,d){var e=Uj(),f=window;Sj(f)&&(f.document.cookie=a);var g=Uj();return e!=g||void 0!=c&&0<=Vj("}, "google-analytics.com": {"sources": ["external"], "ctx": "ayfeatures\",void 0,{cookieName:M})}}\nvar f=a,g=\"https://www.google-analytics.com/analytics.js\",h=c.isGtmEvent?zm(c.getWi"}}}, "20220115235839": {"fingerprinting_vendor": {}, "fingerprint_property": {"Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Browser language(s)": {"sources": ["external"], "ctx": "tion=\\\"land\\\"));a.language=\\\"Netscape\\\"===navigator.appName?navigator.language:navigator.userLanguage;b=\\\"undefined\\\"!=="}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "ult(Intl.NumberFormat,e.number),getDateTimeFormat:i.default(Intl.DateTimeFormat,e.dateTime),getPluralRules:i.default(Int"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "navModal&&M({a11yEnabledNav:!1})},n=y()(q,50);return window.addEventListener(\"keydown\",t,!1),window.addEventListener(\"ke"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "keydown\",t,!1),window.addEventListener(\"keyup\",e,!1),window.addEventListener(\"scroll\",n),E.current||(E.current=!0),funct"}}, "tracking": {"chartbeat": {"sources": ["external", "html", "inline"], "ctx": " if (/amazon-adsystem|ads-us|ampproject|amp4ads|pubads|2mdn|chartbeat|gsi|bk_addPageCtx|yimg|BOOMR|boomerang/.test(v.ori"}, "navigator.sendbeacon": {"sources": ["external", "html", "inline"], "ctx": "t(\nc.navigator.userAgent),f=\"object\"==typeof c.navigator&&c.navigator.sendBeacon,\ny=f?_?\"xhr_ios\":\"beacon\":\"xhr\";functio"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "tic = function sendAnalytic(eventName, dataBlob) {\n    root.dataLayer = root.dataLayer || [];\n\n    if (Array.isArray(roo"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "ge&&(!window.localStorage.getItem(\"nyt-swgOptOut\")&&(window.localStorage.setItem(\"nyt-swgOptOut\",(new Date).getTime()),!"}, "doubleclick.net": {"sources": ["external", "html", "inline"], "ctx": "teElement(\"script\");t.async=\"async\",t.src=\"//securepubads.g.doubleclick.net/tag/js/gpt.js\",document.head.appendChild(t)}"}, "googletagmanager.com": {"sources": ["external", "html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "comscore": {"sources": ["external"], "ctx": "cro\",1],8,16],\"||\\\"\\\";a=a.toLowerCase();window.nytAnalytics.comScorePage=window.nytAnalytics.comScorePage||1;if(!a||\\\"oa"}, "fbq(": {"sources": ["external"], "ctx": "ction m(b){b=b||{};var a=b.pixelName||\\\"PageView\\\";b=f(b,e);fbq(\\\"track\\\",a,b)}function f(b,a){var c;b=b||{};a=a||{};for"}, "fbevents": {"sources": ["external"], "ctx": "ocument,\\\"script\\\",\\\"https:\\/\\/connect.facebook.net\\/en_US\\/fbevents.js\\\");fbq(\\\"init\\\",\\\"592202027582499\\\")}());return{"}, "outbrain": {"sources": ["external"], "ctx": "\"pay\\\"===a.smtyp||\\/aud_dev\\/.test(a[\\\"WT.mc_id\\\"])||\\/paid.outbrain.com\\/.test(f)?d=\\\"paid\\\":h?d=\\\"owned\\\":(p.test(d)\\u"}, "scorecardresearch": {"sources": ["external"], "ctx": "]]]]]]],[36,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,\"https://sb.scorecardresearch.com/b?c1=2&c2=\",[\"c\",[15,\"p\"]]],\"&ns__t=\"]"}, "document.cookie=": {"sources": ["external"], "ctx": "oid 0}}};function bk(a,b,c,d){var e=Wj(),f=window;Uj(f)&&(f.document.cookie=a);var g=Wj();return e!=g||void 0!=c&&0<=Xj("}, "google-analytics.com": {"sources": ["external"], "ctx": "layfeatures\",void 0,{cookieName:M})}}var f=a,g=\"https://www.google-analytics.com/analytics.js\",h=c.isGtmEvent?Am(c.getWi"}}}, "20221216000102": {"fingerprinting_vendor": {}, "fingerprint_property": {"Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Client Hints (UA platform/version)": {"sources": ["external"], "ctx": "var b=Im(a);if(b.uach_promise)return b.uach_promise;var c=a.navigator.userAgentData.getHighEntropyValues(Hm).then(functi"}, "Browser language(s)": {"sources": ["external"], "ctx": "tion=\\\"land\\\"));a.language=\\\"Netscape\\\"===navigator.appName?navigator.language:navigator.userLanguage;b=\\\"undefined\\\"!=="}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "wnProperty(t)&&u.push(o[t]);return u}function E(){try{var e=Intl.DateTimeFormat().resolvedOptions().timeZone;if(e&&e.len"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "navModal&&M({a11yEnabledNav:!1})},n=y()(V,50);return window.addEventListener(\"keydown\",t,!1),window.addEventListener(\"ke"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "keydown\",t,!1),window.addEventListener(\"keyup\",e,!1),window.addEventListener(\"scroll\",n),E.current||(E.current=!0),funct"}, "OS platform string": {"sources": ["external"], "ctx": "0!==arguments[0]?arguments[0]:\"undefined\"!=typeof navigator?navigator.platform:\"\",t=arguments.length>1&&void 0!==argumen"}}, "tracking": {"chartbeat": {"sources": ["external", "html", "inline"], "ctx": " if (/amazon-adsystem|ads-us|ampproject|amp4ads|pubads|2mdn|chartbeat|gsi|bk_addPageCtx|yimg|BOOMR|boomerang/.test(v.ori"}, "navigator.sendbeacon": {"sources": ["external", "html", "inline"], "ctx": "t(\na.navigator.userAgent),y=\"object\"==typeof a.navigator&&a.navigator.sendBeacon,\nv=y?g?\"xhr_ios\":\"beacon\":\"xhr\";functio"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "tic = function sendAnalytic(eventName, dataBlob) {\n    root.dataLayer = root.dataLayer || [];\n\n    if (Array.isArray(roo"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "id 0!==e.User&&(void 0!==e.User.mktg&&(y=e.User.mktg,window.localStorage.setItem(\"mktg\",e.User.mktg)),void 0!==e.User.bt"}, "googletagmanager.com": {"sources": ["external", "html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "comscore": {"sources": ["external"], "ctx": "cro\",1],8,16],\"||\\\"\\\";a=a.toLowerCase();window.nytAnalytics.comScorePage=window.nytAnalytics.comScorePage||1;if(!a||\\\"oa"}, "doubleclick.net": {"sources": ["external"], "ctx": "rue,\"vtp_useCacheBuster\":true,\"vtp_url\":\"https:\\/\\/pubads.g.doubleclick.net\\/activity;dc_iu=\\/29390238\\/DFPAudiencePixel"}, "fbq(": {"sources": ["external"], "ctx": "ction p(b){b=b||{};var a=b.pixelName||\\\"PageView\\\";b=h(b,e);fbq(\\\"track\\\",a,b)}function h(b,a){var c;b=b||{};a=a||{};for"}, "fbevents": {"sources": ["external"], "ctx": "ocument,\\\"script\\\",\\\"https:\\/\\/connect.facebook.net\\/en_US\\/fbevents.js\\\");fbq(\\\"init\\\",\\\"592202027582499\\\")}());return{"}, "outbrain": {"sources": ["external"], "ctx": "\"pay\\\"===a.smtyp||\\/aud_dev\\/.test(a[\\\"WT.mc_id\\\"])||\\/paid.outbrain.com\\/.test(f)?d=\\\"paid\\\":h?d=\\\"owned\\\":(p.test(d)\\u"}, "scorecardresearch": {"sources": ["external"], "ctx": "]]]]]]],[36,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,\"https://sb.scorecardresearch.com/b?c1=2&c2=\",[\"c\",[15,\"p\"]]],\"&ns__t=\"]"}, "document.cookie=": {"sources": ["external"], "ctx": "oid 0}}};function Mj(a,b,c,d){var e=Hj(),f=window;Fj(f)&&(f.document.cookie=a);var g=Hj();return e!=g||void 0!=c&&0<=Ij("}, "google-analytics.com": {"sources": ["external"], "ctx": "layfeatures\",void 0,{cookieName:D})}}var f=a,g=\"https://www.google-analytics.com/analytics.js\",h=c.H?Hr(T(c,\"gaFunctionN"}}}, "20230116000033": {"fingerprinting_vendor": {}, "fingerprint_property": {"Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Client Hints (UA platform/version)": {"sources": ["external"], "ctx": "var b=Jm(a);if(b.uach_promise)return b.uach_promise;var c=a.navigator.userAgentData.getHighEntropyValues(Im).then(functi"}, "Browser language(s)": {"sources": ["external"], "ctx": "tion=\\\"land\\\"));a.language=\\\"Netscape\\\"===navigator.appName?navigator.language:navigator.userLanguage;b=\\\"undefined\\\"!=="}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "wnProperty(t)&&u.push(o[t]);return u}function T(){try{var e=Intl.DateTimeFormat().resolvedOptions().timeZone;if(e&&e.len"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "navModal&&M({a11yEnabledNav:!1})},n=y()(V,50);return window.addEventListener(\"keydown\",t,!1),window.addEventListener(\"ke"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "keydown\",t,!1),window.addEventListener(\"keyup\",e,!1),window.addEventListener(\"scroll\",n),T.current||(T.current=!0),funct"}, "OS platform string": {"sources": ["external"], "ctx": "0!==arguments[0]?arguments[0]:\"undefined\"!=typeof navigator?navigator.platform:\"\",t=arguments.length>1&&void 0!==argumen"}}, "tracking": {"chartbeat": {"sources": ["external", "html", "inline"], "ctx": " if (/amazon-adsystem|ads-us|ampproject|amp4ads|pubads|2mdn|chartbeat|gsi|bk_addPageCtx|yimg|BOOMR|boomerang/.test(v.ori"}, "navigator.sendbeacon": {"sources": ["external", "html", "inline"], "ctx": "t(\na.navigator.userAgent),y=\"object\"==typeof a.navigator&&a.navigator.sendBeacon,\nv=y?g?\"xhr_ios\":\"beacon\":\"xhr\";functio"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "tic = function sendAnalytic(eventName, dataBlob) {\n    root.dataLayer = root.dataLayer || [];\n\n    if (Array.isArray(roo"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "id 0!==e.User&&(void 0!==e.User.mktg&&(y=e.User.mktg,window.localStorage.setItem(\"mktg\",e.User.mktg)),void 0!==e.User.bt"}, "googletagmanager.com": {"sources": ["external", "html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "comscore": {"sources": ["external"], "ctx": "cro\",1],8,16],\"||\\\"\\\";a=a.toLowerCase();window.nytAnalytics.comScorePage=window.nytAnalytics.comScorePage||1;if(!a||\\\"oa"}, "doubleclick.net": {"sources": ["external"], "ctx": "rue,\"vtp_useCacheBuster\":true,\"vtp_url\":\"https:\\/\\/pubads.g.doubleclick.net\\/activity;dc_iu=\\/29390238\\/DFPAudiencePixel"}, "fbq(": {"sources": ["external"], "ctx": "ction p(b){b=b||{};var a=b.pixelName||\\\"PageView\\\";b=h(b,e);fbq(\\\"track\\\",a,b)}function h(b,a){var c;b=b||{};a=a||{};for"}, "fbevents": {"sources": ["external"], "ctx": "ocument,\\\"script\\\",\\\"https:\\/\\/connect.facebook.net\\/en_US\\/fbevents.js\\\");fbq(\\\"init\\\",\\\"592202027582499\\\")}());return{"}, "outbrain": {"sources": ["external"], "ctx": "\"pay\\\"===a.smtyp||\\/aud_dev\\/.test(a[\\\"WT.mc_id\\\"])||\\/paid.outbrain.com\\/.test(f)?d=\\\"paid\\\":h?d=\\\"owned\\\":(p.test(d)\\u"}, "scorecardresearch": {"sources": ["external"], "ctx": "]]]]]]],[36,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,\"https://sb.scorecardresearch.com/b?c1=2&c2=\",[\"c\",[15,\"p\"]]],\"&ns__t=\"]"}, "document.cookie=": {"sources": ["external"], "ctx": "oid 0}}};function Nj(a,b,c,d){var e=Ij(),f=window;Gj(f)&&(f.document.cookie=a);var g=Ij();return e!=g||void 0!=c&&0<=Jj("}, "google-analytics.com": {"sources": ["external"], "ctx": "layfeatures\",void 0,{cookieName:D})}}var f=a,g=\"https://www.google-analytics.com/analytics.js\",h=c.H?Sr(T(c,\"gaFunctionN"}}}, "20231215235944": {"fingerprinting_vendor": {}, "fingerprint_property": {"Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Client Hints (UA platform/version)": {"sources": ["external"], "ctx": "var b=qn(a);if(b.uach_promise)return b.uach_promise;var c=a.navigator.userAgentData.getHighEntropyValues(pn).then(functi"}, "Browser language(s)": {"sources": ["external"], "ctx": "tion=\\\"land\\\"));a.language=\\\"Netscape\\\"===navigator.appName?navigator.language:navigator.userLanguage;b=\\\"undefined\\\"!=="}, "OS platform string": {"sources": ["external"], "ctx": "0!==arguments[0]?arguments[0]:\"undefined\"!=typeof navigator?navigator.platform:\"\",t=arguments.length>1&&void 0!==argumen"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "(e,!0);f.document.addEventListener(\"click\",t,!1),f.document.addEventListener(\"keypress\",t,!1),[\"EventTarget\",\"Node\"].for"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "ult(Intl.NumberFormat,e.number),getDateTimeFormat:i.default(Intl.DateTimeFormat,e.dateTime),getPluralRules:i.default(Int"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "keydown\",t,!1),window.addEventListener(\"keyup\",e,!1),window.addEventListener(\"scroll\",n),I.current||(I.current=!0),funct"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "&&t.touches.length>1||e((e,r)=>{r.trackMouse&&!n&&(document.addEventListener(\"mousemove\",a),document.addEventListener(\"m"}}, "tracking": {"chartbeat": {"sources": ["external", "html", "inline"], "ctx": " if (/amazon-adsystem|ads-us|ampproject|amp4ads|pubads|2mdn|chartbeat|gsi|bk_addPageCtx|yimg|BOOMR|boomerang/.test(v.ori"}, "navigator.sendbeacon": {"sources": ["external", "html", "inline"], "ctx": "t(\na.navigator.userAgent),y=\"object\"==typeof a.navigator&&a.navigator.sendBeacon,\nv=y?g?\"xhr_ios\":\"beacon\":\"xhr\";functio"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "tic = function sendAnalytic(eventName, dataBlob) {\n    root.dataLayer = root.dataLayer || [];\n    if (Array.isArray(root"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "id 0!==e.User&&(void 0!==e.User.mktg&&(y=e.User.mktg,window.localStorage.setItem(\"mktg\",e.User.mktg)),void 0!==e.User.bt"}, "googletagmanager.com": {"sources": ["external", "html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "comscore": {"sources": ["external"], "ctx": "cro\",1],8,16],\"||\\\"\\\";a=a.toLowerCase();window.nytAnalytics.comScorePage=window.nytAnalytics.comScorePage||1;if(!a||\\\"oa"}, "doubleclick.net": {"sources": ["external"], "ctx": "rue,\"vtp_useCacheBuster\":true,\"vtp_url\":\"https:\\/\\/pubads.g.doubleclick.net\\/activity;dc_iu=\\/29390238\\/DFPAudiencePixel"}, "fbq(": {"sources": ["external"], "ctx": "ction p(b){b=b||{};var a=b.pixelName||\\\"PageView\\\";b=h(b,e);fbq(\\\"track\\\",a,b)}function h(b,a){var c;b=b||{};a=a||{};for"}, "fbevents": {"sources": ["external"], "ctx": "ocument,\\\"script\\\",\\\"https:\\/\\/connect.facebook.net\\/en_US\\/fbevents.js\\\");fbq(\\\"init\\\",\\\"592202027582499\\\")}());return{"}, "outbrain": {"sources": ["external"], "ctx": "\"pay\\\"===a.smtyp||\\/aud_dev\\/.test(a[\\\"WT.mc_id\\\"])||\\/paid.outbrain.com\\/.test(f)?d=\\\"paid\\\":h?d=\\\"owned\\\":(p.test(d)\\u"}, "scorecardresearch": {"sources": ["external"], "ctx": "]]]]]]],[36,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,\"https://sb.scorecardresearch.com/b?c1=2&c2=\",[\"c\",[15,\"p\"]]],\"&ns__t=\"]"}, "document.cookie=": {"sources": ["external"], "ctx": "oid 0}}};function Im(a,b,c,d){var e=Dm(),f=window;Bm(f)&&(f.document.cookie=a);var g=Dm();return e!=g||void 0!=c&&0<=Em("}, "google-analytics.com": {"sources": ["external"], "ctx": "s_script_load;if(!ED&&(!c.isGtmEvent||G)){g=g||\"https://www.google-analytics.com/analytics.js\";ED=!0;var K=function(){c."}}}, "20240116000339": {"fingerprinting_vendor": {}, "fingerprint_property": {"Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "ent||s(!1)},60);return(q=l==null?void 0:l.current)==null||q.addEventListener(\"scroll\",b),()=>p.removeEventListener(\"scro"}, "Client Hints (UA platform/version)": {"sources": ["external"], "ctx": "var b=cs(a);if(b.uach_promise)return b.uach_promise;var c=a.navigator.userAgentData.getHighEntropyValues(bs).then(functi"}, "Browser language(s)": {"sources": ["external"], "ctx": "tion=\\\"land\\\"));a.language=\\\"Netscape\\\"===navigator.appName?navigator.language:navigator.userLanguage;b=\\\"undefined\\\"!=="}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "&exp_geo=\"+a:\"\"}var Xz;function Yz(){try{null!=Xz||(Xz=(new Intl.DateTimeFormat).resolvedOptions().timeZone)}catch(b){}v"}, "OS platform string": {"sources": ["external"], "ctx": "0!==arguments[0]?arguments[0]:\"undefined\"!=typeof navigator?navigator.platform:\"\",t=arguments.length>1&&void 0!==argumen"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "&&t.touches.length>1||e((e,r)=>{r.trackMouse&&!n&&(document.addEventListener(\"mousemove\",a),document.addEventListener(\"m"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "dEventListener(\"scroll\",this.resetInactivityTimer),document.addEventListener(\"keydown\",this.resetInactivityTimer),docume"}}, "tracking": {"chartbeat": {"sources": ["external", "html", "inline"], "ctx": " if (/amazon-adsystem|ads-us|ampproject|amp4ads|pubads|2mdn|chartbeat|gsi|bk_addPageCtx|yimg|BOOMR|boomerang/.test(v.ori"}, "navigator.sendbeacon": {"sources": ["external", "html", "inline"], "ctx": "t(\na.navigator.userAgent),y=\"object\"==typeof a.navigator&&a.navigator.sendBeacon,\nv=y?g?\"xhr_ios\":\"beacon\":\"xhr\";functio"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "tic = function sendAnalytic(eventName, dataBlob) {\n    root.dataLayer = root.dataLayer || [];\n    if (Array.isArray(root"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "id 0!==e.User&&(void 0!==e.User.mktg&&(y=e.User.mktg,window.localStorage.setItem(\"mktg\",e.User.mktg)),void 0!==e.User.bt"}, "googletagmanager.com": {"sources": ["external", "html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "comscore": {"sources": ["external"], "ctx": "cro\",1],8,16],\"||\\\"\\\";a=a.toLowerCase();window.nytAnalytics.comScorePage=window.nytAnalytics.comScorePage||1;if(!a||\\\"oa"}, "doubleclick.net": {"sources": ["external"], "ctx": "rue,\"vtp_useCacheBuster\":true,\"vtp_url\":\"https:\\/\\/pubads.g.doubleclick.net\\/activity;dc_iu=\\/29390238\\/DFPAudiencePixel"}, "fbq(": {"sources": ["external"], "ctx": "ction p(b){b=b||{};var a=b.pixelName||\\\"PageView\\\";b=h(b,e);fbq(\\\"track\\\",a,b)}function h(b,a){var c;b=b||{};a=a||{};for"}, "fbevents": {"sources": ["external"], "ctx": "ocument,\\\"script\\\",\\\"https:\\/\\/connect.facebook.net\\/en_US\\/fbevents.js\\\");fbq(\\\"init\\\",\\\"592202027582499\\\")}());return{"}, "outbrain": {"sources": ["external"], "ctx": "\"pay\\\"===a.smtyp||\\/aud_dev\\/.test(a[\\\"WT.mc_id\\\"])||\\/paid.outbrain.com\\/.test(f)?d=\\\"paid\\\":h?d=\\\"owned\\\":(p.test(d)\\u"}, "scorecardresearch": {"sources": ["external"], "ctx": "]]]]]]],[36,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,[0,\"https://sb.scorecardresearch.com/b?c1=2&c2=\",[\"c\",[15,\"p\"]]],\"&ns__t=\"]"}, "document.cookie=": {"sources": ["external"], "ctx": "ction Ll(a,b,c,d){var e=Gl(),f=window;\"null\"!==f.origin&&(f.document.cookie=a);var g=Gl();return e!=g||void 0!=c&&0<=Hl("}, "google-analytics.com": {"sources": ["external"], "ctx": "s_script_load;if(!OD&&(!c.isGtmEvent||D)){g=g||\"https://www.google-analytics.com/analytics.js\";OD=!0;var M=function(){c."}}}, "20241215235837": {"fingerprinting_vendor": {}, "fingerprint_property": {"Screen resolution": {"sources": ["external", "html", "inline"], "ctx": ".getWebviewEnv().isPreloaded){const n=window.screen&&window.screen.height,i=window.innerHeight,o=\"hp\"===t?8:2;(n||i)&&(e"}, "Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "ult(Intl.NumberFormat,e.number),getDateTimeFormat:o.default(Intl.DateTimeFormat,e.dateTime),getPluralRules:o.default(Int"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "yCode)&&l()};f.current&&o&&!p.current&&(p.current=!0,window.addEventListener(\"keydown\",e)),f.current&&!o&&p.current&&(p."}, "Touch/scroll listener": {"sources": ["external"], "ctx": "keydown\",t,!1),window.addEventListener(\"keyup\",e,!1),window.addEventListener(\"scroll\",n),D.current||(D.current=!0),funct"}, "Client Hints (UA platform/version)": {"sources": ["external"], "ctx": "var b=wu(a);if(b.uach_promise)return b.uach_promise;var c=a.navigator.userAgentData.getHighEntropyValues(vu).then(functi"}, "Browser language(s)": {"sources": ["external"], "ctx": "tion=\\\"land\\\"));a.language=\\\"Netscape\\\"===navigator.appName?navigator.language:navigator.userLanguage;b=\\\"undefined\\\"!=="}, "Device pixel ratio": {"sources": ["external"], "ctx": "mationItem.wrapper&&(this.renderConfig.dpr=e&&e.dpr||window.devicePixelRatio||1),this.renderedFrame=-1,this.globalData={"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "&&t.touches.length>1||e((e,i)=>{i.trackMouse&&!n&&(document.addEventListener(\"mousemove\",a),document.addEventListener(\"m"}}, "tracking": {"chartbeat": {"sources": ["external", "html", "inline"], "ctx": "\"bk_addPageCtx\",\"boomerang\",\"BOOMR\",\"cb is not a function\",\"chartbeat\",\"google_tag_manager\",\"gsi\",\"gtm\",\"prebid\",\"pubads"}, "scorecardresearch": {"sources": ["external", "html", "inline"], "ctx": "rtbeat\",\"google_tag_manager\",\"gsi\",\"gtm\",\"prebid\",\"pubads\",\"scorecardresearch\",\"setConfig is not a function\",\"webkitExit"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "0,module:{name:t,label:t,region:\"bottom\"}}}function n(t){(e.dataLayer||(e.dataLayer=[])).push(t)}function i(t){var n=e.d"}, "navigator.sendbeacon": {"sources": ["external", "html", "inline"], "ctx": "(e,t,o,a,_,c,l,g){if(!a&&(l===\"beacon\"||g&&o)){var f=window.navigator.sendBeacon(e,t);return _&&(last_send_response=f),f"}, "criteo": {"sources": ["external", "html", "inline"], "ctx": "tition\":[{\"var\":\"agent_id\"},\"DFP_Prebid_0624\",4294967295,\"1_Criteo\"]},\"CONV_GUAC_PLOPRO_SLAYER_0224\":{\"abtest_partition\""}, "doubleclick.net": {"sources": ["external", "html", "inline"], "ctx": "ead2.googlesyndication.com/tag/js/gpt.js\":\"//securepubads.g.doubleclick.net/tag/js/gpt.js\",document.head.appendChild(e)}"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "id 0!==e.User&&(void 0!==e.User.mktg&&(S=e.User.mktg,window.localStorage.setItem(\"mktg\",e.User.mktg)),void 0!==e.User.bt"}, "googletagmanager.com": {"sources": ["external", "html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "document.cookie=": {"sources": ["external"], "ctx": "Cookie=function(e,t){if(\"undefined\"==typeof document)return;document.cookie=\"\".concat(e,\"=\").concat(t,\";max-age=31536000"}, "comscore": {"sources": ["external"], "ctx": "cro\",1],8,16],\"||\\\"\\\";a=a.toLowerCase();window.nytAnalytics.comScorePage=window.nytAnalytics.comScorePage||1;if(!a||\\\"oa"}, "fbq(": {"sources": ["external"], "ctx": "ction p(b){b=b||{};var a=b.pixelName||\\\"PageView\\\";b=h(b,e);fbq(\\\"track\\\",a,b)}function h(b,a){var c;b=b||{};a=a||{};for"}, "fbevents": {"sources": ["external"], "ctx": "ocument,\\\"script\\\",\\\"https:\\/\\/connect.facebook.net\\/en_US\\/fbevents.js\\\");fbq(\\\"init\\\",\\\"592202027582499\\\")}());return{"}, "outbrain": {"sources": ["external"], "ctx": "\"pay\\\"===a.smtyp||\\/aud_dev\\/.test(a[\\\"WT.mc_id\\\"])||\\/paid.outbrain.com\\/.test(f)?d=\\\"paid\\\":h?d=\\\"owned\\\":(p.test(d)\\u"}, "google-analytics.com": {"sources": ["external"], "ctx": "s_script_load;if(!kF&&(!c.isGtmEvent||J)){q=q||\"https://www.google-analytics.com/analytics.js\";kF=!0;var F=function(){c."}}}, "20250115235845": {"fingerprinting_vendor": {}, "fingerprint_property": {"Screen resolution": {"sources": ["external", "html", "inline"], "ctx": ".getWebviewEnv().isPreloaded){const n=window.screen&&window.screen.height,i=window.innerHeight,o=\"hp\"===t?8:2;(n||i)&&(e"}, "Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Client Hints (UA platform/version)": {"sources": ["external"], "ctx": "var b=lv(a);if(b.uach_promise)return b.uach_promise;var c=a.navigator.userAgentData.getHighEntropyValues(kv).then(functi"}, "Browser language(s)": {"sources": ["external"], "ctx": "tion=\\\"land\\\"));a.language=\\\"Netscape\\\"===navigator.appName?navigator.language:navigator.userLanguage;b=\\\"undefined\\\"!=="}, "Device pixel ratio": {"sources": ["external"], "ctx": "mationItem.wrapper&&(this.renderConfig.dpr=e&&e.dpr||window.devicePixelRatio||1),this.renderedFrame=-1,this.globalData={"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "&&t.touches.length>1||e((e,i)=>{i.trackMouse&&!n&&(document.addEventListener(\"mousemove\",a),document.addEventListener(\"m"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "dEventListener(\"scroll\",this.resetInactivityTimer),document.addEventListener(\"keydown\",this.resetInactivityTimer),docume"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "imer(),window.addEventListener(\"focus\",this.refresh),window.addEventListener(\"scroll\",this.resetInactivityTimer),documen"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "ult(Intl.NumberFormat,e.number),getDateTimeFormat:o.default(Intl.DateTimeFormat,e.dateTime),getPluralRules:o.default(Int"}}, "tracking": {"chartbeat": {"sources": ["external", "html", "inline"], "ctx": "\"bk_addPageCtx\",\"boomerang\",\"BOOMR\",\"cb is not a function\",\"chartbeat\",\"google_tag_manager\",\"gsi\",\"gtm\",\"prebid\",\"pubads"}, "scorecardresearch": {"sources": ["external", "html", "inline"], "ctx": "rtbeat\",\"google_tag_manager\",\"gsi\",\"gtm\",\"prebid\",\"pubads\",\"scorecardresearch\",\"setConfig is not a function\",\"webkitExit"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "0,module:{name:n,label:n,region:\"bottom\"}}}function t(n){(e.dataLayer||(e.dataLayer=[])).push(n)}function i(n){var t=e.d"}, "navigator.sendbeacon": {"sources": ["external", "html", "inline"], "ctx": "(e,t,o,a,_,c,l,g){if(!a&&(l===\"beacon\"||g&&o)){var f=window.navigator.sendBeacon(e,t);return _&&(last_send_response=f),f"}, "criteo": {"sources": ["external", "html", "inline"], "ctx": "tition\":[{\"var\":\"agent_id\"},\"DFP_Prebid_0624\",4294967295,\"1_Criteo\"]},\"CONV_TA_PLOPRO\":{\"abtest_partition\":[{\"var\":\"agen"}, "doubleclick.net": {"sources": ["external", "html", "inline"], "ctx": "ead2.googlesyndication.com/tag/js/gpt.js\":\"//securepubads.g.doubleclick.net/tag/js/gpt.js\",document.head.appendChild(e)}"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "id 0!==e.User&&(void 0!==e.User.mktg&&(S=e.User.mktg,window.localStorage.setItem(\"mktg\",e.User.mktg)),void 0!==e.User.bt"}, "googletagmanager.com": {"sources": ["external", "html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}, "comscore": {"sources": ["external"], "ctx": "cro\",1],8,16],\"||\\\"\\\";a=a.toLowerCase();window.nytAnalytics.comScorePage=window.nytAnalytics.comScorePage||1;if(!a||\\\"oa"}, "fbq(": {"sources": ["external"], "ctx": "ction p(b){b=b||{};var a=b.pixelName||\\\"PageView\\\";b=h(b,e);fbq(\\\"track\\\",a,b)}function h(b,a){var c;b=b||{};a=a||{};for"}, "fbevents": {"sources": ["external"], "ctx": "ocument,\\\"script\\\",\\\"https:\\/\\/connect.facebook.net\\/en_US\\/fbevents.js\\\");fbq(\\\"init\\\",\\\"592202027582499\\\")}());return{"}, "outbrain": {"sources": ["external"], "ctx": "\"pay\\\"===a.smtyp||\\/aud_dev\\/.test(a[\\\"WT.mc_id\\\"])||\\/paid.outbrain.com\\/.test(f)?d=\\\"paid\\\":h?d=\\\"owned\\\":(p.test(d)\\u"}, "document.cookie=": {"sources": ["external"], "ctx": "void 0}}}function up(a,b,c,d){var e=qp(),f=window;np(f)&&(f.document.cookie=a);var g=qp();return e!==g||c!==void 0&&op(b"}, "google-analytics.com": {"sources": ["external"], "ctx": "s_script_load;if(!fG&&(!c.isGtmEvent||K)){q=q||\"https://www.google-analytics.com/analytics.js\";fG=!0;var F=function(){c."}}}, "20251216004015": {"fingerprinting_vendor": {}, "fingerprint_property": {"Screen resolution": {"sources": ["external", "html", "inline"], "ctx": ".getWebviewEnv().isPreloaded){const t=window.screen&&window.screen.height,n=window.innerHeight,i=1;(t||n)&&(e=(t||n)*i)}"}, "Private-browsing storage probe (legacy FileSystem API)": {"sources": ["external", "html", "inline"], "ctx": "er(\"message\",a,!1),i(0)}||function(){},function(){if(window.webkitRequestFileSystem)return window.webkitRequestFileSyste"}, "Touch points supported": {"sources": ["external"], "ctx": "r.canShare(e))&&function(){const e=\"ontouchstart\"in window||navigator.maxTouchPoints>0,t=window.innerWidth<=768;return e"}, "OS platform string": {"sources": ["external"], "ctx": "0!==arguments[0]?arguments[0]:\"undefined\"!=typeof navigator?navigator.platform:\"\",t=arguments.length>1&&void 0!==argumen"}, "Device pixel ratio": {"sources": ["external"], "ctx": ",playerVersion:this.betamaxVersion,device:y.getDeviceType(),devicePixelRatio:window.devicePixelRatio,droppedVideoFramesP"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "\",e)}}),[t]),(0,o.useEffect)((function(){return i?(document.addEventListener(\"mousemove\",O),document.addEventListener(\"m"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "entDefault(),\"function\"==typeof n&&n())};return t&&document.addEventListener(\"keydown\",a),function(){document.removeEven"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "imer(),window.addEventListener(\"focus\",this.refresh),window.addEventListener(\"scroll\",this.resetInactivityTimer),documen"}}, "tracking": {"chartbeat": {"sources": ["html", "inline"], "ctx": "\"bk_addPageCtx\",\"boomerang\",\"BOOMR\",\"cb is not a function\",\"chartbeat\",\"google_tag_manager\",\"gsi\",\"gtm\",\"prebid\",\"pubads"}, "scorecardresearch": {"sources": ["html", "inline"], "ctx": "rtbeat\",\"google_tag_manager\",\"gsi\",\"gtm\",\"prebid\",\"pubads\",\"scorecardresearch\",\"setConfig is not a function\",\"webkitExit"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "0,module:{name:t,label:t,region:\"bottom\"}}}function n(t){(e.dataLayer||(e.dataLayer=[])).push(t)}function i(t){var n=e.d"}, "navigator.sendbeacon": {"sources": ["html", "inline"], "ctx": "(e,t,i,n,o,u,_,l){if(!n&&(_===\"beacon\"||l&&i)){var g=window.navigator.sendBeacon(e,t);return o&&(last_send_response=g),g"}, "document.cookie=": {"sources": ["html", "inline"], "ctx": "/; domain=.nytimes.com; samesite=Strict; secure\";try{window.document.cookie=_}catch(l){console.error(\"createSessionManag"}, "doubleclick.net": {"sources": ["external", "html", "inline"], "ctx": "ead2.googlesyndication.com/tag/js/gpt.js\":\"//securepubads.g.doubleclick.net/tag/js/gpt.js\",document.head.appendChild(e)}"}, "localstorage.setitem": {"sources": ["external", "html", "inline"], "ctx": "id 0!==e.User&&(void 0!==e.User.mktg&&(S=e.User.mktg,window.localStorage.setItem(\"mktg\",e.User.mktg)),void 0!==e.User.bt"}, "criteo": {"sources": ["html", "inline"], "ctx": "mber:3661,invCode:\"nyt_\".concat(e,\"_\").concat(t)}},{bidder:\"criteo\",params:{pubid:\"B7HPLK\",networkId:10470}},{bidder:\"me"}, "googletagmanager.com": {"sources": ["html"], "ctx": "dow, 'dataLayer');\n<\/script>\n<script defer src=\"https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rY"}}}}, "meta": {"20160116011412": {"external_script_count": 6, "inline_script_count": 13, "external_scripts_fetched": 6, "url": "http://www.nytimes.com/"}, "20161216001017": {"external_script_count": 2, "inline_script_count": 14, "external_scripts_fetched": 2, "url": "http://www.nytimes.com/"}, "20170116002540": {"external_script_count": 3, "inline_script_count": 16, "external_scripts_fetched": 3, "url": "https://www.nytimes.com/"}, "20171216000001": {"external_script_count": 3, "inline_script_count": 20, "external_scripts_fetched": 3, "url": "https://www.nytimes.com/"}, "20180115234502": {"external_script_count": 5, "inline_script_count": 19, "external_scripts_fetched": 5, "url": "https://www.nytimes.com/"}, "20181216000043": {"external_script_count": 3, "inline_script_count": 24, "external_scripts_fetched": 3, "url": "https://www.nytimes.com/"}, "20190115234159": {"external_script_count": 3, "inline_script_count": 20, "external_scripts_fetched": 3, "url": "https://www.nytimes.com/"}, "20191216000601": {"external_script_count": 5, "inline_script_count": 13, "external_scripts_fetched": 5, "url": "https://www.nytimes.com/"}, "20200116000118": {"external_script_count": 6, "inline_script_count": 14, "external_scripts_fetched": 6, "url": "https://www.nytimes.com/"}, "20201216000228": {"external_script_count": 6, "inline_script_count": 28, "external_scripts_fetched": 6, "url": "https://www.nytimes.com/"}, "20210115235956": {"external_script_count": 7, "inline_script_count": 25, "external_scripts_fetched": 7, "url": "https://www.nytimes.com/"}, "20211215234737": {"external_script_count": 6, "inline_script_count": 25, "external_scripts_fetched": 6, "url": "https://www.nytimes.com/"}, "20220115235839": {"external_script_count": 5, "inline_script_count": 21, "external_scripts_fetched": 5, "url": "https://www.nytimes.com/"}, "20221216000102": {"external_script_count": 6, "inline_script_count": 28, "external_scripts_fetched": 6, "url": "https://www.nytimes.com/"}, "20230116000033": {"external_script_count": 9, "inline_script_count": 29, "external_scripts_fetched": 9, "url": "https://www.nytimes.com/"}, "20231215235944": {"external_script_count": 8, "inline_script_count": 21, "external_scripts_fetched": 8, "url": "https://www.nytimes.com/"}, "20240116000339": {"external_script_count": 8, "inline_script_count": 30, "external_scripts_fetched": 8, "url": "https://www.nytimes.com/"}, "20241215235837": {"external_script_count": 7, "inline_script_count": 21, "external_scripts_fetched": 7, "url": "https://www.nytimes.com/"}, "20250115235845": {"external_script_count": 7, "inline_script_count": 25, "external_scripts_fetched": 7, "url": "https://www.nytimes.com/"}, "20251216004015": {"external_script_count": 12, "inline_script_count": 31, "external_scripts_fetched": 10, "url": "https://www.nytimes.com/"}}};
+const GROUPS = [
+  { cat: "fingerprinting_vendor", cls: "vendor", rows: DATA.vendor_rows, header: "Fingerprinting vendors (who)", label: "Fingerprinting vendor" },
+  { cat: "fingerprint_property", cls: "property", rows: DATA.property_rows, header: "Data properties read for the fingerprint (what)", label: "Data property" },
+  { cat: "tracking", cls: "tracking", rows: DATA.tracking_rows, header: "Tracking & analytics (user-data collection)", label: "Tracking signal" }
+];
+const SEVERITY_META = [
+    { key: "low", label: "Low", color: "var(--status-low)" },
+    { key: "medium", label: "Medium", color: "var(--status-medium)" },
+    { key: "high", label: "High", color: "var(--status-high)" },
+    { key: "critical", label: "Critical", color: "var(--status-critical)" }
+];
+const SEVERITY_BY_KEY = Object.fromEntries(SEVERITY_META.map(s => [s.key, s]));
+
+function fmtSources(sources) {
+  const names = {html: "page HTML", inline: "inline script", external: "external script"};
+  return sources.map(s => names[s] || s).join(", ");
+}
+
+function buildGrid() {
+  const table = document.getElementById("grid");
+  const ts = DATA.timestamps;
+  let thead = "<thead><tr><th class=\"rowlabel-head\">Signal</th>";
+  for (const t of ts) {
+    thead += `<th>${DATA.labels[t]}</th>`;
+  }
+  thead += "</tr>";
+  thead += "<tr><th class=\"rowlabel-head\"></th>";
+  for (const t of ts) {
+    const m = DATA.meta[t];
+    thead += `<th class="completeness">${m.external_scripts_fetched}/${m.external_script_count} ext</th>`;
+  }
+  thead += "</tr></thead>";
+  table.innerHTML = thead;
+
+  const tbody = document.createElement("tbody");
+
+  function addGroupHeader(text) {
+    const tr = document.createElement("tr");
+    tr.className = "group-header";
+    const th = document.createElement("th");
+    th.colSpan = ts.length + 1;
+    th.textContent = text;
+    tr.appendChild(th);
+    tbody.appendChild(tr);
+  }
+
+  function addRows(rows, cat, cls, groupLabel) {
+    for (const key of rows) {
+      const sev = cat === "fingerprint_property" ? SEVERITY_BY_KEY[DATA.property_severity[key]] : null;
+      const tr = document.createElement("tr");
+      const rowTh = document.createElement("th");
+      rowTh.className = "rowlabel";
+      rowTh.scope = "row";
+      rowTh.appendChild(document.createTextNode(key));
+      if (sev) {
+        const sevSpan = document.createElement("span");
+        sevSpan.className = "rowlabel-sev";
+        sevSpan.style.color = sev.color;
+        sevSpan.textContent = sev.label;
+        rowTh.appendChild(sevSpan);
+      }
+      tr.appendChild(rowTh);
+      for (const t of ts) {
+        const td = document.createElement("td");
+        td.className = "cell";
+        const cellData = DATA.matrix[t][cat][key];
+        const dot = document.createElement("span");
+        dot.className = "dot" + (cellData ? " on " + cls : "");
+        if (cellData && sev) dot.style.background = sev.color;
+        const sevSuffix = sev ? ` · ${sev.label} severity` : "";
+        if (cellData) {
+          dot.tabIndex = 0;
+          dot.setAttribute("role", "button");
+          dot.setAttribute("aria-label", `${key} detected at ${DATA.labels[t]}, in ${fmtSources(cellData.sources)}${sevSuffix}`);
+          const show = (e) => showTooltip(e, key, t, cellData, groupLabel, sev);
+          dot.addEventListener("pointerenter", show);
+          dot.addEventListener("pointermove", show);
+          dot.addEventListener("focus", (e) => showTooltip(e, key, t, cellData, groupLabel, sev));
+          dot.addEventListener("pointerleave", hideTooltip);
+          dot.addEventListener("blur", hideTooltip);
+        } else {
+          dot.setAttribute("aria-label", `${key} not detected at ${DATA.labels[t]}${sevSuffix}`);
+        }
+        td.appendChild(dot);
+        tr.appendChild(td);
+      }
+      tbody.appendChild(tr);
+    }
+  }
+
+  for (const g of GROUPS) {
+    addGroupHeader(g.header);
+    addRows(g.rows, g.cat, g.cls, g.label);
+  }
+
+  table.appendChild(tbody);
+}
+
+const tooltip = document.getElementById("tooltip");
+function showTooltip(e, key, ts, cellData, groupLabel, sev) {
+  tooltip.innerHTML = "";
+  const title = document.createElement("div");
+  title.className = "tt-title";
+  title.textContent = key;
+  const meta = document.createElement("div");
+  meta.className = "tt-meta";
+  const sevSuffix = sev ? ` · ${sev.label} severity` : "";
+  meta.textContent = `${DATA.labels[ts]} · ${groupLabel} · found in ${fmtSources(cellData.sources)}${sevSuffix}`;
+  const code = document.createElement("code");
+  code.textContent = cellData.ctx;
+  tooltip.appendChild(title);
+  tooltip.appendChild(meta);
+  tooltip.appendChild(code);
+  tooltip.classList.add("show");
+  const x = (e.clientX ?? e.target.getBoundingClientRect().left) + 14;
+  const y = (e.clientY ?? e.target.getBoundingClientRect().top) + 14;
+  const maxX = window.innerWidth - 360;
+  tooltip.style.left = Math.min(x, maxX) + "px";
+  tooltip.style.top = y + "px";
+}
+function hideTooltip() { tooltip.classList.remove("show"); }
+
+function renderSeverityLegend() {
+  const el = document.getElementById("severity-legend");
+  const label = document.createElement("div");
+  label.className = "item";
+  label.textContent = "Data properties read, colored by privacy severity:";
+  el.appendChild(label);
+  for (const s of SEVERITY_META) {
+    const item = document.createElement("div"); item.className = "item";
+    const sw = document.createElement("span"); sw.className = "swatch"; sw.style.background = s.color;
+    const text = document.createElement("span"); text.textContent = s.label;
+    item.appendChild(sw); item.appendChild(text);
+    el.appendChild(item);
+  }
+}
+
+function buildPlainTable() {
+  const tbody = document.querySelector("#plaintable tbody");
+  tbody.innerHTML = "";
+  for (const t of DATA.timestamps) {
+    const tr = document.createElement("tr");
+    const th = document.createElement("th");
+    th.textContent = DATA.labels[t];
+    tr.appendChild(th);
+
+    for (const g of GROUPS) {
+      const td = document.createElement("td");
+      for (const k of Object.keys(DATA.matrix[t][g.cat])) {
+        const span = document.createElement("span");
+        const sev = g.cat === "fingerprint_property" ? SEVERITY_BY_KEY[DATA.property_severity[k]] : null;
+        span.className = "tag " + (sev ? "" : g.cls);
+        if (sev) {
+          span.style.background = `color-mix(in oklab, ${sev.color} 18%, transparent)`;
+          span.style.color = sev.color;
+        }
+        span.textContent = sev ? `${k} (${sev.label})` : k;
+        td.appendChild(span);
+      }
+      tr.appendChild(td);
+    }
+
+    tbody.appendChild(tr);
+  }
+}
+
+buildGrid();
+renderSeverityLegend();
+buildPlainTable();
+
+const toggleBtn = document.getElementById("toggle-table");
+const tablewrap = document.getElementById("tablewrap");
+const scroller = document.querySelector(".scroller");
+toggleBtn.addEventListener("click", () => {
+  const showing = tablewrap.classList.toggle("show");
+  toggleBtn.setAttribute("aria-pressed", String(showing));
+  toggleBtn.textContent = showing ? "Grid view" : "Table view";
+  scroller.style.display = showing ? "none" : "";
+});
+</script>

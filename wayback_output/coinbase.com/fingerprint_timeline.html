@@ -1,0 +1,469 @@
+<!doctype html>
+<title>Fingerprinting, Data Properties &amp; Tracking on coinbase.com, 2016-2025</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface-1:      #fcfcfb;
+  --page:           #f9f9f7;
+  --text-primary:   #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted:     #898781;
+  --gridline:       #e1e0d9;
+  --baseline:       #c3c2b7;
+  --border:         rgba(11,11,11,0.10);
+  --series-vendor:      #2a78d6;
+  --series-vendor-wash: #cde2fb;
+  --series-property:      #1baf7a;
+  --series-property-wash: #c8ecdf;
+  --series-tracking:      #eb6834;
+  --series-tracking-wash: #fbdcc9;
+  --cell-empty:     #eeede8;
+  /* Status is fixed -- never themed, same steps in light and dark. */
+  --status-low:      #0ca30c;
+  --status-medium:   #fab219;
+  --status-high:     #ec835a;
+  --status-critical: #d03b3b;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --surface-1:      #1a1a19;
+    --page:           #0d0d0d;
+    --text-primary:   #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted:     #898781;
+    --gridline:       #2c2c2a;
+    --baseline:       #383835;
+    --border:         rgba(255,255,255,0.10);
+    --series-vendor:      #3987e5;
+    --series-vendor-wash: #1c3552;
+    --series-property:      #199e70;
+    --series-property-wash: #163f31;
+    --series-tracking:      #d95926;
+    --series-tracking-wash: #4a2c1a;
+    --cell-empty:     #242422;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-1:      #1a1a19;
+  --page:           #0d0d0d;
+  --text-primary:   #ffffff;
+  --text-secondary: #c3c2b7;
+  --text-muted:     #898781;
+  --gridline:       #2c2c2a;
+  --baseline:       #383835;
+  --border:         rgba(255,255,255,0.10);
+  --series-vendor:      #3987e5;
+  --series-vendor-wash: #1c3552;
+  --series-property:      #199e70;
+  --series-property-wash: #163f31;
+  --series-tracking:      #d95926;
+  --series-tracking-wash: #4a2c1a;
+  --cell-empty:     #242422;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding: 32px 20px 64px;
+}
+.wrap { max-width: 1180px; margin: 0 auto; }
+h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+.sub { color: var(--text-secondary); font-size: 13.5px; margin: 0 0 18px; max-width: 78ch; }
+.note {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  margin-bottom: 20px;
+  max-width: 88ch;
+}
+.note b { color: var(--text-primary); font-weight: 600; }
+
+.legend {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 14px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  flex-wrap: wrap;
+}
+.legend .item { display: flex; align-items: center; gap: 6px; }
+.swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.sev-legend { margin-bottom: 16px; }
+.rowlabel-sev { font-size: 10.5px; margin-left: 6px; font-weight: 500; }
+.controls { margin-left: auto; display: flex; gap: 8px; }
+button.toggle {
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--text-primary);
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+button.toggle[aria-pressed="true"] { background: var(--series-vendor-wash); border-color: var(--series-vendor); }
+
+.scroller {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-1);
+}
+table.grid {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 12px;
+  width: max-content;
+  min-width: 100%;
+}
+thead th {
+  position: sticky;
+  top: 0;
+  background: var(--surface-1);
+  z-index: 3;
+  padding: 6px 4px 8px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-weight: 500;
+  border-bottom: 1px solid var(--gridline);
+  white-space: nowrap;
+}
+thead th.rowlabel-head {
+  position: sticky;
+  left: 0;
+  top: 0;
+  z-index: 4;
+  text-align: left;
+  padding-left: 12px;
+  background: var(--surface-1);
+}
+tbody th.rowlabel {
+  position: sticky;
+  left: 0;
+  background: var(--surface-1);
+  z-index: 2;
+  text-align: left;
+  font-weight: 400;
+  color: var(--text-primary);
+  padding: 0 10px;
+  white-space: nowrap;
+  border-right: 1px solid var(--gridline);
+  font-size: 12px;
+}
+tr.group-header th {
+  text-align: left;
+  padding: 10px 10px 5px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  background: var(--surface-1);
+  position: sticky;
+  left: 0;
+  border-top: 2px solid var(--gridline);
+}
+td.cell {
+  width: 30px;
+  height: 26px;
+  text-align: center;
+  vertical-align: middle;
+  padding: 0;
+  border-bottom: 1px solid var(--gridline);
+}
+td.cell .dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  margin: 0 auto;
+  background: var(--cell-empty);
+  cursor: default;
+}
+td.cell .dot.on.vendor { background: var(--series-vendor); }
+td.cell .dot.on.property { background: var(--series-property); }
+td.cell .dot.on.tracking { background: var(--series-tracking); }
+td.cell .dot.on { cursor: pointer; }
+td.cell .dot:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 2px; }
+tbody tr:hover td.cell { background: color-mix(in oklab, var(--gridline) 40%, transparent); }
+tbody tr:last-child td.cell, tbody tr:last-child th.rowlabel { border-bottom: none; }
+
+.completeness { font-size: 10.5px; color: var(--text-muted); white-space: nowrap; }
+
+#tooltip {
+  position: fixed;
+  pointer-events: none;
+  background: var(--text-primary);
+  color: var(--page);
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  max-width: 340px;
+  z-index: 10;
+  opacity: 0;
+  transition: opacity 0.08s ease;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+}
+#tooltip.show { opacity: 1; }
+#tooltip .tt-title { font-weight: 600; margin-bottom: 3px; }
+#tooltip .tt-meta { opacity: 0.75; margin-bottom: 4px; }
+#tooltip code {
+  display: block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  opacity: 0.9;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.tablewrap { display: none; margin-top: 16px; }
+.tablewrap.show { display: block; }
+.plain-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.plain-table th, .plain-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--gridline); vertical-align: top; }
+.plain-table th { color: var(--text-secondary); font-weight: 500; white-space: nowrap; }
+.tag { display: inline-block; padding: 1px 6px; border-radius: 4px; font-size: 11px; margin: 2px 4px 2px 0; }
+.tag.vendor { background: var(--series-vendor-wash); color: var(--series-vendor); }
+.tag.tracking { background: var(--series-tracking-wash); color: var(--series-tracking); }
+</style>
+
+<div class="wrap">
+  <h1>Fingerprinting, data properties &amp; tracking on coinbase.com, 2016&ndash;2025</h1>
+  <p class="sub">Homepage snapshots pulled from the Wayback Machine. Each cell marks whether a signal was found
+  somewhere in the captured HTML, inline scripts, or fetched external scripts for that snapshot &mdash; split into
+  <b>who</b> is fingerprinting (named vendors), <b>what</b> specific device/browser data is being read for a
+  fingerprint, and separately, general <b>tracking</b>/analytics. Rows in the "data properties" group are colored
+  by privacy-intrusiveness severity (legend below the grid) rather than a single flat color, so you can see at a
+  glance which detected properties matter most.</p>
+
+  <div class="note">
+    <b>Reading this responsibly:</b> this is a keyword screening tool, not a verified classifier &mdash; a hit means
+    the string/pattern showed up in captured code, not that it definitely executes or definitely fingerprints a
+    real visitor (see the false-positive caveats in <code>wayback_collector.py</code>). Vendor hits identify a
+    named product but not which specific properties that vendor's (usually minified/bundled) code reads &mdash;
+    the "data properties" row group is vendor-agnostic and answers that separately, from the same captured code.
+    Severity tiers (<code>PROPERTY_SEVERITY</code> in <code>wayback_collector.py</code>) are a documented judgment
+    call, not an objective standard &mdash; see that file for the full rationale.
+    Absence is also weaker evidence than presence: Wayback captures don't always include every subresource a page
+    loaded live (see the per-column script-fetch counts below), so a blank cell can mean "not present" or
+    "not captured," not always the same thing. The listener rows (mouse/keystroke/touch/scroll/motion) are the
+    weakest signal in the grid: those event names are also just ordinary UI code (dropdowns, carousels, drag
+    handles), so a hit means the capability is wired up, not that behavioral profiling is confirmed. Two things
+    this method structurally cannot see, no matter how the patterns are tuned: IP address (sent automatically at
+    the network layer, never appears in JavaScript) and TLS/JA3 or HTTP-header-order fingerprinting (negotiated
+    before any page script runs).
+  </div>
+
+  <div class="legend">
+    <div class="item"><span class="swatch" style="background:var(--series-vendor)"></span>Fingerprinting vendors (who)</div>
+    <div class="item"><span class="swatch" style="background:var(--series-tracking)"></span>Tracking &amp; analytics</div>
+    <div class="controls">
+      <button class="toggle" id="toggle-table" aria-pressed="false">Table view</button>
+    </div>
+  </div>
+
+  <div class="legend sev-legend" id="severity-legend"></div>
+
+  <div class="scroller">
+    <table class="grid" id="grid"></table>
+  </div>
+
+  <div class="tablewrap" id="tablewrap">
+    <table class="plain-table" id="plaintable">
+      <thead><tr><th>Snapshot</th><th>Fingerprinting vendors</th><th>Data properties read</th><th>Tracking / analytics</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+
+<div id="tooltip" role="tooltip"></div>
+
+<script>
+const DATA = {"timestamps": ["20160116002514", "20161215230755", "20170115230653", "20171215234815", "20180116010725", "20181216002453", "20190115235753", "20191215103353", "20200115233505", "20201216013413", "20210115111123", "20211216005223", "20220115100458", "20221216000911", "20230115224106", "20231215223906", "20240115223440", "20241215163846", "20250116060443", "20251215235934"], "labels": {"20160116002514": "Jan '16", "20161215230755": "Dec '16", "20170115230653": "Jan '17", "20171215234815": "Dec '17", "20180116010725": "Jan '18", "20181216002453": "Dec '18", "20190115235753": "Jan '19", "20191215103353": "Dec '19", "20200115233505": "Jan '20", "20201216013413": "Dec '20", "20210115111123": "Jan '21", "20211216005223": "Dec '21", "20220115100458": "Jan '22", "20221216000911": "Dec '22", "20230115224106": "Jan '23", "20231215223906": "Dec '23", "20240115223440": "Jan '24", "20241215163846": "Dec '24", "20250116060443": "Jan '25", "20251215235934": "Dec '25"}, "vendor_rows": ["Sardine", "FingerprintJS", "ThreatMetrix", "PerimeterX / HUMAN Security"], "property_rows": ["Browser language(s)", "Timezone (Intl API)", "Supported MIME types", "Keystroke-timing listener", "Touch/scroll listener", "OS platform string", "Mouse-movement listener", "Device pixel ratio", "Client Hints (UA platform/version)", "Touch points supported", "Network connection type", "Screen resolution", "Audio stack signature", "Automation/webdriver flag", "CPU core count", "Device memory (RAM)", "Do-Not-Track flag", "Installed browser plugins", "Media device enumeration (camera/mic)", "Screen color depth", "System font enumeration (probe-list side channel)", "WebGL renderer/vendor string"], "property_severity": {"Browser language(s)": "low", "Timezone (Intl API)": "medium", "Supported MIME types": "high", "Keystroke-timing listener": "high", "Touch/scroll listener": "high", "OS platform string": "low", "Mouse-movement listener": "high", "Device pixel ratio": "medium", "Client Hints (UA platform/version)": "low", "Touch points supported": "medium", "Network connection type": "medium", "Screen resolution": "medium", "Audio stack signature": "high", "Automation/webdriver flag": "medium", "CPU core count": "medium", "Device memory (RAM)": "medium", "Do-Not-Track flag": "low", "Installed browser plugins": "high", "Media device enumeration (camera/mic)": "high", "Screen color depth": "medium", "System font enumeration (probe-list side channel)": "high", "WebGL renderer/vendor string": "high"}, "tracking_rows": ["datalayer", "mixpanel", "document.cookie=", "googletagmanager.com", "gtag(", "navigator.sendbeacon", "localstorage.setitem", "_gaq", "google-analytics.com", "doubleclick.net", "amplitude.com"], "matrix": {"20160116002514": {"fingerprinting_vendor": {}, "fingerprint_property": {}, "tracking": {"_gaq": {"sources": ["html", "inline"], "ctx": "Wi0X1kmz8\"/>\n<meta name=\"google-site-verification\" content=\"_GaQTkOlc8tLwxDbZfMdxgGPL5wnctrp-vfeavJVsHE\"/>\n<meta http-eq"}, "mixpanel": {"sources": ["html", "inline"], "ctx": "= {\"cache\":{},\"constants\":{\"ENV\":\"production\",\"HTTPS\":true,\"MIXPANEL_TOKEN\":\"7c112173efca4899213c618484d8f5fe\",\"BUGSNAG_"}, "google-analytics.com": {"sources": ["html", "inline"], "ctx": "cript\">\n\n\n  var _gaq = _gaq || [];\n  var pluginUrl = '//www.google-analytics.com/plugins/ga/inpage_linkid.js';\n  _gaq.pu"}}}, "20161215230755": {"fingerprinting_vendor": {}, "fingerprint_property": {}, "tracking": {"_gaq": {"sources": ["html"], "ctx": "Wi0X1kmz8\"/>\n<meta name=\"google-site-verification\" content=\"_GaQTkOlc8tLwxDbZfMdxgGPL5wnctrp-vfeavJVsHE\"/>\n<meta name=\"a"}, "mixpanel": {"sources": ["html", "inline"], "ctx": "= {\"cache\":{},\"constants\":{\"ENV\":\"production\",\"HTTPS\":true,\"MIXPANEL_TOKEN\":\"7c112173efca4899213c618484d8f5fe\",\"BUGSNAG_"}, "google-analytics.com": {"sources": ["html", "inline"], "ctx": "nsertBefore(a,m)\n  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');\n\n  ga('create', 'U"}}}, "20170115230653": {"fingerprinting_vendor": {}, "fingerprint_property": {}, "tracking": {"_gaq": {"sources": ["html"], "ctx": "Wi0X1kmz8\"/>\n<meta name=\"google-site-verification\" content=\"_GaQTkOlc8tLwxDbZfMdxgGPL5wnctrp-vfeavJVsHE\"/>\n<meta name=\"a"}, "mixpanel": {"sources": ["html", "inline"], "ctx": "= {\"cache\":{},\"constants\":{\"ENV\":\"production\",\"HTTPS\":true,\"MIXPANEL_TOKEN\":\"7c112173efca4899213c618484d8f5fe\",\"BUGSNAG_"}, "google-analytics.com": {"sources": ["html", "inline"], "ctx": "nsertBefore(a,m)\n  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');\n\n  ga('create', 'U"}}}, "20171215234815": {"fingerprinting_vendor": {}, "fingerprint_property": {}, "tracking": {"_gaq": {"sources": ["html"], "ctx": "site-verification\" name=\"google-site-verification\" content=\"_GaQTkOlc8tLwxDbZfMdxgGPL5wnctrp-vfeavJVsHE\" />\n<meta proper"}, "mixpanel": {"sources": ["html", "inline"], "ctx": "= {\"cache\":{},\"constants\":{\"ENV\":\"production\",\"HTTPS\":true,\"MIXPANEL_TOKEN\":\"7c112173efca4899213c618484d8f5fe\",\"BUGSNAG_"}, "google-analytics.com": {"sources": ["html", "inline"], "ctx": "nsertBefore(a,m)\n  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');\n\n  ga('create', 'U"}, "localstorage.setitem": {"sources": ["external"], "ctx": "turn!0}},{key:\"storeRollout\",value:function(t,e){try{window.localStorage.setItem(this.clientHandle+\"_ada_chap_rollout_gr"}}}, "20180116010725": {"fingerprinting_vendor": {}, "fingerprint_property": {}, "tracking": {"_gaq": {"sources": ["html"], "ctx": "site-verification\" name=\"google-site-verification\" content=\"_GaQTkOlc8tLwxDbZfMdxgGPL5wnctrp-vfeavJVsHE\" />\n<meta proper"}, "mixpanel": {"sources": ["html", "inline"], "ctx": "= {\"cache\":{},\"constants\":{\"ENV\":\"production\",\"HTTPS\":true,\"MIXPANEL_TOKEN\":\"7c112173efca4899213c618484d8f5fe\",\"BUGSNAG_"}, "google-analytics.com": {"sources": ["html", "inline"], "ctx": "nsertBefore(a,m)\n  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');\n\n  ga('create', 'U"}, "localstorage.setitem": {"sources": ["external"], "ctx": "turn!0}},{key:\"storeRollout\",value:function(t,e){try{window.localStorage.setItem(this.clientHandle+\"_ada_chap_rollout_gr"}}}, "20181216002453": {"fingerprinting_vendor": {}, "fingerprint_property": {"Browser language(s)": {"sources": ["external"], "ctx": ".getTimezoneOffset(),window.navigator.userLanguage||\nwindow.navigator.language,Math.floor((new Date).getTime()/60/1E3)-("}}, "tracking": {"_gaq": {"sources": ["html"], "ctx": "site-verification\" name=\"google-site-verification\" content=\"_GaQTkOlc8tLwxDbZfMdxgGPL5wnctrp-vfeavJVsHE\" /><meta data-re"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "ntsByTagName(s)[0],\n            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n            'https"}, "googletagmanager.com": {"sources": ["external", "html", "inline"], "ctx": "er'?'&l='+l:'';j.async=true;j.src=\n            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBef"}, "gtag(": {"sources": ["html", "inline"], "ctx": "window.dataLayer = window.dataLayer || [];\n        function gtag() { dataLayer.push(arguments); }\n        gtag('js', new"}, "document.cookie=": {"sources": ["external"], "ctx": "p}d&&\"none\"!==d&&(m+=\"domain=\"+d+\";\");var A=document.cookie;document.cookie=m;return A!=document.cookie||0<=Gb(a).indexO"}, "doubleclick.net": {"sources": ["external"], "ctx": "+(c?b:$g(b)))}var d=a.fc,\ne=a.protocol;e+=a.Gb?\"//\"+d+\".fls.doubleclick.net/activityi\":\"//ad.doubleclick.net/activity\";e"}, "google-analytics.com": {"sources": ["external"], "ctx": "value)),q(\"send\",\"event\",F.W));a||(a=!0,Sd(),W(\"https://www.google-analytics.com/analytics.js\",function(){Ud().loaded||b"}, "navigator.sendbeacon": {"sources": ["external"], "ctx": "case 4:db(a,\na.document,k,e);break;case 5:if(a.navigator&&a.navigator.sendBeacon)if(a.navigator.sendBeacon(k,\"\")){e();br"}, "localstorage.setitem": {"sources": ["external"], "ctx": "turn!0}},{key:\"storeRollout\",value:function(t,e){try{window.localStorage.setItem(this.clientHandle+\"_ada_chap_rollout_gr"}}}, "20190115235753": {"fingerprinting_vendor": {}, "fingerprint_property": {"Browser language(s)": {"sources": ["external"], "ctx": ".getTimezoneOffset(),window.navigator.userLanguage||\nwindow.navigator.language,Math.floor((new Date).getTime()/60/1E3)-("}, "Supported MIME types": {"sources": ["external"], "ctx": "0;for(var V in I)Object.hasOwnProperty.call(I,V)&&G++;var L=navigator.mimeTypes?navigator.mimeTypes.length:0,R=N((L+navi"}, "Device pixel ratio": {"sources": ["external"], "ctx": "mationItem.wrapper&&(this.renderConfig.dpr=t&&t.dpr||window.devicePixelRatio||1),this.renderedFrame=-1,this.globalData={"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "ar s=(o||{}).formatters,c=void 0===s?{getDateTimeFormat:g()(Intl.DateTimeFormat),getNumberFormat:g()(Intl.NumberFormat),"}, "Screen resolution": {"sources": ["external"], "ctx": "les.oss,e)},t.getDeviceSmallerSide=function(){return window.screen.width<window.screen.height?window.screen.width:window"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "e:!1})},t.prototype.setupMouseListeners=function(){document.addEventListener(\"mousemove\",this.mouseMove),document.addEve"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "king.track(\"crypto_101_page_viewed\",{auth:0}),document.body.addEventListener(\"keydown\",this.onKeyDown,!0);var e=this.pro"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "nction(){this.element&&this.hasPassiveSupport&&this.element.addEventListener(\"touchmove\",this.eventMove,{passive:!1})},t"}}, "tracking": {"_gaq": {"sources": ["external", "html"], "ctx": "site-verification\" name=\"google-site-verification\" content=\"_GaQTkOlc8tLwxDbZfMdxgGPL5wnctrp-vfeavJVsHE\" /><meta data-re"}, "datalayer": {"sources": ["external", "html", "inline"], "ctx": "ntsByTagName(s)[0],\n            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n            'https"}, "googletagmanager.com": {"sources": ["external", "html", "inline"], "ctx": "er'?'&l='+l:'';j.async=true;j.src=\n            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBef"}, "gtag(": {"sources": ["external", "html", "inline"], "ctx": "window.dataLayer = window.dataLayer || [];\n        function gtag() { dataLayer.push(arguments); }\n        gtag('js', new"}, "document.cookie=": {"sources": ["external"], "ctx": "?e[0].id:void 0}};\nfunction Fc(a,b,c){var d=document.cookie;document.cookie=a;var e=document.cookie;return d!=e||void 0!"}, "doubleclick.net": {"sources": ["external"], "ctx": "+(c?b:vi(b)))}var d=a.Oc,\ne=a.protocol;e+=a.cc?\"//\"+d+\".fls.doubleclick.net/activityi\":\"//ad.doubleclick.net/activity\";e"}, "google-analytics.com": {"sources": ["external"], "ctx": "alue)),q(\"send\",\"event\",E.ba));a||(a=!0,Ze(),S(\"https://www.google-analytics.com/analytics.js\",function(){af().loaded||b"}, "navigator.sendbeacon": {"sources": ["external"], "ctx": "case 4:db(a,\na.document,k,e);break;case 5:if(a.navigator&&a.navigator.sendBeacon)if(a.navigator.sendBeacon(k,\"\")){e();br"}, "localstorage.setitem": {"sources": ["external"], "ctx": "turn!0}},{key:\"storeRollout\",value:function(t,e){try{window.localStorage.setItem(this.clientHandle+\"_ada_chap_rollout_gr"}, "amplitude.com": {"sources": ["external"], "ctx": "+-4e3+-8e3+-1e11).replace(/[018]/g,e)},hn={apiEndpoint:\"api.amplitude.com\",cookieExpiration:3650,cookieName:\"amplitude_i"}}}, "20191215103353": {"fingerprinting_vendor": {"FingerprintJS": {"sources": ["external"], "ctx": ",audio:{timeout:1e3,excludeIOS11:!0},fonts:{swfContainerId:\"fingerprintjs2\",swfPath:\"flash/compiled/FontList.swf\",userDe"}}, "fingerprint_property": {"Audio stack signature": {"sources": ["external"], "ctx": "11.+Version\\/11.+Safari/))return e(t.EXCLUDED);var r=window.OfflineAudioContext||window.webkitOfflineAudioContext;if(nul"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "ts:\"+e.getParameter(e.RED_BITS)),n.push(\"webgl renderer:\"+e.getParameter(e.RENDERER)),n.push(\"webgl shading language ver"}, "Installed browser plugins": {"sources": ["external"], "ctx": ".reverse(),t}return e.NOT_AVAILABLE},h=function(e){if(null==navigator.plugins)return e.NOT_AVAILABLE;for(var t=[],n=0,r="}, "Supported MIME types": {"sources": ["external"], "ctx": "0;for(var $ in H)Object.hasOwnProperty.call(H,$)&&W++;var Y=navigator.mimeTypes?navigator.mimeTypes.length:0,K=G((Y+navi"}, "CPU core count": {"sources": ["external"], "ctx": "ow.indexedDB}catch(t){return e.ERROR}},b=function(e){return navigator.hardwareConcurrency?navigator.hardwareConcurrency:"}, "Device memory (RAM)": {"sources": ["external"], "ctx": "OT_AVAILABLE)}},{key:\"deviceMemory\",getData:function(e,t){e(navigator.deviceMemory||t.NOT_AVAILABLE)}},{key:\"pixelRatio\""}, "Touch points supported": {"sources": ["external"], "ctx": ".NOT_AVAILABLE},x=function(){var e,t=0;\"undefined\"!==typeof navigator.maxTouchPoints?t=navigator.maxTouchPoints:\"undefin"}, "Automation/webdriver flag": {"sources": ["external"], "ctx": "userAgent)}},{key:\"webdriver\",getData:function(e,t){e(null==navigator.webdriver?t.NOT_AVAILABLE:navigator.webdriver)}},{"}, "Browser language(s)": {"sources": ["external"], "ctx": "atch(n){t=!1}return t},C=function(){if(\"undefined\"!==typeof navigator.languages)try{if(navigator.languages[0].substr(0,2"}, "OS platform string": {"sources": ["external"], "ctx": "n navigator.cpuClass||e.NOT_AVAILABLE},_=function(e){return navigator.platform?navigator.platform:e.NOT_AVAILABLE},O=fun"}, "Do-Not-Track flag": {"sources": ["external"], "ctx": "rm?navigator.platform:e.NOT_AVAILABLE},O=function(e){return navigator.doNotTrack?navigator.doNotTrack:navigator.msDoNotT"}, "Screen color depth": {"sources": ["external"], "ctx": "AILABLE)}},{key:\"colorDepth\",getData:function(e,t){e(window.screen.colorDepth||t.NOT_AVAILABLE)}},{key:\"deviceMemory\",ge"}, "Device pixel ratio": {"sources": ["external"], "ctx": "AILABLE)}},{key:\"pixelRatio\",getData:function(e,t){e(window.devicePixelRatio||t.NOT_AVAILABLE)}},{key:\"hardwareConcurren"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "|{}).formatters,c=void 0===s?{getDateTimeFormat:Object(m.a)(Intl.DateTimeFormat),getNumberFormat:Object(m.a)(Intl.Number"}, "Screen resolution": {"sources": ["external"], "ctx": ".mediaDevices.enumerateDevices},f=function(e){var t=[window.screen.width,window.screen.height];return e.screen.detectScr"}, "Media device enumeration (camera/mic)": {"sources": ["external"], "ctx": "(e,r,o))})),n)},l=function(){return navigator.mediaDevices&&navigator.mediaDevices.enumerateDevices},f=function(e){var t"}, "System font enumeration (probe-list side channel)": {"sources": ["external"], "ctx": "\",\"Monotype Corsiva\",\"MS Gothic\",\"MS Outlook\",\"MS PGothic\",\"MS Reference Sans Serif\",\"MS Sans Serif\",\"MS Serif\",\"MYRIAD\""}}, "tracking": {"document.cookie=": {"sources": ["external"], "ctx": "&&(s+=\"; \"+u,!0!==i[u]&&(s+=\"=\"+i[u].split(\";\")[0]));return document.cookie=t+\"=\"+n+s}}function a(e,n){if(\"undefined\"!=="}, "localstorage.setitem": {"sources": ["external"], "ctx": "storeName+\"/\"),n}function ne(){return!function(){try{return localStorage.setItem(\"_localforage_support_test\",!0),localSt"}, "amplitude.com": {"sources": ["external"], "ctx": "-4e3+-8e3+-1e11).replace(/[018]/g,e)}),Pe={apiEndpoint:\"api.amplitude.com\",batchEvents:!1,cookieExpiration:3650,cookieNa"}, "datalayer": {"sources": ["external"], "ctx": "itelist\":o||r};\"undefined\"!==typeof window&&window&&!window.dataLayer&&(window.dataLayer=[],window.dataLayer.push(i),win"}, "googletagmanager.com": {"sources": ["external"], "ctx": "ime(),event:\"gtm.js\"}));const[s,c]=Object(a.a)(\"https://www.googletagmanager.com/gtm.js?id=\".concat(t),\"defer\");Object(n"}, "gtag(": {"sources": ["external"], "ctx": "(n.a)(\"GTM-M3HVLBC\"),null),r=t=>{\"function\"===typeof gtag?e.gtag(\"event\",\"conversion\",{send_to:t}):console.log(\"[Google "}}}, "20200115233505": {"fingerprinting_vendor": {"FingerprintJS": {"sources": ["external"], "ctx": ",audio:{timeout:1e3,excludeIOS11:!0},fonts:{swfContainerId:\"fingerprintjs2\",swfPath:\"flash/compiled/FontList.swf\",userDe"}}, "fingerprint_property": {"Audio stack signature": {"sources": ["external"], "ctx": "11.+Version\\/11.+Safari/))return e(t.EXCLUDED);var r=window.OfflineAudioContext||window.webkitOfflineAudioContext;if(nul"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "ts:\"+e.getParameter(e.RED_BITS)),n.push(\"webgl renderer:\"+e.getParameter(e.RENDERER)),n.push(\"webgl shading language ver"}, "Installed browser plugins": {"sources": ["external"], "ctx": ".reverse(),t}return e.NOT_AVAILABLE},h=function(e){if(null==navigator.plugins)return e.NOT_AVAILABLE;for(var t=[],n=0,r="}, "Supported MIME types": {"sources": ["external"], "ctx": "0;for(var K in z)Object.hasOwnProperty.call(z,K)&&W++;var Y=navigator.mimeTypes?navigator.mimeTypes.length:0,X=H((Y+navi"}, "CPU core count": {"sources": ["external"], "ctx": "ow.indexedDB}catch(t){return e.ERROR}},b=function(e){return navigator.hardwareConcurrency?navigator.hardwareConcurrency:"}, "Device memory (RAM)": {"sources": ["external"], "ctx": "OT_AVAILABLE)}},{key:\"deviceMemory\",getData:function(e,t){e(navigator.deviceMemory||t.NOT_AVAILABLE)}},{key:\"pixelRatio\""}, "Touch points supported": {"sources": ["external"], "ctx": ".NOT_AVAILABLE},S=function(){var e,t=0;\"undefined\"!==typeof navigator.maxTouchPoints?t=navigator.maxTouchPoints:\"undefin"}, "Automation/webdriver flag": {"sources": ["external"], "ctx": "userAgent)}},{key:\"webdriver\",getData:function(e,t){e(null==navigator.webdriver?t.NOT_AVAILABLE:navigator.webdriver)}},{"}, "Browser language(s)": {"sources": ["external"], "ctx": "atch(n){t=!1}return t},C=function(){if(\"undefined\"!==typeof navigator.languages)try{if(navigator.languages[0].substr(0,2"}, "OS platform string": {"sources": ["external"], "ctx": "n navigator.cpuClass||e.NOT_AVAILABLE},_=function(e){return navigator.platform?navigator.platform:e.NOT_AVAILABLE},O=fun"}, "Do-Not-Track flag": {"sources": ["external"], "ctx": "rm?navigator.platform:e.NOT_AVAILABLE},O=function(e){return navigator.doNotTrack?navigator.doNotTrack:navigator.msDoNotT"}, "Screen color depth": {"sources": ["external"], "ctx": "AILABLE)}},{key:\"colorDepth\",getData:function(e,t){e(window.screen.colorDepth||t.NOT_AVAILABLE)}},{key:\"deviceMemory\",ge"}, "Device pixel ratio": {"sources": ["external"], "ctx": "AILABLE)}},{key:\"pixelRatio\",getData:function(e,t){e(window.devicePixelRatio||t.NOT_AVAILABLE)}},{key:\"hardwareConcurren"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "|{}).formatters,c=void 0===s?{getDateTimeFormat:Object(y.a)(Intl.DateTimeFormat),getNumberFormat:Object(y.a)(Intl.Number"}, "Screen resolution": {"sources": ["external"], "ctx": ".mediaDevices.enumerateDevices},f=function(e){var t=[window.screen.width,window.screen.height];return e.screen.detectScr"}, "Media device enumeration (camera/mic)": {"sources": ["external"], "ctx": "(e,r,o))})),n)},l=function(){return navigator.mediaDevices&&navigator.mediaDevices.enumerateDevices},f=function(e){var t"}, "System font enumeration (probe-list side channel)": {"sources": ["external"], "ctx": "\",\"Monotype Corsiva\",\"MS Gothic\",\"MS Outlook\",\"MS PGothic\",\"MS Reference Sans Serif\",\"MS Sans Serif\",\"MS Serif\",\"MYRIAD\""}}, "tracking": {"document.cookie=": {"sources": ["external"], "ctx": "&&(s+=\"; \"+u,!0!==i[u]&&(s+=\"=\"+i[u].split(\";\")[0]));return document.cookie=t+\"=\"+n+s}}function a(e,n){if(\"undefined\"!=="}, "localstorage.setitem": {"sources": ["external"], "ctx": "storeName+\"/\"),n}function ne(){return!function(){try{return localStorage.setItem(\"_localforage_support_test\",!0),localSt"}, "amplitude.com": {"sources": ["external"], "ctx": "-4e3+-8e3+-1e11).replace(/[018]/g,e)}),Ie={apiEndpoint:\"api.amplitude.com\",batchEvents:!1,cookieExpiration:3650,cookieNa"}, "datalayer": {"sources": ["external"], "ctx": "itelist\":n||r};\"undefined\"!==typeof window&&window&&!window.dataLayer&&(window.dataLayer=[],window.dataLayer.push(i),win"}, "googletagmanager.com": {"sources": ["external"], "ctx": "ime(),event:\"gtm.js\"}));const[s,c]=Object(a.a)(\"https://www.googletagmanager.com/gtm.js?id=\"+t,\"defer\");Object(o.useEffe"}, "gtag(": {"sources": ["external"], "ctx": "(o.a)(\"GTM-M3HVLBC\"),null),r=t=>{\"function\"===typeof gtag?e.gtag(\"event\",\"conversion\",{send_to:t}):console.log(\"[Google "}}}, "20201216013413": {"fingerprinting_vendor": {}, "fingerprint_property": {"Supported MIME types": {"sources": ["external"], "ctx": "0;for(var K in X)Object.hasOwnProperty.call(X,K)&&G++;var Y=navigator.mimeTypes?navigator.mimeTypes.length:0,J=H((Y+navi"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "etting-Started.md#runtime-requirements for more details`)):!Intl.DateTimeFormat.supportedLocalesOf(o).length&&c&&c(new a"}, "Browser language(s)": {"sources": ["external"], "ctx": "EKg\");t.a=()=>(a.a.get(\"coinbase_locale\")||(()=>{let e;if(e=navigator.languages&&navigator.languages.length>0?navigator."}}, "tracking": {"datalayer": {"sources": ["external"], "ctx": "h/1e3>t},_=function(e){\"undefined\"!==typeof window&&(window.dataLayer||(window.dataLayer=[]),window.dataLayer.push({cons"}, "document.cookie=": {"sources": ["external"], "ctx": "&&(s+=\"; \"+c,!0!==i[c]&&(s+=\"=\"+i[c].split(\";\")[0]));return document.cookie=t+\"=\"+n+s}}function a(e,n){if(\"undefined\"!=="}, "navigator.sendbeacon": {"sources": ["external"], "ctx": "ar m=new Blob([new URLSearchParams(t).toString()],{type:s});navigator.sendBeacon(l,m)}else if(Object(a.d)()&&!c){var h=n"}, "gtag(": {"sources": ["external"], "ctx": ",void 0,\"marketing\"),null),i=t=>{\"function\"===typeof gtag?e.gtag(\"event\",\"conversion\",{send_to:t}):console.log(\"[Google "}, "mixpanel": {"sources": ["external"], "ctx": "]{2})\"},{id:\"mp_regex\",type:\"cookie\",regex:\"mp_[a-f0-9]{32}_mixpanel\"},{id:\"gcl\",type:\"cookie\"}]}],geolocationRules:[{re"}, "googletagmanager.com": {"sources": ["external"], "ctx": ",event:\"gtm.js\"}))},[]);const[l,s]=Object(a.a)(\"https://www.googletagmanager.com/gtm.js?id=\"+t,\"onIdle\",{delay:2e3});Obj"}}}, "20210115111123": {"fingerprinting_vendor": {}, "fingerprint_property": {"Supported MIME types": {"sources": ["external"], "ctx": "0;for(var K in X)Object.hasOwnProperty.call(X,K)&&G++;var J=navigator.mimeTypes?navigator.mimeTypes.length:0,Y=W((J+navi"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "etting-Started.md#runtime-requirements for more details`)):!Intl.DateTimeFormat.supportedLocalesOf(o).length&&c&&c(new a"}, "Browser language(s)": {"sources": ["external"], "ctx": "EKg\");t.a=()=>(a.a.get(\"coinbase_locale\")||(()=>{let e;if(e=navigator.languages&&navigator.languages.length>0?navigator."}}, "tracking": {"datalayer": {"sources": ["external"], "ctx": "h/1e3>t},O=function(e){\"undefined\"!==typeof window&&(window.dataLayer||(window.dataLayer=[]),window.dataLayer.push({cons"}, "document.cookie=": {"sources": ["external"], "ctx": "&&(s+=\"; \"+c,!0!==i[c]&&(s+=\"=\"+i[c].split(\";\")[0]));return document.cookie=t+\"=\"+n+s}}function a(e,n){if(\"undefined\"!=="}, "navigator.sendbeacon": {"sources": ["external"], "ctx": "ar m=new Blob([new URLSearchParams(t).toString()],{type:s});navigator.sendBeacon(l,m)}else if(Object(a.d)()&&!c){var h=n"}, "gtag(": {"sources": ["external"], "ctx": ",void 0,\"marketing\"),null),i=t=>{\"function\"===typeof gtag?e.gtag(\"event\",\"conversion\",{send_to:t}):console.log(\"[Google "}, "mixpanel": {"sources": ["external"], "ctx": "]{2})\"},{id:\"mp_regex\",type:\"cookie\",regex:\"mp_[a-f0-9]{32}_mixpanel\"},{id:\"gcl\",type:\"cookie\"}]}],geolocationRules:[{re"}, "googletagmanager.com": {"sources": ["external"], "ctx": ",event:\"gtm.js\"}))},[]);const[u,d]=Object(r.a)(\"https://www.googletagmanager.com/gtm.js?id=\"+t,\"onIdle\",{delay:s?4e3:2e3"}}}, "20211216005223": {"fingerprinting_vendor": {}, "fingerprint_property": {"Keystroke-timing listener": {"sources": ["external"], "ctx": "fect)(()=>{const t=e.current;return null===t||void 0===t||t.addEventListener(\"keydown\",r),()=>{null===t||void 0===t||t.r"}, "Supported MIME types": {"sources": ["external"], "ctx": "0;for(var J in G)Object.hasOwnProperty.call(G,J)&&$++;var Q=navigator.mimeTypes?navigator.mimeTypes.length:0,Z=K((Q+navi"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "etting-Started.md#runtime-requirements for more details`)):!Intl.DateTimeFormat.supportedLocalesOf(o).length&&s&&s(new a"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "ment.visibilityState&&(n&&(t=!0),m())}function m(){document.addEventListener(\"mousemove\",v),document.addEventListener(\"m"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "rdown\",v),document.addEventListener(\"pointerup\",v),document.addEventListener(\"touchmove\",v),document.addEventListener(\"t"}, "Browser language(s)": {"sources": ["external"], "ctx": "EKg\");t.a=()=>(a.a.get(\"coinbase_locale\")||(()=>{let e;if(e=navigator.languages&&navigator.languages.length>0?navigator."}}, "tracking": {"datalayer": {"sources": ["external", "html"], "ctx": "ript><script src=\"https://assets.coinbase.com/assets/vendorsdatalayer-9ac4873d303d045243f0.chunk.js\" defer=\"\"><\/script><"}, "document.cookie=": {"sources": ["external"], "ctx": "&&(u+=\"; \"+s,!0!==i[s]&&(u+=\"=\"+i[s].split(\";\")[0]));return document.cookie=t+\"=\"+n+u}}function a(e,n){if(\"undefined\"!=="}, "navigator.sendbeacon": {"sources": ["external"], "ctx": "alyticsSDKApiError\"})})}else{const e=new Blob([m],{type:l});navigator.sendBeacon(f,e)}}},QAfk:function(e,t,n){e.exports="}, "gtag(": {"sources": ["external"], "ctx": ",void 0,\"marketing\"),null),r=t=>{\"function\"===typeof gtag?e.gtag(\"event\",\"conversion\",{send_to:t}):console.log(\"[Google "}, "mixpanel": {"sources": ["external"], "ctx": "]{2})\"},{id:\"mp_regex\",type:\"cookie\",regex:\"mp_[a-f0-9]{32}_mixpanel\"},{id:\"gcl\",type:\"cookie\"},{id:\"msclkid\",type:\"cook"}, "googletagmanager.com": {"sources": ["external"], "ctx": "te).getTime(),event:\"gtm.js\"}))},[]);const d=s?\"https://www.googletagmanager.com/gtm.js?id=\"+t:null,[p,b]=Object(r.a)(d,"}}}, "20220115100458": {"fingerprinting_vendor": {}, "fingerprint_property": {"Keystroke-timing listener": {"sources": ["external"], "ctx": "fect)(()=>{const t=e.current;return null===t||void 0===t||t.addEventListener(\"keydown\",r),()=>{null===t||void 0===t||t.r"}, "Supported MIME types": {"sources": ["external"], "ctx": "0;for(var J in $)Object.hasOwnProperty.call($,J)&&G++;var Q=navigator.mimeTypes?navigator.mimeTypes.length:0,X=K((Q+navi"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "etting-Started.md#runtime-requirements for more details`)):!Intl.DateTimeFormat.supportedLocalesOf(o).length&&c&&c(new a"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "ment.visibilityState&&(n&&(t=!0),m())}function m(){document.addEventListener(\"mousemove\",v),document.addEventListener(\"m"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "rdown\",v),document.addEventListener(\"pointerup\",v),document.addEventListener(\"touchmove\",v),document.addEventListener(\"t"}, "Browser language(s)": {"sources": ["external"], "ctx": "EKg\");t.a=()=>(a.a.get(\"coinbase_locale\")||(()=>{let e;if(e=navigator.languages&&navigator.languages.length>0?navigator."}}, "tracking": {"datalayer": {"sources": ["external", "html"], "ctx": "ript><script src=\"https://assets.coinbase.com/assets/vendorsdatalayer-8e6bc59422c6e3f45fe7.chunk.js\" defer=\"\"><\/script><"}, "document.cookie=": {"sources": ["external"], "ctx": "&&(u+=\"; \"+c,!0!==i[c]&&(u+=\"=\"+i[c].split(\";\")[0]));return document.cookie=t+\"=\"+n+u}}function a(e,n){if(\"undefined\"!=="}, "navigator.sendbeacon": {"sources": ["external"], "ctx": "alyticsSDKApiError\"})})}else{const e=new Blob([m],{type:l});navigator.sendBeacon(f,e)}}},QAfk:function(e,t,n){e.exports="}, "gtag(": {"sources": ["external"], "ctx": ",void 0,\"marketing\"),null),r=t=>{\"function\"===typeof gtag?e.gtag(\"event\",\"conversion\",{send_to:t}):console.log(\"[Google "}, "mixpanel": {"sources": ["external"], "ctx": "]{2})\"},{id:\"mp_regex\",type:\"cookie\",regex:\"mp_[a-f0-9]{32}_mixpanel\"},{id:\"gcl\",type:\"cookie\"},{id:\"msclkid\",type:\"cook"}, "googletagmanager.com": {"sources": ["external"], "ctx": "te).getTime(),event:\"gtm.js\"}))},[]);const d=s?\"https://www.googletagmanager.com/gtm.js?id=\"+t:null,[p,b]=Object(r.a)(d,"}}}, "20221216000911": {"fingerprinting_vendor": {}, "fingerprint_property": {"Keystroke-timing listener": {"sources": ["external"], "ctx": " null===(e=(0,o.getBrowserGlobals)())||void 0===e||e.window.addEventListener(\"keydown\",d),null===(t=(0,o.getBrowserGloba"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "k)((()=>{s(i())}),[s,i]);return(0,a.useEffect)((()=>(window.addEventListener(\"scroll\",l),window.addEventListener(\"resize"}, "OS platform string": {"sources": ["external"], "ctx": "indow)return null;var e=window.navigator.userAgent,t=window.navigator.platform,n=null;return-1!==[\"Macintosh\",\"MacIntel\""}}, "tracking": {"datalayer": {"sources": ["external", "html"], "ctx": "ript><script src=\"https://assets.coinbase.com/assets/vendorsdatalayer-0f45e4133a1932c7ba7d.js\" defer=\"\"><\/script><script"}}}, "20230115224106": {"fingerprinting_vendor": {}, "fingerprint_property": {"Keystroke-timing listener": {"sources": ["external"], "ctx": " null===(e=(0,o.getBrowserGlobals)())||void 0===e||e.window.addEventListener(\"keydown\",d),null===(t=(0,o.getBrowserGloba"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "k)((()=>{s(i())}),[s,i]);return(0,a.useEffect)((()=>(window.addEventListener(\"scroll\",l),window.addEventListener(\"resize"}, "OS platform string": {"sources": ["external"], "ctx": "indow)return null;var e=window.navigator.userAgent,t=window.navigator.platform,n=null;return-1!==[\"Macintosh\",\"MacIntel\""}}, "tracking": {"datalayer": {"sources": ["external", "html"], "ctx": "ript><script src=\"https://assets.coinbase.com/assets/vendorsdatalayer-8242d14609a8b627a248.js\" defer=\"\"><\/script><script"}}}, "20231215223906": {"fingerprinting_vendor": {"ThreatMetrix": {"sources": ["html", "inline"], "ctx": "gnup_oidc_web\":false,\"kill_signup_oidc_fca_web\":false,\"kill_threatmetrix_profiling_web\":false,\"kill_earnings_redesign_we"}, "Sardine": {"sources": ["external", "html", "inline"], "ctx": "se,\"kill_single_cash_balance_web\":false,\"kill_payments_risk_sardine_sdk_integration_web\":false,\"kill_adv_portfolio_dense"}}, "fingerprint_property": {"Keystroke-timing listener": {"sources": ["external"], "ctx": " null===(e=(0,i.getBrowserGlobals)())||void 0===e||e.window.addEventListener(\"keydown\",O),null===(t=(0,i.getBrowserGloba"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "k)((()=>{s(n())}),[s,n]);return(0,o.useEffect)((()=>(window.addEventListener(\"scroll\",l),window.addEventListener(\"resize"}, "OS platform string": {"sources": ["external"], "ctx": "indow)return null;var e=window.navigator.userAgent,t=window.navigator.platform,n=null;return-1!==[\"Macintosh\",\"MacIntel\""}, "Supported MIME types": {"sources": ["external"], "ctx": "var de in le)Object.hasOwnProperty.call(le,de)&&fe++;var pe=navigator.mimeTypes?navigator.mimeTypes.length:0,he=ce((pe+n"}, "Touch points supported": {"sources": ["external"], "ctx": "r.platform)||\"MacIntel\"===window.navigator.platform&&window.navigator.maxTouchPoints>1),a=[],s=!1,u=-1,c=void 0,l=void 0"}, "Client Hints (UA platform/version)": {"sources": ["external"], "ctx": ");var s=Math.max,u=Math.min,c=Math.round;function l(){var e=navigator.userAgentData;return null!=e&&e.brands&&Array.isAr"}, "Device pixel ratio": {"sources": ["external"], "ctx": "osition:u},f&&X),L=!0===d?function(e,t){var r=e.x,n=e.y,o=t.devicePixelRatio||1;return{x:c(r*o)/o||0,y:c(n*o)/o||0}}({x:"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "Format,n=Intl.DisplayNames;return{getDateTimeFormat:(0,i.Z)(Intl.DateTimeFormat,e.dateTime),getNumberFormat:(0,i.Z)(Intl"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "ment.visibilityState&&(r&&(t=!0),h())}function h(){document.addEventListener(\"mousemove\",m),document.addEventListener(\"m"}}, "tracking": {"datalayer": {"sources": ["external", "html"], "ctx": "ipt> <script src=\"https://assets.coinbase.com/assets/vendorsdatalayer-565c8d07454bcac9.js\" defer><\/script> <script src=\""}, "mixpanel": {"sources": ["external"], "ctx": "]{2})\"},{id:\"mp_regex\",type:\"cookie\",regex:\"mp_[a-f0-9]{32}_mixpanel\"},{id:\"gcl\",type:\"cookie\"},{id:\"msclkid\",type:\"cook"}, "document.cookie=": {"sources": ["external"], "ctx": "tOut\"===o.framework}},1596:(e,o,i)=>{function n(){try{t()&&(document.cookie=\"is_mobile_app=true; domain=.coinbase.com\")}"}, "navigator.sendbeacon": {"sources": ["external"], "ctx": "sSDKApiError\"})}))}else{const e=new Blob([u],{type:xt});try{navigator.sendBeacon.bind(navigator)(i,e)||c()}catch(e){oe.o"}}}, "20240115223440": {"fingerprinting_vendor": {"ThreatMetrix": {"sources": ["html", "inline"], "ctx": "gnup_oidc_web\":false,\"kill_signup_oidc_fca_web\":false,\"kill_threatmetrix_profiling_web\":false,\"kill_earnings_redesign_we"}, "Sardine": {"sources": ["external", "html", "inline"], "ctx": "se,\"kill_single_cash_balance_web\":false,\"kill_payments_risk_sardine_sdk_integration_web\":false,\"kill_adv_portfolio_dense"}}, "fingerprint_property": {"Keystroke-timing listener": {"sources": ["external"], "ctx": " null===(e=(0,i.getBrowserGlobals)())||void 0===e||e.window.addEventListener(\"keydown\",O),null===(t=(0,i.getBrowserGloba"}, "Browser language(s)": {"sources": ["external"], "ctx": "{g}`:(0,gt.sQ)({requestUrl:g,country:e||\"us\",acceptLanguage:navigator.language,config:gt.pH,supportedLocales:u.supported"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "k)((()=>{s(n())}),[s,n]);return(0,o.useEffect)((()=>(window.addEventListener(\"scroll\",l),window.addEventListener(\"resize"}, "OS platform string": {"sources": ["external"], "ctx": "indow)return null;var e=window.navigator.userAgent,t=window.navigator.platform,n=null;return-1!==[\"Macintosh\",\"MacIntel\""}, "Supported MIME types": {"sources": ["external"], "ctx": "var de in le)Object.hasOwnProperty.call(le,de)&&fe++;var pe=navigator.mimeTypes?navigator.mimeTypes.length:0,he=ce((pe+n"}, "Touch points supported": {"sources": ["external"], "ctx": "r.platform)||\"MacIntel\"===window.navigator.platform&&window.navigator.maxTouchPoints>1),a=[],s=!1,u=-1,c=void 0,l=void 0"}, "Client Hints (UA platform/version)": {"sources": ["external"], "ctx": ");var s=Math.max,u=Math.min,c=Math.round;function l(){var e=navigator.userAgentData;return null!=e&&e.brands&&Array.isAr"}, "Device pixel ratio": {"sources": ["external"], "ctx": "osition:u},f&&X),L=!0===d?function(e,t){var r=e.x,n=e.y,o=t.devicePixelRatio||1;return{x:c(r*o)/o||0,y:c(n*o)/o||0}}({x:"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "Format,n=Intl.DisplayNames;return{getDateTimeFormat:(0,i.Z)(Intl.DateTimeFormat,e.dateTime),getNumberFormat:(0,i.Z)(Intl"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "ment.visibilityState&&(r&&(t=!0),h())}function h(){document.addEventListener(\"mousemove\",m),document.addEventListener(\"m"}}, "tracking": {"datalayer": {"sources": ["external", "html"], "ctx": "ipt> <script src=\"https://assets.coinbase.com/assets/vendorsdatalayer-ce033b99c7407a44.js\" defer><\/script> <script src=\""}, "mixpanel": {"sources": ["external"], "ctx": "]{2})\"},{id:\"mp_regex\",type:\"cookie\",regex:\"mp_[a-f0-9]{32}_mixpanel\"},{id:\"gcl\",type:\"cookie\"},{id:\"msclkid\",type:\"cook"}, "document.cookie=": {"sources": ["external"], "ctx": "tOut\"===o.framework}},1546:(e,o,i)=>{function t(){try{n()&&(document.cookie=\"is_mobile_app=true; domain=.coinbase.com\")}"}, "navigator.sendbeacon": {"sources": ["external"], "ctx": "sSDKApiError\"})}))}else{const e=new Blob([u],{type:Ct});try{navigator.sendBeacon.bind(navigator)(i,e)||l()}catch(e){te.o"}}}, "20241215163846": {"fingerprinting_vendor": {"Sardine": {"sources": ["external", "html", "inline"], "ctx": "kill_hide_uk_trade_with_usdc_web\":false,\"kill_payments_risk_sardine_sdk_integration_web\":false,\"kill_simple_trade_buy_we"}}, "fingerprint_property": {"Supported MIME types": {"sources": ["external"], "ctx": "var mt in Ae)Object.hasOwnProperty.call(Ae,mt)&&Me++;var xt=navigator.mimeTypes?navigator.mimeTypes.length:0,Nt=ft((xt+n"}, "Network connection type": {"sources": ["external"], "ctx": "this.streamName,d=Date.now()-c,p=((y=navigator==null?void 0:navigator.connection)==null?void 0:y.effectiveType)??\"undefi"}, "Client Hints (UA platform/version)": {"sources": ["external"], "ctx": "r mp=Math.max,X1=Math.min,nm=Math.round;function QD(){var e=navigator.userAgentData;return e!=null&&e.brands&&Array.isAr"}, "Browser language(s)": {"sources": ["external"], "ctx": "|null}})},mfe=()=>{Ki()&&(pr.locale=(navigator==null?void 0:navigator.languages[0])||(navigator==null?void 0:navigator.l"}, "OS platform string": {"sources": ["external"], "ctx": "r e=OBe();if(!e)return null;var t=e.navigator.userAgent,r=e.navigator.platform,n=[\"Macintosh\",\"MacIntel\",\"MacPPC\",\"Mac68"}, "Device pixel ratio": {"sources": ["external"], "ctx": "m:\"auto\",left:\"auto\"};function TGe(e,t){var r=e.x,n=e.y,i=t.devicePixelRatio||1;return{x:nm(r*i)/i||0,y:nm(n*i)/i||0}}fu"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": ",n=0;n<arguments.length;n++)r[n]=arguments[n];return new((t=Intl.DateTimeFormat).bind.apply(t,$a([void 0],r,!1)))},{cach"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "lityState===\"hidden\"&&(o&&(a=!0),C())}function C(){document.addEventListener(\"mousemove\",R),document.addEventListener(\"m"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "target.nodeName.toLowerCase()===\"html\"||(a=!1,O())}document.addEventListener(\"keydown\",m,!0),document.addEventListener(\""}, "Touch/scroll listener": {"sources": ["external"], "ctx": "rdown\",R),document.addEventListener(\"pointerup\",R),document.addEventListener(\"touchmove\",R),document.addEventListener(\"t"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external"], "ctx": "t.headers).length===0)){const p=new Blob([c],{type:kI});try{navigator.sendBeacon.bind(navigator)(a,p)||d()}catch(v){ut.o"}, "localstorage.setitem": {"sources": ["external"], "ctx": "(UI),BI(null)}static setCookie(){const t=Dc.getYamlBase64();localStorage.setItem(UI,t),BI(t)}static resetParams(){this.p"}, "doubleclick.net": {"sources": ["external"], "ctx": "string\"||e.message!==\"Failed to fetch\"?!1:e.stack.includes(\"doubleclick.net\")}function Nye(e){return typeof e.message!=\""}, "document.cookie=": {"sources": ["external"], "ctx": "&&(s+=\"; \"+c,o[c]!==!0&&(s+=\"=\"+o[c].split(\";\")[0]));return document.cookie=i+\"=\"+e.write(a,i)+s}}function n(i){if(!(typ"}, "datalayer": {"sources": ["external"], "ctx": "=>e.length*2/1e3>t,wEe=(e,t)=>{if(typeof window<\"u\"){window.dataLayer||(window.dataLayer=[]);const r=[{consent:e.consent"}, "mixpanel": {"sources": ["external"], "ctx": "]{2})\"},{id:\"mp_regex\",type:\"cookie\",regex:\"mp_[a-f0-9]{32}_mixpanel\"},{id:\"gcl\",type:\"cookie\"},{id:\"msclkid\",type:\"cook"}, "googletagmanager.com": {"sources": ["external"], "ctx": "etTime(),event:\"gtm.js\"}))},[]);const c=bet&&t?`https://www.googletagmanager.com/gtm.js?id=${e}`:null,l=met(c,{removeOnU"}, "gtag(": {"sources": ["external"], "ctx": "ing\"),null}const Cet=e=>{typeof gtag==\"function\"?globalThis.gtag(\"event\",\"conversion\",{send_to:e}):console.log(`[Google "}}}, "20250116060443": {"fingerprinting_vendor": {"Sardine": {"sources": ["external", "html", "inline"], "ctx": "kill_hide_uk_trade_with_usdc_web\":false,\"kill_payments_risk_sardine_sdk_integration_web\":false,\"kill_simple_trade_buy_we"}}, "fingerprint_property": {"Supported MIME types": {"sources": ["external"], "ctx": "[within Sardine scope] var yt in Te)Object.hasOwnProperty.call(Te,yt)&&Ie++;var It=navigator.mimeTypes?navigator.mimeTypes.length:0,_t=ft((It+n"}, "Network connection type": {"sources": ["external"], "ctx": "this.streamName,d=Date.now()-c,f=((g=navigator==null?void 0:navigator.connection)==null?void 0:g.effectiveType)??\"undefi"}, "Client Hints (UA platform/version)": {"sources": ["external"], "ctx": "r Ip=Math.max,LC=Math.min,Am=Math.round;function bM(){var e=navigator.userAgentData;return e!=null&&e.brands&&Array.isAr"}, "Browser language(s)": {"sources": ["external"], "ctx": "|null}})},pve=()=>{Xi()&&(hr.locale=(navigator==null?void 0:navigator.languages[0])||(navigator==null?void 0:navigator.l"}, "OS platform string": {"sources": ["external"], "ctx": "r e=a6e();if(!e)return null;var t=e.navigator.userAgent,r=e.navigator.platform,n=[\"Macintosh\",\"MacIntel\",\"MacPPC\",\"Mac68"}, "Device pixel ratio": {"sources": ["external"], "ctx": "m:\"auto\",left:\"auto\"};function sWe(e,t){var r=e.x,n=e.y,i=t.devicePixelRatio||1;return{x:Am(r*i)/i||0,y:Am(n*i)/i||0}}fu"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": "[within Sardine scope] ,n=0;n<arguments.length;n++)r[n]=arguments[n];return new((t=Intl.DateTimeFormat).bind.apply(t,Qa([void 0],r,!1)))},{cach"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "[within Sardine scope] lityState===\"hidden\"&&(o&&(a=!0),E())}function E(){document.addEventListener(\"mousemove\",T),document.addEventListener(\"m"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "[within Sardine scope] target.nodeName.toLowerCase()===\"html\"||(a=!1,S())}document.addEventListener(\"keydown\",m,!0),document.addEventListener(\""}, "Touch/scroll listener": {"sources": ["external"], "ctx": "[within Sardine scope] rdown\",T),document.addEventListener(\"pointerup\",T),document.addEventListener(\"touchmove\",T),document.addEventListener(\"t"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external"], "ctx": "t.headers).length===0)){const f=new Blob([c],{type:XD});try{navigator.sendBeacon.bind(navigator)(a,f)||d()}catch(h){ut.o"}, "localstorage.setitem": {"sources": ["external"], "ctx": "(lN),sN(null)}static setCookie(){const t=Wc.getYamlBase64();localStorage.setItem(lN,t),sN(t)}static resetParams(){this.p"}, "doubleclick.net": {"sources": ["external"], "ctx": "string\"||e.message!==\"Failed to fetch\"?!1:e.stack.includes(\"doubleclick.net\")}function jwe(e){return typeof e.message!=\""}, "document.cookie=": {"sources": ["external"], "ctx": "&&(s+=\"; \"+c,o[c]!==!0&&(s+=\"=\"+o[c].split(\";\")[0]));return document.cookie=i+\"=\"+e.write(a,i)+s}}function n(i){if(!(typ"}, "datalayer": {"sources": ["external"], "ctx": "=>e.length*2/1e3>t,Exe=(e,t)=>{if(typeof window<\"u\"){window.dataLayer||(window.dataLayer=[]);const r=[{consent:e.consent"}, "mixpanel": {"sources": ["external"], "ctx": "]{2})\"},{id:\"mp_regex\",type:\"cookie\",regex:\"mp_[a-f0-9]{32}_mixpanel\"},{id:\"gcl\",type:\"cookie\"},{id:\"msclkid\",type:\"cook"}, "googletagmanager.com": {"sources": ["external"], "ctx": "etTime(),event:\"gtm.js\"}))},[]);const c=rit&&t?`https://www.googletagmanager.com/gtm.js?id=${e}`:null,l=Xnt(c,{removeOnU"}, "gtag(": {"sources": ["external"], "ctx": "ing\"),null}const ait=e=>{typeof gtag==\"function\"?globalThis.gtag(\"event\",\"conversion\",{send_to:e}):console.log(`[Google "}}}, "20251215235934": {"fingerprinting_vendor": {"Sardine": {"sources": ["external", "html", "inline"], "ctx": "kill_hide_uk_trade_with_usdc_web\":false,\"kill_payments_risk_sardine_sdk_integration_web\":false,\"kill_simple_trade_buy_we"}, "PerimeterX / HUMAN Security": {"sources": ["external"], "ctx": "_vwnutw\"},GPe={0:\"_0-_18qvku0\",100:\"_100-_p2ufi4\",200:\"_200-_pxmzx5\",300:\"_300-_9vng91\",400:\"_400-_rj5akt\",500:\"_500-_xc"}}, "fingerprint_property": {"Network connection type": {"sources": ["external"], "ctx": "this.streamName,u=Date.now()-l,f=((v=navigator==null?void 0:navigator.connection)==null?void 0:v.effectiveType)??\"undefi"}, "Browser language(s)": {"sources": ["external"], "ctx": "}})}function hve(){xi()&&($t.locale=(navigator==null?void 0:navigator.languages[0])||(navigator==null?void 0:navigator.l"}, "OS platform string": {"sources": ["external"], "ctx": "r e=DJe();if(!e)return null;var t=e.navigator.userAgent,r=e.navigator.platform,n=[\"Macintosh\",\"MacIntel\",\"MacPPC\",\"Mac68"}, "Timezone (Intl API)": {"sources": ["external"], "ctx": ",n=0;n<arguments.length;n++)r[n]=arguments[n];return new((t=Intl.DateTimeFormat).bind.apply(t,va([void 0],r,!1)))},{cach"}, "Mouse-movement listener": {"sources": ["external"], "ctx": "lityState===\"hidden\"&&(o&&(a=!0),C())}function C(){document.addEventListener(\"mousemove\",x),document.addEventListener(\"m"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "target.nodeName.toLowerCase()===\"html\"||(a=!1,S())}document.addEventListener(\"keydown\",_,!0),document.addEventListener(\""}, "Touch/scroll listener": {"sources": ["external"], "ctx": "rdown\",x),document.addEventListener(\"pointerup\",x),document.addEventListener(\"touchmove\",x),document.addEventListener(\"t"}}, "tracking": {"navigator.sendbeacon": {"sources": ["external"], "ctx": "t.headers).length===0)){const f=new Blob([l],{type:pD});try{navigator.sendBeacon.bind(navigator)(a,f)||u()}catch(h){tt.o"}, "document.cookie=": {"sources": ["external"], "ctx": "&&(s+=\"; \"+l,o[l]!==!0&&(s+=\"=\"+o[l].split(\";\")[0]));return document.cookie=i+\"=\"+e.write(a,i)+s}}function n(i){if(!(typ"}, "localstorage.setitem": {"sources": ["external"], "ctx": "(cN),lN(null)}static setCookie(){const t=nc.getYamlBase64();localStorage.setItem(cN,t),lN(t)}static resetParams(){this.p"}, "doubleclick.net": {"sources": ["external"], "ctx": "string\"||e.message!==\"Failed to fetch\"?!1:e.stack.includes(\"doubleclick.net\")}function y9e(e){return typeof e.message!=\""}, "mixpanel": {"sources": ["external"], "ctx": "d:\"GPS\"},{id:\"AA003\"},{id:\"mp_regex\",regex:\"mp_[a-f0-9]{32}_mixpanel\"},{id:\"gcl\"},{id:\"msclkid\"},{id:\"ptclid\"},{id:\"ttcl"}, "googletagmanager.com": {"sources": ["external"], "ctx": "te(null),o=T.useRef(!1);T.useEffect(()=>{fetch(\"https://www.googletagmanager.com/gtm.js?id=GTM-TEST\",{method:\"HEAD\",mode"}, "datalayer": {"sources": ["external"], "ctx": "whitelist\":Pvt};T.useEffect(()=>{typeof window<\"u\"&&(window.dataLayer||(window.dataLayer=[]),window.dataLayer.push(l),wi"}, "gtag(": {"sources": ["external"], "ctx": "ing\"),null}const Dvt=e=>{typeof gtag==\"function\"?globalThis.gtag(\"event\",\"conversion\",{send_to:e}):console.log(`[Google "}}}}, "meta": {"20160116002514": {"external_script_count": 0, "inline_script_count": 8, "external_scripts_fetched": 0, "url": "https://www.coinbase.com/"}, "20161215230755": {"external_script_count": 0, "inline_script_count": 9, "external_scripts_fetched": 0, "url": "https://www.coinbase.com/"}, "20170115230653": {"external_script_count": 0, "inline_script_count": 7, "external_scripts_fetched": 0, "url": "https://www.coinbase.com/"}, "20171215234815": {"external_script_count": 2, "inline_script_count": 8, "external_scripts_fetched": 2, "url": "https://www.coinbase.com/"}, "20180116010725": {"external_script_count": 2, "inline_script_count": 8, "external_scripts_fetched": 2, "url": "https://www.coinbase.com/"}, "20181216002453": {"external_script_count": 4, "inline_script_count": 6, "external_scripts_fetched": 4, "url": "https://www.coinbase.com/"}, "20190115235753": {"external_script_count": 4, "inline_script_count": 6, "external_scripts_fetched": 4, "url": "https://www.coinbase.com/"}, "20191215103353": {"external_script_count": 5, "inline_script_count": 1, "external_scripts_fetched": 5, "url": "https://www.coinbase.com/"}, "20200115233505": {"external_script_count": 5, "inline_script_count": 1, "external_scripts_fetched": 5, "url": "https://www.coinbase.com/"}, "20201216013413": {"external_script_count": 6, "inline_script_count": 3, "external_scripts_fetched": 6, "url": "https://www.coinbase.com/"}, "20210115111123": {"external_script_count": 6, "inline_script_count": 3, "external_scripts_fetched": 6, "url": "https://www.coinbase.com/"}, "20211216005223": {"external_script_count": 8, "inline_script_count": 3, "external_scripts_fetched": 8, "url": "https://www.coinbase.com/"}, "20220115100458": {"external_script_count": 8, "inline_script_count": 3, "external_scripts_fetched": 8, "url": "https://www.coinbase.com/"}, "20221216000911": {"external_script_count": 12, "inline_script_count": 4, "external_scripts_fetched": 10, "url": "https://www.coinbase.com/"}, "20230115224106": {"external_script_count": 12, "inline_script_count": 4, "external_scripts_fetched": 10, "url": "https://www.coinbase.com/"}, "20231215223906": {"external_script_count": 11, "inline_script_count": 4, "external_scripts_fetched": 10, "url": "https://www.coinbase.com/"}, "20240115223440": {"external_script_count": 11, "inline_script_count": 4, "external_scripts_fetched": 10, "url": "https://www.coinbase.com/"}, "20241215163846": {"external_script_count": 1, "inline_script_count": 4, "external_scripts_fetched": 1, "url": "https://www.coinbase.com/"}, "20250116060443": {"external_script_count": 1, "inline_script_count": 4, "external_scripts_fetched": 1, "url": "https://www.coinbase.com/"}, "20251215235934": {"external_script_count": 1, "inline_script_count": 3, "external_scripts_fetched": 1, "url": "https://www.coinbase.com/"}}};
+const GROUPS = [
+  { cat: "fingerprinting_vendor", cls: "vendor", rows: DATA.vendor_rows, header: "Fingerprinting vendors (who)", label: "Fingerprinting vendor" },
+  { cat: "fingerprint_property", cls: "property", rows: DATA.property_rows, header: "Data properties read for the fingerprint (what)", label: "Data property" },
+  { cat: "tracking", cls: "tracking", rows: DATA.tracking_rows, header: "Tracking & analytics (user-data collection)", label: "Tracking signal" }
+];
+const SEVERITY_META = [
+    { key: "low", label: "Low", color: "var(--status-low)" },
+    { key: "medium", label: "Medium", color: "var(--status-medium)" },
+    { key: "high", label: "High", color: "var(--status-high)" },
+    { key: "critical", label: "Critical", color: "var(--status-critical)" }
+];
+const SEVERITY_BY_KEY = Object.fromEntries(SEVERITY_META.map(s => [s.key, s]));
+
+function fmtSources(sources) {
+  const names = {html: "page HTML", inline: "inline script", external: "external script"};
+  return sources.map(s => names[s] || s).join(", ");
+}
+
+function buildGrid() {
+  const table = document.getElementById("grid");
+  const ts = DATA.timestamps;
+  let thead = "<thead><tr><th class=\"rowlabel-head\">Signal</th>";
+  for (const t of ts) {
+    thead += `<th>${DATA.labels[t]}</th>`;
+  }
+  thead += "</tr>";
+  thead += "<tr><th class=\"rowlabel-head\"></th>";
+  for (const t of ts) {
+    const m = DATA.meta[t];
+    thead += `<th class="completeness">${m.external_scripts_fetched}/${m.external_script_count} ext</th>`;
+  }
+  thead += "</tr></thead>";
+  table.innerHTML = thead;
+
+  const tbody = document.createElement("tbody");
+
+  function addGroupHeader(text) {
+    const tr = document.createElement("tr");
+    tr.className = "group-header";
+    const th = document.createElement("th");
+    th.colSpan = ts.length + 1;
+    th.textContent = text;
+    tr.appendChild(th);
+    tbody.appendChild(tr);
+  }
+
+  function addRows(rows, cat, cls, groupLabel) {
+    for (const key of rows) {
+      const sev = cat === "fingerprint_property" ? SEVERITY_BY_KEY[DATA.property_severity[key]] : null;
+      const tr = document.createElement("tr");
+      const rowTh = document.createElement("th");
+      rowTh.className = "rowlabel";
+      rowTh.scope = "row";
+      rowTh.appendChild(document.createTextNode(key));
+      if (sev) {
+        const sevSpan = document.createElement("span");
+        sevSpan.className = "rowlabel-sev";
+        sevSpan.style.color = sev.color;
+        sevSpan.textContent = sev.label;
+        rowTh.appendChild(sevSpan);
+      }
+      tr.appendChild(rowTh);
+      for (const t of ts) {
+        const td = document.createElement("td");
+        td.className = "cell";
+        const cellData = DATA.matrix[t][cat][key];
+        const dot = document.createElement("span");
+        dot.className = "dot" + (cellData ? " on " + cls : "");
+        if (cellData && sev) dot.style.background = sev.color;
+        const sevSuffix = sev ? ` · ${sev.label} severity` : "";
+        if (cellData) {
+          dot.tabIndex = 0;
+          dot.setAttribute("role", "button");
+          dot.setAttribute("aria-label", `${key} detected at ${DATA.labels[t]}, in ${fmtSources(cellData.sources)}${sevSuffix}`);
+          const show = (e) => showTooltip(e, key, t, cellData, groupLabel, sev);
+          dot.addEventListener("pointerenter", show);
+          dot.addEventListener("pointermove", show);
+          dot.addEventListener("focus", (e) => showTooltip(e, key, t, cellData, groupLabel, sev));
+          dot.addEventListener("pointerleave", hideTooltip);
+          dot.addEventListener("blur", hideTooltip);
+        } else {
+          dot.setAttribute("aria-label", `${key} not detected at ${DATA.labels[t]}${sevSuffix}`);
+        }
+        td.appendChild(dot);
+        tr.appendChild(td);
+      }
+      tbody.appendChild(tr);
+    }
+  }
+
+  for (const g of GROUPS) {
+    addGroupHeader(g.header);
+    addRows(g.rows, g.cat, g.cls, g.label);
+  }
+
+  table.appendChild(tbody);
+}
+
+const tooltip = document.getElementById("tooltip");
+function showTooltip(e, key, ts, cellData, groupLabel, sev) {
+  tooltip.innerHTML = "";
+  const title = document.createElement("div");
+  title.className = "tt-title";
+  title.textContent = key;
+  const meta = document.createElement("div");
+  meta.className = "tt-meta";
+  const sevSuffix = sev ? ` · ${sev.label} severity` : "";
+  meta.textContent = `${DATA.labels[ts]} · ${groupLabel} · found in ${fmtSources(cellData.sources)}${sevSuffix}`;
+  const code = document.createElement("code");
+  code.textContent = cellData.ctx;
+  tooltip.appendChild(title);
+  tooltip.appendChild(meta);
+  tooltip.appendChild(code);
+  tooltip.classList.add("show");
+  const x = (e.clientX ?? e.target.getBoundingClientRect().left) + 14;
+  const y = (e.clientY ?? e.target.getBoundingClientRect().top) + 14;
+  const maxX = window.innerWidth - 360;
+  tooltip.style.left = Math.min(x, maxX) + "px";
+  tooltip.style.top = y + "px";
+}
+function hideTooltip() { tooltip.classList.remove("show"); }
+
+function renderSeverityLegend() {
+  const el = document.getElementById("severity-legend");
+  const label = document.createElement("div");
+  label.className = "item";
+  label.textContent = "Data properties read, colored by privacy severity:";
+  el.appendChild(label);
+  for (const s of SEVERITY_META) {
+    const item = document.createElement("div"); item.className = "item";
+    const sw = document.createElement("span"); sw.className = "swatch"; sw.style.background = s.color;
+    const text = document.createElement("span"); text.textContent = s.label;
+    item.appendChild(sw); item.appendChild(text);
+    el.appendChild(item);
+  }
+}
+
+function buildPlainTable() {
+  const tbody = document.querySelector("#plaintable tbody");
+  tbody.innerHTML = "";
+  for (const t of DATA.timestamps) {
+    const tr = document.createElement("tr");
+    const th = document.createElement("th");
+    th.textContent = DATA.labels[t];
+    tr.appendChild(th);
+
+    for (const g of GROUPS) {
+      const td = document.createElement("td");
+      for (const k of Object.keys(DATA.matrix[t][g.cat])) {
+        const span = document.createElement("span");
+        const sev = g.cat === "fingerprint_property" ? SEVERITY_BY_KEY[DATA.property_severity[k]] : null;
+        span.className = "tag " + (sev ? "" : g.cls);
+        if (sev) {
+          span.style.background = `color-mix(in oklab, ${sev.color} 18%, transparent)`;
+          span.style.color = sev.color;
+        }
+        span.textContent = sev ? `${k} (${sev.label})` : k;
+        td.appendChild(span);
+      }
+      tr.appendChild(td);
+    }
+
+    tbody.appendChild(tr);
+  }
+}
+
+buildGrid();
+renderSeverityLegend();
+buildPlainTable();
+
+const toggleBtn = document.getElementById("toggle-table");
+const tablewrap = document.getElementById("tablewrap");
+const scroller = document.querySelector(".scroller");
+toggleBtn.addEventListener("click", () => {
+  const showing = tablewrap.classList.toggle("show");
+  toggleBtn.setAttribute("aria-pressed", String(showing));
+  toggleBtn.textContent = showing ? "Grid view" : "Table view";
+  scroller.style.display = showing ? "none" : "";
+});
+</script>

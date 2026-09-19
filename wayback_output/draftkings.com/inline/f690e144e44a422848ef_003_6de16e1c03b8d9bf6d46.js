@@ -1,0 +1,1 @@
+window.liveSettings = { api_key: "3aaeb96ffa7942ccb9d1afaf08470cea" };

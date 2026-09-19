@@ -1,0 +1,2 @@
+$LAB
+.queueScript("//a.travel-assets.com/bundles/expweb/loyalty/experimentRecorderV2-9594108347d26b1c2b84344999f7c388-min.js").queueScript("//a.travel-assets.com/bundles/expweb/loyalty/storefront-mer-signup-e2869e95d7701777275f901e1f2069fd-min.js")

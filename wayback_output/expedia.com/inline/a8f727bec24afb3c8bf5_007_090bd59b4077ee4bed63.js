@@ -1,0 +1,1 @@
+window.start_of_document= +new Date();window.initialLaunchView = 'home';

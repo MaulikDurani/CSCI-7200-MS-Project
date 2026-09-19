@@ -1,0 +1,1 @@
+window.HOST_NAME = "www.nike.com"

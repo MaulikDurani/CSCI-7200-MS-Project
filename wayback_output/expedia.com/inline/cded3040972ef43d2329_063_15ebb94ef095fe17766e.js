@@ -1,0 +1,1 @@
+(function(w) { try { w.expads = w.expads || {}; w.expads.slots = w.expads.slots || {}; w.expads.slots["CARS-CENTERMIDDLE2"] = { height : 250, width : 300, path : "/23171577/expedia.us_en/cars/search/CM2", sizeMap : {}, slotTargeting : {"placementId":"CARS-CENTERMIDDLE2"} }; } catch (e) { console.log(e.message); } })(window);

@@ -1,0 +1,1 @@
+window.NREUM||(NREUM={});NREUM.info={"errorBeacon":"bam.nr-data.net","licenseKey":"0145ce1971","agent":"","beacon":"bam.nr-data.net","applicationTime":4,"applicationID":"9208630","transactionName":"bwFWbEIEXkAHABULX1ZLZl1BEFVAEiIVFkJRBkFMVUoKVwMQChZfSElYWV4CRVIBBkwWRVYKUVQdBl9dEhEODlxdFg==","queueTime":0}

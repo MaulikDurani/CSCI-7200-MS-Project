@@ -1,0 +1,1 @@
+{"@context":"https://schema.org","@type":"WebSite","name" : "DraftKings Sportsbook and Daily Fantasy Sports","url" : "https://www.draftkings.com/","identifier":"Manual"}

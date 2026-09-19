@@ -1,0 +1,1 @@
+(window.BOOMR_mq=window.BOOMR_mq||[]).push(["addVar",{"rua.upush":"true","rua.cpush":"false","rua.upre":"true","rua.cpre":"false","rua.uprl":"false","rua.cprl":"false","rua.cprf":"false","rua.trans":"SJ-94b7c4b1-0e97-4af8-91a0-87823f752525","rua.cook":"true","rua.ims":"false","rua.ufprl":"false","rua.cfprl":"false"}]);

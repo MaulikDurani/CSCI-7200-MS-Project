@@ -1,0 +1,2 @@
+window.__shell = window.__shell || {};
+      Object.assign(window.__shell, {"analytics":{"writeKey":""},"experienceName":null,"initialLocale":{"urlParam":"en","language":"en","intl":"en-US","langRegion":"en-US","hreflang":"en-US","default":true,"country":"us","currency":"USD","countryName":"United States","countryNames":{"en":"United States"},"currencySymbol":"$","merchGroup":"US","cloudUrlFragment":"","translationsLanguage":"en-US"},"isProduction":true,"modal":{"rootSelector":"#modal-root"},"optimization":{"adobe":{"enabled":false},"locations":[]}});

@@ -1,0 +1,1 @@
+(function(w) { try { w.expads = w.expads || {}; w.expads.slots = w.expads.slots || {}; w.expads.slots["HOTELS-CENTERTOP3"] = { height : 60, width : 468, path : "/23171577/expedia.us_en/hotels/search/CT3", sizeMap : {}, slotTargeting : {"placementId":"HOTELS-CENTERTOP3"} }; } catch (e) { console.log(e.message); } })(window);

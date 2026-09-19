@@ -1,0 +1,1 @@
+(function(w) { try { w.expads = w.expads || {}; w.expads.slots = w.expads.slots || {}; w.expads.slots["ACTIVITIES-CENTERTOP3"] = { height : 60, width : 468, path : "/23171577/expedia.us_en/activities/search/CT3", sizeMap : {}, slotTargeting : {"placementId":"ACTIVITIES-CENTERTOP3"} }; } catch (e) { console.log(e.message); } })(window);

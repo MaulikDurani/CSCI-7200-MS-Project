@@ -1,0 +1,2 @@
+window.__GCSTATE__ = {};
+window.__GCSTATE__["site"] = {"id":"1","tpid":"1","eapid":"0","brandName":"Expedia","companyCode":"10111","defaultDomain":"www.expedia.com","langId":"1033","locale":"en_US","resolvedCurrency":"USD"} ;

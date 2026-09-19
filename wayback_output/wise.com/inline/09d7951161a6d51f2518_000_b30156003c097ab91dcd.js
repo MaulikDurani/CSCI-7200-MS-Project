@@ -1,0 +1,1 @@
+{"@context":"http://schema.org","@type":"Organization","name":"Wise","url":"https://wise.com","logo":"https://wise.com/public-resources/assets/logos/wise-personal/logo.png","sameAs":["https://www.facebook.com/wise","https://twitter.com/wise","https://www.instagram.com/wiseaccount","https://www.youtube.com/c/wiseaccount","https://www.linkedin.com/company/wiseaccount"]}

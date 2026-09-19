@@ -1,0 +1,1 @@
+fs._server.fire("guest-home",{event:"after",type:"html"});

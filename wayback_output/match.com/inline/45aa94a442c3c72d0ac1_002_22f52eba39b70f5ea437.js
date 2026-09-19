@@ -1,0 +1,1 @@
+if(window.oneTrustManager && window.oneTrustManager.setFunctionalConsented) { window.oneTrustManager.setFunctionalConsented(true);}

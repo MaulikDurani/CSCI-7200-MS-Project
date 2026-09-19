@@ -1,0 +1,1 @@
+var dataLayer = {"contentCountry":"US","contentLanguage":"en","localTimeZone":"","localTime":"Mon Oct 21 2019 21:15:41 GMT-0700 (PDT)","fptiGuid":"f1ad7c0b16dac120001bd4d2fff904ab"};

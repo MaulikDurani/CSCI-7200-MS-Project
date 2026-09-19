@@ -1,0 +1,1 @@
+if (WM.UserConsent.inUserConsentState(["iab","behavior-vendor"], {id: "outbrain"}) === false) {CNN.Features.enableOutbrain = false;CNN.OutbrainVideoKPISrc = "";CNN.ToggleOutbrain = {};}

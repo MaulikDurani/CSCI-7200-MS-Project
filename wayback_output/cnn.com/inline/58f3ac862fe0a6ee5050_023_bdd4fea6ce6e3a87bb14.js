@@ -1,0 +1,1 @@
+WM.UserConsent.addScript({async: true,src: "//tru.am/scripts/custom/cnn.js"}, ["perf-general"]);

@@ -1,0 +1,2 @@
+window.__shell = window.__shell || {};
+      window.__shell.initialLocale = {"urlParam":"en","language":"en","intl":"en-US","langRegion":"en-US","hreflang":"en-US","default":true,"country":"us","currency":"USD","countryName":"United States","countryNames":{"en":"United States"},"currencySymbol":"$","merchGroup":"US","cloudUrlFragment":""};

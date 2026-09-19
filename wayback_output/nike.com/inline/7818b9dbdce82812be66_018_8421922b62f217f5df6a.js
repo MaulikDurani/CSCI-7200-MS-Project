@@ -1,0 +1,1 @@
+NikeDotcomNavReady.register('footer', {"generationId":"0190a99b-1c15-40a7-8807-908dad260c29","timestamp":"2023-12-15T14:55:04.370Z","services":[{"name":"footer","source":"iris","timestamp":{"global_footer_menu":"2023-11-21T16:58:50.813Z"},"preview":false}]});

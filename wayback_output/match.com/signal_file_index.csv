@@ -1,0 +1,237 @@
+timestamp,category,signal,source,script_url,saved_file
+20200115231435,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/8a42188a2f4592c3373c_d76635cfe861964d59d5.js
+20201215224558,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/34b0e755717011545da1_d76635cfe861964d59d5.js
+20210115233813,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/7d44ffacb6cf66900d53_d76635cfe861964d59d5.js
+20241216020730,fingerprint_property,CPU core count,external,https://match.com/reg/_next/static/chunks/961-7485ac6891860b5a.js,wayback_output/match.com/external/44aebbb6a9d5c564e7ce_28b5023a07ea58316959.js
+20250116010952,fingerprint_property,CPU core count,external,https://www.match.com/reg/_next/static/chunks/961-7485ac6891860b5a.js,wayback_output/match.com/external/45aa94a442c3c72d0ac1_e4adf2966b5a60eb1295.js
+20241216020730,fingerprint_property,Canvas rendering signature,external,https://match.com/reg/_next/static/chunks/961-7485ac6891860b5a.js,wayback_output/match.com/external/44aebbb6a9d5c564e7ce_28b5023a07ea58316959.js
+20250116010952,fingerprint_property,Canvas rendering signature,external,https://www.match.com/reg/_next/static/chunks/961-7485ac6891860b5a.js,wayback_output/match.com/external/45aa94a442c3c72d0ac1_e4adf2966b5a60eb1295.js
+20221215232546,fingerprint_property,Client Hints (UA platform/version),external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/4bd51a0bba866c33f227_d76635cfe861964d59d5.js
+20230115204815,fingerprint_property,Client Hints (UA platform/version),external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/8e4f81d957751e7bc2de_d76635cfe861964d59d5.js
+20231216015358,fingerprint_property,Client Hints (UA platform/version),external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/9996509f76ee331762cf_d76635cfe861964d59d5.js
+20240115235607,fingerprint_property,Client Hints (UA platform/version),external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/bcb78a8f560b74d7fb38_d76635cfe861964d59d5.js
+20241216020730,fingerprint_property,Keystroke-timing listener,external,https://match.com/reg/_next/static/chunks/7222-6c9ae47cccada5ba.js,wayback_output/match.com/external/44aebbb6a9d5c564e7ce_1890da599f0a954435a9.js
+20241216020730,fingerprint_property,Keystroke-timing listener,external,https://match.com/reg/_next/static/chunks/961-7485ac6891860b5a.js,wayback_output/match.com/external/44aebbb6a9d5c564e7ce_28b5023a07ea58316959.js
+20250116010952,fingerprint_property,Keystroke-timing listener,external,https://www.match.com/reg/_next/static/chunks/7222-6c9ae47cccada5ba.js,wayback_output/match.com/external/45aa94a442c3c72d0ac1_e442a8feadd2ed7d66bb.js
+20250116010952,fingerprint_property,Keystroke-timing listener,external,https://www.match.com/reg/_next/static/chunks/961-7485ac6891860b5a.js,wayback_output/match.com/external/45aa94a442c3c72d0ac1_e4adf2966b5a60eb1295.js
+20241216020730,fingerprint_property,OS platform string,external,https://match.com/reg/_next/static/chunks/7222-6c9ae47cccada5ba.js,wayback_output/match.com/external/44aebbb6a9d5c564e7ce_1890da599f0a954435a9.js
+20250116010952,fingerprint_property,OS platform string,external,https://www.match.com/reg/_next/static/chunks/7222-6c9ae47cccada5ba.js,wayback_output/match.com/external/45aa94a442c3c72d0ac1_e442a8feadd2ed7d66bb.js
+20240115235607,fingerprint_property,Timezone (Intl API),external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/bcb78a8f560b74d7fb38_d76635cfe861964d59d5.js
+20241216020730,fingerprint_property,Timezone (Intl API),external,https://match.com/reg/_next/static/chunks/8118-b0254a2c78c11620.js,wayback_output/match.com/external/44aebbb6a9d5c564e7ce_b0ef13ffae69a1ea962a.js
+20241216020730,fingerprint_property,Timezone (Intl API),external,https://match.com/reg/_next/static/chunks/4720-38799048a2eed790.js,wayback_output/match.com/external/44aebbb6a9d5c564e7ce_f511ffaf805b1d429cef.js
+20250116010952,fingerprint_property,Timezone (Intl API),external,https://www.match.com/reg/_next/static/chunks/8118-b0254a2c78c11620.js,wayback_output/match.com/external/45aa94a442c3c72d0ac1_47872272d81c29e9c588.js
+20250116010952,fingerprint_property,Timezone (Intl API),external,https://www.match.com/reg/_next/static/chunks/4720-38799048a2eed790.js,wayback_output/match.com/external/45aa94a442c3c72d0ac1_724d3bf215d6321ca1f7.js
+20241216020730,fingerprint_property,Touch points supported,external,https://match.com/reg/_next/static/chunks/7222-6c9ae47cccada5ba.js,wayback_output/match.com/external/44aebbb6a9d5c564e7ce_1890da599f0a954435a9.js
+20250116010952,fingerprint_property,Touch points supported,external,https://www.match.com/reg/_next/static/chunks/7222-6c9ae47cccada5ba.js,wayback_output/match.com/external/45aa94a442c3c72d0ac1_e442a8feadd2ed7d66bb.js
+20241216020730,fingerprint_property,Touch/scroll listener,external,https://match.com/reg/_next/static/chunks/8448-dd7db7a8842765f5.js,wayback_output/match.com/external/44aebbb6a9d5c564e7ce_53bc8e2f25e865854de8.js
+20241216020730,fingerprint_property,Touch/scroll listener,external,https://match.com/reg/_next/static/chunks/7222-6c9ae47cccada5ba.js,wayback_output/match.com/external/44aebbb6a9d5c564e7ce_1890da599f0a954435a9.js
+20250116010952,fingerprint_property,Touch/scroll listener,external,https://www.match.com/reg/_next/static/chunks/8448-dd7db7a8842765f5.js,wayback_output/match.com/external/45aa94a442c3c72d0ac1_f1a1db704d0ef16060f2.js
+20250116010952,fingerprint_property,Touch/scroll listener,external,https://www.match.com/reg/_next/static/chunks/7222-6c9ae47cccada5ba.js,wayback_output/match.com/external/45aa94a442c3c72d0ac1_e442a8feadd2ed7d66bb.js
+20241216020730,fingerprinting_vendor,Akamai Bot Manager,external,https://match.com/reg/_next/static/chunks/5675-e3b06c640d2a1c30.js,wayback_output/match.com/external/44aebbb6a9d5c564e7ce_d73ddb22f43562f0cb64.js
+20250116010952,fingerprinting_vendor,Akamai Bot Manager,external,https://www.match.com/reg/_next/static/chunks/5675-e3b06c640d2a1c30.js,wayback_output/match.com/external/45aa94a442c3c72d0ac1_25a4cdbd7e92c7c713aa.js
+20200115231435,tracking,_gaq,html,,wayback_output/match.com/html/8a42188a2f4592c3373c.html
+20200115231435,tracking,_gaq,inline,,wayback_output/match.com/inline/8a42188a2f4592c3373c_001_992bb471b3e9c756f308.js
+20201215224558,tracking,_gaq,html,,wayback_output/match.com/html/34b0e755717011545da1.html
+20201215224558,tracking,_gaq,inline,,wayback_output/match.com/inline/34b0e755717011545da1_001_b0e834d9474eba683ca1.js
+20201215224558,tracking,_gaq,inline,,wayback_output/match.com/inline/34b0e755717011545da1_002_339a427347fc75d0dea3.js
+20210115233813,tracking,_gaq,html,,wayback_output/match.com/html/7d44ffacb6cf66900d53.html
+20210115233813,tracking,_gaq,inline,,wayback_output/match.com/inline/7d44ffacb6cf66900d53_001_b0e834d9474eba683ca1.js
+20210115233813,tracking,_gaq,inline,,wayback_output/match.com/inline/7d44ffacb6cf66900d53_002_339a427347fc75d0dea3.js
+20211215203402,tracking,_gaq,html,,wayback_output/match.com/html/beb44df65624ad280caf.html
+20211215203402,tracking,_gaq,inline,,wayback_output/match.com/inline/beb44df65624ad280caf_001_e9b9cd3d10f6099b320c.js
+20211215203402,tracking,_gaq,inline,,wayback_output/match.com/inline/beb44df65624ad280caf_002_339a427347fc75d0dea3.js
+20220115193527,tracking,_gaq,html,,wayback_output/match.com/html/022428460da7d34e72ea.html
+20220115193527,tracking,_gaq,inline,,wayback_output/match.com/inline/022428460da7d34e72ea_001_e9b9cd3d10f6099b320c.js
+20220115193527,tracking,_gaq,inline,,wayback_output/match.com/inline/022428460da7d34e72ea_002_339a427347fc75d0dea3.js
+20221215232546,tracking,_gaq,html,,wayback_output/match.com/html/4bd51a0bba866c33f227.html
+20221215232546,tracking,_gaq,inline,,wayback_output/match.com/inline/4bd51a0bba866c33f227_001_e9b9cd3d10f6099b320c.js
+20221215232546,tracking,_gaq,inline,,wayback_output/match.com/inline/4bd51a0bba866c33f227_002_339a427347fc75d0dea3.js
+20230115204815,tracking,_gaq,html,,wayback_output/match.com/html/8e4f81d957751e7bc2de.html
+20230115204815,tracking,_gaq,inline,,wayback_output/match.com/inline/8e4f81d957751e7bc2de_001_e9b9cd3d10f6099b320c.js
+20230115204815,tracking,_gaq,inline,,wayback_output/match.com/inline/8e4f81d957751e7bc2de_002_339a427347fc75d0dea3.js
+20231216015358,tracking,_gaq,html,,wayback_output/match.com/html/9996509f76ee331762cf.html
+20231216015358,tracking,_gaq,inline,,wayback_output/match.com/inline/9996509f76ee331762cf_001_e9b9cd3d10f6099b320c.js
+20231216015358,tracking,_gaq,inline,,wayback_output/match.com/inline/9996509f76ee331762cf_002_339a427347fc75d0dea3.js
+20240115235607,tracking,_gaq,html,,wayback_output/match.com/html/bcb78a8f560b74d7fb38.html
+20240115235607,tracking,_gaq,inline,,wayback_output/match.com/inline/bcb78a8f560b74d7fb38_001_e9b9cd3d10f6099b320c.js
+20240115235607,tracking,_gaq,inline,,wayback_output/match.com/inline/bcb78a8f560b74d7fb38_002_339a427347fc75d0dea3.js
+20200115231435,tracking,datalayer,html,,wayback_output/match.com/html/8a42188a2f4592c3373c.html
+20200115231435,tracking,datalayer,inline,,wayback_output/match.com/inline/8a42188a2f4592c3373c_001_992bb471b3e9c756f308.js
+20200115231435,tracking,datalayer,inline,,wayback_output/match.com/inline/8a42188a2f4592c3373c_002_6ac2160002ce418e1908.js
+20200115231435,tracking,datalayer,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/8a42188a2f4592c3373c_d76635cfe861964d59d5.js
+20200115231435,tracking,datalayer,external,https://securecp.match.com/en-us/match/index/2173_200/script.js,wayback_output/match.com/external/8a42188a2f4592c3373c_8220081799b7426ee535.js
+20201215224558,tracking,datalayer,html,,wayback_output/match.com/html/34b0e755717011545da1.html
+20201215224558,tracking,datalayer,inline,,wayback_output/match.com/inline/34b0e755717011545da1_001_b0e834d9474eba683ca1.js
+20201215224558,tracking,datalayer,inline,,wayback_output/match.com/inline/34b0e755717011545da1_002_339a427347fc75d0dea3.js
+20201215224558,tracking,datalayer,inline,,wayback_output/match.com/inline/34b0e755717011545da1_003_51f2541bea6473947c67.js
+20201215224558,tracking,datalayer,inline,,wayback_output/match.com/inline/34b0e755717011545da1_004_281214c4591020003818.js
+20201215224558,tracking,datalayer,external,https://cdn.cookielaw.org/scripttemplates/otSDKStub.js,wayback_output/match.com/external/34b0e755717011545da1_fbdc5f2b9eb3d68f0b8c.js
+20201215224558,tracking,datalayer,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/34b0e755717011545da1_d76635cfe861964d59d5.js
+20201215224558,tracking,datalayer,external,https://securecp.match.com/en-us/match/index/2840_200/script.js,wayback_output/match.com/external/34b0e755717011545da1_661d3171cb4a02b791bd.js
+20210115233813,tracking,datalayer,html,,wayback_output/match.com/html/7d44ffacb6cf66900d53.html
+20210115233813,tracking,datalayer,inline,,wayback_output/match.com/inline/7d44ffacb6cf66900d53_001_b0e834d9474eba683ca1.js
+20210115233813,tracking,datalayer,inline,,wayback_output/match.com/inline/7d44ffacb6cf66900d53_002_339a427347fc75d0dea3.js
+20210115233813,tracking,datalayer,inline,,wayback_output/match.com/inline/7d44ffacb6cf66900d53_003_51f2541bea6473947c67.js
+20210115233813,tracking,datalayer,inline,,wayback_output/match.com/inline/7d44ffacb6cf66900d53_004_281214c4591020003818.js
+20210115233813,tracking,datalayer,external,https://cdn.cookielaw.org/scripttemplates/otSDKStub.js,wayback_output/match.com/external/7d44ffacb6cf66900d53_fbdc5f2b9eb3d68f0b8c.js
+20210115233813,tracking,datalayer,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/7d44ffacb6cf66900d53_d76635cfe861964d59d5.js
+20210115233813,tracking,datalayer,external,https://securecp.match.com/en-us/match/index/2840_200/script.js,wayback_output/match.com/external/7d44ffacb6cf66900d53_661d3171cb4a02b791bd.js
+20211215203402,tracking,datalayer,html,,wayback_output/match.com/html/beb44df65624ad280caf.html
+20211215203402,tracking,datalayer,inline,,wayback_output/match.com/inline/beb44df65624ad280caf_001_e9b9cd3d10f6099b320c.js
+20211215203402,tracking,datalayer,inline,,wayback_output/match.com/inline/beb44df65624ad280caf_002_339a427347fc75d0dea3.js
+20211215203402,tracking,datalayer,inline,,wayback_output/match.com/inline/beb44df65624ad280caf_003_51f2541bea6473947c67.js
+20211215203402,tracking,datalayer,inline,,wayback_output/match.com/inline/beb44df65624ad280caf_004_281214c4591020003818.js
+20211215203402,tracking,datalayer,external,https://cdn.cookielaw.org/scripttemplates/otSDKStub.js,wayback_output/match.com/external/beb44df65624ad280caf_fbdc5f2b9eb3d68f0b8c.js
+20211215203402,tracking,datalayer,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/beb44df65624ad280caf_d76635cfe861964d59d5.js
+20211215203402,tracking,datalayer,external,https://securecp.match.com/en-us/match/index/3617_200/script.js,wayback_output/match.com/external/beb44df65624ad280caf_9808b38832c94c58e413.js
+20220115193527,tracking,datalayer,html,,wayback_output/match.com/html/022428460da7d34e72ea.html
+20220115193527,tracking,datalayer,inline,,wayback_output/match.com/inline/022428460da7d34e72ea_001_e9b9cd3d10f6099b320c.js
+20220115193527,tracking,datalayer,inline,,wayback_output/match.com/inline/022428460da7d34e72ea_002_339a427347fc75d0dea3.js
+20220115193527,tracking,datalayer,inline,,wayback_output/match.com/inline/022428460da7d34e72ea_003_51f2541bea6473947c67.js
+20220115193527,tracking,datalayer,inline,,wayback_output/match.com/inline/022428460da7d34e72ea_004_281214c4591020003818.js
+20220115193527,tracking,datalayer,external,https://cdn.cookielaw.org/scripttemplates/otSDKStub.js,wayback_output/match.com/external/022428460da7d34e72ea_fbdc5f2b9eb3d68f0b8c.js
+20220115193527,tracking,datalayer,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/022428460da7d34e72ea_d76635cfe861964d59d5.js
+20220115193527,tracking,datalayer,external,https://securecp.match.com/en-us/match/index/3617_200/script.js,wayback_output/match.com/external/022428460da7d34e72ea_9808b38832c94c58e413.js
+20221215232546,tracking,datalayer,html,,wayback_output/match.com/html/4bd51a0bba866c33f227.html
+20221215232546,tracking,datalayer,inline,,wayback_output/match.com/inline/4bd51a0bba866c33f227_001_e9b9cd3d10f6099b320c.js
+20221215232546,tracking,datalayer,inline,,wayback_output/match.com/inline/4bd51a0bba866c33f227_002_339a427347fc75d0dea3.js
+20221215232546,tracking,datalayer,inline,,wayback_output/match.com/inline/4bd51a0bba866c33f227_003_51f2541bea6473947c67.js
+20221215232546,tracking,datalayer,inline,,wayback_output/match.com/inline/4bd51a0bba866c33f227_004_281214c4591020003818.js
+20221215232546,tracking,datalayer,external,https://cdn.cookielaw.org/scripttemplates/otSDKStub.js,wayback_output/match.com/external/4bd51a0bba866c33f227_fbdc5f2b9eb3d68f0b8c.js
+20221215232546,tracking,datalayer,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/4bd51a0bba866c33f227_d76635cfe861964d59d5.js
+20221215232546,tracking,datalayer,external,https://securecp.match.com/en-us/match/index/3617_200/script.js,wayback_output/match.com/external/4bd51a0bba866c33f227_9808b38832c94c58e413.js
+20230115204815,tracking,datalayer,html,,wayback_output/match.com/html/8e4f81d957751e7bc2de.html
+20230115204815,tracking,datalayer,inline,,wayback_output/match.com/inline/8e4f81d957751e7bc2de_001_e9b9cd3d10f6099b320c.js
+20230115204815,tracking,datalayer,inline,,wayback_output/match.com/inline/8e4f81d957751e7bc2de_002_339a427347fc75d0dea3.js
+20230115204815,tracking,datalayer,inline,,wayback_output/match.com/inline/8e4f81d957751e7bc2de_003_51f2541bea6473947c67.js
+20230115204815,tracking,datalayer,inline,,wayback_output/match.com/inline/8e4f81d957751e7bc2de_004_281214c4591020003818.js
+20230115204815,tracking,datalayer,external,https://cdn.cookielaw.org/scripttemplates/otSDKStub.js,wayback_output/match.com/external/8e4f81d957751e7bc2de_fbdc5f2b9eb3d68f0b8c.js
+20230115204815,tracking,datalayer,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/8e4f81d957751e7bc2de_d76635cfe861964d59d5.js
+20230115204815,tracking,datalayer,external,https://securecp.match.com/en-us/match/index/3617_200/script.js,wayback_output/match.com/external/8e4f81d957751e7bc2de_9808b38832c94c58e413.js
+20231216015358,tracking,datalayer,html,,wayback_output/match.com/html/9996509f76ee331762cf.html
+20231216015358,tracking,datalayer,inline,,wayback_output/match.com/inline/9996509f76ee331762cf_001_e9b9cd3d10f6099b320c.js
+20231216015358,tracking,datalayer,inline,,wayback_output/match.com/inline/9996509f76ee331762cf_002_339a427347fc75d0dea3.js
+20231216015358,tracking,datalayer,inline,,wayback_output/match.com/inline/9996509f76ee331762cf_003_51f2541bea6473947c67.js
+20231216015358,tracking,datalayer,inline,,wayback_output/match.com/inline/9996509f76ee331762cf_004_281214c4591020003818.js
+20231216015358,tracking,datalayer,external,https://cdn.cookielaw.org/scripttemplates/otSDKStub.js,wayback_output/match.com/external/9996509f76ee331762cf_fbdc5f2b9eb3d68f0b8c.js
+20231216015358,tracking,datalayer,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/9996509f76ee331762cf_d76635cfe861964d59d5.js
+20231216015358,tracking,datalayer,external,https://securecp.match.com/en-us/match/index/3935_200/script.js,wayback_output/match.com/external/9996509f76ee331762cf_679868800ad0999f61ee.js
+20240115235607,tracking,datalayer,html,,wayback_output/match.com/html/bcb78a8f560b74d7fb38.html
+20240115235607,tracking,datalayer,inline,,wayback_output/match.com/inline/bcb78a8f560b74d7fb38_001_e9b9cd3d10f6099b320c.js
+20240115235607,tracking,datalayer,inline,,wayback_output/match.com/inline/bcb78a8f560b74d7fb38_002_339a427347fc75d0dea3.js
+20240115235607,tracking,datalayer,inline,,wayback_output/match.com/inline/bcb78a8f560b74d7fb38_003_51f2541bea6473947c67.js
+20240115235607,tracking,datalayer,inline,,wayback_output/match.com/inline/bcb78a8f560b74d7fb38_004_281214c4591020003818.js
+20240115235607,tracking,datalayer,external,https://cdn.cookielaw.org/scripttemplates/otSDKStub.js,wayback_output/match.com/external/bcb78a8f560b74d7fb38_fbdc5f2b9eb3d68f0b8c.js
+20240115235607,tracking,datalayer,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/bcb78a8f560b74d7fb38_d76635cfe861964d59d5.js
+20240115235607,tracking,datalayer,external,https://securecp.match.com/en-us/match/index/3935_200/script.js,wayback_output/match.com/external/bcb78a8f560b74d7fb38_679868800ad0999f61ee.js
+20200115231435,tracking,document.cookie=,external,https://securecp.match.com/scripts/site/match-legacy.min.js?v=8.0.7313.22252,wayback_output/match.com/external/8a42188a2f4592c3373c_8f18cd7719720021c202.js
+20200115231435,tracking,document.cookie=,external,https://securecp.match.com/scripts/cp/core.js?v=8.0.7313.22252,wayback_output/match.com/external/8a42188a2f4592c3373c_07123688d4a054e00fca.js
+20200115231435,tracking,document.cookie=,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/8a42188a2f4592c3373c_d76635cfe861964d59d5.js
+20200115231435,tracking,document.cookie=,external,https://cdn.appdynamics.com/adrum/adrum-4.5.2.1326.js,wayback_output/match.com/external/8a42188a2f4592c3373c_b1e7298288f2d83b0c95.js
+20201215224558,tracking,document.cookie=,external,https://securecp.match.com/scripts/site/match-legacy.min.js?v=8.0.7646.20165,wayback_output/match.com/external/34b0e755717011545da1_fe89cbd6602a06aa14bd.js
+20201215224558,tracking,document.cookie=,external,https://securecp.match.com/scripts/cp/core.js?v=8.0.7646.20165,wayback_output/match.com/external/34b0e755717011545da1_8732b4891d8aed010f49.js
+20201215224558,tracking,document.cookie=,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/34b0e755717011545da1_d76635cfe861964d59d5.js
+20201215224558,tracking,document.cookie=,external,https://cdn.appdynamics.com/adrum/adrum-20.6.0.3177.js,wayback_output/match.com/external/34b0e755717011545da1_eeda9d70b56bc4d7ea4d.js
+20210115233813,tracking,document.cookie=,external,https://securecp.match.com/scripts/site/match-legacy.min.js?v=8.0.7683.26775,wayback_output/match.com/external/7d44ffacb6cf66900d53_407f91e33f845b31c792.js
+20210115233813,tracking,document.cookie=,external,https://securecp.match.com/scripts/cp/core.js?v=8.0.7683.26775,wayback_output/match.com/external/7d44ffacb6cf66900d53_141cb6fd0b0b9f8d5c7c.js
+20210115233813,tracking,document.cookie=,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/7d44ffacb6cf66900d53_d76635cfe861964d59d5.js
+20210115233813,tracking,document.cookie=,external,https://cdn.appdynamics.com/adrum/adrum-20.6.0.3177.js,wayback_output/match.com/external/7d44ffacb6cf66900d53_eeda9d70b56bc4d7ea4d.js
+20211215203402,tracking,document.cookie=,external,https://securecp.match.com/scripts/site/match-legacy.min.js?v=8.0.8011.34752,wayback_output/match.com/external/beb44df65624ad280caf_2a74a0489c2591bee7ec.js
+20211215203402,tracking,document.cookie=,external,https://securecp.match.com/scripts/cp/core.js?v=8.0.8011.34752,wayback_output/match.com/external/beb44df65624ad280caf_29838f1ef88c806d31d1.js
+20211215203402,tracking,document.cookie=,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/beb44df65624ad280caf_d76635cfe861964d59d5.js
+20211215203402,tracking,document.cookie=,external,https://cdn.appdynamics.com/adrum/adrum-20.6.0.3177.js,wayback_output/match.com/external/beb44df65624ad280caf_eeda9d70b56bc4d7ea4d.js
+20220115193527,tracking,document.cookie=,external,https://securecp.match.com/scripts/site/match-legacy.min.js?v=8.0.8045.21666,wayback_output/match.com/external/022428460da7d34e72ea_ddf2ff7be31226632c02.js
+20220115193527,tracking,document.cookie=,external,https://securecp.match.com/scripts/cp/core.js?v=8.0.8045.21666,wayback_output/match.com/external/022428460da7d34e72ea_6b2328c52a1bd90d30f9.js
+20220115193527,tracking,document.cookie=,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/022428460da7d34e72ea_d76635cfe861964d59d5.js
+20220115193527,tracking,document.cookie=,external,https://cdn.appdynamics.com/adrum/adrum-20.6.0.3177.js,wayback_output/match.com/external/022428460da7d34e72ea_eeda9d70b56bc4d7ea4d.js
+20221215232546,tracking,document.cookie=,external,https://securecp.match.com/scripts/site/match-legacy.min.js?v=8.0.8377.23805,wayback_output/match.com/external/4bd51a0bba866c33f227_bf14ede31e7af1246c21.js
+20221215232546,tracking,document.cookie=,external,https://securecp.match.com/scripts/cp/core.js?v=8.0.8377.23805,wayback_output/match.com/external/4bd51a0bba866c33f227_2ace3432cf6b44f69520.js
+20221215232546,tracking,document.cookie=,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/4bd51a0bba866c33f227_d76635cfe861964d59d5.js
+20221215232546,tracking,document.cookie=,external,https://cdn.appdynamics.com/adrum/adrum-20.6.0.3177.js,wayback_output/match.com/external/4bd51a0bba866c33f227_eeda9d70b56bc4d7ea4d.js
+20230115204815,tracking,document.cookie=,external,https://securecp.match.com/scripts/site/match-legacy.min.js?v=8.0.8410.22524,wayback_output/match.com/external/8e4f81d957751e7bc2de_4b2134b7cb844d403ede.js
+20230115204815,tracking,document.cookie=,external,https://securecp.match.com/scripts/cp/core.js?v=8.0.8410.22524,wayback_output/match.com/external/8e4f81d957751e7bc2de_dcd31999ef3c85702377.js
+20230115204815,tracking,document.cookie=,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/8e4f81d957751e7bc2de_d76635cfe861964d59d5.js
+20230115204815,tracking,document.cookie=,external,https://cdn.appdynamics.com/adrum/adrum-20.6.0.3177.js,wayback_output/match.com/external/8e4f81d957751e7bc2de_eeda9d70b56bc4d7ea4d.js
+20231216015358,tracking,document.cookie=,external,https://securecp.match.com/scripts/site/match-legacy.min.js?v=8.0.8711.4497,wayback_output/match.com/external/9996509f76ee331762cf_d39b580c012496e805f1.js
+20231216015358,tracking,document.cookie=,external,https://securecp.match.com/scripts/cp/core.js?v=8.0.8711.4497,wayback_output/match.com/external/9996509f76ee331762cf_cd224aa2e2fb919656ef.js
+20231216015358,tracking,document.cookie=,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/9996509f76ee331762cf_d76635cfe861964d59d5.js
+20231216015358,tracking,document.cookie=,external,https://cdn.appdynamics.com/adrum/adrum-20.6.0.3177.js,wayback_output/match.com/external/9996509f76ee331762cf_eeda9d70b56bc4d7ea4d.js
+20240115235607,tracking,document.cookie=,external,https://securecp.match.com/scripts/site/match-legacy.min.js?v=8.0.8770.16829,wayback_output/match.com/external/bcb78a8f560b74d7fb38_e24b4cb16669f757a924.js
+20240115235607,tracking,document.cookie=,external,https://securecp.match.com/scripts/cp/core.js?v=8.0.8770.16829,wayback_output/match.com/external/bcb78a8f560b74d7fb38_f34cabe24c68801ac757.js
+20240115235607,tracking,document.cookie=,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/bcb78a8f560b74d7fb38_d76635cfe861964d59d5.js
+20240115235607,tracking,document.cookie=,external,https://cdn.appdynamics.com/adrum/adrum-20.6.0.3177.js,wayback_output/match.com/external/bcb78a8f560b74d7fb38_eeda9d70b56bc4d7ea4d.js
+20241216020730,tracking,document.cookie=,external,https://match.com/reg/_next/static/chunks/2236-4ae384f36ce8c5c7.js,wayback_output/match.com/external/44aebbb6a9d5c564e7ce_5c9f9beb611b795e1007.js
+20250116010952,tracking,document.cookie=,external,https://www.match.com/reg/_next/static/chunks/2236-4ae384f36ce8c5c7.js,wayback_output/match.com/external/45aa94a442c3c72d0ac1_7f7238a761e369d7891b.js
+20200115231435,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/8a42188a2f4592c3373c_d76635cfe861964d59d5.js
+20201215224558,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/34b0e755717011545da1_d76635cfe861964d59d5.js
+20210115233813,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/7d44ffacb6cf66900d53_d76635cfe861964d59d5.js
+20221215232546,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/4bd51a0bba866c33f227_d76635cfe861964d59d5.js
+20230115204815,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/8e4f81d957751e7bc2de_d76635cfe861964d59d5.js
+20231216015358,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/9996509f76ee331762cf_d76635cfe861964d59d5.js
+20240115235607,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/bcb78a8f560b74d7fb38_d76635cfe861964d59d5.js
+20200115231435,tracking,google-analytics.com,html,,wayback_output/match.com/html/8a42188a2f4592c3373c.html
+20200115231435,tracking,google-analytics.com,inline,,wayback_output/match.com/inline/8a42188a2f4592c3373c_001_992bb471b3e9c756f308.js
+20200115231435,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/8a42188a2f4592c3373c_d76635cfe861964d59d5.js
+20201215224558,tracking,google-analytics.com,html,,wayback_output/match.com/html/34b0e755717011545da1.html
+20201215224558,tracking,google-analytics.com,inline,,wayback_output/match.com/inline/34b0e755717011545da1_002_339a427347fc75d0dea3.js
+20201215224558,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/34b0e755717011545da1_d76635cfe861964d59d5.js
+20210115233813,tracking,google-analytics.com,html,,wayback_output/match.com/html/7d44ffacb6cf66900d53.html
+20210115233813,tracking,google-analytics.com,inline,,wayback_output/match.com/inline/7d44ffacb6cf66900d53_002_339a427347fc75d0dea3.js
+20210115233813,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/7d44ffacb6cf66900d53_d76635cfe861964d59d5.js
+20211215203402,tracking,google-analytics.com,html,,wayback_output/match.com/html/beb44df65624ad280caf.html
+20211215203402,tracking,google-analytics.com,inline,,wayback_output/match.com/inline/beb44df65624ad280caf_002_339a427347fc75d0dea3.js
+20220115193527,tracking,google-analytics.com,html,,wayback_output/match.com/html/022428460da7d34e72ea.html
+20220115193527,tracking,google-analytics.com,inline,,wayback_output/match.com/inline/022428460da7d34e72ea_002_339a427347fc75d0dea3.js
+20221215232546,tracking,google-analytics.com,html,,wayback_output/match.com/html/4bd51a0bba866c33f227.html
+20221215232546,tracking,google-analytics.com,inline,,wayback_output/match.com/inline/4bd51a0bba866c33f227_002_339a427347fc75d0dea3.js
+20230115204815,tracking,google-analytics.com,html,,wayback_output/match.com/html/8e4f81d957751e7bc2de.html
+20230115204815,tracking,google-analytics.com,inline,,wayback_output/match.com/inline/8e4f81d957751e7bc2de_002_339a427347fc75d0dea3.js
+20231216015358,tracking,google-analytics.com,html,,wayback_output/match.com/html/9996509f76ee331762cf.html
+20231216015358,tracking,google-analytics.com,inline,,wayback_output/match.com/inline/9996509f76ee331762cf_002_339a427347fc75d0dea3.js
+20240115235607,tracking,google-analytics.com,html,,wayback_output/match.com/html/bcb78a8f560b74d7fb38.html
+20240115235607,tracking,google-analytics.com,inline,,wayback_output/match.com/inline/bcb78a8f560b74d7fb38_002_339a427347fc75d0dea3.js
+20200115231435,tracking,googletagmanager.com,html,,wayback_output/match.com/html/8a42188a2f4592c3373c.html
+20200115231435,tracking,googletagmanager.com,inline,,wayback_output/match.com/inline/8a42188a2f4592c3373c_001_992bb471b3e9c756f308.js
+20200115231435,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/8a42188a2f4592c3373c_d76635cfe861964d59d5.js
+20201215224558,tracking,googletagmanager.com,html,,wayback_output/match.com/html/34b0e755717011545da1.html
+20201215224558,tracking,googletagmanager.com,inline,,wayback_output/match.com/inline/34b0e755717011545da1_002_339a427347fc75d0dea3.js
+20201215224558,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/34b0e755717011545da1_d76635cfe861964d59d5.js
+20210115233813,tracking,googletagmanager.com,html,,wayback_output/match.com/html/7d44ffacb6cf66900d53.html
+20210115233813,tracking,googletagmanager.com,inline,,wayback_output/match.com/inline/7d44ffacb6cf66900d53_002_339a427347fc75d0dea3.js
+20210115233813,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/7d44ffacb6cf66900d53_d76635cfe861964d59d5.js
+20211215203402,tracking,googletagmanager.com,html,,wayback_output/match.com/html/beb44df65624ad280caf.html
+20211215203402,tracking,googletagmanager.com,inline,,wayback_output/match.com/inline/beb44df65624ad280caf_002_339a427347fc75d0dea3.js
+20211215203402,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/beb44df65624ad280caf_d76635cfe861964d59d5.js
+20220115193527,tracking,googletagmanager.com,html,,wayback_output/match.com/html/022428460da7d34e72ea.html
+20220115193527,tracking,googletagmanager.com,inline,,wayback_output/match.com/inline/022428460da7d34e72ea_002_339a427347fc75d0dea3.js
+20220115193527,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/022428460da7d34e72ea_d76635cfe861964d59d5.js
+20221215232546,tracking,googletagmanager.com,html,,wayback_output/match.com/html/4bd51a0bba866c33f227.html
+20221215232546,tracking,googletagmanager.com,inline,,wayback_output/match.com/inline/4bd51a0bba866c33f227_002_339a427347fc75d0dea3.js
+20221215232546,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/4bd51a0bba866c33f227_d76635cfe861964d59d5.js
+20230115204815,tracking,googletagmanager.com,html,,wayback_output/match.com/html/8e4f81d957751e7bc2de.html
+20230115204815,tracking,googletagmanager.com,inline,,wayback_output/match.com/inline/8e4f81d957751e7bc2de_002_339a427347fc75d0dea3.js
+20230115204815,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/8e4f81d957751e7bc2de_d76635cfe861964d59d5.js
+20231216015358,tracking,googletagmanager.com,html,,wayback_output/match.com/html/9996509f76ee331762cf.html
+20231216015358,tracking,googletagmanager.com,inline,,wayback_output/match.com/inline/9996509f76ee331762cf_002_339a427347fc75d0dea3.js
+20231216015358,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/9996509f76ee331762cf_d76635cfe861964d59d5.js
+20240115235607,tracking,googletagmanager.com,html,,wayback_output/match.com/html/bcb78a8f560b74d7fb38.html
+20240115235607,tracking,googletagmanager.com,inline,,wayback_output/match.com/inline/bcb78a8f560b74d7fb38_002_339a427347fc75d0dea3.js
+20240115235607,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtag/js?id=AW-1033440919,wayback_output/match.com/external/bcb78a8f560b74d7fb38_d76635cfe861964d59d5.js
+20200115231435,tracking,gtag(,html,,wayback_output/match.com/html/8a42188a2f4592c3373c.html
+20200115231435,tracking,gtag(,inline,,wayback_output/match.com/inline/8a42188a2f4592c3373c_002_6ac2160002ce418e1908.js
+20201215224558,tracking,gtag(,html,,wayback_output/match.com/html/34b0e755717011545da1.html
+20201215224558,tracking,gtag(,inline,,wayback_output/match.com/inline/34b0e755717011545da1_003_51f2541bea6473947c67.js
+20210115233813,tracking,gtag(,html,,wayback_output/match.com/html/7d44ffacb6cf66900d53.html
+20210115233813,tracking,gtag(,inline,,wayback_output/match.com/inline/7d44ffacb6cf66900d53_003_51f2541bea6473947c67.js
+20211215203402,tracking,gtag(,html,,wayback_output/match.com/html/beb44df65624ad280caf.html
+20211215203402,tracking,gtag(,inline,,wayback_output/match.com/inline/beb44df65624ad280caf_003_51f2541bea6473947c67.js
+20220115193527,tracking,gtag(,html,,wayback_output/match.com/html/022428460da7d34e72ea.html
+20220115193527,tracking,gtag(,inline,,wayback_output/match.com/inline/022428460da7d34e72ea_003_51f2541bea6473947c67.js
+20221215232546,tracking,gtag(,html,,wayback_output/match.com/html/4bd51a0bba866c33f227.html
+20221215232546,tracking,gtag(,inline,,wayback_output/match.com/inline/4bd51a0bba866c33f227_003_51f2541bea6473947c67.js
+20230115204815,tracking,gtag(,html,,wayback_output/match.com/html/8e4f81d957751e7bc2de.html
+20230115204815,tracking,gtag(,inline,,wayback_output/match.com/inline/8e4f81d957751e7bc2de_003_51f2541bea6473947c67.js
+20231216015358,tracking,gtag(,html,,wayback_output/match.com/html/9996509f76ee331762cf.html
+20231216015358,tracking,gtag(,inline,,wayback_output/match.com/inline/9996509f76ee331762cf_003_51f2541bea6473947c67.js
+20240115235607,tracking,gtag(,html,,wayback_output/match.com/html/bcb78a8f560b74d7fb38.html
+20240115235607,tracking,gtag(,inline,,wayback_output/match.com/inline/bcb78a8f560b74d7fb38_003_51f2541bea6473947c67.js

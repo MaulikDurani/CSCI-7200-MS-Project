@@ -1,0 +1,804 @@
+timestamp,category,signal,source,script_url,saved_file
+20160116011412,fingerprint_property,Browser language(s),external,http://cdn.optimizely.com/js/3338050995.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_cb964469066bd01fd12e.js
+20161216001017,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/js/3338050995.js,wayback_output/nytimes.com/external/a7978a7dd464ed44ecd3_3509d434c72183d8d0fa.js
+20170116002540,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/js/3338050995.js,wayback_output/nytimes.com/external/54e92f8edba9a8268ade_3509d434c72183d8d0fa.js
+20171216000001,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/698acda4e0732dc38e64_95a1fab641fcfd4244ff.js
+20180115234502,fingerprint_property,Browser language(s),external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/d81a1dbc7e9bb4d54264_95a1fab641fcfd4244ff.js
+20181216000043,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20211215234737,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20220115235839,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20221216000102,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20230116000033,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20231215235944,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20240116000339,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20241215235837,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20250115235845,fingerprint_property,Browser language(s),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20221216000102,fingerprint_property,Client Hints (UA platform/version),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20230116000033,fingerprint_property,Client Hints (UA platform/version),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20231215235944,fingerprint_property,Client Hints (UA platform/version),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20240116000339,fingerprint_property,Client Hints (UA platform/version),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20241215235837,fingerprint_property,Client Hints (UA platform/version),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20250115235845,fingerprint_property,Client Hints (UA platform/version),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20160116011412,fingerprint_property,Device pixel ratio,external,http://graphics8.nytimes.com/packages/js/multimedia/bundles/projects/2013/FadingSlideShow2.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_54b12bef28a020c54921.js
+20160116011412,fingerprint_property,Device pixel ratio,external,http://int.nyt.com/applications/portals/assets/portal/app-d37d526acc5f1ea70c6a0bee273416cc.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_a39d9a72a2c3cc66eb4b.js
+20180115234502,fingerprint_property,Device pixel ratio,external,https://static01.nyt.com/packages/js/multimedia/bundles/projects/2013/FadingSlideShow2.js,wayback_output/nytimes.com/external/d81a1dbc7e9bb4d54264_3c6f833eb63d8f8ee5ec.js
+20241215235837,fingerprint_property,Device pixel ratio,external,https://www.nytimes.com/vi-assets/static-assets/vendor-70116d46c67dc77184bd.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_3410092fd8acb09397b9.js
+20250115235845,fingerprint_property,Device pixel ratio,external,https://www.nytimes.com/vi-assets/static-assets/vendor-70116d46c67dc77184bd.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_3410092fd8acb09397b9.js
+20251216004015,fingerprint_property,Device pixel ratio,external,https://www.nytimes.com/vi-assets/static-assets/home-b3d47c8583f251c42c2f.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_5be5685c5aa463b70ee7.js
+20251216004015,fingerprint_property,Device pixel ratio,external,https://www.nytimes.com/vi-assets/static-assets/vendor-60aa372b026787b46c90.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_f9b7db60136b95c11ba9.js
+20251216004015,fingerprint_property,Device pixel ratio,external,https://static01.nyt.com/video-static/betamax/player-CARpfEQg.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_fc77152dd249e15c34eb.js
+20201216000228,fingerprint_property,Do-Not-Track flag,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_d4f5ccb59796ca0be5bf.js
+20210115235956,fingerprint_property,Do-Not-Track flag,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_d4f5ccb59796ca0be5bf.js
+20161216001017,fingerprint_property,Font Loading API probing,external,https://a1.nyt.com/assets/homepage/20161206-112313/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/a7978a7dd464ed44ecd3_49cd3bf781e93d5ecd21.js
+20170116002540,fingerprint_property,Font Loading API probing,external,https://a1.nyt.com/assets/homepage/20170113-145210/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/54e92f8edba9a8268ade_34b80aa0ebc637bf2d56.js
+20171216000001,fingerprint_property,Font Loading API probing,external,https://a1.nyt.com/assets/homepage/20171106-114620/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/698acda4e0732dc38e64_7efff89711cc8bc21ee2.js
+20180115234502,fingerprint_property,Font Loading API probing,external,https://a1.nyt.com/assets/homepage/20171218-150818/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/d81a1dbc7e9bb4d54264_5f95af3f0a99c1299c07.js
+20181216000043,fingerprint_property,Installed browser plugins,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,fingerprint_property,Installed browser plugins,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,fingerprint_property,Installed browser plugins,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,fingerprint_property,Installed browser plugins,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20161216001017,fingerprint_property,Keystroke-timing listener,html,,wayback_output/nytimes.com/html/a7978a7dd464ed44ecd3.html
+20161216001017,fingerprint_property,Keystroke-timing listener,inline,,wayback_output/nytimes.com/inline/a7978a7dd464ed44ecd3_009_23be166e3486d2f4e58c.js
+20170116002540,fingerprint_property,Keystroke-timing listener,html,,wayback_output/nytimes.com/html/54e92f8edba9a8268ade.html
+20170116002540,fingerprint_property,Keystroke-timing listener,inline,,wayback_output/nytimes.com/inline/54e92f8edba9a8268ade_011_23be166e3486d2f4e58c.js
+20180115234502,fingerprint_property,Keystroke-timing listener,html,,wayback_output/nytimes.com/html/d81a1dbc7e9bb4d54264.html
+20180115234502,fingerprint_property,Keystroke-timing listener,inline,,wayback_output/nytimes.com/inline/d81a1dbc7e9bb4d54264_014_ee4673469a5b4858444c.js
+20181216000043,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-8bd1ea131b55009dd01a.js,wayback_output/nytimes.com/external/62b360497617ee10aef3_5b13ff9318753ba2b0f8.js
+20190115234159,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-7e1f987a03cf88f70c0c.js,wayback_output/nytimes.com/external/bfd84b68de95a558248a_7dbd79b74d5e533d2ef7.js
+20191216000601,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-4e4972420a88dd7adf95.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_20389038dee6099b51d0.js
+20191216000601,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-d6c0cc73a4e43d5ea87c.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_43a00312a5625d18a350.js
+20200116000118,fingerprint_property,Keystroke-timing listener,external,https://static01.nyt.com/newsgraphics/2019/12/19/styln-blog-promo/7edaf25b58d06e2b96ca0dacfb3ffe434dcd9524/build.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_6931d2f780ad48cc079a.js
+20200116000118,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-4abd1591d16b56985cdd.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_b36cdad4017e245d5916.js
+20200116000118,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-c893eefb41588d2426a1.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_ed175379a8c53c044afd.js
+20201216000228,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-e70cacab35d6acceba82.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_a117d2b69d4b98f17f94.js
+20201216000228,fingerprint_property,Keystroke-timing listener,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_d4f5ccb59796ca0be5bf.js
+20201216000228,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-7a8aa5174d969c65448d.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_e4c708ba99dc6aedcfb7.js
+20210115235956,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-e3683428862985f232b5.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_818c3345d9cabe9d2cdd.js
+20210115235956,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-61d3584666f3df2ab0a0.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_9ddb883a0277d969bdf3.js
+20210115235956,fingerprint_property,Keystroke-timing listener,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_d4f5ccb59796ca0be5bf.js
+20211215234737,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-95ff2b148ce56cb3b99e.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_1a85c984ca1fd54b6ef6.js
+20211215234737,fingerprint_property,Keystroke-timing listener,external,https://static01.nyt.com/news-hybrid-assets/scripts/burst-aaebb0ba9e86a44c63a4.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_621ed285ac4a25e69eb9.js
+20211215234737,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-a7ef27ee3a4faa8a2335.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_b4ecc26a694012ae9f3e.js
+20220115235839,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-989803adec3d003f17d1.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_556dd7e2467b58818554.js
+20220115235839,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-e8d3b9ceff3b5de3d66a.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_6fc8246b1c8e60b82c8b.js
+20221216000102,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-daf321de54b962d726c8.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_407d3d64f109714c033b.js
+20221216000102,fingerprint_property,Keystroke-timing listener,external,https://static01.nytimes.com/storylines/pilot/burst-1f674efbb753e0d51051.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_7dec233af09bed14fb8c.js
+20221216000102,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-c7a226a5a40e008b8c19.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_a0156df407d974bc09eb.js
+20230116000033,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-c9fe71f5576131076377.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_37396e75223f3e560638.js
+20230116000033,fingerprint_property,Keystroke-timing listener,external,https://static01.nytimes.com/storylines/pilot/burst-74c86d6a90111f941dc7.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_ac834312e92df6f99b34.js
+20230116000033,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-42745d67e76b67447b48.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_bfe94892ce02de5f5e59.js
+20231215235944,fingerprint_property,Keystroke-timing listener,external,https://static01.nytimes.com/storylines/pilot/burst-04e9cfe1c9788a52e0f1.js,wayback_output/nytimes.com/external/40be7976c921825e2645_2ccbc131682d8f7bb838.js
+20231215235944,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-12501de8ff590c522b87.js,wayback_output/nytimes.com/external/40be7976c921825e2645_6cb98d000e141e31a741.js
+20231215235944,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-7041e17ad50d35ee70ac.js,wayback_output/nytimes.com/external/40be7976c921825e2645_708646bebeec1dd4ab16.js
+20240116000339,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-fccf2a6adab957b57fec.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_8f144b3cf56b3def8589.js
+20240116000339,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-4585a1b49f8e161872aa.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_b3db7c879bd5a9649e22.js
+20241215235837,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-f6885c61085e6ba59295.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_0f372aa9221cd8684efe.js
+20241215235837,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-302e780f306e8349138d.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_f614e947e3ff11933d9e.js
+20250115235845,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-6eb7d5911e2f50fec8ea.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_a5d8d676d7d694d76c19.js
+20250115235845,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/main-c61c6cb6d092cc3987d8.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_c806dfb08947fbfea3f8.js
+20251216004015,fingerprint_property,Keystroke-timing listener,external,https://www.nytimes.com/vi-assets/static-assets/home-b3d47c8583f251c42c2f.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_5be5685c5aa463b70ee7.js
+20170116002540,fingerprint_property,Mouse-movement listener,external,https://int.nyt.com/data/weekend_reads/weekendreads-20151221-v1.js,wayback_output/nytimes.com/external/54e92f8edba9a8268ade_6fa9ba6fffd251f8b36f.js
+20201216000228,fingerprint_property,Mouse-movement listener,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_d4f5ccb59796ca0be5bf.js
+20210115235956,fingerprint_property,Mouse-movement listener,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_d4f5ccb59796ca0be5bf.js
+20231215235944,fingerprint_property,Mouse-movement listener,external,https://www.nytimes.com/vi-assets/static-assets/home-7041e17ad50d35ee70ac.js,wayback_output/nytimes.com/external/40be7976c921825e2645_708646bebeec1dd4ab16.js
+20240116000339,fingerprint_property,Mouse-movement listener,external,https://www.nytimes.com/vi-assets/static-assets/home-fccf2a6adab957b57fec.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_8f144b3cf56b3def8589.js
+20241215235837,fingerprint_property,Mouse-movement listener,external,https://www.nytimes.com/vi-assets/static-assets/home-302e780f306e8349138d.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_f614e947e3ff11933d9e.js
+20250115235845,fingerprint_property,Mouse-movement listener,external,https://www.nytimes.com/vi-assets/static-assets/home-6eb7d5911e2f50fec8ea.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_a5d8d676d7d694d76c19.js
+20251216004015,fingerprint_property,Mouse-movement listener,external,https://www.nytimes.com/vi-assets/static-assets/home-b3d47c8583f251c42c2f.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_5be5685c5aa463b70ee7.js
+20160116011412,fingerprint_property,OS platform string,external,http://int.nyt.com/applications/portals/assets/portal/app-d37d526acc5f1ea70c6a0bee273416cc.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_a39d9a72a2c3cc66eb4b.js
+20160116011412,fingerprint_property,OS platform string,external,http://a1.nyt.com/assets/homepage/20160111-154931/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_d61d762842f998350228.js
+20161216001017,fingerprint_property,OS platform string,external,https://a1.nyt.com/assets/homepage/20161206-112313/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/a7978a7dd464ed44ecd3_49cd3bf781e93d5ecd21.js
+20170116002540,fingerprint_property,OS platform string,external,https://a1.nyt.com/assets/homepage/20170113-145210/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/54e92f8edba9a8268ade_34b80aa0ebc637bf2d56.js
+20171216000001,fingerprint_property,OS platform string,external,https://a1.nyt.com/assets/homepage/20171106-114620/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/698acda4e0732dc38e64_7efff89711cc8bc21ee2.js
+20180115234502,fingerprint_property,OS platform string,external,https://a1.nyt.com/assets/homepage/20171218-150818/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/d81a1dbc7e9bb4d54264_5f95af3f0a99c1299c07.js
+20211215234737,fingerprint_property,OS platform string,external,https://static01.nyt.com/news-hybrid-assets/scripts/burst-aaebb0ba9e86a44c63a4.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_621ed285ac4a25e69eb9.js
+20221216000102,fingerprint_property,OS platform string,external,https://static01.nytimes.com/storylines/pilot/burst-1f674efbb753e0d51051.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_7dec233af09bed14fb8c.js
+20230116000033,fingerprint_property,OS platform string,external,https://static01.nytimes.com/storylines/pilot/burst-74c86d6a90111f941dc7.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_ac834312e92df6f99b34.js
+20230116000033,fingerprint_property,OS platform string,external,https://static01.nytimes.com/newsgraphics/c2f6d1a130c527441ef7bf808bced151ab8ad53a/static/js/styln-carousel.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_ccac63faf1d2af0b56f4.js
+20230116000033,fingerprint_property,OS platform string,external,https://static01.nytimes.com/newsgraphics/b237fa06d39c0be30c2b0ce4de6e024a03943649/static/js/styln-carousel.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_f73f9f3c814f3a6aa646.js
+20231215235944,fingerprint_property,OS platform string,external,https://static01.nytimes.com/storylines/pilot/burst-04e9cfe1c9788a52e0f1.js,wayback_output/nytimes.com/external/40be7976c921825e2645_2ccbc131682d8f7bb838.js
+20231215235944,fingerprint_property,OS platform string,external,https://www.nytimes.com/vi-assets/static-assets/home-7041e17ad50d35ee70ac.js,wayback_output/nytimes.com/external/40be7976c921825e2645_708646bebeec1dd4ab16.js
+20240116000339,fingerprint_property,OS platform string,external,https://www.nytimes.com/vi-assets/static-assets/home-fccf2a6adab957b57fec.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_8f144b3cf56b3def8589.js
+20251216004015,fingerprint_property,OS platform string,external,https://www.nytimes.com/vi-assets/static-assets/home-b3d47c8583f251c42c2f.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_5be5685c5aa463b70ee7.js
+20181216000043,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20181216000043,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/main-8bd1ea131b55009dd01a.js,wayback_output/nytimes.com/external/62b360497617ee10aef3_5b13ff9318753ba2b0f8.js
+20190115234159,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20190115234159,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/main-7e1f987a03cf88f70c0c.js,wayback_output/nytimes.com/external/bfd84b68de95a558248a_7dbd79b74d5e533d2ef7.js
+20191216000601,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/bd121d06c8782671894f.html
+20191216000601,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/bd121d06c8782671894f_004_4546d2f090731adb6bf0.js
+20191216000601,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-4e4972420a88dd7adf95.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_20389038dee6099b51d0.js
+20191216000601,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20191216000601,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/main-d6c0cc73a4e43d5ea87c.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_43a00312a5625d18a350.js
+20200116000118,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/b0756cce884dea21028d.html
+20200116000118,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/b0756cce884dea21028d_004_4546d2f090731adb6bf0.js
+20200116000118,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20200116000118,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-4abd1591d16b56985cdd.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_b36cdad4017e245d5916.js
+20200116000118,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/main-c893eefb41588d2426a1.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_ed175379a8c53c044afd.js
+20201216000228,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/cb42ba85bfcfe0577d88.html
+20201216000228,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/cb42ba85bfcfe0577d88_009_600a19c439fac202b469.js
+20201216000228,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-e70cacab35d6acceba82.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_a117d2b69d4b98f17f94.js
+20210115235956,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/95a78053fce56512ad40.html
+20210115235956,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_009_600a19c439fac202b469.js
+20210115235956,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-e3683428862985f232b5.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_818c3345d9cabe9d2cdd.js
+20211215234737,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/04cf5da4eafad516893c.html
+20211215234737,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/04cf5da4eafad516893c_009_600a19c439fac202b469.js
+20211215234737,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-95ff2b148ce56cb3b99e.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_1a85c984ca1fd54b6ef6.js
+20211215234737,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20220115235839,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/4b62be4655e14f57c917.html
+20220115235839,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/4b62be4655e14f57c917_006_f94245fa77cf840f462f.js
+20220115235839,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20220115235839,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-e8d3b9ceff3b5de3d66a.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_6fc8246b1c8e60b82c8b.js
+20221216000102,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/09bce8fbfcf9afaf3384.html
+20221216000102,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/09bce8fbfcf9afaf3384_006_977792a25c05d2f6cdbb.js
+20221216000102,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20221216000102,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-c7a226a5a40e008b8c19.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_a0156df407d974bc09eb.js
+20230116000033,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/6da9c077326f91285d99.html
+20230116000033,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/6da9c077326f91285d99_006_977792a25c05d2f6cdbb.js
+20230116000033,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20230116000033,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-42745d67e76b67447b48.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_bfe94892ce02de5f5e59.js
+20231215235944,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/40be7976c921825e2645.html
+20231215235944,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/40be7976c921825e2645_008_977792a25c05d2f6cdbb.js
+20231215235944,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20231215235944,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-7041e17ad50d35ee70ac.js,wayback_output/nytimes.com/external/40be7976c921825e2645_708646bebeec1dd4ab16.js
+20240116000339,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/c82e7afa9f9734ccbda8.html
+20240116000339,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/c82e7afa9f9734ccbda8_008_977792a25c05d2f6cdbb.js
+20240116000339,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20240116000339,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-fccf2a6adab957b57fec.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_8f144b3cf56b3def8589.js
+20241215235837,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/df22dfa11b965dc93ce9.html
+20241215235837,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_008_6d51a99dab3b0359e0d7.js
+20241215235837,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20241215235837,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-302e780f306e8349138d.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_f614e947e3ff11933d9e.js
+20250115235845,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/793a23cb1e0df6ab4eaf.html
+20250115235845,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_008_6d51a99dab3b0359e0d7.js
+20250115235845,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20250115235845,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-6eb7d5911e2f50fec8ea.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_a5d8d676d7d694d76c19.js
+20251216004015,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),html,,wayback_output/nytimes.com/html/96c79c153fa5c845bc81.html
+20251216004015,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_009_6d51a99dab3b0359e0d7.js
+20251216004015,fingerprint_property,Private-browsing storage probe (legacy FileSystem API),external,https://www.nytimes.com/vi-assets/static-assets/home-b3d47c8583f251c42c2f.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_5be5685c5aa463b70ee7.js
+20181216000043,fingerprint_property,Screen color depth,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,fingerprint_property,Screen color depth,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,fingerprint_property,Screen color depth,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,fingerprint_property,Screen color depth,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20160116011412,fingerprint_property,Screen resolution,external,http://int.nyt.com/applications/portals/assets/portal/app-d37d526acc5f1ea70c6a0bee273416cc.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_a39d9a72a2c3cc66eb4b.js
+20171216000001,fingerprint_property,Screen resolution,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/698acda4e0732dc38e64_95a1fab641fcfd4244ff.js
+20180115234502,fingerprint_property,Screen resolution,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/d81a1dbc7e9bb4d54264_95a1fab641fcfd4244ff.js
+20181216000043,fingerprint_property,Screen resolution,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,fingerprint_property,Screen resolution,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,fingerprint_property,Screen resolution,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,fingerprint_property,Screen resolution,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20201216000228,fingerprint_property,Screen resolution,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_d4f5ccb59796ca0be5bf.js
+20210115235956,fingerprint_property,Screen resolution,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_d4f5ccb59796ca0be5bf.js
+20241215235837,fingerprint_property,Screen resolution,html,,wayback_output/nytimes.com/html/df22dfa11b965dc93ce9.html
+20241215235837,fingerprint_property,Screen resolution,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_010_c880333bcc3db01f483b.js
+20241215235837,fingerprint_property,Screen resolution,external,https://www.nytimes.com/vi-assets/static-assets/home-302e780f306e8349138d.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_f614e947e3ff11933d9e.js
+20250115235845,fingerprint_property,Screen resolution,html,,wayback_output/nytimes.com/html/793a23cb1e0df6ab4eaf.html
+20250115235845,fingerprint_property,Screen resolution,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_010_94b211699587d4d6fe35.js
+20250115235845,fingerprint_property,Screen resolution,external,https://www.nytimes.com/vi-assets/static-assets/home-6eb7d5911e2f50fec8ea.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_a5d8d676d7d694d76c19.js
+20251216004015,fingerprint_property,Screen resolution,html,,wayback_output/nytimes.com/html/96c79c153fa5c845bc81.html
+20251216004015,fingerprint_property,Screen resolution,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_011_d5f6a50aedef8188b009.js
+20251216004015,fingerprint_property,Screen resolution,external,https://www.nytimes.com/vi-assets/static-assets/home-b3d47c8583f251c42c2f.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_5be5685c5aa463b70ee7.js
+20191216000601,fingerprint_property,Storage quota estimate,external,https://www.nytimes.com/vi-assets/static-assets/main-d6c0cc73a4e43d5ea87c.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_43a00312a5625d18a350.js
+20200116000118,fingerprint_property,Storage quota estimate,external,https://www.nytimes.com/vi-assets/static-assets/main-c893eefb41588d2426a1.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_ed175379a8c53c044afd.js
+20181216000043,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/vendor-bac2be58dfc1d401d767.js,wayback_output/nytimes.com/external/62b360497617ee10aef3_976df79cea567faed206.js
+20190115234159,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/vendor-96777a44bfc86e1601e7.js,wayback_output/nytimes.com/external/bfd84b68de95a558248a_c3e9155b62ecfe17fbd1.js
+20191216000601,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/vendor-090df2d83c7de7eef249.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_afc356da11790c4c75a7.js
+20200116000118,fingerprint_property,Timezone (Intl API),external,https://static01.nyt.com/newsgraphics/2019/12/19/styln-blog-promo/7edaf25b58d06e2b96ca0dacfb3ffe434dcd9524/build.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_6931d2f780ad48cc079a.js
+20200116000118,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/vendor-8945e64ed8440f22dd92.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_c9ba07929f76951f9a5a.js
+20201216000228,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/vendor-7fed6b1b3fe78f5b08b4.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_be4d92507939cbe8fac1.js
+20201216000228,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/main-7a8aa5174d969c65448d.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_e4c708ba99dc6aedcfb7.js
+20210115235956,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/vendor-2a958191d0330acb04c2.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_0e17136557af6b7500e6.js
+20210115235956,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/main-61d3584666f3df2ab0a0.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_9ddb883a0277d969bdf3.js
+20211215234737,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/main-a7ef27ee3a4faa8a2335.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_b4ecc26a694012ae9f3e.js
+20211215234737,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/vendor-8773c5d4e22e0ef62be0.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_e0961e5cae2f200587f1.js
+20220115235839,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/main-989803adec3d003f17d1.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_556dd7e2467b58818554.js
+20220115235839,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/vendor-ca083c30d88fb62f3711.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_c758c30fe452fb5dfafe.js
+20221216000102,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/main-daf321de54b962d726c8.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_407d3d64f109714c033b.js
+20230116000033,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/main-c9fe71f5576131076377.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_37396e75223f3e560638.js
+20231215235944,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/main-12501de8ff590c522b87.js,wayback_output/nytimes.com/external/40be7976c921825e2645_6cb98d000e141e31a741.js
+20240116000339,fingerprint_property,Timezone (Intl API),external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20240116000339,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/main-4585a1b49f8e161872aa.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_b3db7c879bd5a9649e22.js
+20241215235837,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/main-f6885c61085e6ba59295.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_0f372aa9221cd8684efe.js
+20250115235845,fingerprint_property,Timezone (Intl API),external,https://www.nytimes.com/vi-assets/static-assets/main-c61c6cb6d092cc3987d8.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_c806dfb08947fbfea3f8.js
+20251216004015,fingerprint_property,Touch points supported,external,https://www.nytimes.com/vi-assets/static-assets/home-b3d47c8583f251c42c2f.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_5be5685c5aa463b70ee7.js
+20161216001017,fingerprint_property,Touch/scroll listener,external,https://a1.nyt.com/assets/homepage/20161206-112313/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/a7978a7dd464ed44ecd3_49cd3bf781e93d5ecd21.js
+20170116002540,fingerprint_property,Touch/scroll listener,external,https://a1.nyt.com/assets/homepage/20170113-145210/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/54e92f8edba9a8268ade_34b80aa0ebc637bf2d56.js
+20171216000001,fingerprint_property,Touch/scroll listener,external,https://a1.nyt.com/assets/homepage/20171106-114620/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/698acda4e0732dc38e64_7efff89711cc8bc21ee2.js
+20180115234502,fingerprint_property,Touch/scroll listener,external,https://a1.nyt.com/assets/homepage/20171218-150818/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/d81a1dbc7e9bb4d54264_5f95af3f0a99c1299c07.js
+20181216000043,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-8bd1ea131b55009dd01a.js,wayback_output/nytimes.com/external/62b360497617ee10aef3_5b13ff9318753ba2b0f8.js
+20190115234159,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-7e1f987a03cf88f70c0c.js,wayback_output/nytimes.com/external/bfd84b68de95a558248a_7dbd79b74d5e533d2ef7.js
+20191216000601,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-4e4972420a88dd7adf95.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_20389038dee6099b51d0.js
+20191216000601,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-d6c0cc73a4e43d5ea87c.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_43a00312a5625d18a350.js
+20191216000601,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/adslot-c150cae61ef2924c58b3.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_c6445312fcd76cbda5e7.js
+20200116000118,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-4abd1591d16b56985cdd.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_b36cdad4017e245d5916.js
+20200116000118,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/adslot-0139230d3491d6c6050c.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_ce32d0bd9dc1f50037fb.js
+20200116000118,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-c893eefb41588d2426a1.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_ed175379a8c53c044afd.js
+20201216000228,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-e70cacab35d6acceba82.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_a117d2b69d4b98f17f94.js
+20201216000228,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/adslot-59486093f58a509b41ea.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_a7fad980172486409904.js
+20201216000228,fingerprint_property,Touch/scroll listener,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_d4f5ccb59796ca0be5bf.js
+20201216000228,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-7a8aa5174d969c65448d.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_e4c708ba99dc6aedcfb7.js
+20210115235956,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-e3683428862985f232b5.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_818c3345d9cabe9d2cdd.js
+20210115235956,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-61d3584666f3df2ab0a0.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_9ddb883a0277d969bdf3.js
+20210115235956,fingerprint_property,Touch/scroll listener,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_d4f5ccb59796ca0be5bf.js
+20210115235956,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/adslot-edc1e0f22d6ecde750d3.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_d81b1d6a321119260d81.js
+20211215234737,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-95ff2b148ce56cb3b99e.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_1a85c984ca1fd54b6ef6.js
+20211215234737,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-a7ef27ee3a4faa8a2335.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_b4ecc26a694012ae9f3e.js
+20220115235839,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-989803adec3d003f17d1.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_556dd7e2467b58818554.js
+20220115235839,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-e8d3b9ceff3b5de3d66a.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_6fc8246b1c8e60b82c8b.js
+20221216000102,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-daf321de54b962d726c8.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_407d3d64f109714c033b.js
+20221216000102,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-c7a226a5a40e008b8c19.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_a0156df407d974bc09eb.js
+20230116000033,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-c9fe71f5576131076377.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_37396e75223f3e560638.js
+20230116000033,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-42745d67e76b67447b48.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_bfe94892ce02de5f5e59.js
+20231215235944,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-12501de8ff590c522b87.js,wayback_output/nytimes.com/external/40be7976c921825e2645_6cb98d000e141e31a741.js
+20231215235944,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-7041e17ad50d35ee70ac.js,wayback_output/nytimes.com/external/40be7976c921825e2645_708646bebeec1dd4ab16.js
+20240116000339,fingerprint_property,Touch/scroll listener,external,https://static01.nytimes.com/newsgraphics/storylines/styln-hp-reporteranalysis/9e769cc4da6a22c7fb5df715b14dae31c76dee2f/LiveHPPromo.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_195da6291c9c4ab06384.js
+20240116000339,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-fccf2a6adab957b57fec.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_8f144b3cf56b3def8589.js
+20240116000339,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-4585a1b49f8e161872aa.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_b3db7c879bd5a9649e22.js
+20241215235837,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-f6885c61085e6ba59295.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_0f372aa9221cd8684efe.js
+20241215235837,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-302e780f306e8349138d.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_f614e947e3ff11933d9e.js
+20250115235845,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-6eb7d5911e2f50fec8ea.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_a5d8d676d7d694d76c19.js
+20250115235845,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/main-c61c6cb6d092cc3987d8.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_c806dfb08947fbfea3f8.js
+20251216004015,fingerprint_property,Touch/scroll listener,external,https://www.nytimes.com/vi-assets/static-assets/home-b3d47c8583f251c42c2f.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_5be5685c5aa463b70ee7.js
+20191216000601,fingerprinting_vendor,DataDome,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,fingerprinting_vendor,DataDome,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20160116011412,tracking,_gaq,external,http://cdn.optimizely.com/js/3338050995.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_cb964469066bd01fd12e.js
+20161216001017,tracking,_gaq,html,,wayback_output/nytimes.com/html/a7978a7dd464ed44ecd3.html
+20161216001017,tracking,_gaq,inline,,wayback_output/nytimes.com/inline/a7978a7dd464ed44ecd3_010_b0cd0b24bad227d9cef1.js
+20170116002540,tracking,_gaq,html,,wayback_output/nytimes.com/html/54e92f8edba9a8268ade.html
+20170116002540,tracking,_gaq,inline,,wayback_output/nytimes.com/inline/54e92f8edba9a8268ade_008_8d459129aaa65335b252.js
+20171216000001,tracking,_gaq,html,,wayback_output/nytimes.com/html/698acda4e0732dc38e64.html
+20171216000001,tracking,_gaq,inline,,wayback_output/nytimes.com/inline/698acda4e0732dc38e64_009_3006cfa849530ec47326.js
+20171216000001,tracking,_gaq,inline,,wayback_output/nytimes.com/inline/698acda4e0732dc38e64_014_8d459129aaa65335b252.js
+20171216000001,tracking,_gaq,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/698acda4e0732dc38e64_95a1fab641fcfd4244ff.js
+20180115234502,tracking,_gaq,html,,wayback_output/nytimes.com/html/d81a1dbc7e9bb4d54264.html
+20180115234502,tracking,_gaq,inline,,wayback_output/nytimes.com/inline/d81a1dbc7e9bb4d54264_010_8d459129aaa65335b252.js
+20180115234502,tracking,_gaq,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/d81a1dbc7e9bb4d54264_95a1fab641fcfd4244ff.js
+20160116011412,tracking,chartbeat,html,,wayback_output/nytimes.com/html/9e3aaaab2cc8f3bd4e1c.html
+20160116011412,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/9e3aaaab2cc8f3bd4e1c_003_b506d7fc9ad3dfcfceef.js
+20160116011412,tracking,chartbeat,external,http://cdn.optimizely.com/js/3338050995.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_cb964469066bd01fd12e.js
+20181216000043,tracking,chartbeat,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,tracking,chartbeat,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,tracking,chartbeat,html,,wayback_output/nytimes.com/html/bd121d06c8782671894f.html
+20191216000601,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/bd121d06c8782671894f_008_61a90e4ba91986a634b6.js
+20191216000601,tracking,chartbeat,external,https://www.nytimes.com/vi-assets/static-assets/home-4e4972420a88dd7adf95.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_20389038dee6099b51d0.js
+20191216000601,tracking,chartbeat,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,tracking,chartbeat,html,,wayback_output/nytimes.com/html/b0756cce884dea21028d.html
+20200116000118,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/b0756cce884dea21028d_009_d8d622df07080918aced.js
+20200116000118,tracking,chartbeat,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20200116000118,tracking,chartbeat,external,https://www.nytimes.com/vi-assets/static-assets/home-4abd1591d16b56985cdd.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_b36cdad4017e245d5916.js
+20201216000228,tracking,chartbeat,html,,wayback_output/nytimes.com/html/cb42ba85bfcfe0577d88.html
+20201216000228,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/cb42ba85bfcfe0577d88_025_ef5b29013311550786d0.js
+20201216000228,tracking,chartbeat,external,https://www.nytimes.com/vi-assets/static-assets/home-e70cacab35d6acceba82.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_a117d2b69d4b98f17f94.js
+20201216000228,tracking,chartbeat,external,https://www.nytimes.com/vi-assets/static-assets/main-7a8aa5174d969c65448d.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_e4c708ba99dc6aedcfb7.js
+20210115235956,tracking,chartbeat,html,,wayback_output/nytimes.com/html/95a78053fce56512ad40.html
+20210115235956,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_002_185983ebfa150db7e026.js
+20210115235956,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_022_c52654e9f6b08636abac.js
+20210115235956,tracking,chartbeat,external,https://www.nytimes.com/vi-assets/static-assets/home-e3683428862985f232b5.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_818c3345d9cabe9d2cdd.js
+20210115235956,tracking,chartbeat,external,https://www.nytimes.com/vi-assets/static-assets/main-61d3584666f3df2ab0a0.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_9ddb883a0277d969bdf3.js
+20211215234737,tracking,chartbeat,html,,wayback_output/nytimes.com/html/04cf5da4eafad516893c.html
+20211215234737,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/04cf5da4eafad516893c_003_4dc987907d7d15048b54.js
+20211215234737,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/04cf5da4eafad516893c_004_37a55a8a42b57edb1ca7.js
+20211215234737,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/04cf5da4eafad516893c_021_8b0b0b94e883a0f07f74.js
+20211215234737,tracking,chartbeat,external,https://www.nytimes.com/vi-assets/static-assets/home-95ff2b148ce56cb3b99e.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_1a85c984ca1fd54b6ef6.js
+20211215234737,tracking,chartbeat,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20220115235839,tracking,chartbeat,html,,wayback_output/nytimes.com/html/4b62be4655e14f57c917.html
+20220115235839,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/4b62be4655e14f57c917_003_64129bb0a63c47b0cb05.js
+20220115235839,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/4b62be4655e14f57c917_004_675e5072e60ab76c7d60.js
+20220115235839,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/4b62be4655e14f57c917_017_d6fa58131b9ee2a25236.js
+20220115235839,tracking,chartbeat,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20220115235839,tracking,chartbeat,external,https://www.nytimes.com/vi-assets/static-assets/home-e8d3b9ceff3b5de3d66a.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_6fc8246b1c8e60b82c8b.js
+20221216000102,tracking,chartbeat,html,,wayback_output/nytimes.com/html/09bce8fbfcf9afaf3384.html
+20221216000102,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/09bce8fbfcf9afaf3384_003_ab777ff0fca8b4248362.js
+20221216000102,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/09bce8fbfcf9afaf3384_004_92ac55e3878bfd5a61a4.js
+20221216000102,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/09bce8fbfcf9afaf3384_024_2a8f99954c22da92681a.js
+20221216000102,tracking,chartbeat,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20230116000033,tracking,chartbeat,html,,wayback_output/nytimes.com/html/6da9c077326f91285d99.html
+20230116000033,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/6da9c077326f91285d99_003_de37b4c7a344bb465253.js
+20230116000033,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/6da9c077326f91285d99_004_47daa7e7b5304de3d7d2.js
+20230116000033,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/6da9c077326f91285d99_025_e6b3aa9d0815185b6729.js
+20230116000033,tracking,chartbeat,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20230116000033,tracking,chartbeat,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_98ffe427158a1b977c8d.js
+20231215235944,tracking,chartbeat,html,,wayback_output/nytimes.com/html/40be7976c921825e2645.html
+20231215235944,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/40be7976c921825e2645_003_32e0ca77ba53242bb7ab.js
+20231215235944,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/40be7976c921825e2645_006_ed7f665bdbdd87ff5788.js
+20231215235944,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/40be7976c921825e2645_017_548cbd15edd118ed1334.js
+20231215235944,tracking,chartbeat,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20240116000339,tracking,chartbeat,html,,wayback_output/nytimes.com/html/c82e7afa9f9734ccbda8.html
+20240116000339,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/c82e7afa9f9734ccbda8_003_92d218641dbb02a421fe.js
+20240116000339,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/c82e7afa9f9734ccbda8_006_175e118703db8a1fe887.js
+20240116000339,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/c82e7afa9f9734ccbda8_026_a929f0a4fc50cad9e9e7.js
+20240116000339,tracking,chartbeat,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20241215235837,tracking,chartbeat,html,,wayback_output/nytimes.com/html/df22dfa11b965dc93ce9.html
+20241215235837,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_003_0d259ff0e472c8a68fcb.js
+20241215235837,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_006_33c5ed70f24635f38718.js
+20241215235837,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_010_c880333bcc3db01f483b.js
+20241215235837,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_017_0f1ae2769f2edc40ddf1.js
+20241215235837,tracking,chartbeat,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20250115235845,tracking,chartbeat,html,,wayback_output/nytimes.com/html/793a23cb1e0df6ab4eaf.html
+20250115235845,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_003_bf56957870e7379de0eb.js
+20250115235845,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_006_d6698ef0248e514a34f7.js
+20250115235845,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_010_94b211699587d4d6fe35.js
+20250115235845,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_021_afb70efd09f38bf00dc1.js
+20250115235845,tracking,chartbeat,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20251216004015,tracking,chartbeat,html,,wayback_output/nytimes.com/html/96c79c153fa5c845bc81.html
+20251216004015,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_003_93c72264e0171d284867.js
+20251216004015,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_007_10238869fef3c6096d4d.js
+20251216004015,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_011_d5f6a50aedef8188b009.js
+20251216004015,tracking,chartbeat,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_027_8a6eb803c858fde34cbb.js
+20160116011412,tracking,comscore,external,http://cdn.optimizely.com/js/3338050995.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_cb964469066bd01fd12e.js
+20181216000043,tracking,comscore,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,tracking,comscore,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,tracking,comscore,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,tracking,comscore,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20201216000228,tracking,comscore,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_d4f5ccb59796ca0be5bf.js
+20210115235956,tracking,comscore,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_d4f5ccb59796ca0be5bf.js
+20211215234737,tracking,comscore,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20220115235839,tracking,comscore,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20221216000102,tracking,comscore,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20230116000033,tracking,comscore,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20231215235944,tracking,comscore,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20240116000339,tracking,comscore,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20241215235837,tracking,comscore,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20250115235845,tracking,comscore,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20241215235837,tracking,criteo,html,,wayback_output/nytimes.com/html/df22dfa11b965dc93ce9.html
+20241215235837,tracking,criteo,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_006_33c5ed70f24635f38718.js
+20241215235837,tracking,criteo,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_010_c880333bcc3db01f483b.js
+20241215235837,tracking,criteo,external,https://www.nytimes.com/vi-assets/static-assets/home-302e780f306e8349138d.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_f614e947e3ff11933d9e.js
+20250115235845,tracking,criteo,html,,wayback_output/nytimes.com/html/793a23cb1e0df6ab4eaf.html
+20250115235845,tracking,criteo,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_006_d6698ef0248e514a34f7.js
+20250115235845,tracking,criteo,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_010_94b211699587d4d6fe35.js
+20250115235845,tracking,criteo,external,https://www.nytimes.com/vi-assets/static-assets/home-6eb7d5911e2f50fec8ea.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_a5d8d676d7d694d76c19.js
+20251216004015,tracking,criteo,html,,wayback_output/nytimes.com/html/96c79c153fa5c845bc81.html
+20251216004015,tracking,criteo,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_011_d5f6a50aedef8188b009.js
+20181216000043,tracking,datalayer,html,,wayback_output/nytimes.com/html/62b360497617ee10aef3.html
+20181216000043,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/62b360497617ee10aef3_018_cdf9db45ce0a92979ad0.js
+20181216000043,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/62b360497617ee10aef3_019_880fca98b4044b302c35.js
+20181216000043,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/62b360497617ee10aef3_022_fc9186878153a2710aed.js
+20181216000043,tracking,datalayer,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20181216000043,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-8bd1ea131b55009dd01a.js,wayback_output/nytimes.com/external/62b360497617ee10aef3_5b13ff9318753ba2b0f8.js
+20181216000043,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/vendor-bac2be58dfc1d401d767.js,wayback_output/nytimes.com/external/62b360497617ee10aef3_976df79cea567faed206.js
+20190115234159,tracking,datalayer,html,,wayback_output/nytimes.com/html/bfd84b68de95a558248a.html
+20190115234159,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/bfd84b68de95a558248a_014_6bc306340767aa2a3ae9.js
+20190115234159,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/bfd84b68de95a558248a_015_51ca1273d65eaf4962be.js
+20190115234159,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/bfd84b68de95a558248a_018_fc9186878153a2710aed.js
+20190115234159,tracking,datalayer,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20190115234159,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-7e1f987a03cf88f70c0c.js,wayback_output/nytimes.com/external/bfd84b68de95a558248a_7dbd79b74d5e533d2ef7.js
+20190115234159,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/vendor-96777a44bfc86e1601e7.js,wayback_output/nytimes.com/external/bfd84b68de95a558248a_c3e9155b62ecfe17fbd1.js
+20191216000601,tracking,datalayer,html,,wayback_output/nytimes.com/html/bd121d06c8782671894f.html
+20191216000601,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/bd121d06c8782671894f_000_e558d23f94a543950a22.js
+20191216000601,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/bd121d06c8782671894f_007_38bf3cd652e4a94300b9.js
+20191216000601,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/bd121d06c8782671894f_011_338f6d2bdc9c5a6add39.js
+20191216000601,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/home-4e4972420a88dd7adf95.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_20389038dee6099b51d0.js
+20191216000601,tracking,datalayer,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20191216000601,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-d6c0cc73a4e43d5ea87c.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_43a00312a5625d18a350.js
+20191216000601,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/vendor-090df2d83c7de7eef249.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_afc356da11790c4c75a7.js
+20200116000118,tracking,datalayer,html,,wayback_output/nytimes.com/html/b0756cce884dea21028d.html
+20200116000118,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/b0756cce884dea21028d_000_62e1704fd68d627106fa.js
+20200116000118,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/b0756cce884dea21028d_007_38bf3cd652e4a94300b9.js
+20200116000118,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/b0756cce884dea21028d_012_338f6d2bdc9c5a6add39.js
+20200116000118,tracking,datalayer,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20200116000118,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/home-4abd1591d16b56985cdd.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_b36cdad4017e245d5916.js
+20200116000118,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/vendor-8945e64ed8440f22dd92.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_c9ba07929f76951f9a5a.js
+20200116000118,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-c893eefb41588d2426a1.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_ed175379a8c53c044afd.js
+20201216000228,tracking,datalayer,html,,wayback_output/nytimes.com/html/cb42ba85bfcfe0577d88.html
+20201216000228,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/cb42ba85bfcfe0577d88_002_14cfe951a9558a47a171.js
+20201216000228,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/cb42ba85bfcfe0577d88_010_01907df6061afd478795.js
+20201216000228,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/cb42ba85bfcfe0577d88_027_338f6d2bdc9c5a6add39.js
+20201216000228,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/home-e70cacab35d6acceba82.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_a117d2b69d4b98f17f94.js
+20201216000228,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-7a8aa5174d969c65448d.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_e4c708ba99dc6aedcfb7.js
+20210115235956,tracking,datalayer,html,,wayback_output/nytimes.com/html/95a78053fce56512ad40.html
+20210115235956,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_002_185983ebfa150db7e026.js
+20210115235956,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_010_da85bdc0ce0436021b21.js
+20210115235956,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_021_e6604d8d038c9a3760f2.js
+20210115235956,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_022_c52654e9f6b08636abac.js
+20210115235956,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_024_338f6d2bdc9c5a6add39.js
+20210115235956,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/home-e3683428862985f232b5.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_818c3345d9cabe9d2cdd.js
+20210115235956,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-61d3584666f3df2ab0a0.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_9ddb883a0277d969bdf3.js
+20211215234737,tracking,datalayer,html,,wayback_output/nytimes.com/html/04cf5da4eafad516893c.html
+20211215234737,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/04cf5da4eafad516893c_004_37a55a8a42b57edb1ca7.js
+20211215234737,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/04cf5da4eafad516893c_010_c08eae9940b6ff032e56.js
+20211215234737,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/04cf5da4eafad516893c_023_c890359e02340010b6b4.js
+20211215234737,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/04cf5da4eafad516893c_024_338f6d2bdc9c5a6add39.js
+20211215234737,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/home-95ff2b148ce56cb3b99e.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_1a85c984ca1fd54b6ef6.js
+20211215234737,tracking,datalayer,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20211215234737,tracking,datalayer,external,https://static01.nyt.com/news-hybrid-assets/scripts/burst-aaebb0ba9e86a44c63a4.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_621ed285ac4a25e69eb9.js
+20211215234737,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-a7ef27ee3a4faa8a2335.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_b4ecc26a694012ae9f3e.js
+20220115235839,tracking,datalayer,html,,wayback_output/nytimes.com/html/4b62be4655e14f57c917.html
+20220115235839,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/4b62be4655e14f57c917_004_675e5072e60ab76c7d60.js
+20220115235839,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/4b62be4655e14f57c917_007_5ec04c33221d0e01a3c8.js
+20220115235839,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/4b62be4655e14f57c917_019_c890359e02340010b6b4.js
+20220115235839,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/4b62be4655e14f57c917_020_338f6d2bdc9c5a6add39.js
+20220115235839,tracking,datalayer,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20220115235839,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-989803adec3d003f17d1.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_556dd7e2467b58818554.js
+20220115235839,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/home-e8d3b9ceff3b5de3d66a.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_6fc8246b1c8e60b82c8b.js
+20221216000102,tracking,datalayer,html,,wayback_output/nytimes.com/html/09bce8fbfcf9afaf3384.html
+20221216000102,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/09bce8fbfcf9afaf3384_004_92ac55e3878bfd5a61a4.js
+20221216000102,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/09bce8fbfcf9afaf3384_007_01e9588f54d4ba28ff50.js
+20221216000102,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/09bce8fbfcf9afaf3384_026_acd476cdb82bd4990780.js
+20221216000102,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/09bce8fbfcf9afaf3384_027_338f6d2bdc9c5a6add39.js
+20221216000102,tracking,datalayer,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20221216000102,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-daf321de54b962d726c8.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_407d3d64f109714c033b.js
+20221216000102,tracking,datalayer,external,https://static01.nytimes.com/storylines/pilot/burst-1f674efbb753e0d51051.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_7dec233af09bed14fb8c.js
+20221216000102,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/home-c7a226a5a40e008b8c19.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_a0156df407d974bc09eb.js
+20230116000033,tracking,datalayer,html,,wayback_output/nytimes.com/html/6da9c077326f91285d99.html
+20230116000033,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/6da9c077326f91285d99_004_47daa7e7b5304de3d7d2.js
+20230116000033,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/6da9c077326f91285d99_007_01e9588f54d4ba28ff50.js
+20230116000033,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/6da9c077326f91285d99_027_acd476cdb82bd4990780.js
+20230116000033,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/6da9c077326f91285d99_028_338f6d2bdc9c5a6add39.js
+20230116000033,tracking,datalayer,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20230116000033,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-c9fe71f5576131076377.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_37396e75223f3e560638.js
+20230116000033,tracking,datalayer,external,https://static01.nytimes.com/storylines/pilot/burst-74c86d6a90111f941dc7.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_ac834312e92df6f99b34.js
+20230116000033,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/home-42745d67e76b67447b48.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_bfe94892ce02de5f5e59.js
+20231215235944,tracking,datalayer,html,,wayback_output/nytimes.com/html/40be7976c921825e2645.html
+20231215235944,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/40be7976c921825e2645_006_ed7f665bdbdd87ff5788.js
+20231215235944,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/40be7976c921825e2645_009_72aeefe83e421cf0deea.js
+20231215235944,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/40be7976c921825e2645_019_acd476cdb82bd4990780.js
+20231215235944,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/40be7976c921825e2645_020_338f6d2bdc9c5a6add39.js
+20231215235944,tracking,datalayer,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20231215235944,tracking,datalayer,external,https://static01.nytimes.com/storylines/pilot/burst-04e9cfe1c9788a52e0f1.js,wayback_output/nytimes.com/external/40be7976c921825e2645_2ccbc131682d8f7bb838.js
+20231215235944,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-12501de8ff590c522b87.js,wayback_output/nytimes.com/external/40be7976c921825e2645_6cb98d000e141e31a741.js
+20231215235944,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/home-7041e17ad50d35ee70ac.js,wayback_output/nytimes.com/external/40be7976c921825e2645_708646bebeec1dd4ab16.js
+20240116000339,tracking,datalayer,html,,wayback_output/nytimes.com/html/c82e7afa9f9734ccbda8.html
+20240116000339,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/c82e7afa9f9734ccbda8_006_175e118703db8a1fe887.js
+20240116000339,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/c82e7afa9f9734ccbda8_009_72aeefe83e421cf0deea.js
+20240116000339,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/c82e7afa9f9734ccbda8_028_acd476cdb82bd4990780.js
+20240116000339,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/c82e7afa9f9734ccbda8_029_338f6d2bdc9c5a6add39.js
+20240116000339,tracking,datalayer,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20240116000339,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/home-fccf2a6adab957b57fec.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_8f144b3cf56b3def8589.js
+20240116000339,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-4585a1b49f8e161872aa.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_b3db7c879bd5a9649e22.js
+20241215235837,tracking,datalayer,html,,wayback_output/nytimes.com/html/df22dfa11b965dc93ce9.html
+20241215235837,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_005_fc37a312b1b029db4d0e.js
+20241215235837,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_006_33c5ed70f24635f38718.js
+20241215235837,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_019_acd476cdb82bd4990780.js
+20241215235837,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_020_338f6d2bdc9c5a6add39.js
+20241215235837,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-f6885c61085e6ba59295.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_0f372aa9221cd8684efe.js
+20241215235837,tracking,datalayer,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20241215235837,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/home-302e780f306e8349138d.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_f614e947e3ff11933d9e.js
+20250115235845,tracking,datalayer,html,,wayback_output/nytimes.com/html/793a23cb1e0df6ab4eaf.html
+20250115235845,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_005_217c8446a84adf013027.js
+20250115235845,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_006_d6698ef0248e514a34f7.js
+20250115235845,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_023_acd476cdb82bd4990780.js
+20250115235845,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_024_338f6d2bdc9c5a6add39.js
+20250115235845,tracking,datalayer,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20250115235845,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/main-c61c6cb6d092cc3987d8.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_c806dfb08947fbfea3f8.js
+20251216004015,tracking,datalayer,html,,wayback_output/nytimes.com/html/96c79c153fa5c845bc81.html
+20251216004015,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_005_cf73d706206cc4192b93.js
+20251216004015,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_007_10238869fef3c6096d4d.js
+20251216004015,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_029_acd476cdb82bd4990780.js
+20251216004015,tracking,datalayer,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_030_338f6d2bdc9c5a6add39.js
+20251216004015,tracking,datalayer,external,https://www.nytimes.com/vi-assets/static-assets/home-b3d47c8583f251c42c2f.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_5be5685c5aa463b70ee7.js
+20251216004015,tracking,datalayer,external,https://static01.nyt.com/video-static/betamax/player-CARpfEQg.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_fc77152dd249e15c34eb.js
+20160116011412,tracking,document.cookie=,external,http://cdn.optimizely.com/js/3338050995.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_cb964469066bd01fd12e.js
+20160116011412,tracking,document.cookie=,external,http://a1.nyt.com/assets/homepage/20160111-154931/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_d61d762842f998350228.js
+20161216001017,tracking,document.cookie=,external,https://cdn.optimizely.com/js/3338050995.js,wayback_output/nytimes.com/external/a7978a7dd464ed44ecd3_3509d434c72183d8d0fa.js
+20170116002540,tracking,document.cookie=,external,https://cdn.optimizely.com/js/3338050995.js,wayback_output/nytimes.com/external/54e92f8edba9a8268ade_3509d434c72183d8d0fa.js
+20171216000001,tracking,document.cookie=,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/698acda4e0732dc38e64_95a1fab641fcfd4244ff.js
+20171216000001,tracking,document.cookie=,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/698acda4e0732dc38e64_95a1fab641fcfd4244ff.js
+20180115234502,tracking,document.cookie=,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/d81a1dbc7e9bb4d54264_95a1fab641fcfd4244ff.js
+20180115234502,tracking,document.cookie=,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/d81a1dbc7e9bb4d54264_95a1fab641fcfd4244ff.js
+20181216000043,tracking,document.cookie=,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20181216000043,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-8bd1ea131b55009dd01a.js,wayback_output/nytimes.com/external/62b360497617ee10aef3_5b13ff9318753ba2b0f8.js
+20181216000043,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/vendor-bac2be58dfc1d401d767.js,wayback_output/nytimes.com/external/62b360497617ee10aef3_976df79cea567faed206.js
+20190115234159,tracking,document.cookie=,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20190115234159,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-7e1f987a03cf88f70c0c.js,wayback_output/nytimes.com/external/bfd84b68de95a558248a_7dbd79b74d5e533d2ef7.js
+20190115234159,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/vendor-96777a44bfc86e1601e7.js,wayback_output/nytimes.com/external/bfd84b68de95a558248a_c3e9155b62ecfe17fbd1.js
+20191216000601,tracking,document.cookie=,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20191216000601,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-d6c0cc73a4e43d5ea87c.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_43a00312a5625d18a350.js
+20191216000601,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/vendor-090df2d83c7de7eef249.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_afc356da11790c4c75a7.js
+20200116000118,tracking,document.cookie=,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20200116000118,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/vendor-8945e64ed8440f22dd92.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_c9ba07929f76951f9a5a.js
+20200116000118,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-c893eefb41588d2426a1.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_ed175379a8c53c044afd.js
+20201216000228,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-7a8aa5174d969c65448d.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_e4c708ba99dc6aedcfb7.js
+20210115235956,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-61d3584666f3df2ab0a0.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_9ddb883a0277d969bdf3.js
+20211215234737,tracking,document.cookie=,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20211215234737,tracking,document.cookie=,external,https://static01.nyt.com/news-hybrid-assets/scripts/burst-aaebb0ba9e86a44c63a4.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_621ed285ac4a25e69eb9.js
+20211215234737,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-a7ef27ee3a4faa8a2335.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_b4ecc26a694012ae9f3e.js
+20220115235839,tracking,document.cookie=,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20220115235839,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-989803adec3d003f17d1.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_556dd7e2467b58818554.js
+20221216000102,tracking,document.cookie=,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20221216000102,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-daf321de54b962d726c8.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_407d3d64f109714c033b.js
+20230116000033,tracking,document.cookie=,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20230116000033,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-c9fe71f5576131076377.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_37396e75223f3e560638.js
+20230116000033,tracking,document.cookie=,external,https://static.chartbeat.com/js/chartbeat_mab.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_98ffe427158a1b977c8d.js
+20231215235944,tracking,document.cookie=,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20231215235944,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-12501de8ff590c522b87.js,wayback_output/nytimes.com/external/40be7976c921825e2645_6cb98d000e141e31a741.js
+20240116000339,tracking,document.cookie=,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20240116000339,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-4585a1b49f8e161872aa.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_b3db7c879bd5a9649e22.js
+20241215235837,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-f6885c61085e6ba59295.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_0f372aa9221cd8684efe.js
+20241215235837,tracking,document.cookie=,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20250115235845,tracking,document.cookie=,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20250115235845,tracking,document.cookie=,external,https://www.nytimes.com/vi-assets/static-assets/main-c61c6cb6d092cc3987d8.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_c806dfb08947fbfea3f8.js
+20251216004015,tracking,document.cookie=,html,,wayback_output/nytimes.com/html/96c79c153fa5c845bc81.html
+20251216004015,tracking,document.cookie=,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_007_10238869fef3c6096d4d.js
+20181216000043,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,tracking,doubleclick.net,html,,wayback_output/nytimes.com/html/bd121d06c8782671894f.html
+20191216000601,tracking,doubleclick.net,inline,,wayback_output/nytimes.com/inline/bd121d06c8782671894f_002_f66a9c69f9cf6696774e.js
+20191216000601,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/home-4e4972420a88dd7adf95.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_20389038dee6099b51d0.js
+20191216000601,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20191216000601,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/main-d6c0cc73a4e43d5ea87c.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_43a00312a5625d18a350.js
+20191216000601,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-c150cae61ef2924c58b3.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_c6445312fcd76cbda5e7.js
+20200116000118,tracking,doubleclick.net,html,,wayback_output/nytimes.com/html/b0756cce884dea21028d.html
+20200116000118,tracking,doubleclick.net,inline,,wayback_output/nytimes.com/inline/b0756cce884dea21028d_002_f66a9c69f9cf6696774e.js
+20200116000118,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20200116000118,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/home-4abd1591d16b56985cdd.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_b36cdad4017e245d5916.js
+20200116000118,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-0139230d3491d6c6050c.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_ce32d0bd9dc1f50037fb.js
+20200116000118,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/main-c893eefb41588d2426a1.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_ed175379a8c53c044afd.js
+20201216000228,tracking,doubleclick.net,html,,wayback_output/nytimes.com/html/cb42ba85bfcfe0577d88.html
+20201216000228,tracking,doubleclick.net,inline,,wayback_output/nytimes.com/inline/cb42ba85bfcfe0577d88_007_dbc22d1ade1fe1520d3c.js
+20201216000228,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/home-e70cacab35d6acceba82.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_a117d2b69d4b98f17f94.js
+20201216000228,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-59486093f58a509b41ea.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_a7fad980172486409904.js
+20201216000228,tracking,doubleclick.net,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_d4f5ccb59796ca0be5bf.js
+20201216000228,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/main-7a8aa5174d969c65448d.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_e4c708ba99dc6aedcfb7.js
+20210115235956,tracking,doubleclick.net,html,,wayback_output/nytimes.com/html/95a78053fce56512ad40.html
+20210115235956,tracking,doubleclick.net,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_007_dbc22d1ade1fe1520d3c.js
+20210115235956,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/home-e3683428862985f232b5.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_818c3345d9cabe9d2cdd.js
+20210115235956,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/main-61d3584666f3df2ab0a0.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_9ddb883a0277d969bdf3.js
+20210115235956,tracking,doubleclick.net,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_d4f5ccb59796ca0be5bf.js
+20210115235956,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-edc1e0f22d6ecde750d3.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_d81b1d6a321119260d81.js
+20211215234737,tracking,doubleclick.net,html,,wayback_output/nytimes.com/html/04cf5da4eafad516893c.html
+20211215234737,tracking,doubleclick.net,inline,,wayback_output/nytimes.com/inline/04cf5da4eafad516893c_007_dbc22d1ade1fe1520d3c.js
+20211215234737,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/home-95ff2b148ce56cb3b99e.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_1a85c984ca1fd54b6ef6.js
+20211215234737,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-842af71a017389f7a9f8.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_1e9a966df7ac179539e8.js
+20211215234737,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20220115235839,tracking,doubleclick.net,html,,wayback_output/nytimes.com/html/4b62be4655e14f57c917.html
+20220115235839,tracking,doubleclick.net,inline,,wayback_output/nytimes.com/inline/4b62be4655e14f57c917_006_f94245fa77cf840f462f.js
+20220115235839,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20220115235839,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-f3e860126ccaa659fffa.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_55aa22070589a35d777d.js
+20220115235839,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/home-e8d3b9ceff3b5de3d66a.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_6fc8246b1c8e60b82c8b.js
+20221216000102,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20221216000102,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-7f237fac67f63c22778f.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_b7c9249b83efbd57c4cf.js
+20230116000033,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20230116000033,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-9349dd2c5537218e254e.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_5b05e1fe9908b0da802e.js
+20231215235944,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20231215235944,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-ca967b6731e089f6f013.js,wayback_output/nytimes.com/external/40be7976c921825e2645_d2c8eab0364057ddc4ff.js
+20240116000339,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20240116000339,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-638c0533fe938504a562.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_5dfa34374a815b6f1d97.js
+20241215235837,tracking,doubleclick.net,html,,wayback_output/nytimes.com/html/df22dfa11b965dc93ce9.html
+20241215235837,tracking,doubleclick.net,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_008_6d51a99dab3b0359e0d7.js
+20241215235837,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20241215235837,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-59d16b27033c19666568.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_e348ecb57b7b9fb3ad79.js
+20241215235837,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/home-302e780f306e8349138d.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_f614e947e3ff11933d9e.js
+20250115235845,tracking,doubleclick.net,html,,wayback_output/nytimes.com/html/793a23cb1e0df6ab4eaf.html
+20250115235845,tracking,doubleclick.net,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_008_6d51a99dab3b0359e0d7.js
+20250115235845,tracking,doubleclick.net,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20250115235845,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/home-6eb7d5911e2f50fec8ea.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_a5d8d676d7d694d76c19.js
+20250115235845,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-59d16b27033c19666568.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_e348ecb57b7b9fb3ad79.js
+20251216004015,tracking,doubleclick.net,html,,wayback_output/nytimes.com/html/96c79c153fa5c845bc81.html
+20251216004015,tracking,doubleclick.net,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_009_6d51a99dab3b0359e0d7.js
+20251216004015,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/home-b3d47c8583f251c42c2f.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_5be5685c5aa463b70ee7.js
+20251216004015,tracking,doubleclick.net,external,https://www.nytimes.com/vi-assets/static-assets/adslot-381446aaddebe27afee4.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_9702016bab4369af6456.js
+20171216000001,tracking,fbevents,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/698acda4e0732dc38e64_95a1fab641fcfd4244ff.js
+20180115234502,tracking,fbevents,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/d81a1dbc7e9bb4d54264_95a1fab641fcfd4244ff.js
+20181216000043,tracking,fbevents,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,tracking,fbevents,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,tracking,fbevents,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,tracking,fbevents,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20211215234737,tracking,fbevents,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20220115235839,tracking,fbevents,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20221216000102,tracking,fbevents,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20230116000033,tracking,fbevents,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20231215235944,tracking,fbevents,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20240116000339,tracking,fbevents,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20241215235837,tracking,fbevents,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20250115235845,tracking,fbevents,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20171216000001,tracking,fbq(,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/698acda4e0732dc38e64_95a1fab641fcfd4244ff.js
+20180115234502,tracking,fbq(,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/d81a1dbc7e9bb4d54264_95a1fab641fcfd4244ff.js
+20181216000043,tracking,fbq(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,tracking,fbq(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,tracking,fbq(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,tracking,fbq(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20211215234737,tracking,fbq(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20220115235839,tracking,fbq(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20221216000102,tracking,fbq(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20230116000033,tracking,fbq(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20231215235944,tracking,fbq(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20240116000339,tracking,fbq(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20241215235837,tracking,fbq(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20250115235845,tracking,fbq(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20181216000043,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20211215234737,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20220115235839,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20221216000102,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20230116000033,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20231215235944,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20240116000339,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20241215235837,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20250115235845,tracking,google-analytics.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20181216000043,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/62b360497617ee10aef3.html
+20181216000043,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/bfd84b68de95a558248a.html
+20190115234159,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/bd121d06c8782671894f.html
+20191216000601,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/b0756cce884dea21028d.html
+20200116000118,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20201216000228,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/cb42ba85bfcfe0577d88.html
+20210115235956,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/95a78053fce56512ad40.html
+20211215234737,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/04cf5da4eafad516893c.html
+20211215234737,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20220115235839,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/4b62be4655e14f57c917.html
+20220115235839,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20221216000102,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/09bce8fbfcf9afaf3384.html
+20221216000102,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20230116000033,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/6da9c077326f91285d99.html
+20230116000033,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20231215235944,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/40be7976c921825e2645.html
+20231215235944,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20240116000339,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/c82e7afa9f9734ccbda8.html
+20240116000339,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20241215235837,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/df22dfa11b965dc93ce9.html
+20241215235837,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20250115235845,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/793a23cb1e0df6ab4eaf.html
+20250115235845,tracking,googletagmanager.com,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20251216004015,tracking,googletagmanager.com,html,,wayback_output/nytimes.com/html/96c79c153fa5c845bc81.html
+20160116011412,tracking,localstorage.setitem,external,http://a1.nyt.com/assets/homepage/20160111-154931/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_d61d762842f998350228.js
+20161216001017,tracking,localstorage.setitem,external,https://a1.nyt.com/assets/homepage/20161206-112313/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/a7978a7dd464ed44ecd3_49cd3bf781e93d5ecd21.js
+20170116002540,tracking,localstorage.setitem,external,https://a1.nyt.com/assets/homepage/20170113-145210/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/54e92f8edba9a8268ade_34b80aa0ebc637bf2d56.js
+20170116002540,tracking,localstorage.setitem,external,https://int.nyt.com/data/weekend_reads/weekendreads-20151221-v1.js,wayback_output/nytimes.com/external/54e92f8edba9a8268ade_6fa9ba6fffd251f8b36f.js
+20171216000001,tracking,localstorage.setitem,external,https://a1.nyt.com/assets/homepage/20171106-114620/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/698acda4e0732dc38e64_7efff89711cc8bc21ee2.js
+20171216000001,tracking,localstorage.setitem,external,https://cdn.optimizely.com/public/3013110282/s/home_prod.js,wayback_output/nytimes.com/external/698acda4e0732dc38e64_95a1fab641fcfd4244ff.js
+20180115234502,tracking,localstorage.setitem,external,https://a1.nyt.com/assets/homepage/20171218-150818/js/foundation/lib/framework.js,wayback_output/nytimes.com/external/d81a1dbc7e9bb4d54264_5f95af3f0a99c1299c07.js
+20181216000043,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/62b360497617ee10aef3.html
+20181216000043,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/62b360497617ee10aef3_018_cdf9db45ce0a92979ad0.js
+20181216000043,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/62b360497617ee10aef3_019_880fca98b4044b302c35.js
+20190115234159,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/bfd84b68de95a558248a.html
+20190115234159,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/bfd84b68de95a558248a_014_6bc306340767aa2a3ae9.js
+20190115234159,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/bfd84b68de95a558248a_015_51ca1273d65eaf4962be.js
+20191216000601,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/bd121d06c8782671894f.html
+20191216000601,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/bd121d06c8782671894f_000_e558d23f94a543950a22.js
+20191216000601,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/bd121d06c8782671894f_007_38bf3cd652e4a94300b9.js
+20191216000601,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-4e4972420a88dd7adf95.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_20389038dee6099b51d0.js
+20191216000601,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/main-d6c0cc73a4e43d5ea87c.js,wayback_output/nytimes.com/external/bd121d06c8782671894f_43a00312a5625d18a350.js
+20200116000118,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/b0756cce884dea21028d.html
+20200116000118,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/b0756cce884dea21028d_000_62e1704fd68d627106fa.js
+20200116000118,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/b0756cce884dea21028d_007_38bf3cd652e4a94300b9.js
+20200116000118,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-4abd1591d16b56985cdd.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_b36cdad4017e245d5916.js
+20200116000118,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/main-c893eefb41588d2426a1.js,wayback_output/nytimes.com/external/b0756cce884dea21028d_ed175379a8c53c044afd.js
+20201216000228,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/cb42ba85bfcfe0577d88.html
+20201216000228,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/cb42ba85bfcfe0577d88_002_14cfe951a9558a47a171.js
+20201216000228,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/cb42ba85bfcfe0577d88_010_01907df6061afd478795.js
+20201216000228,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-e70cacab35d6acceba82.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_a117d2b69d4b98f17f94.js
+20201216000228,tracking,localstorage.setitem,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_d4f5ccb59796ca0be5bf.js
+20201216000228,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/main-7a8aa5174d969c65448d.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_e4c708ba99dc6aedcfb7.js
+20210115235956,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/95a78053fce56512ad40.html
+20210115235956,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_002_185983ebfa150db7e026.js
+20210115235956,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_010_da85bdc0ce0436021b21.js
+20210115235956,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_021_e6604d8d038c9a3760f2.js
+20210115235956,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_022_c52654e9f6b08636abac.js
+20210115235956,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-e3683428862985f232b5.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_818c3345d9cabe9d2cdd.js
+20210115235956,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/main-61d3584666f3df2ab0a0.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_9ddb883a0277d969bdf3.js
+20210115235956,tracking,localstorage.setitem,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_d4f5ccb59796ca0be5bf.js
+20211215234737,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/04cf5da4eafad516893c.html
+20211215234737,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/04cf5da4eafad516893c_004_37a55a8a42b57edb1ca7.js
+20211215234737,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/04cf5da4eafad516893c_010_c08eae9940b6ff032e56.js
+20211215234737,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-95ff2b148ce56cb3b99e.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_1a85c984ca1fd54b6ef6.js
+20211215234737,tracking,localstorage.setitem,external,https://static01.nyt.com/news-hybrid-assets/scripts/burst-aaebb0ba9e86a44c63a4.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_621ed285ac4a25e69eb9.js
+20211215234737,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/main-a7ef27ee3a4faa8a2335.js,wayback_output/nytimes.com/external/04cf5da4eafad516893c_b4ecc26a694012ae9f3e.js
+20220115235839,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/4b62be4655e14f57c917.html
+20220115235839,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/4b62be4655e14f57c917_004_675e5072e60ab76c7d60.js
+20220115235839,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/4b62be4655e14f57c917_007_5ec04c33221d0e01a3c8.js
+20220115235839,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/main-989803adec3d003f17d1.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_556dd7e2467b58818554.js
+20220115235839,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-e8d3b9ceff3b5de3d66a.js,wayback_output/nytimes.com/external/4b62be4655e14f57c917_6fc8246b1c8e60b82c8b.js
+20221216000102,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/09bce8fbfcf9afaf3384.html
+20221216000102,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/09bce8fbfcf9afaf3384_007_01e9588f54d4ba28ff50.js
+20221216000102,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/main-daf321de54b962d726c8.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_407d3d64f109714c033b.js
+20221216000102,tracking,localstorage.setitem,external,https://static01.nytimes.com/storylines/pilot/burst-1f674efbb753e0d51051.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_7dec233af09bed14fb8c.js
+20221216000102,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-c7a226a5a40e008b8c19.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_a0156df407d974bc09eb.js
+20230116000033,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/6da9c077326f91285d99.html
+20230116000033,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/6da9c077326f91285d99_007_01e9588f54d4ba28ff50.js
+20230116000033,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/main-c9fe71f5576131076377.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_37396e75223f3e560638.js
+20230116000033,tracking,localstorage.setitem,external,https://static01.nytimes.com/storylines/pilot/burst-74c86d6a90111f941dc7.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_ac834312e92df6f99b34.js
+20230116000033,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-42745d67e76b67447b48.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_bfe94892ce02de5f5e59.js
+20231215235944,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/40be7976c921825e2645.html
+20231215235944,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/40be7976c921825e2645_009_72aeefe83e421cf0deea.js
+20231215235944,tracking,localstorage.setitem,external,https://static01.nytimes.com/storylines/pilot/burst-04e9cfe1c9788a52e0f1.js,wayback_output/nytimes.com/external/40be7976c921825e2645_2ccbc131682d8f7bb838.js
+20231215235944,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/main-12501de8ff590c522b87.js,wayback_output/nytimes.com/external/40be7976c921825e2645_6cb98d000e141e31a741.js
+20231215235944,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-7041e17ad50d35ee70ac.js,wayback_output/nytimes.com/external/40be7976c921825e2645_708646bebeec1dd4ab16.js
+20240116000339,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/c82e7afa9f9734ccbda8.html
+20240116000339,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/c82e7afa9f9734ccbda8_009_72aeefe83e421cf0deea.js
+20240116000339,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-fccf2a6adab957b57fec.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_8f144b3cf56b3def8589.js
+20240116000339,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/main-4585a1b49f8e161872aa.js,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_b3db7c879bd5a9649e22.js
+20241215235837,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/df22dfa11b965dc93ce9.html
+20241215235837,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_009_8c1d4f515eccdfb3ac3a.js
+20241215235837,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/main-f6885c61085e6ba59295.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_0f372aa9221cd8684efe.js
+20241215235837,tracking,localstorage.setitem,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20241215235837,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-302e780f306e8349138d.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_f614e947e3ff11933d9e.js
+20250115235845,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/793a23cb1e0df6ab4eaf.html
+20250115235845,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_009_8c1d4f515eccdfb3ac3a.js
+20250115235845,tracking,localstorage.setitem,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20250115235845,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-6eb7d5911e2f50fec8ea.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_a5d8d676d7d694d76c19.js
+20250115235845,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/main-c61c6cb6d092cc3987d8.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_c806dfb08947fbfea3f8.js
+20251216004015,tracking,localstorage.setitem,html,,wayback_output/nytimes.com/html/96c79c153fa5c845bc81.html
+20251216004015,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_010_8c1d4f515eccdfb3ac3a.js
+20251216004015,tracking,localstorage.setitem,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_011_d5f6a50aedef8188b009.js
+20251216004015,tracking,localstorage.setitem,external,https://www.nytimes.com/vi-assets/static-assets/home-b3d47c8583f251c42c2f.js,wayback_output/nytimes.com/external/96c79c153fa5c845bc81_5be5685c5aa463b70ee7.js
+20160116011412,tracking,mixpanel,external,http://cdn.optimizely.com/js/3338050995.js,wayback_output/nytimes.com/external/9e3aaaab2cc8f3bd4e1c_cb964469066bd01fd12e.js
+20181216000043,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/62b360497617ee10aef3.html
+20181216000043,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/62b360497617ee10aef3_016_fe5162e51a76dc8f37d8.js
+20181216000043,tracking,navigator.sendbeacon,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/bfd84b68de95a558248a.html
+20190115234159,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/bfd84b68de95a558248a_012_76ac6e7966025deb470a.js
+20190115234159,tracking,navigator.sendbeacon,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/bd121d06c8782671894f.html
+20191216000601,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/bd121d06c8782671894f_000_e558d23f94a543950a22.js
+20191216000601,tracking,navigator.sendbeacon,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/b0756cce884dea21028d.html
+20200116000118,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/b0756cce884dea21028d_000_62e1704fd68d627106fa.js
+20200116000118,tracking,navigator.sendbeacon,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20201216000228,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/cb42ba85bfcfe0577d88.html
+20201216000228,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/cb42ba85bfcfe0577d88_002_14cfe951a9558a47a171.js
+20210115235956,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/95a78053fce56512ad40.html
+20210115235956,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/95a78053fce56512ad40_002_185983ebfa150db7e026.js
+20211215234737,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/04cf5da4eafad516893c.html
+20211215234737,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/04cf5da4eafad516893c_004_37a55a8a42b57edb1ca7.js
+20211215234737,tracking,navigator.sendbeacon,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20220115235839,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/4b62be4655e14f57c917.html
+20220115235839,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/4b62be4655e14f57c917_004_675e5072e60ab76c7d60.js
+20220115235839,tracking,navigator.sendbeacon,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20221216000102,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/09bce8fbfcf9afaf3384.html
+20221216000102,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/09bce8fbfcf9afaf3384_004_92ac55e3878bfd5a61a4.js
+20221216000102,tracking,navigator.sendbeacon,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20221216000102,tracking,navigator.sendbeacon,external,https://static01.nytimes.com/storylines/pilot/burst-1f674efbb753e0d51051.js,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_7dec233af09bed14fb8c.js
+20230116000033,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/6da9c077326f91285d99.html
+20230116000033,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/6da9c077326f91285d99_004_47daa7e7b5304de3d7d2.js
+20230116000033,tracking,navigator.sendbeacon,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20230116000033,tracking,navigator.sendbeacon,external,https://static01.nytimes.com/storylines/pilot/burst-74c86d6a90111f941dc7.js,wayback_output/nytimes.com/external/6da9c077326f91285d99_ac834312e92df6f99b34.js
+20231215235944,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/40be7976c921825e2645.html
+20231215235944,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/40be7976c921825e2645_006_ed7f665bdbdd87ff5788.js
+20231215235944,tracking,navigator.sendbeacon,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20231215235944,tracking,navigator.sendbeacon,external,https://static01.nytimes.com/storylines/pilot/burst-04e9cfe1c9788a52e0f1.js,wayback_output/nytimes.com/external/40be7976c921825e2645_2ccbc131682d8f7bb838.js
+20240116000339,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/c82e7afa9f9734ccbda8.html
+20240116000339,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/c82e7afa9f9734ccbda8_006_175e118703db8a1fe887.js
+20240116000339,tracking,navigator.sendbeacon,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20241215235837,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/df22dfa11b965dc93ce9.html
+20241215235837,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_006_33c5ed70f24635f38718.js
+20241215235837,tracking,navigator.sendbeacon,external,https://www.nytimes.com/vi-assets/static-assets/main-f6885c61085e6ba59295.js,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_0f372aa9221cd8684efe.js
+20241215235837,tracking,navigator.sendbeacon,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20250115235845,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/793a23cb1e0df6ab4eaf.html
+20250115235845,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_006_d6698ef0248e514a34f7.js
+20250115235845,tracking,navigator.sendbeacon,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20250115235845,tracking,navigator.sendbeacon,external,https://www.nytimes.com/vi-assets/static-assets/main-c61c6cb6d092cc3987d8.js,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_c806dfb08947fbfea3f8.js
+20251216004015,tracking,navigator.sendbeacon,html,,wayback_output/nytimes.com/html/96c79c153fa5c845bc81.html
+20251216004015,tracking,navigator.sendbeacon,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_007_10238869fef3c6096d4d.js
+20181216000043,tracking,outbrain,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,tracking,outbrain,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,tracking,outbrain,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,tracking,outbrain,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20211215234737,tracking,outbrain,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20220115235839,tracking,outbrain,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20221216000102,tracking,outbrain,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20230116000033,tracking,outbrain,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20231215235944,tracking,outbrain,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20240116000339,tracking,outbrain,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20241215235837,tracking,outbrain,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20250115235845,tracking,outbrain,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20181216000043,tracking,pintrk(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,tracking,pintrk(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,tracking,pintrk(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,tracking,pintrk(,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20181216000043,tracking,scorecardresearch,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/62b360497617ee10aef3_2673cd5551a5edc58e86.js
+20190115234159,tracking,scorecardresearch,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bfd84b68de95a558248a_2673cd5551a5edc58e86.js
+20191216000601,tracking,scorecardresearch,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/bd121d06c8782671894f_2673cd5551a5edc58e86.js
+20200116000118,tracking,scorecardresearch,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/b0756cce884dea21028d_2673cd5551a5edc58e86.js
+20201216000228,tracking,scorecardresearch,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/cb42ba85bfcfe0577d88_d4f5ccb59796ca0be5bf.js
+20210115235956,tracking,scorecardresearch,external,https://static01.nyt.com/video-static/vhs3/vhs.min.js,wayback_output/nytimes.com/external/95a78053fce56512ad40_d4f5ccb59796ca0be5bf.js
+20211215234737,tracking,scorecardresearch,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/04cf5da4eafad516893c_2673cd5551a5edc58e86.js
+20220115235839,tracking,scorecardresearch,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/4b62be4655e14f57c917_2673cd5551a5edc58e86.js
+20221216000102,tracking,scorecardresearch,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/09bce8fbfcf9afaf3384_2673cd5551a5edc58e86.js
+20230116000033,tracking,scorecardresearch,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/6da9c077326f91285d99_2673cd5551a5edc58e86.js
+20231215235944,tracking,scorecardresearch,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/40be7976c921825e2645_2673cd5551a5edc58e86.js
+20240116000339,tracking,scorecardresearch,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/c82e7afa9f9734ccbda8_2673cd5551a5edc58e86.js
+20241215235837,tracking,scorecardresearch,html,,wayback_output/nytimes.com/html/df22dfa11b965dc93ce9.html
+20241215235837,tracking,scorecardresearch,inline,,wayback_output/nytimes.com/inline/df22dfa11b965dc93ce9_003_0d259ff0e472c8a68fcb.js
+20241215235837,tracking,scorecardresearch,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/df22dfa11b965dc93ce9_2673cd5551a5edc58e86.js
+20250115235845,tracking,scorecardresearch,html,,wayback_output/nytimes.com/html/793a23cb1e0df6ab4eaf.html
+20250115235845,tracking,scorecardresearch,inline,,wayback_output/nytimes.com/inline/793a23cb1e0df6ab4eaf_003_bf56957870e7379de0eb.js
+20250115235845,tracking,scorecardresearch,external,https://www.googletagmanager.com/gtm.js?id=GTM-P528B3&gtm_auth=tfAzqo1rYDLgYhmTnSjPqw&gtm_preview=env-130&gtm_cookies_win=x,wayback_output/nytimes.com/external/793a23cb1e0df6ab4eaf_2673cd5551a5edc58e86.js
+20251216004015,tracking,scorecardresearch,html,,wayback_output/nytimes.com/html/96c79c153fa5c845bc81.html
+20251216004015,tracking,scorecardresearch,inline,,wayback_output/nytimes.com/inline/96c79c153fa5c845bc81_003_93c72264e0171d284867.js

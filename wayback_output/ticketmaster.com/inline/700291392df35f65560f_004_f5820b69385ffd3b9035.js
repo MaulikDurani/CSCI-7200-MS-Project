@@ -1,0 +1,1 @@
+window.monetateQ = window.monetateQ || [];

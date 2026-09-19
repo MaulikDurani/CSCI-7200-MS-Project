@@ -1,0 +1,1 @@
+WM.UserConsent.addScript({async: true,src: "//tru.am/scripts/custom/cnn.js"}, ["data-store","ads-contextual","ads-person-prof","ads-person"]);

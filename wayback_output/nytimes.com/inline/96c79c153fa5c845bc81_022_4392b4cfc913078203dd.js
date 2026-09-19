@@ -1,0 +1,1 @@
+{"showDuration":true,"share":{"url":"https://www.nytimes.com/video/world/australia/100000010587908/australia-shooting-jewish-voices.html","text":"Share this video"},"controls":["scrubber","play","fullscreen","mute","share","captions"]}

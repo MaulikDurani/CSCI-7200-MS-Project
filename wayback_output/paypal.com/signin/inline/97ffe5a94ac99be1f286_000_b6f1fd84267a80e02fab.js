@@ -1,0 +1,1 @@
+(function(){ window.ddjskey = 'C992DCAFEE25FA95C6492C61EB3328'; window.ddoptions = { endpoint: 'https://ddbm2.paypal.com/js/', ajaxListenerPath: ['paypal.com', 'venmo.com'], dryRun: [5], disableAutoRefreshOnCaptchaPassed: true, enableTagEvents: true, replayAfterChallenge: true }; })();

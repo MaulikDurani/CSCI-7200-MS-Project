@@ -1,0 +1,1 @@
+deleteCookie("MAJOR_CATEGORY");

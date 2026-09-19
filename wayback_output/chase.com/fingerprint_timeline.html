@@ -1,0 +1,469 @@
+<!doctype html>
+<title>Fingerprinting, Data Properties &amp; Tracking on chase.com, 2016-2025</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface-1:      #fcfcfb;
+  --page:           #f9f9f7;
+  --text-primary:   #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted:     #898781;
+  --gridline:       #e1e0d9;
+  --baseline:       #c3c2b7;
+  --border:         rgba(11,11,11,0.10);
+  --series-vendor:      #2a78d6;
+  --series-vendor-wash: #cde2fb;
+  --series-property:      #1baf7a;
+  --series-property-wash: #c8ecdf;
+  --series-tracking:      #eb6834;
+  --series-tracking-wash: #fbdcc9;
+  --cell-empty:     #eeede8;
+  /* Status is fixed -- never themed, same steps in light and dark. */
+  --status-low:      #0ca30c;
+  --status-medium:   #fab219;
+  --status-high:     #ec835a;
+  --status-critical: #d03b3b;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --surface-1:      #1a1a19;
+    --page:           #0d0d0d;
+    --text-primary:   #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted:     #898781;
+    --gridline:       #2c2c2a;
+    --baseline:       #383835;
+    --border:         rgba(255,255,255,0.10);
+    --series-vendor:      #3987e5;
+    --series-vendor-wash: #1c3552;
+    --series-property:      #199e70;
+    --series-property-wash: #163f31;
+    --series-tracking:      #d95926;
+    --series-tracking-wash: #4a2c1a;
+    --cell-empty:     #242422;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-1:      #1a1a19;
+  --page:           #0d0d0d;
+  --text-primary:   #ffffff;
+  --text-secondary: #c3c2b7;
+  --text-muted:     #898781;
+  --gridline:       #2c2c2a;
+  --baseline:       #383835;
+  --border:         rgba(255,255,255,0.10);
+  --series-vendor:      #3987e5;
+  --series-vendor-wash: #1c3552;
+  --series-property:      #199e70;
+  --series-property-wash: #163f31;
+  --series-tracking:      #d95926;
+  --series-tracking-wash: #4a2c1a;
+  --cell-empty:     #242422;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding: 32px 20px 64px;
+}
+.wrap { max-width: 1180px; margin: 0 auto; }
+h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+.sub { color: var(--text-secondary); font-size: 13.5px; margin: 0 0 18px; max-width: 78ch; }
+.note {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  margin-bottom: 20px;
+  max-width: 88ch;
+}
+.note b { color: var(--text-primary); font-weight: 600; }
+
+.legend {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 14px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  flex-wrap: wrap;
+}
+.legend .item { display: flex; align-items: center; gap: 6px; }
+.swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.sev-legend { margin-bottom: 16px; }
+.rowlabel-sev { font-size: 10.5px; margin-left: 6px; font-weight: 500; }
+.controls { margin-left: auto; display: flex; gap: 8px; }
+button.toggle {
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--text-primary);
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+button.toggle[aria-pressed="true"] { background: var(--series-vendor-wash); border-color: var(--series-vendor); }
+
+.scroller {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-1);
+}
+table.grid {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 12px;
+  width: max-content;
+  min-width: 100%;
+}
+thead th {
+  position: sticky;
+  top: 0;
+  background: var(--surface-1);
+  z-index: 3;
+  padding: 6px 4px 8px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-weight: 500;
+  border-bottom: 1px solid var(--gridline);
+  white-space: nowrap;
+}
+thead th.rowlabel-head {
+  position: sticky;
+  left: 0;
+  top: 0;
+  z-index: 4;
+  text-align: left;
+  padding-left: 12px;
+  background: var(--surface-1);
+}
+tbody th.rowlabel {
+  position: sticky;
+  left: 0;
+  background: var(--surface-1);
+  z-index: 2;
+  text-align: left;
+  font-weight: 400;
+  color: var(--text-primary);
+  padding: 0 10px;
+  white-space: nowrap;
+  border-right: 1px solid var(--gridline);
+  font-size: 12px;
+}
+tr.group-header th {
+  text-align: left;
+  padding: 10px 10px 5px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  background: var(--surface-1);
+  position: sticky;
+  left: 0;
+  border-top: 2px solid var(--gridline);
+}
+td.cell {
+  width: 30px;
+  height: 26px;
+  text-align: center;
+  vertical-align: middle;
+  padding: 0;
+  border-bottom: 1px solid var(--gridline);
+}
+td.cell .dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  margin: 0 auto;
+  background: var(--cell-empty);
+  cursor: default;
+}
+td.cell .dot.on.vendor { background: var(--series-vendor); }
+td.cell .dot.on.property { background: var(--series-property); }
+td.cell .dot.on.tracking { background: var(--series-tracking); }
+td.cell .dot.on { cursor: pointer; }
+td.cell .dot:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 2px; }
+tbody tr:hover td.cell { background: color-mix(in oklab, var(--gridline) 40%, transparent); }
+tbody tr:last-child td.cell, tbody tr:last-child th.rowlabel { border-bottom: none; }
+
+.completeness { font-size: 10.5px; color: var(--text-muted); white-space: nowrap; }
+
+#tooltip {
+  position: fixed;
+  pointer-events: none;
+  background: var(--text-primary);
+  color: var(--page);
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  max-width: 340px;
+  z-index: 10;
+  opacity: 0;
+  transition: opacity 0.08s ease;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+}
+#tooltip.show { opacity: 1; }
+#tooltip .tt-title { font-weight: 600; margin-bottom: 3px; }
+#tooltip .tt-meta { opacity: 0.75; margin-bottom: 4px; }
+#tooltip code {
+  display: block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  opacity: 0.9;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.tablewrap { display: none; margin-top: 16px; }
+.tablewrap.show { display: block; }
+.plain-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.plain-table th, .plain-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--gridline); vertical-align: top; }
+.plain-table th { color: var(--text-secondary); font-weight: 500; white-space: nowrap; }
+.tag { display: inline-block; padding: 1px 6px; border-radius: 4px; font-size: 11px; margin: 2px 4px 2px 0; }
+.tag.vendor { background: var(--series-vendor-wash); color: var(--series-vendor); }
+.tag.tracking { background: var(--series-tracking-wash); color: var(--series-tracking); }
+</style>
+
+<div class="wrap">
+  <h1>Fingerprinting, data properties &amp; tracking on chase.com, 2016&ndash;2025</h1>
+  <p class="sub">Homepage snapshots pulled from the Wayback Machine. Each cell marks whether a signal was found
+  somewhere in the captured HTML, inline scripts, or fetched external scripts for that snapshot &mdash; split into
+  <b>who</b> is fingerprinting (named vendors), <b>what</b> specific device/browser data is being read for a
+  fingerprint, and separately, general <b>tracking</b>/analytics. Rows in the "data properties" group are colored
+  by privacy-intrusiveness severity (legend below the grid) rather than a single flat color, so you can see at a
+  glance which detected properties matter most.</p>
+
+  <div class="note">
+    <b>Reading this responsibly:</b> this is a keyword screening tool, not a verified classifier &mdash; a hit means
+    the string/pattern showed up in captured code, not that it definitely executes or definitely fingerprints a
+    real visitor (see the false-positive caveats in <code>wayback_collector.py</code>). Vendor hits identify a
+    named product but not which specific properties that vendor's (usually minified/bundled) code reads &mdash;
+    the "data properties" row group is vendor-agnostic and answers that separately, from the same captured code.
+    Severity tiers (<code>PROPERTY_SEVERITY</code> in <code>wayback_collector.py</code>) are a documented judgment
+    call, not an objective standard &mdash; see that file for the full rationale.
+    Absence is also weaker evidence than presence: Wayback captures don't always include every subresource a page
+    loaded live (see the per-column script-fetch counts below), so a blank cell can mean "not present" or
+    "not captured," not always the same thing. The listener rows (mouse/keystroke/touch/scroll/motion) are the
+    weakest signal in the grid: those event names are also just ordinary UI code (dropdowns, carousels, drag
+    handles), so a hit means the capability is wired up, not that behavioral profiling is confirmed. Two things
+    this method structurally cannot see, no matter how the patterns are tuned: IP address (sent automatically at
+    the network layer, never appears in JavaScript) and TLS/JA3 or HTTP-header-order fingerprinting (negotiated
+    before any page script runs).
+  </div>
+
+  <div class="legend">
+    <div class="item"><span class="swatch" style="background:var(--series-vendor)"></span>Fingerprinting vendors (who)</div>
+    <div class="item"><span class="swatch" style="background:var(--series-tracking)"></span>Tracking &amp; analytics</div>
+    <div class="controls">
+      <button class="toggle" id="toggle-table" aria-pressed="false">Table view</button>
+    </div>
+  </div>
+
+  <div class="legend sev-legend" id="severity-legend"></div>
+
+  <div class="scroller">
+    <table class="grid" id="grid"></table>
+  </div>
+
+  <div class="tablewrap" id="tablewrap">
+    <table class="plain-table" id="plaintable">
+      <thead><tr><th>Snapshot</th><th>Fingerprinting vendors</th><th>Data properties read</th><th>Tracking / analytics</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+
+<div id="tooltip" role="tooltip"></div>
+
+<script>
+const DATA = {"timestamps": ["20160116001035", "20161215124242", "20170117203533", "20171215232305", "20180116010410", "20181216110437", "20190115211730", "20191216000513", "20200116044410", "20201216023233", "20210115202539", "20211215212557", "20220116020449", "20221216010441", "20230116011808", "20231216000729", "20250116010952", "20251216005108"], "labels": {"20160116001035": "Jan '16", "20161215124242": "Dec '16", "20170117203533": "Jan '17", "20171215232305": "Dec '17", "20180116010410": "Jan '18", "20181216110437": "Dec '18", "20190115211730": "Jan '19", "20191216000513": "Dec '19", "20200116044410": "Jan '20", "20201216023233": "Dec '20", "20210115202539": "Jan '21", "20211215212557": "Dec '21", "20220116020449": "Jan '22", "20221216010441": "Dec '22", "20230116011808": "Jan '23", "20231216000729": "Dec '23", "20250116010952": "Jan '25", "20251216005108": "Dec '25"}, "vendor_rows": ["Akamai Bot Manager"], "property_rows": ["Screen resolution", "OS platform string", "Touch/scroll listener", "Installed browser plugins", "Screen color depth", "Device pixel ratio", "WebGL renderer/vendor string", "Browser language(s)", "Keystroke-timing listener", "Do-Not-Track flag", "Client Hints (UA platform/version)"], "property_severity": {"Screen resolution": "medium", "OS platform string": "low", "Touch/scroll listener": "high", "Installed browser plugins": "high", "Screen color depth": "medium", "Device pixel ratio": "medium", "WebGL renderer/vendor string": "high", "Browser language(s)": "low", "Keystroke-timing listener": "high", "Do-Not-Track flag": "low", "Client Hints (UA platform/version)": "low"}, "tracking_rows": ["document.cookie=", "google-analytics.com", "omniture", "demdex.net", "localstorage.setitem", "navigator.sendbeacon", "datalayer", "doubleclick.net", "googletagmanager.com", "gtag(", "hotjar", "mixpanel"], "matrix": {"20160116001035": {"fingerprinting_vendor": {}, "fingerprint_property": {"Installed browser plugins": {"sources": ["external"], "ctx": "Flash.ShockwaveFlash.\"+b);return b+\".0\"}catch(d){}}}else if(navigator.plugins&&navigator.plugins.length){for(b=0;b<navig"}, "Screen resolution": {"sources": ["external"], "ctx": "s/wa01.gif?log=1\",ScreenResolution:typeof screen===\"object\"?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),b.addEventListener(\"click\",this.onClick,!0),b.addEventListener(\"touchstart\",this.onTouchStart,!1),b.addEve"}}, "tracking": {"document.cookie=": {"sources": ["external"], "ctx": "window.location.protocol.indexOf(\"https:\")===0?\";secure\":\"\";document.cookie=a+\"=\"+escape(b)+\";domain=\"+_wt.fpcdom;+\";pat"}}}, "20161215124242": {"fingerprinting_vendor": {}, "fingerprint_property": {"Installed browser plugins": {"sources": ["external"], "ctx": "Flash.ShockwaveFlash.\"+b);return b+\".0\"}catch(d){}}}else if(navigator.plugins&&navigator.plugins.length){for(b=0;b<navig"}, "Screen resolution": {"sources": ["external"], "ctx": "s/wa01.gif?log=1\",ScreenResolution:typeof screen===\"object\"?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),b.addEventListener(\"click\",this.onClick,!0),b.addEventListener(\"touchstart\",this.onTouchStart,!1),b.addEve"}}, "tracking": {"localstorage.setitem": {"sources": ["external"], "ctx": "\")}catch(d){}return c},r.localstorage=function(){try{return localStorage.setItem(h,h),localStorage.removeItem(h),!0}catc"}, "document.cookie=": {"sources": ["external"], "ctx": "window.location.protocol.indexOf(\"https:\")===0?\";secure\":\"\";document.cookie=a+\"=\"+escape(b)+\";domain=\"+_wt.fpcdom;+\";pat"}, "doubleclick.net": {"sources": ["external"], "ctx": "eParamsKey(\"jp_cmp\")&&\"cc\"==g[0]&&\"soc\"==g[2]?f=\"https://ad.doubleclick.net/ddm/ad/N5762.547841.VISUALIQINC/B8070268.123"}}}, "20170117203533": {"fingerprinting_vendor": {}, "fingerprint_property": {"Installed browser plugins": {"sources": ["external"], "ctx": "Flash.ShockwaveFlash.\"+b);return b+\".0\"}catch(d){}}}else if(navigator.plugins&&navigator.plugins.length){for(b=0;b<navig"}, "Screen resolution": {"sources": ["external"], "ctx": "s/wa01.gif?log=1\",ScreenResolution:typeof screen===\"object\"?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),b.addEventListener(\"click\",this.onClick,!0),b.addEventListener(\"touchstart\",this.onTouchStart,!1),b.addEve"}}, "tracking": {"localstorage.setitem": {"sources": ["external"], "ctx": "\")}catch(d){}return c},r.localstorage=function(){try{return localStorage.setItem(h,h),localStorage.removeItem(h),!0}catc"}, "document.cookie=": {"sources": ["external"], "ctx": "window.location.protocol.indexOf(\"https:\")===0?\";secure\":\"\";document.cookie=a+\"=\"+escape(b)+\";domain=\"+_wt.fpcdom;+\";pat"}, "doubleclick.net": {"sources": ["external"], "ctx": "eParamsKey(\"jp_cmp\")&&\"cc\"==g[0]&&\"soc\"==g[2]?f=\"https://ad.doubleclick.net/ddm/ad/N5762.547841.VISUALIQINC/B8070268.123"}}}, "20171215232305": {"fingerprinting_vendor": {}, "fingerprint_property": {"Installed browser plugins": {"sources": ["external"], "ctx": "Flash.ShockwaveFlash.\"+b);return b+\".0\"}catch(d){}}}else if(navigator.plugins&&navigator.plugins.length){for(b=0;b<navig"}, "Screen resolution": {"sources": ["external"], "ctx": "s/wa01.gif?log=1\",ScreenResolution:typeof screen===\"object\"?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "cument.addEventListener(\"click\",c.closeFieldError),document.addEventListener(\"keyup\",c.closeFieldError),j.addEventListen"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),b.addEventListener(\"click\",this.onClick,!0),b.addEventListener(\"touchstart\",this.onTouchStart,!1),b.addEve"}}, "tracking": {"document.cookie=": {"sources": ["external"], "ctx": "window.location.protocol.indexOf(\"https:\")===0?\";secure\":\"\";document.cookie=a+\"=\"+escape(b)+\";domain=\"+_wt.fpcdom;+\";pat"}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20180116010410": {"fingerprinting_vendor": {}, "fingerprint_property": {"Installed browser plugins": {"sources": ["external"], "ctx": "Flash.ShockwaveFlash.\"+b);return b+\".0\"}catch(d){}}}else if(navigator.plugins&&navigator.plugins.length){for(b=0;b<navig"}, "Screen resolution": {"sources": ["external"], "ctx": "s/wa01.gif?log=1\",ScreenResolution:typeof screen===\"object\"?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "cument.addEventListener(\"click\",c.closeFieldError),document.addEventListener(\"keyup\",c.closeFieldError),j.addEventListen"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),b.addEventListener(\"click\",this.onClick,!0),b.addEventListener(\"touchstart\",this.onTouchStart,!1),b.addEve"}}, "tracking": {"document.cookie=": {"sources": ["external"], "ctx": "window.location.protocol.indexOf(\"https:\")===0?\";secure\":\"\";document.cookie=a+\"=\"+escape(b)+\";domain=\"+_wt.fpcdom;+\";pat"}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20181216110437": {"fingerprinting_vendor": {}, "fingerprint_property": {"Installed browser plugins": {"sources": ["external"], "ctx": "Flash.ShockwaveFlash.\"+b);return b+\".0\"}catch(a){}}}else{if(navigator.plugins&&navigator.plugins.length){for(b=0;b<navig"}, "Screen resolution": {"sources": ["external"], "ctx": "01.gif?log=1\",ScreenResolution:((typeof(screen)===\"object\")?screen.width+\"x\"+screen.height:\"NA\"),BrowserSize:\"Unknown\",F"}, "OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "cument.addEventListener(\"click\",c.closeFieldError),document.addEventListener(\"keyup\",c.closeFieldError),j.addEventListen"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),a.addEventListener(\"click\",this.onClick,!0),a.addEventListener(\"touchstart\",this.onTouchStart,!1),a.addEve"}}, "tracking": {"omniture": {"sources": ["external"], "ctx": "elReporting:aP,enablePageLevelReporting:aD,mapConfigValuesToOmnitureTags:bs,initLinkFormTracking:az,forUnitTestingOnly:a"}, "document.cookie=": {"sources": ["external"], "ctx": "window.location.protocol.indexOf(\"https:\")===0?\";secure\":\"\";document.cookie=e+\"=\"+escape(d)+\";domain=\"+_wt.fpcdom;+\";pat"}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20190115211730": {"fingerprinting_vendor": {}, "fingerprint_property": {"Installed browser plugins": {"sources": ["external"], "ctx": "Flash.ShockwaveFlash.\"+b);return b+\".0\"}catch(a){}}}else{if(navigator.plugins&&navigator.plugins.length){for(b=0;b<navig"}, "Screen resolution": {"sources": ["external"], "ctx": "01.gif?log=1\",ScreenResolution:((typeof(screen)===\"object\")?screen.width+\"x\"+screen.height:\"NA\"),BrowserSize:\"Unknown\",F"}, "OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "cument.addEventListener(\"click\",c.closeFieldError),document.addEventListener(\"keyup\",c.closeFieldError),j.addEventListen"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),a.addEventListener(\"click\",this.onClick,!0),a.addEventListener(\"touchstart\",this.onTouchStart,!1),a.addEve"}}, "tracking": {"omniture": {"sources": ["external"], "ctx": "elReporting:aP,enablePageLevelReporting:aD,mapConfigValuesToOmnitureTags:bs,initLinkFormTracking:az,forUnitTestingOnly:a"}, "document.cookie=": {"sources": ["external"], "ctx": "window.location.protocol.indexOf(\"https:\")===0?\";secure\":\"\";document.cookie=e+\"=\"+escape(d)+\";domain=\"+_wt.fpcdom;+\";pat"}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20191216000513": {"fingerprinting_vendor": {}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Installed browser plugins": {"sources": ["external"], "ctx": "ShockwaveFlash.ShockwaveFlash.\"+e),e+\".0\"}catch(e){}else if(navigator.plugins&&navigator.plugins.length)for(e=0;e<naviga"}, "Screen color depth": {"sources": ["external"], "ctx": "rHeight,i=new s(e),a={screenRes:n,browserRes:r,colorDepth:o.screen.colorDepth,javaEnabled:o.navigator.javaEnabled(),java"}, "Screen resolution": {"sources": ["external"], "ctx": "es/wa01.gif?log=1\",ScreenResolution:\"object\"==typeof screen?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),a.addEventListener(\"click\",this.onClick,!0),a.addEventListener(\"touchstart\",this.onTouchStart,!1),a.addEve"}}, "tracking": {"omniture": {"sources": ["external"], "ctx": "geLevelReporting:function(){l.DelayTag=!1},mapConfigValuesToOmnitureTags:h,initLinkFormTracking:function(e){l.Initialize"}, "document.cookie=": {"sources": ["external"], "ctx": "e(o.getTime()+24*r*60*60*1e3),i=\";expires=\"+o.toUTCString()}document.cookie=e+\"=\"+escape(t)+i+\";domain=chase.com;path=/\""}, "demdex.net": {"sources": ["external"], "ctx": "onfig:{enableMid:!0,version:\"3.0.0\",serviceUrl:\"https://dpm.demdex.net/id\",orgId:\"EA673DFC5A2F19060A495C9C@AdobeOrg\",aud"}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20200116044410": {"fingerprinting_vendor": {}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Installed browser plugins": {"sources": ["external"], "ctx": "ShockwaveFlash.ShockwaveFlash.\"+e),e+\".0\"}catch(e){}else if(navigator.plugins&&navigator.plugins.length)for(e=0;e<naviga"}, "Screen color depth": {"sources": ["external"], "ctx": "rHeight,i=new s(e),a={screenRes:n,browserRes:r,colorDepth:o.screen.colorDepth,javaEnabled:o.navigator.javaEnabled(),java"}, "Screen resolution": {"sources": ["external"], "ctx": "es/wa01.gif?log=1\",ScreenResolution:\"object\"==typeof screen?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),a.addEventListener(\"click\",this.onClick,!0),a.addEventListener(\"touchstart\",this.onTouchStart,!1),a.addEve"}}, "tracking": {"omniture": {"sources": ["external"], "ctx": "geLevelReporting:function(){l.DelayTag=!1},mapConfigValuesToOmnitureTags:h,initLinkFormTracking:function(e){l.Initialize"}, "document.cookie=": {"sources": ["external"], "ctx": "e(o.getTime()+24*r*60*60*1e3),i=\";expires=\"+o.toUTCString()}document.cookie=e+\"=\"+escape(t)+i+\";domain=chase.com;path=/\""}, "demdex.net": {"sources": ["external"], "ctx": "onfig:{enableMid:!0,version:\"3.0.0\",serviceUrl:\"https://dpm.demdex.net/id\",orgId:\"EA673DFC5A2F19060A495C9C@AdobeOrg\",aud"}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20201216023233": {"fingerprinting_vendor": {}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Installed browser plugins": {"sources": ["external"], "ctx": "ShockwaveFlash.ShockwaveFlash.\"+e),e+\".0\"}catch(e){}else if(navigator.plugins&&navigator.plugins.length)for(e=0;e<naviga"}, "Screen color depth": {"sources": ["external"], "ctx": "ct\";var t=n(11);return{init:function(e){return{colorDepth:t.screen.colorDepth,javaEnabled:t.navigator.javaEnabled(),java"}, "Screen resolution": {"sources": ["external"], "ctx": "es/wa01.gif?log=1\",ScreenResolution:\"object\"==typeof screen?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "erimental-webgl\");if(p(n))return null;var e=n.getExtension(\"WEBGL_debug_renderer_info\");if(p(e))return null;var r=n.getP"}, "Device pixel ratio": {"sources": ["external"], "ctx": "RENDERER_WEBGL);return p(r)?null:r}();function Ku(){var t=i.devicePixelRatio;if(!p(t))return t;t=1;var n=i.screen,e=n.sy"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),a.addEventListener(\"click\",this.onClick,!0),a.addEventListener(\"touchstart\",this.onTouchStart,!1),a.addEve"}}, "tracking": {"demdex.net": {"sources": ["external", "html"], "ctx": " crossorigin/>\n    <link rel=\"preconnect\" href=\"https://dpm.demdex.net\" crossorigin/>\n    <meta name=\"msapplication-Tile"}, "omniture": {"sources": ["external"], "ctx": "geLevelReporting:function(){f.DelayTag=!1},mapConfigValuesToOmnitureTags:v,initLinkFormTracking:function(e){f.Initialize"}, "document.cookie=": {"sources": ["external"], "ctx": "e(o.getTime()+24*r*60*60*1e3),a=\";expires=\"+o.toUTCString()}document.cookie=e+\"=\"+escape(t)+a+\";domain=chase.com;path=/\""}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20210115202539": {"fingerprinting_vendor": {}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Installed browser plugins": {"sources": ["external"], "ctx": "ShockwaveFlash.ShockwaveFlash.\"+e),e+\".0\"}catch(e){}else if(navigator.plugins&&navigator.plugins.length)for(e=0;e<naviga"}, "Screen color depth": {"sources": ["external"], "ctx": "ct\";var t=n(11);return{init:function(e){return{colorDepth:t.screen.colorDepth,javaEnabled:t.navigator.javaEnabled(),java"}, "Screen resolution": {"sources": ["external"], "ctx": "es/wa01.gif?log=1\",ScreenResolution:\"object\"==typeof screen?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "erimental-webgl\");if(p(n))return null;var e=n.getExtension(\"WEBGL_debug_renderer_info\");if(p(e))return null;var r=n.getP"}, "Device pixel ratio": {"sources": ["external"], "ctx": "RENDERER_WEBGL);return p(r)?null:r}();function Ku(){var t=i.devicePixelRatio;if(!p(t))return t;t=1;var n=i.screen,e=n.sy"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),a.addEventListener(\"click\",this.onClick,!0),a.addEventListener(\"touchstart\",this.onTouchStart,!1),a.addEve"}}, "tracking": {"demdex.net": {"sources": ["external", "html"], "ctx": " crossorigin/>\n    <link rel=\"preconnect\" href=\"https://dpm.demdex.net\" crossorigin/>\n    <meta name=\"msapplication-Tile"}, "omniture": {"sources": ["external"], "ctx": "geLevelReporting:function(){f.DelayTag=!1},mapConfigValuesToOmnitureTags:v,initLinkFormTracking:function(e){f.Initialize"}, "document.cookie=": {"sources": ["external"], "ctx": "e(o.getTime()+24*r*60*60*1e3),a=\";expires=\"+o.toUTCString()}document.cookie=e+\"=\"+escape(t)+a+\";domain=chase.com;path=/\""}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20211215212557": {"fingerprinting_vendor": {}, "fingerprint_property": {"Do-Not-Track flag": {"sources": ["external"], "ctx": "zeto|zte\\-/i.test(a.substr(0,\n4))}function Kc(){return\"1\"===navigator.doNotTrack||\"yes\"===navigator.doNotTrack||\"1\"===na"}, "OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Installed browser plugins": {"sources": ["external"], "ctx": "ShockwaveFlash.ShockwaveFlash.\"+t),t+\".0\"}catch(e){}else if(navigator.plugins&&navigator.plugins.length)for(t=0;t<naviga"}, "Screen color depth": {"sources": ["external"], "ctx": "ct\";var t=n(11);return{init:function(e){return{colorDepth:t.screen.colorDepth,javaEnabled:t.navigator.javaEnabled(),java"}, "Screen resolution": {"sources": ["external"], "ctx": "es/wa01.gif?log=1\",ScreenResolution:\"object\"==typeof screen?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "erimental-webgl\");if(p(n))return null;var e=n.getExtension(\"WEBGL_debug_renderer_info\");if(p(e))return null;var r=n.getP"}, "Browser language(s)": {"sources": ["external"], "ctx": "smiss--btn\",showUKBanner:!1,getCountryCode:function(){var a=navigator.language,b;if(a.indexOf(\"-\")>-1){var c=a.split(\"-\""}, "Device pixel ratio": {"sources": ["external"], "ctx": "RENDERER_WEBGL);return p(r)?null:r}();function Ku(){var t=i.devicePixelRatio;if(!p(t))return t;t=1;var n=i.screen,e=n.sy"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),a.addEventListener(\"click\",this.onClick,!0),a.addEventListener(\"touchstart\",this.onTouchStart,!1),a.addEve"}}, "tracking": {"demdex.net": {"sources": ["external", "html"], "ctx": " crossorigin/>\n    <link rel=\"preconnect\" href=\"https://dpm.demdex.net\" crossorigin/>\n    <meta name=\"msapplication-Tile"}, "document.cookie=": {"sources": ["external"], "ctx": "on a(){if(!b.dialogArguments)return navigator.cookieEnabled;document.cookie=\"__dTCookie=1\";var a=-1!==document.cookie.in"}, "localstorage.setitem": {"sources": ["external"], "ctx": "\")+N(32));q=U()||\"\"})}function K(a,b){try{d.localStorage&&d.localStorage.setItem(a,b)}catch(c){}}function oa(a){try{if(d"}, "navigator.sendbeacon": {"sources": ["external"], "ctx": ",a,h,f,!0,g,k,m),d=d&&b;return d}function cf(a,b){try{var c=navigator.sendBeacon(a,b||\"\")}catch(d){c=\"Error sending sign"}, "datalayer": {"sources": ["external"], "ctx": "erySelectorAll(a[b]).length)return\"1\"},b:function(){var a=h.dataLayer,b=[];if(a&&a.length){for(var d=0,c=0;c<a.length;c+"}, "omniture": {"sources": ["external"], "ctx": "geLevelReporting:function(){i.DelayTag=!1},mapConfigValuesToOmnitureTags:v,initLinkFormTracking:function(e){i.Initialize"}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20220116020449": {"fingerprinting_vendor": {}, "fingerprint_property": {"Do-Not-Track flag": {"sources": ["external"], "ctx": "zeto|zte\\-/i.test(a.substr(0,\n4))}function Kc(){return\"1\"===navigator.doNotTrack||\"yes\"===navigator.doNotTrack||\"1\"===na"}, "OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Installed browser plugins": {"sources": ["external"], "ctx": "ShockwaveFlash.ShockwaveFlash.\"+t),t+\".0\"}catch(e){}else if(navigator.plugins&&navigator.plugins.length)for(t=0;t<naviga"}, "Screen color depth": {"sources": ["external"], "ctx": "ct\";var t=n(11);return{init:function(e){return{colorDepth:t.screen.colorDepth,javaEnabled:t.navigator.javaEnabled(),java"}, "Screen resolution": {"sources": ["external"], "ctx": "es/wa01.gif?log=1\",ScreenResolution:\"object\"==typeof screen?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "erimental-webgl\");if(p(n))return null;var e=n.getExtension(\"WEBGL_debug_renderer_info\");if(p(e))return null;var r=n.getP"}, "Browser language(s)": {"sources": ["external"], "ctx": "smiss--btn\",showUKBanner:!1,getCountryCode:function(){var a=navigator.language,b;if(a.indexOf(\"-\")>-1){var c=a.split(\"-\""}, "Device pixel ratio": {"sources": ["external"], "ctx": "RENDERER_WEBGL);return p(r)?null:r}();function Ku(){var t=i.devicePixelRatio;if(!p(t))return t;t=1;var n=i.screen,e=n.sy"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),a.addEventListener(\"click\",this.onClick,!0),a.addEventListener(\"touchstart\",this.onTouchStart,!1),a.addEve"}}, "tracking": {"demdex.net": {"sources": ["external", "html"], "ctx": " crossorigin/>\n    <link rel=\"preconnect\" href=\"https://dpm.demdex.net\" crossorigin/>\n    <meta name=\"msapplication-Tile"}, "document.cookie=": {"sources": ["external"], "ctx": "on a(){if(!b.dialogArguments)return navigator.cookieEnabled;document.cookie=\"__dTCookie=1\";var a=-1!==document.cookie.in"}, "localstorage.setitem": {"sources": ["external"], "ctx": "\")+N(32));q=U()||\"\"})}function K(a,b){try{d.localStorage&&d.localStorage.setItem(a,b)}catch(c){}}function oa(a){try{if(d"}, "navigator.sendbeacon": {"sources": ["external"], "ctx": ",a,h,f,!0,g,k,m),d=d&&b;return d}function cf(a,b){try{var c=navigator.sendBeacon(a,b||\"\")}catch(d){c=\"Error sending sign"}, "datalayer": {"sources": ["external"], "ctx": "erySelectorAll(a[b]).length)return\"1\"},b:function(){var a=h.dataLayer,b=[];if(a&&a.length){for(var d=0,c=0;c<a.length;c+"}, "omniture": {"sources": ["external"], "ctx": "geLevelReporting:function(){i.DelayTag=!1},mapConfigValuesToOmnitureTags:v,initLinkFormTracking:function(e){i.Initialize"}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20221216010441": {"fingerprinting_vendor": {}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Installed browser plugins": {"sources": ["external"], "ctx": "ShockwaveFlash.ShockwaveFlash.\"+t),t+\".0\"}catch(e){}else if(navigator.plugins&&navigator.plugins.length)for(t=0;t<naviga"}, "Screen color depth": {"sources": ["external"], "ctx": "ct\";var t=n(11);return{init:function(e){return{colorDepth:t.screen.colorDepth,javaEnabled:t.navigator.javaEnabled(),java"}, "Screen resolution": {"sources": ["external"], "ctx": "es/wa01.gif?log=1\",ScreenResolution:\"object\"==typeof screen?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "erimental-webgl\");if(p(n))return null;var e=n.getExtension(\"WEBGL_debug_renderer_info\");if(p(e))return null;var r=n.getP"}, "Browser language(s)": {"sources": ["external"], "ctx": "smiss--btn\",showUKBanner:!1,getCountryCode:function(){var a=navigator.language,b;if(a.indexOf(\"-\")>-1){var c=a.split(\"-\""}, "Device pixel ratio": {"sources": ["external"], "ctx": "RENDERER_WEBGL);return p(r)?null:r}();function Ku(){var t=i.devicePixelRatio;if(!p(t))return t;t=1;var n=i.screen,e=n.sy"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),a.addEventListener(\"click\",this.onClick,!0),a.addEventListener(\"touchstart\",this.onTouchStart,!1),a.addEve"}}, "tracking": {"demdex.net": {"sources": ["external", "html"], "ctx": " crossorigin/>\n    <link rel=\"preconnect\" href=\"https://dpm.demdex.net\" crossorigin/>\n    <meta name=\"msapplication-Tile"}, "omniture": {"sources": ["external"], "ctx": "geLevelReporting:function(){i.DelayTag=!1},mapConfigValuesToOmnitureTags:v,initLinkFormTracking:function(e){i.Initialize"}, "document.cookie=": {"sources": ["external"], "ctx": "e(o.getTime()+24*r*60*60*1e3),a=\";expires=\"+o.toUTCString()}document.cookie=e+\"=\"+escape(t)+a+\";domain=chase.com;path=/\""}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20230116011808": {"fingerprinting_vendor": {}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Installed browser plugins": {"sources": ["external"], "ctx": "ShockwaveFlash.ShockwaveFlash.\"+t),t+\".0\"}catch(e){}else if(navigator.plugins&&navigator.plugins.length)for(t=0;t<naviga"}, "Screen color depth": {"sources": ["external"], "ctx": "ct\";var t=n(11);return{init:function(e){return{colorDepth:t.screen.colorDepth,javaEnabled:t.navigator.javaEnabled(),java"}, "Screen resolution": {"sources": ["external"], "ctx": "es/wa01.gif?log=1\",ScreenResolution:\"object\"==typeof screen?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "erimental-webgl\");if(p(n))return null;var e=n.getExtension(\"WEBGL_debug_renderer_info\");if(p(e))return null;var r=n.getP"}, "Browser language(s)": {"sources": ["external"], "ctx": "smiss--btn\",showUKBanner:!1,getCountryCode:function(){var a=navigator.language,b;if(a.indexOf(\"-\")>-1){var c=a.split(\"-\""}, "Device pixel ratio": {"sources": ["external"], "ctx": "RENDERER_WEBGL);return p(r)?null:r}();function Ku(){var t=i.devicePixelRatio;if(!p(t))return t;t=1;var n=i.screen,e=n.sy"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),a.addEventListener(\"click\",this.onClick,!0),a.addEventListener(\"touchstart\",this.onTouchStart,!1),a.addEve"}}, "tracking": {"demdex.net": {"sources": ["external", "html"], "ctx": " crossorigin/>\n    <link rel=\"preconnect\" href=\"https://dpm.demdex.net\" crossorigin/>\n    <meta name=\"msapplication-Tile"}, "omniture": {"sources": ["external"], "ctx": "geLevelReporting:function(){i.DelayTag=!1},mapConfigValuesToOmnitureTags:v,initLinkFormTracking:function(e){i.Initialize"}, "document.cookie=": {"sources": ["external"], "ctx": "e(o.getTime()+24*r*60*60*1e3),a=\";expires=\"+o.toUTCString()}document.cookie=e+\"=\"+escape(t)+a+\";domain=chase.com;path=/\""}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20231216000729": {"fingerprinting_vendor": {"Akamai Bot Manager": {"sources": ["html", "inline"], "ctx": "iepresent\",a=\"z7y6pwyxhyxkmzl45jaq-f-62279ad86-clientnsv4-s.akamaihd.net\",i=\"false\"==\"true\"?2:1,o={\"ak.v\":\"36\",\"ak.cp\":\""}}, "fingerprint_property": {"Do-Not-Track flag": {"sources": ["external"], "ctx": "to|zte\\-/i.test(a.substring(0,\n4))}function K(){return\"1\"===navigator.doNotTrack||\"yes\"===navigator.doNotTrack||\"1\"===na"}, "OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Installed browser plugins": {"sources": ["external"], "ctx": "ShockwaveFlash.ShockwaveFlash.\"+e),e+\".0\"}catch(e){}else if(navigator.plugins&&navigator.plugins.length)for(e=0;e<naviga"}, "Screen color depth": {"sources": ["external"], "ctx": "ct\";var t=n(11);return{init:function(e){return{colorDepth:t.screen.colorDepth,javaEnabled:t.navigator.javaEnabled(),java"}, "Screen resolution": {"sources": ["external"], "ctx": "es/wa01.gif?log=1\",ScreenResolution:\"object\"==typeof screen?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "erimental-webgl\");if(p(t))return null;var n=t.getExtension(\"WEBGL_debug_renderer_info\");if(p(n))return null;var r=t.getP"}, "Client Hints (UA platform/version)": {"sources": ["external"], "ctx": "e,[],n,w):Wr(e,[],n,t),n}(t):{}}function Xr(){return window.navigator.userAgentData}function Yr(e){return v({},e,Zr(vt.t"}, "Browser language(s)": {"sources": ["external"], "ctx": "smiss--btn\",showUKBanner:!1,getCountryCode:function(){var a=navigator.language,b;if(a.indexOf(\"-\")>-1){var c=a.split(\"-\""}, "Device pixel ratio": {"sources": ["external"], "ctx": "ENDERER_WEBGL);return p(r)?null:r}();function no(){var e=vt.devicePixelRatio;if(!p(e))return e;e=1;var t=vt.screen,n=t.s"}, "Touch/scroll listener": {"sources": ["external"], "ctx": ".onMouse,!0)),a.addEventListener(\"click\",this.onClick,!0),a.addEventListener(\"touchstart\",this.onTouchStart,!1),a.addEve"}}, "tracking": {"demdex.net": {"sources": ["external", "html"], "ctx": " crossorigin/>\n    <link rel=\"preconnect\" href=\"https://dpm.demdex.net\" crossorigin/>\n    <meta name=\"msapplication-Tile"}, "document.cookie=": {"sources": ["external"], "ctx": "rust-center/customers/reports/ */\n(function(){function wa(){document.cookie=\"\".concat(\"__dTCookie\",\"=\").concat(\"1\",\";Sam"}, "localstorage.setitem": {"sources": ["external"], "ctx": "meout=cd,Ya.clearInterval=re,tf=!1)}function kb(g,q){try{Ya.localStorage.setItem(g,q)}catch(G){}}function ab(g){try{Ya.l"}, "navigator.sendbeacon": {"sources": ["external"], "ctx": "Id||f)a=rd(a,!0),b=b&&a;return b}function Xc(a,b){try{var f=navigator.sendBeacon(a,b||\"\")}catch(h){f=\"Error sending sign"}, "mixpanel": {"sources": ["external"], "ctx": "ppdynamics:\"ADRUM\",appneta:\"_tly\",pendo:\"pendo\",heap:\"heap\",mixpanel:\"mixpanel\",amplitude:\"amplitude\",tealeaf:\"TLT\",data"}, "hotjar": {"sources": ["external"], "ctx": "r\",decibelinsight:\"decibelInsight\",contentsquare:\"CS_CONF\",\nhotjar:\"hjBootstrap\",quantummetric:\"QuantumMetricAPI\",fullst"}, "datalayer": {"sources": ["external"], "ctx": "on\"));return ba.length?ba:void 0}},Ka.b=function(){var P=Va.dataLayer,ba=[];if(P&&P.length){for(var Ba=0,\nWa=0;Wa<P.leng"}, "omniture": {"sources": ["external"], "ctx": "geLevelReporting:function(){r.DelayTag=!1},mapConfigValuesToOmnitureTags:p,initLinkFormTracking:function(e){r.Initialize"}, "googletagmanager.com": {"sources": ["external"], "ctx": "ribute(\"id\",\"gtagScript\"),t.setAttribute(\"src\",\"https://www.googletagmanager.com/gtag/js?id=\"+e),t.defer=!0,document.hea"}, "gtag(": {"sources": ["external"], "ctx": "com/gtag/js?id=\"+e),t.defer=!0,document.head.appendChild(t),gtag(\"js\",new Date)}gtag(\"config\",e)},gtagEvent:function(e,t"}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20250116010952": {"fingerprinting_vendor": {"Akamai Bot Manager": {"sources": ["html", "inline"], "ctx": "\"?1:0,t=\"\",a=\"z7y6ddax3ckyuz4ilrqa-f-4dd91b3cf-clientnsv4-s.akamaihd.net\",i=\"false\"==\"true\"?2:1,o={\"ak.v\":\"39\",\"ak.cp\":\""}}, "fingerprint_property": {"OS platform string": {"sources": ["external"], "ctx": "&\"undefined\"!==typeof importScripts,ja=z&&\"PLAYSTATION 3\"===navigator.platform?/^complete$/:/^(complete|loaded)$/,\r\nY=\"u"}, "Screen color depth": {"sources": ["external"], "ctx": "ct\";var t=n(11);return{init:function(e){return{colorDepth:t.screen.colorDepth,javaEnabled:t.navigator.javaEnabled(),java"}, "Screen resolution": {"sources": ["external"], "ctx": "es/wa01.gif?log=1\",ScreenResolution:\"object\"==typeof screen?screen.width+\"x\"+screen.height:\"NA\",BrowserSize:\"Unknown\",Fl"}, "WebGL renderer/vendor string": {"sources": ["external"], "ctx": "erimental-webgl\");if(p(t))return null;var n=t.getExtension(\"WEBGL_debug_renderer_info\");if(p(n))return null;var r=t.getP"}, "Client Hints (UA platform/version)": {"sources": ["external"], "ctx": "e,[],n,w):Wr(e,[],n,t),n}(t):{}}function Xr(){return window.navigator.userAgentData}function Yr(e){return v({},e,Zr(vt.t"}, "Browser language(s)": {"sources": ["external"], "ctx": "smiss--btn\",showUKBanner:!1,getCountryCode:function(){var a=navigator.language,b;if(a.indexOf(\"-\")>-1){var c=a.split(\"-\""}, "Device pixel ratio": {"sources": ["external"], "ctx": "ENDERER_WEBGL);return p(r)?null:r}();function no(){var e=vt.devicePixelRatio;if(!p(e))return e;e=1;var t=vt.screen,n=t.s"}}, "tracking": {"document.cookie=": {"sources": ["external"], "ctx": "okieDomain_LegacyMode(),r=new Date;r.setDate(r.getDate()+n),document.cookie=e+\"=\"+encodeURIComponent(t)+(n?\";expires=\"+r"}, "omniture": {"sources": ["external"], "ctx": "geLevelReporting:function(){a.DelayTag=!1},mapConfigValuesToOmnitureTags:m,initLinkFormTracking:function(e){a.Initialize"}, "datalayer": {"sources": ["external"], "ctx": "location.toString().indexOf(t)>0){e=t;break}return e}window.dataLayer=window.dataLayer||[],window.gtag=function(){dataLa"}, "googletagmanager.com": {"sources": ["external"], "ctx": "ribute(\"id\",\"gtagScript\"),t.setAttribute(\"src\",\"https://www.googletagmanager.com/gtag/js?id=\"+e),t.defer=!0,document.hea"}, "gtag(": {"sources": ["external"], "ctx": "com/gtag/js?id=\"+e),t.defer=!0,document.head.appendChild(t),gtag(\"js\",new Date)}gtag(\"config\",e)},gtagEvent:function(e,t"}, "demdex.net": {"sources": ["external"], "ctx": "demdexCallEnable:!1,version:\"3.0.0\",serviceUrl:\"https://dpm.demdex.net/id\",orgId:\"EA673DFC5A2F19060A495C9C@AdobeOrg\",aud"}, "localstorage.setitem": {"sources": ["external"], "ctx": ",e.removeItem(t),!0}catch(e){return!1}}function Ri(e,t){try{localStorage.setItem(e,JSON.stringify(t))}catch(e){Object.ke"}, "navigator.sendbeacon": {"sources": ["external"], "ctx": "(n=vt)&&\"sendBeacon\"in n.navigator?function(e,t,n){return e.navigator.sendBeacon(t,n)}(vt,e,t):function(e,t,n){var r={me"}, "google-analytics.com": {"sources": ["external"], "ctx": "de.insertBefore(f,g)}(window,document,\"script\",\"https://www.google-analytics.com/analytics.js\",\"ga\"),ga(\"create\",\"UA-911"}}}, "20251216005108": {"fingerprinting_vendor": {"Akamai Bot Manager": {"sources": ["html", "inline"], "ctx": "\"?1:0,t=\"\",a=\"ta2sojixymsyo2kavt6a-f-b60eb1c16-clientnsv4-s.akamaihd.net\",i=\"false\"==\"true\"?2:1,o={\"ak.v\":\"39\",\"ak.cp\":\""}}, "fingerprint_property": {"Screen color depth": {"sources": ["external"], "ctx": "itle:document.title,referrer:E()},device:{colorDepth:window.screen.colorDepth,javaScriptVer:e.javaScriptVer,screenRes:`$"}, "Screen resolution": {"sources": ["external"], "ctx": "olorDepth,javaScriptVer:e.javaScriptVer,screenRes:`${window.screen.width}x${window.screen.height}`,browserRes:`${window."}, "Browser language(s)": {"sources": ["external"], "ctx": "v,f]=(0,c.useState)(!1),b=(0,p.ug)();return((0,ek.Z)(()=>{x(navigator.language);let e=new ew.Z().get(\"_logofftype\");(\"lo"}, "Keystroke-timing listener": {"sources": ["external"], "ctx": "c.useState)(!1),N=(0,c.useRef)(null);(0,ek.Z)(()=>(document.addEventListener(\"keydown\",R),()=>{document.removeEventListe"}, "Touch/scroll listener": {"sources": ["external"], "ctx": "(0,n.useEffect)(()=>{let t=()=>{e.current=!0};return window.addEventListener(\"scroll\",t,{once:!0}),()=>{window.removeEve"}}, "tracking": {"document.cookie=": {"sources": ["external"], "ctx": "H.isString(o)&&i.push(\"domain=\"+o),!0===a&&i.push(\"secure\"),document.cookie=i.join(\"; \")},read(e){let t=document.cookie."}, "demdex.net": {"sources": ["external"], "ctx": "V_\",enableMid:!0,serviceTimeout:500,serviceUrl:\"https://dpm.demdex.net/id\",audienceManagerServer:\"dpm.demdex.net\",audien"}, "localstorage.setitem": {"sources": ["external"], "ctx": ".till\"}}}function tQ(){var e=\"__SPLITSOFTWARE__\";try{return localStorage.setItem(e,e),localStorage.removeItem(e),!0}catc"}, "navigator.sendbeacon": {"sources": ["external"], "ctx": "endBeacon=function(e,t,r){if(\"undefined\"!=typeof navigator&&navigator.sendBeacon){var n={entries:t,token:this.settings.c"}}}}, "meta": {"20160116001035": {"external_script_count": 5, "inline_script_count": 8, "external_scripts_fetched": 4, "url": "https://www.chase.com/"}, "20161215124242": {"external_script_count": 5, "inline_script_count": 9, "external_scripts_fetched": 5, "url": "https://www.chase.com/"}, "20170117203533": {"external_script_count": 5, "inline_script_count": 9, "external_scripts_fetched": 5, "url": "https://www.chase.com/"}, "20171215232305": {"external_script_count": 4, "inline_script_count": 12, "external_scripts_fetched": 4, "url": "https://www.chase.com/"}, "20180116010410": {"external_script_count": 4, "inline_script_count": 12, "external_scripts_fetched": 4, "url": "https://www.chase.com/"}, "20181216110437": {"external_script_count": 4, "inline_script_count": 14, "external_scripts_fetched": 4, "url": "https://www.chase.com/"}, "20190115211730": {"external_script_count": 4, "inline_script_count": 14, "external_scripts_fetched": 4, "url": "https://www.chase.com/"}, "20191216000513": {"external_script_count": 4, "inline_script_count": 13, "external_scripts_fetched": 4, "url": "https://www.chase.com/"}, "20200116044410": {"external_script_count": 4, "inline_script_count": 13, "external_scripts_fetched": 4, "url": "https://www.chase.com/"}, "20201216023233": {"external_script_count": 4, "inline_script_count": 12, "external_scripts_fetched": 4, "url": "https://www.chase.com/"}, "20210115202539": {"external_script_count": 4, "inline_script_count": 12, "external_scripts_fetched": 4, "url": "https://www.chase.com/"}, "20211215212557": {"external_script_count": 5, "inline_script_count": 12, "external_scripts_fetched": 5, "url": "https://www.chase.com/"}, "20220116020449": {"external_script_count": 5, "inline_script_count": 12, "external_scripts_fetched": 5, "url": "https://www.chase.com/"}, "20221216010441": {"external_script_count": 4, "inline_script_count": 13, "external_scripts_fetched": 4, "url": "https://www.chase.com/"}, "20230116011808": {"external_script_count": 4, "inline_script_count": 13, "external_scripts_fetched": 4, "url": "https://www.chase.com/"}, "20231216000729": {"external_script_count": 5, "inline_script_count": 14, "external_scripts_fetched": 5, "url": "https://www.chase.com/"}, "20250116010952": {"external_script_count": 4, "inline_script_count": 15, "external_scripts_fetched": 4, "url": "https://www.chase.com/"}, "20251216005108": {"external_script_count": 12, "inline_script_count": 19, "external_scripts_fetched": 10, "url": "https://www.chase.com/"}}};
+const GROUPS = [
+  { cat: "fingerprinting_vendor", cls: "vendor", rows: DATA.vendor_rows, header: "Fingerprinting vendors (who)", label: "Fingerprinting vendor" },
+  { cat: "fingerprint_property", cls: "property", rows: DATA.property_rows, header: "Data properties read for the fingerprint (what)", label: "Data property" },
+  { cat: "tracking", cls: "tracking", rows: DATA.tracking_rows, header: "Tracking & analytics (user-data collection)", label: "Tracking signal" }
+];
+const SEVERITY_META = [
+    { key: "low", label: "Low", color: "var(--status-low)" },
+    { key: "medium", label: "Medium", color: "var(--status-medium)" },
+    { key: "high", label: "High", color: "var(--status-high)" },
+    { key: "critical", label: "Critical", color: "var(--status-critical)" }
+];
+const SEVERITY_BY_KEY = Object.fromEntries(SEVERITY_META.map(s => [s.key, s]));
+
+function fmtSources(sources) {
+  const names = {html: "page HTML", inline: "inline script", external: "external script"};
+  return sources.map(s => names[s] || s).join(", ");
+}
+
+function buildGrid() {
+  const table = document.getElementById("grid");
+  const ts = DATA.timestamps;
+  let thead = "<thead><tr><th class=\"rowlabel-head\">Signal</th>";
+  for (const t of ts) {
+    thead += `<th>${DATA.labels[t]}</th>`;
+  }
+  thead += "</tr>";
+  thead += "<tr><th class=\"rowlabel-head\"></th>";
+  for (const t of ts) {
+    const m = DATA.meta[t];
+    thead += `<th class="completeness">${m.external_scripts_fetched}/${m.external_script_count} ext</th>`;
+  }
+  thead += "</tr></thead>";
+  table.innerHTML = thead;
+
+  const tbody = document.createElement("tbody");
+
+  function addGroupHeader(text) {
+    const tr = document.createElement("tr");
+    tr.className = "group-header";
+    const th = document.createElement("th");
+    th.colSpan = ts.length + 1;
+    th.textContent = text;
+    tr.appendChild(th);
+    tbody.appendChild(tr);
+  }
+
+  function addRows(rows, cat, cls, groupLabel) {
+    for (const key of rows) {
+      const sev = cat === "fingerprint_property" ? SEVERITY_BY_KEY[DATA.property_severity[key]] : null;
+      const tr = document.createElement("tr");
+      const rowTh = document.createElement("th");
+      rowTh.className = "rowlabel";
+      rowTh.scope = "row";
+      rowTh.appendChild(document.createTextNode(key));
+      if (sev) {
+        const sevSpan = document.createElement("span");
+        sevSpan.className = "rowlabel-sev";
+        sevSpan.style.color = sev.color;
+        sevSpan.textContent = sev.label;
+        rowTh.appendChild(sevSpan);
+      }
+      tr.appendChild(rowTh);
+      for (const t of ts) {
+        const td = document.createElement("td");
+        td.className = "cell";
+        const cellData = DATA.matrix[t][cat][key];
+        const dot = document.createElement("span");
+        dot.className = "dot" + (cellData ? " on " + cls : "");
+        if (cellData && sev) dot.style.background = sev.color;
+        const sevSuffix = sev ? ` · ${sev.label} severity` : "";
+        if (cellData) {
+          dot.tabIndex = 0;
+          dot.setAttribute("role", "button");
+          dot.setAttribute("aria-label", `${key} detected at ${DATA.labels[t]}, in ${fmtSources(cellData.sources)}${sevSuffix}`);
+          const show = (e) => showTooltip(e, key, t, cellData, groupLabel, sev);
+          dot.addEventListener("pointerenter", show);
+          dot.addEventListener("pointermove", show);
+          dot.addEventListener("focus", (e) => showTooltip(e, key, t, cellData, groupLabel, sev));
+          dot.addEventListener("pointerleave", hideTooltip);
+          dot.addEventListener("blur", hideTooltip);
+        } else {
+          dot.setAttribute("aria-label", `${key} not detected at ${DATA.labels[t]}${sevSuffix}`);
+        }
+        td.appendChild(dot);
+        tr.appendChild(td);
+      }
+      tbody.appendChild(tr);
+    }
+  }
+
+  for (const g of GROUPS) {
+    addGroupHeader(g.header);
+    addRows(g.rows, g.cat, g.cls, g.label);
+  }
+
+  table.appendChild(tbody);
+}
+
+const tooltip = document.getElementById("tooltip");
+function showTooltip(e, key, ts, cellData, groupLabel, sev) {
+  tooltip.innerHTML = "";
+  const title = document.createElement("div");
+  title.className = "tt-title";
+  title.textContent = key;
+  const meta = document.createElement("div");
+  meta.className = "tt-meta";
+  const sevSuffix = sev ? ` · ${sev.label} severity` : "";
+  meta.textContent = `${DATA.labels[ts]} · ${groupLabel} · found in ${fmtSources(cellData.sources)}${sevSuffix}`;
+  const code = document.createElement("code");
+  code.textContent = cellData.ctx;
+  tooltip.appendChild(title);
+  tooltip.appendChild(meta);
+  tooltip.appendChild(code);
+  tooltip.classList.add("show");
+  const x = (e.clientX ?? e.target.getBoundingClientRect().left) + 14;
+  const y = (e.clientY ?? e.target.getBoundingClientRect().top) + 14;
+  const maxX = window.innerWidth - 360;
+  tooltip.style.left = Math.min(x, maxX) + "px";
+  tooltip.style.top = y + "px";
+}
+function hideTooltip() { tooltip.classList.remove("show"); }
+
+function renderSeverityLegend() {
+  const el = document.getElementById("severity-legend");
+  const label = document.createElement("div");
+  label.className = "item";
+  label.textContent = "Data properties read, colored by privacy severity:";
+  el.appendChild(label);
+  for (const s of SEVERITY_META) {
+    const item = document.createElement("div"); item.className = "item";
+    const sw = document.createElement("span"); sw.className = "swatch"; sw.style.background = s.color;
+    const text = document.createElement("span"); text.textContent = s.label;
+    item.appendChild(sw); item.appendChild(text);
+    el.appendChild(item);
+  }
+}
+
+function buildPlainTable() {
+  const tbody = document.querySelector("#plaintable tbody");
+  tbody.innerHTML = "";
+  for (const t of DATA.timestamps) {
+    const tr = document.createElement("tr");
+    const th = document.createElement("th");
+    th.textContent = DATA.labels[t];
+    tr.appendChild(th);
+
+    for (const g of GROUPS) {
+      const td = document.createElement("td");
+      for (const k of Object.keys(DATA.matrix[t][g.cat])) {
+        const span = document.createElement("span");
+        const sev = g.cat === "fingerprint_property" ? SEVERITY_BY_KEY[DATA.property_severity[k]] : null;
+        span.className = "tag " + (sev ? "" : g.cls);
+        if (sev) {
+          span.style.background = `color-mix(in oklab, ${sev.color} 18%, transparent)`;
+          span.style.color = sev.color;
+        }
+        span.textContent = sev ? `${k} (${sev.label})` : k;
+        td.appendChild(span);
+      }
+      tr.appendChild(td);
+    }
+
+    tbody.appendChild(tr);
+  }
+}
+
+buildGrid();
+renderSeverityLegend();
+buildPlainTable();
+
+const toggleBtn = document.getElementById("toggle-table");
+const tablewrap = document.getElementById("tablewrap");
+const scroller = document.querySelector(".scroller");
+toggleBtn.addEventListener("click", () => {
+  const showing = tablewrap.classList.toggle("show");
+  toggleBtn.setAttribute("aria-pressed", String(showing));
+  toggleBtn.textContent = showing ? "Grid view" : "Table view";
+  scroller.style.display = showing ? "none" : "";
+});
+</script>

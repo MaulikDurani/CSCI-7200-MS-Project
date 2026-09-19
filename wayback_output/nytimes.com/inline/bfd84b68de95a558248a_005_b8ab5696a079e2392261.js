@@ -1,0 +1,1 @@
+100*Math.random()<=window.SENTRY_SAMPLE_RATE?(window.INSTALL_RAVEN=!0,window.nyt_errors={ravenInstalled:!1,list:[],tags:[]},window.onerror=function(n,r,o,w,d){if(!window.nyt_errors.ravenInstalled){var i={err:d,data:{}};window.nyt_errors.list.push(i)}}):window.INSTALL_RAVEN=!1;

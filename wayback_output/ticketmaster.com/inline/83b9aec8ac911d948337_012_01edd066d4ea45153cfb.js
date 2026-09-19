@@ -1,0 +1,1 @@
+document.cookie = "TMSID=" + GetCookie("SID") + ";path=/;domain=.ticketmaster.com;";

@@ -1,0 +1,23 @@
+var bundlePaths = {
+                fareCalendarDatePicker: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/fareCalendarDatePicker-1-en_US-f9c7dfbd1dd8f9c776d05726b6517c39-min.js',
+                nextTrip: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/nextTripMercury-1-en_US-a767f350c4118be8d063bc3c052f55d9-min.js',
+                recentlyViewed: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/recentlyViewed-1-en_US-6fdd4d1e290b2de577ced2127f267096-min.js',
+                dealsOptimization: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/dealsOptimization-1-en_US-b947a8053789a2f9e0e6626bcc2b0147-min.js',
+                rewardsBanner: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/rewardsBanner-1-en_US-1a7d4ec9642bc2aa245fe244672807df-min.js',
+                takeoverBanner: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/takeoverBanner-d90579e0af4a0a3e90f8aab8c80c6aa6-min.js',
+                gcHeaderMobileAppBanner: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/gcHeaderMobileAppBanner-d874e47d37331369fe493e10e2de176c-min.js',
+                gcHeaderMobileAppStaticv1: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/gcHeaderMobileAppStaticv1-c784bae7a3cef84b9b82a69d0a511b93-min.js',
+                topDeals: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/topDeals-7d3349b54f06a9117836657e3b12f99c-min.js',
+                tripPlanning: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/tripPlanning-b364b19366304ca37bc09c46004143e8-min.js',
+                topDestinations: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/topDestinations-1-en_US-2188729642aab1bf71e9a01c7b9bf1bd-min.js',
+                travelAlert: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/travelAlert-aba8b4eaf1e8e7fd81ee49587e62f722-min.js',
+                memberPricing: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/memberPricing-1-en_US-59896d460af82dddec38d75281ae2e2a-min.js',
+                couponBanner: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/couponBanner-c67e1b3c07fbbd6e3dbd7495b76e4fe2-min.js',
+                cupidDestinations: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/cupidDestinations-1-en_US-23b4efb75a60a75b03580c413cd8de8b-min.js',
+                featuredDestinations: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/featuredDestinations-1-en_US-2f07b11f26373f3c167380c5e325e4ae-min.js',
+                b2pAdBanner: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/b2pAdBanner-715dc1cbd4e66f79553c9b0c6d069714-min.js',
+                shortlistPlayback: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/shortlistPlayback-5503c714ab1734ca6b7a5ea90db87a95-min.js',
+                isAarpRTBandEmailForm: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/emailFormScript-03b6d3d7f84ee5b53bb4ea348cfd4405-min.js',
+                memberOnlyDeals: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/memberOnlyDeals-1-en_US-b154a5dc6d0d140e928ba9a035419692-min.js',
+                isRecentlySaved: '//a.travel-assets.com/bundles/storefront-web/secondaryContent-bundle/recentlySavedSearched-b7ed8d5b51674c5b434a271f0783c6b1-min.js'
+            }

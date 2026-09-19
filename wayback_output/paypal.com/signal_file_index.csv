@@ -1,0 +1,225 @@
+timestamp,category,signal,source,script_url,saved_file
+20211218085354,fingerprint_property,Automation-framework artifacts (Selenium/PhantomJS),external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20221229091433,fingerprint_property,Automation-framework artifacts (Selenium/PhantomJS),external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20211218085354,fingerprint_property,Automation/webdriver flag,external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20221229091433,fingerprint_property,Automation/webdriver flag,external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20211218085354,fingerprint_property,Browser language(s),external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20221229091433,fingerprint_property,Browser language(s),external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20211218085354,fingerprint_property,CPU core count,external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20221229091433,fingerprint_property,CPU core count,external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20211218085354,fingerprint_property,Device memory (RAM),external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20221229091433,fingerprint_property,Device memory (RAM),external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20191021235531,fingerprint_property,Device pixel ratio,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/70c679f50797307e7115_438de88999f5e8430046.js
+20191022041541,fingerprint_property,Device pixel ratio,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/504f23ddb491f5fa5c8b_438de88999f5e8430046.js
+20201220162228,fingerprint_property,Device pixel ratio,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7186b1277b2cf4a0a561_438de88999f5e8430046.js
+20210106030400,fingerprint_property,Device pixel ratio,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/a54ac6e0890f3314ab10_438de88999f5e8430046.js
+20211218085354,fingerprint_property,Device pixel ratio,external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20211218085354,fingerprint_property,Device pixel ratio,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_fe665acec70c197c8b35.js
+20220112074709,fingerprint_property,Device pixel ratio,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b830add42df28eed7035_438de88999f5e8430046.js
+20221229091433,fingerprint_property,Device pixel ratio,external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20221229091433,fingerprint_property,Device pixel ratio,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_fe665acec70c197c8b35.js
+20231215235229,fingerprint_property,Device pixel ratio,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_438de88999f5e8430046.js
+20240115234252,fingerprint_property,Device pixel ratio,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_438de88999f5e8430046.js
+20211218085354,fingerprint_property,Geolocation (GPS/network),external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20221229091433,fingerprint_property,Geolocation (GPS/network),external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20151013151434,fingerprint_property,Installed browser plugins,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/03f299219135080d11e7_fe665acec70c197c8b35.js
+20161216000844,fingerprint_property,Installed browser plugins,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/35d48a116707718627b6_438de88999f5e8430046.js
+20170115235707,fingerprint_property,Installed browser plugins,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7aaa02b41fe66f47dfe0_438de88999f5e8430046.js
+20170516182055,fingerprint_property,Installed browser plugins,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b53b37f457d7a5019ac3_438de88999f5e8430046.js
+20191021235531,fingerprint_property,Installed browser plugins,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/70c679f50797307e7115_438de88999f5e8430046.js
+20191022041541,fingerprint_property,Installed browser plugins,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/504f23ddb491f5fa5c8b_438de88999f5e8430046.js
+20201220162228,fingerprint_property,Installed browser plugins,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7186b1277b2cf4a0a561_438de88999f5e8430046.js
+20210106030400,fingerprint_property,Installed browser plugins,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/a54ac6e0890f3314ab10_438de88999f5e8430046.js
+20211218085354,fingerprint_property,Installed browser plugins,external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20211218085354,fingerprint_property,Installed browser plugins,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_fe665acec70c197c8b35.js
+20220112074709,fingerprint_property,Installed browser plugins,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b830add42df28eed7035_438de88999f5e8430046.js
+20221229091433,fingerprint_property,Installed browser plugins,external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20220112074709,fingerprint_property,Keystroke-timing listener,external,https://www.paypalobjects.com/webcaptcha/ngrlCaptcha.min.js,wayback_output/paypal.com/external/b830add42df28eed7035_8325bff8d7f66e70c762.js
+20231215235229,fingerprint_property,Keystroke-timing listener,external,https://www.paypalobjects.com/globalnav/js/main-cffa3130.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_21d224619381a68d1175.js
+20231215235229,fingerprint_property,Keystroke-timing listener,external,https://www.paypalobjects.com/webcaptcha/ngrlCaptcha.min.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_8325bff8d7f66e70c762.js
+20231215235229,fingerprint_property,Keystroke-timing listener,external,https://www.paypalobjects.com/ppcmsnodeweb/index.29d89c48.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_e30c8b444a5c2bae076e.js
+20240115234252,fingerprint_property,Keystroke-timing listener,external,https://www.paypalobjects.com/globalnav/js/main-8041501e.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_3fa47107119d1b0e4215.js
+20240115234252,fingerprint_property,Keystroke-timing listener,external,https://www.paypalobjects.com/ppcmsnodeweb/index.5b1eccf7.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_4eaaa805394834714f00.js
+20240115234252,fingerprint_property,Keystroke-timing listener,external,https://www.paypalobjects.com/webcaptcha/ngrlCaptcha.min.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_8325bff8d7f66e70c762.js
+20241029044031,fingerprint_property,Keystroke-timing listener,external,https://www.paypalobjects.com/globalnav/js/main-62b2b1ca.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_31524c4daf29c17765d3.js
+20241029044031,fingerprint_property,Keystroke-timing listener,external,https://www.paypalobjects.com/webcaptcha/ngrlCaptcha.min.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_8325bff8d7f66e70c762.js
+20241029044031,fingerprint_property,Keystroke-timing listener,external,https://www.paypalobjects.com/ppcmsnodeweb/core/core-07882630.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_ed7c93cac2aef078c819.js
+20231215235229,fingerprint_property,Mouse-movement listener,external,https://www.paypalobjects.com/ppcmsnodeweb/index.29d89c48.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_e30c8b444a5c2bae076e.js
+20240115234252,fingerprint_property,Mouse-movement listener,external,https://www.paypalobjects.com/ppcmsnodeweb/index.5b1eccf7.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_4eaaa805394834714f00.js
+20241029044031,fingerprint_property,Mouse-movement listener,external,https://www.paypalobjects.com/ppcmsnodeweb/core/core-07882630.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_ed7c93cac2aef078c819.js
+20191021235531,fingerprint_property,Network connection type,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/70c679f50797307e7115_438de88999f5e8430046.js
+20191022041541,fingerprint_property,Network connection type,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/504f23ddb491f5fa5c8b_438de88999f5e8430046.js
+20201220162228,fingerprint_property,Network connection type,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7186b1277b2cf4a0a561_438de88999f5e8430046.js
+20210106030400,fingerprint_property,Network connection type,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/a54ac6e0890f3314ab10_438de88999f5e8430046.js
+20211218085354,fingerprint_property,Network connection type,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_fe665acec70c197c8b35.js
+20220112074709,fingerprint_property,Network connection type,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b830add42df28eed7035_438de88999f5e8430046.js
+20221229091433,fingerprint_property,Network connection type,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_fe665acec70c197c8b35.js
+20231215235229,fingerprint_property,Network connection type,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_438de88999f5e8430046.js
+20240115234252,fingerprint_property,Network connection type,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_438de88999f5e8430046.js
+20211218085354,fingerprint_property,OS platform string,external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20211218085354,fingerprint_property,OS platform string,external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/lib/require.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_91552378e237d5819db9.js
+20221229091433,fingerprint_property,OS platform string,external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20151013151434,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/js/site_catalyst/pp_jscode_080706.js,wayback_output/paypal.com/external/03f299219135080d11e7_b18ccfc9fa0c8e849b34.js
+20151013151434,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/03f299219135080d11e7_fe665acec70c197c8b35.js
+20161216000844,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/35d48a116707718627b6_438de88999f5e8430046.js
+20161216000844,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/js/site_catalyst/pp_jscode_080706.js,wayback_output/paypal.com/external/35d48a116707718627b6_b18ccfc9fa0c8e849b34.js
+20170115235707,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7aaa02b41fe66f47dfe0_438de88999f5e8430046.js
+20170516182055,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b53b37f457d7a5019ac3_438de88999f5e8430046.js
+20191021235531,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/70c679f50797307e7115_438de88999f5e8430046.js
+20191022041541,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/504f23ddb491f5fa5c8b_438de88999f5e8430046.js
+20201220162228,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7186b1277b2cf4a0a561_438de88999f5e8430046.js
+20210106030400,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/a54ac6e0890f3314ab10_438de88999f5e8430046.js
+20211218085354,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20211218085354,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_fe665acec70c197c8b35.js
+20220112074709,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b830add42df28eed7035_438de88999f5e8430046.js
+20221229091433,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20221229091433,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_fe665acec70c197c8b35.js
+20231215235229,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_438de88999f5e8430046.js
+20240115234252,fingerprint_property,Screen color depth,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_438de88999f5e8430046.js
+20151013151434,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/js/site_catalyst/pp_jscode_080706.js,wayback_output/paypal.com/external/03f299219135080d11e7_b18ccfc9fa0c8e849b34.js
+20151013151434,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/eboxapps/js/c1/b58f6b44fbebf03b58438095bae46f790e5e75.js,wayback_output/paypal.com/external/03f299219135080d11e7_f348966ef207339ca066.js
+20151013151434,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/03f299219135080d11e7_fe665acec70c197c8b35.js
+20161216000844,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/35d48a116707718627b6_438de88999f5e8430046.js
+20161216000844,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/eboxapps/js/ca/d7e46a6f128d616b55d81c0237f65c550a670d.js,wayback_output/paypal.com/external/35d48a116707718627b6_66299de7e5317273afed.js
+20161216000844,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/js/site_catalyst/pp_jscode_080706.js,wayback_output/paypal.com/external/35d48a116707718627b6_b18ccfc9fa0c8e849b34.js
+20170115235707,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/eboxapps/js/30/2e6bcd63b71fdfd11bdcb7b25eb3257e2291a0.js,wayback_output/paypal.com/external/7aaa02b41fe66f47dfe0_3b2a5044526c5cb3c0e5.js
+20170115235707,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7aaa02b41fe66f47dfe0_438de88999f5e8430046.js
+20170516182055,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/eboxapps/js/30/2e6bcd63b71fdfd11bdcb7b25eb3257e2291a0.js,wayback_output/paypal.com/external/b53b37f457d7a5019ac3_3b2a5044526c5cb3c0e5.js
+20170516182055,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b53b37f457d7a5019ac3_438de88999f5e8430046.js
+20200215153704,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/eboxapps/js/12/d962922258e68d4956b22e85f79b6870a7339d.js,wayback_output/paypal.com/external/b339dcd21852150b2125_8fa16860491b4e5247e5.js
+20211218085354,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20221229091433,fingerprint_property,Screen resolution,external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20151013151434,fingerprint_property,Supported MIME types,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/03f299219135080d11e7_fe665acec70c197c8b35.js
+20161216000844,fingerprint_property,Supported MIME types,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/35d48a116707718627b6_438de88999f5e8430046.js
+20170115235707,fingerprint_property,Supported MIME types,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7aaa02b41fe66f47dfe0_438de88999f5e8430046.js
+20170516182055,fingerprint_property,Supported MIME types,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b53b37f457d7a5019ac3_438de88999f5e8430046.js
+20191021235531,fingerprint_property,Supported MIME types,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/70c679f50797307e7115_438de88999f5e8430046.js
+20191022041541,fingerprint_property,Supported MIME types,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/504f23ddb491f5fa5c8b_438de88999f5e8430046.js
+20201220162228,fingerprint_property,Supported MIME types,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7186b1277b2cf4a0a561_438de88999f5e8430046.js
+20210106030400,fingerprint_property,Supported MIME types,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/a54ac6e0890f3314ab10_438de88999f5e8430046.js
+20211218085354,fingerprint_property,Supported MIME types,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_fe665acec70c197c8b35.js
+20220112074709,fingerprint_property,Supported MIME types,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b830add42df28eed7035_438de88999f5e8430046.js
+20231215235229,fingerprint_property,Timezone (Intl API),external,https://www.paypalobjects.com/ppcmsnodeweb/index.29d89c48.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_e30c8b444a5c2bae076e.js
+20240115234252,fingerprint_property,Timezone (Intl API),external,https://www.paypalobjects.com/ppcmsnodeweb/index.5b1eccf7.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_4eaaa805394834714f00.js
+20241029044031,fingerprint_property,Timezone (Intl API),external,https://www.paypalobjects.com/ppcmsnodeweb/core/core-07882630.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_ed7c93cac2aef078c819.js
+20231215235229,fingerprint_property,Touch points supported,external,https://www.paypalobjects.com/ppcmsnodeweb/index.29d89c48.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_e30c8b444a5c2bae076e.js
+20240115234252,fingerprint_property,Touch points supported,external,https://www.paypalobjects.com/ppcmsnodeweb/index.5b1eccf7.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_4eaaa805394834714f00.js
+20241029044031,fingerprint_property,Touch points supported,external,https://www.paypalobjects.com/ppcmsnodeweb/core/core-07882630.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_ed7c93cac2aef078c819.js
+20151013151434,fingerprint_property,Touch/scroll listener,external,https://www.paypalobjects.com/js/site_catalyst/pp_jscode_080706.js,wayback_output/paypal.com/external/03f299219135080d11e7_b18ccfc9fa0c8e849b34.js
+20161216000844,fingerprint_property,Touch/scroll listener,external,https://www.paypalobjects.com/js/site_catalyst/pp_jscode_080706.js,wayback_output/paypal.com/external/35d48a116707718627b6_b18ccfc9fa0c8e849b34.js
+20161216000844,fingerprint_property,Touch/scroll listener,external,https://www.paypalobjects.com/eboxapps/js/c8/fbc2c932b507bf206756e57e215a9ee833dae4.js,wayback_output/paypal.com/external/35d48a116707718627b6_d5d2e100c47c75caf14e.js
+20170115235707,fingerprint_property,Touch/scroll listener,external,https://www.paypalobjects.com/eboxapps/js/71/5ec63110283663d450057ec29d18944ed63b96.js,wayback_output/paypal.com/external/7aaa02b41fe66f47dfe0_de22c19ffe5912dab952.js
+20231215235229,fingerprint_property,Touch/scroll listener,external,https://www.paypalobjects.com/globalnav/js/main-cffa3130.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_21d224619381a68d1175.js
+20231215235229,fingerprint_property,Touch/scroll listener,external,https://www.paypalobjects.com/ppcmsnodeweb/index.29d89c48.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_e30c8b444a5c2bae076e.js
+20240115234252,fingerprint_property,Touch/scroll listener,external,https://www.paypalobjects.com/globalnav/js/main-8041501e.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_3fa47107119d1b0e4215.js
+20240115234252,fingerprint_property,Touch/scroll listener,external,https://www.paypalobjects.com/ppcmsnodeweb/index.5b1eccf7.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_4eaaa805394834714f00.js
+20241029044031,fingerprint_property,Touch/scroll listener,external,https://www.paypalobjects.com/globalnav/js/main-62b2b1ca.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_31524c4daf29c17765d3.js
+20241029044031,fingerprint_property,Touch/scroll listener,external,https://www.paypalobjects.com/ppcmsnodeweb/core/core-07882630.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_ed7c93cac2aef078c819.js
+20211218085354,fingerprint_property,WebRTC local IP (ICE candidates),external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20221229091433,fingerprint_property,WebRTC local IP (ICE candidates),external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20211218085354,fingerprinting_vendor,Akamai Bot Manager,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_fe665acec70c197c8b35.js
+20211218085354,fingerprinting_vendor,Arkose Labs,external,https://www.paypalobjects.com/web/res/8a3/386e0d80d4456a1a0ce65cfae3f18/js/authchallenge.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_4fea40ad6d9bfd378e08.js
+20221229091433,fingerprinting_vendor,Arkose Labs,external,https://www.paypalobjects.com/web/res/a38/618c286438ffc867a9147f7fab9c5/js/authchallenge.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_ae46265cb1f104953871.js
+20151013151434,tracking,datalayer,html,,wayback_output/paypal.com/html/03f299219135080d11e7.html
+20151013151434,tracking,datalayer,inline,,wayback_output/paypal.com/inline/03f299219135080d11e7_004_80c28047275b2e3a3da3.js
+20151013151434,tracking,datalayer,external,https://www.paypalobjects.com/tagmgmt/bs.js,wayback_output/paypal.com/external/03f299219135080d11e7_777522e882a1fd9b3e69.js
+20161216000844,tracking,datalayer,html,,wayback_output/paypal.com/html/35d48a116707718627b6.html
+20161216000844,tracking,datalayer,inline,,wayback_output/paypal.com/inline/35d48a116707718627b6_004_d9feef4a489ea370387b.js
+20161216000844,tracking,datalayer,external,https://www.paypalobjects.com/tagmgmt/bs.js,wayback_output/paypal.com/external/35d48a116707718627b6_777522e882a1fd9b3e69.js
+20170115235707,tracking,datalayer,html,,wayback_output/paypal.com/html/7aaa02b41fe66f47dfe0.html
+20170115235707,tracking,datalayer,inline,,wayback_output/paypal.com/inline/7aaa02b41fe66f47dfe0_005_0fa1f705d2b97a47d137.js
+20170115235707,tracking,datalayer,external,https://www.paypalobjects.com/tagmgmt/bs.js,wayback_output/paypal.com/external/7aaa02b41fe66f47dfe0_777522e882a1fd9b3e69.js
+20170516182055,tracking,datalayer,html,,wayback_output/paypal.com/html/b53b37f457d7a5019ac3.html
+20170516182055,tracking,datalayer,inline,,wayback_output/paypal.com/inline/b53b37f457d7a5019ac3_004_99c3ac7727ddd182de54.js
+20170516182055,tracking,datalayer,external,https://www.paypalobjects.com/tagmgmt/bs.js,wayback_output/paypal.com/external/b53b37f457d7a5019ac3_777522e882a1fd9b3e69.js
+20191021235531,tracking,datalayer,html,,wayback_output/paypal.com/html/70c679f50797307e7115.html
+20191021235531,tracking,datalayer,inline,,wayback_output/paypal.com/inline/70c679f50797307e7115_004_b55140266927457b3269.js
+20191021235531,tracking,datalayer,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/70c679f50797307e7115_438de88999f5e8430046.js
+20191021235531,tracking,datalayer,external,https://www.paypalobjects.com/tagmgmt/bs-chunk.js,wayback_output/paypal.com/external/70c679f50797307e7115_73b8f85e1e975517b0c9.js
+20191022041541,tracking,datalayer,html,,wayback_output/paypal.com/html/504f23ddb491f5fa5c8b.html
+20191022041541,tracking,datalayer,inline,,wayback_output/paypal.com/inline/504f23ddb491f5fa5c8b_004_41f106e424fa2b67930e.js
+20191022041541,tracking,datalayer,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/504f23ddb491f5fa5c8b_438de88999f5e8430046.js
+20191022041541,tracking,datalayer,external,https://www.paypalobjects.com/tagmgmt/bs-chunk.js,wayback_output/paypal.com/external/504f23ddb491f5fa5c8b_73b8f85e1e975517b0c9.js
+20200215153704,tracking,datalayer,html,,wayback_output/paypal.com/html/b339dcd21852150b2125.html
+20200215153704,tracking,datalayer,inline,,wayback_output/paypal.com/inline/b339dcd21852150b2125_005_41881765055e3f719872.js
+20201220162228,tracking,datalayer,html,,wayback_output/paypal.com/html/7186b1277b2cf4a0a561.html
+20201220162228,tracking,datalayer,inline,,wayback_output/paypal.com/inline/7186b1277b2cf4a0a561_005_93e9e1d49dd43e38e9ba.js
+20201220162228,tracking,datalayer,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7186b1277b2cf4a0a561_438de88999f5e8430046.js
+20210106030400,tracking,datalayer,html,,wayback_output/paypal.com/html/a54ac6e0890f3314ab10.html
+20210106030400,tracking,datalayer,inline,,wayback_output/paypal.com/inline/a54ac6e0890f3314ab10_005_8c89bd23fb7c698e1afb.js
+20210106030400,tracking,datalayer,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/a54ac6e0890f3314ab10_438de88999f5e8430046.js
+20211218085354,tracking,datalayer,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_fe665acec70c197c8b35.js
+20220112074709,tracking,datalayer,html,,wayback_output/paypal.com/html/b830add42df28eed7035.html
+20220112074709,tracking,datalayer,inline,,wayback_output/paypal.com/inline/b830add42df28eed7035_004_e306db4d6dc4f5474d95.js
+20220112074709,tracking,datalayer,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b830add42df28eed7035_438de88999f5e8430046.js
+20221229091433,tracking,datalayer,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_fe665acec70c197c8b35.js
+20231215235229,tracking,datalayer,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_438de88999f5e8430046.js
+20240115234252,tracking,datalayer,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_438de88999f5e8430046.js
+20240115234252,tracking,datalayer,external,https://www.paypalobjects.com/ppcmsnodeweb/index.5b1eccf7.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_4eaaa805394834714f00.js
+20241029044031,tracking,datalayer,external,https://www.paypalobjects.com/ppcmsnodeweb/core/core-07882630.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_ed7c93cac2aef078c819.js
+20151013151434,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/03f299219135080d11e7_fe665acec70c197c8b35.js
+20161216000844,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/35d48a116707718627b6_438de88999f5e8430046.js
+20161216000844,tracking,document.cookie=,external,https://www.paypalobjects.com/eboxapps/js/ca/d7e46a6f128d616b55d81c0237f65c550a670d.js,wayback_output/paypal.com/external/35d48a116707718627b6_66299de7e5317273afed.js
+20170115235707,tracking,document.cookie=,external,https://www.paypalobjects.com/eboxapps/js/30/2e6bcd63b71fdfd11bdcb7b25eb3257e2291a0.js,wayback_output/paypal.com/external/7aaa02b41fe66f47dfe0_3b2a5044526c5cb3c0e5.js
+20170115235707,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7aaa02b41fe66f47dfe0_438de88999f5e8430046.js
+20170516182055,tracking,document.cookie=,external,https://www.paypalobjects.com/eboxapps/js/30/2e6bcd63b71fdfd11bdcb7b25eb3257e2291a0.js,wayback_output/paypal.com/external/b53b37f457d7a5019ac3_3b2a5044526c5cb3c0e5.js
+20170516182055,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b53b37f457d7a5019ac3_438de88999f5e8430046.js
+20191021235531,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/70c679f50797307e7115_438de88999f5e8430046.js
+20191021235531,tracking,document.cookie=,external,https://www.paypalobjects.com/tagmgmt/bs-chunk.js,wayback_output/paypal.com/external/70c679f50797307e7115_73b8f85e1e975517b0c9.js
+20191022041541,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/504f23ddb491f5fa5c8b_438de88999f5e8430046.js
+20191022041541,tracking,document.cookie=,external,https://www.paypalobjects.com/tagmgmt/bs-chunk.js,wayback_output/paypal.com/external/504f23ddb491f5fa5c8b_73b8f85e1e975517b0c9.js
+20200215153704,tracking,document.cookie=,external,https://www.paypalobjects.com/eboxapps/js/12/d962922258e68d4956b22e85f79b6870a7339d.js,wayback_output/paypal.com/external/b339dcd21852150b2125_8fa16860491b4e5247e5.js
+20201220162228,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7186b1277b2cf4a0a561_438de88999f5e8430046.js
+20210106030400,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/a54ac6e0890f3314ab10_438de88999f5e8430046.js
+20211218085354,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_fe665acec70c197c8b35.js
+20220112074709,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b830add42df28eed7035_438de88999f5e8430046.js
+20221229091433,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/2b3df068196f175e9ce8_fe665acec70c197c8b35.js
+20231215235229,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_438de88999f5e8430046.js
+20231215235229,tracking,document.cookie=,external,https://www.paypalobjects.com/ppcmsnodeweb/index.29d89c48.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_e30c8b444a5c2bae076e.js
+20240115234252,tracking,document.cookie=,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_438de88999f5e8430046.js
+20240115234252,tracking,document.cookie=,external,https://www.paypalobjects.com/ppcmsnodeweb/index.5b1eccf7.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_4eaaa805394834714f00.js
+20241029044031,tracking,document.cookie=,external,https://www.paypalobjects.com/ncs/ncs.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_bed1e26b7c9a0c8e03a2.js
+20241029044031,tracking,document.cookie=,external,https://www.paypalobjects.com/ppcmsnodeweb/core/core-07882630.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_ed7c93cac2aef078c819.js
+20151013151434,tracking,doubleclick.net,html,,wayback_output/paypal.com/html/03f299219135080d11e7.html
+20191021235531,tracking,doubleclick.net,external,https://www.paypalobjects.com/tagmgmt/bs-chunk.js,wayback_output/paypal.com/external/70c679f50797307e7115_73b8f85e1e975517b0c9.js
+20191022041541,tracking,doubleclick.net,external,https://www.paypalobjects.com/tagmgmt/bs-chunk.js,wayback_output/paypal.com/external/504f23ddb491f5fa5c8b_73b8f85e1e975517b0c9.js
+20211218085354,tracking,fbevents,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_fe665acec70c197c8b35.js
+20220112074709,tracking,fbevents,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b830add42df28eed7035_438de88999f5e8430046.js
+20211218085354,tracking,fbq(,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_fe665acec70c197c8b35.js
+20220112074709,tracking,fbq(,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b830add42df28eed7035_438de88999f5e8430046.js
+20191021235531,tracking,google-analytics.com,html,,wayback_output/paypal.com/html/70c679f50797307e7115.html
+20191022041541,tracking,google-analytics.com,html,,wayback_output/paypal.com/html/504f23ddb491f5fa5c8b.html
+20201220162228,tracking,google-analytics.com,html,,wayback_output/paypal.com/html/7186b1277b2cf4a0a561.html
+20210106030400,tracking,google-analytics.com,html,,wayback_output/paypal.com/html/a54ac6e0890f3314ab10.html
+20220112074709,tracking,google-analytics.com,html,,wayback_output/paypal.com/html/b830add42df28eed7035.html
+20241029044031,tracking,google-analytics.com,html,,wayback_output/paypal.com/html/dd698da55d6cb197dc7d.html
+20201220162228,tracking,gtag(,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/7186b1277b2cf4a0a561_438de88999f5e8430046.js
+20210106030400,tracking,gtag(,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/a54ac6e0890f3314ab10_438de88999f5e8430046.js
+20211218085354,tracking,gtag(,external,https://www.paypalobjects.com/pa/js/pa.js,wayback_output/paypal.com/external/e8ae166607cc1b1f1054_fe665acec70c197c8b35.js
+20220112074709,tracking,gtag(,external,https://www.paypalobjects.com/pa/js/min/pa.js,wayback_output/paypal.com/external/b830add42df28eed7035_438de88999f5e8430046.js
+20231215235229,tracking,gtag(,external,https://www.paypalobjects.com/ppcmsnodeweb/index.29d89c48.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_e30c8b444a5c2bae076e.js
+20240115234252,tracking,gtag(,external,https://www.paypalobjects.com/ppcmsnodeweb/index.5b1eccf7.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_4eaaa805394834714f00.js
+20241029044031,tracking,gtag(,external,https://www.paypalobjects.com/ppcmsnodeweb/core/core-07882630.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_ed7c93cac2aef078c819.js
+20151013151434,tracking,localstorage.setitem,external,https://www.paypalobjects.com/eboxapps/js/c1/b58f6b44fbebf03b58438095bae46f790e5e75.js,wayback_output/paypal.com/external/03f299219135080d11e7_f348966ef207339ca066.js
+20161216000844,tracking,localstorage.setitem,external,https://www.paypalobjects.com/eboxapps/js/ca/d7e46a6f128d616b55d81c0237f65c550a670d.js,wayback_output/paypal.com/external/35d48a116707718627b6_66299de7e5317273afed.js
+20161216000844,tracking,localstorage.setitem,external,https://www.paypalobjects.com/eboxapps/js/c8/fbc2c932b507bf206756e57e215a9ee833dae4.js,wayback_output/paypal.com/external/35d48a116707718627b6_d5d2e100c47c75caf14e.js
+20170115235707,tracking,localstorage.setitem,external,https://www.paypalobjects.com/eboxapps/js/30/2e6bcd63b71fdfd11bdcb7b25eb3257e2291a0.js,wayback_output/paypal.com/external/7aaa02b41fe66f47dfe0_3b2a5044526c5cb3c0e5.js
+20170115235707,tracking,localstorage.setitem,external,https://www.paypalobjects.com/eboxapps/js/71/5ec63110283663d450057ec29d18944ed63b96.js,wayback_output/paypal.com/external/7aaa02b41fe66f47dfe0_de22c19ffe5912dab952.js
+20170516182055,tracking,localstorage.setitem,external,https://www.paypalobjects.com/eboxapps/js/30/2e6bcd63b71fdfd11bdcb7b25eb3257e2291a0.js,wayback_output/paypal.com/external/b53b37f457d7a5019ac3_3b2a5044526c5cb3c0e5.js
+20170516182055,tracking,localstorage.setitem,external,https://www.paypalobjects.com/eboxapps/js/40/e08ad2378906e4da19e1e6b4dcba8f3d6ec3c4.js,wayback_output/paypal.com/external/b53b37f457d7a5019ac3_cde52692e9033822e96a.js
+20200215153704,tracking,localstorage.setitem,external,https://www.paypalobjects.com/activation/js/marketingIntentsV2.js,wayback_output/paypal.com/external/b339dcd21852150b2125_66ef557b01166dbf4a17.js
+20200215153704,tracking,localstorage.setitem,external,https://www.paypalobjects.com/eboxapps/js/12/d962922258e68d4956b22e85f79b6870a7339d.js,wayback_output/paypal.com/external/b339dcd21852150b2125_8fa16860491b4e5247e5.js
+20201220162228,tracking,localstorage.setitem,external,https://www.paypalobjects.com/activation/js/marketingIntentsV2.js,wayback_output/paypal.com/external/7186b1277b2cf4a0a561_66ef557b01166dbf4a17.js
+20210106030400,tracking,localstorage.setitem,external,https://www.paypalobjects.com/activation/js/marketingIntentsV2.js,wayback_output/paypal.com/external/a54ac6e0890f3314ab10_66ef557b01166dbf4a17.js
+20220112074709,tracking,localstorage.setitem,external,https://www.paypalobjects.com/activation/js/marketingIntentsV2.js,wayback_output/paypal.com/external/b830add42df28eed7035_66ef557b01166dbf4a17.js
+20231215235229,tracking,localstorage.setitem,external,https://www.paypalobjects.com/ppcmsnodeweb/index.29d89c48.js,wayback_output/paypal.com/external/36089e67cc3417ad666a_e30c8b444a5c2bae076e.js
+20240115234252,tracking,localstorage.setitem,external,https://www.paypalobjects.com/ppcmsnodeweb/index.5b1eccf7.js,wayback_output/paypal.com/external/68d1aa2bcc6c1047f5e6_4eaaa805394834714f00.js
+20241029044031,tracking,localstorage.setitem,external,https://www.paypalobjects.com/ppcmsnodeweb/core/core-07882630.js,wayback_output/paypal.com/external/dd698da55d6cb197dc7d_ed7c93cac2aef078c819.js
+20151013151434,tracking,omniture,external,https://www.paypalobjects.com/js/site_catalyst/pp_jscode_080706.js,wayback_output/paypal.com/external/03f299219135080d11e7_b18ccfc9fa0c8e849b34.js
+20161216000844,tracking,omniture,external,https://www.paypalobjects.com/js/site_catalyst/pp_jscode_080706.js,wayback_output/paypal.com/external/35d48a116707718627b6_b18ccfc9fa0c8e849b34.js
+20151013151434,tracking,s_code,html,,wayback_output/paypal.com/html/03f299219135080d11e7.html
+20151013151434,tracking,s_code,inline,,wayback_output/paypal.com/inline/03f299219135080d11e7_006_0d3f0622bd2372c1b0c5.js
+20151013151434,tracking,s_code,external,https://www.paypalobjects.com/js/site_catalyst/pp_jscode_080706.js,wayback_output/paypal.com/external/03f299219135080d11e7_b18ccfc9fa0c8e849b34.js
+20161216000844,tracking,s_code,html,,wayback_output/paypal.com/html/35d48a116707718627b6.html
+20161216000844,tracking,s_code,inline,,wayback_output/paypal.com/inline/35d48a116707718627b6_007_d8fcfeea57446a053308.js
+20161216000844,tracking,s_code,external,https://www.paypalobjects.com/js/site_catalyst/pp_jscode_080706.js,wayback_output/paypal.com/external/35d48a116707718627b6_b18ccfc9fa0c8e849b34.js

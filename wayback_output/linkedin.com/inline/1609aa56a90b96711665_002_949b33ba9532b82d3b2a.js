@@ -1,0 +1,1 @@
+window.HEAD_LOAD_TIMESTAMP=Date.now();

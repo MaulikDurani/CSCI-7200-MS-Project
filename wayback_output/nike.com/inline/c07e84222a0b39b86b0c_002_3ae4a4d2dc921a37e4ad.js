@@ -1,0 +1,1 @@
+{"@context":"http://schema.org","@type":"WebSite","@id":"https://www.nike.com/#website","name":"Nike","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":"https://www.nike.com/w?q={search_term_string}&vst={search_term_string}&cp=91120261542_sea_"},"url":"https://www.nike.com/"}

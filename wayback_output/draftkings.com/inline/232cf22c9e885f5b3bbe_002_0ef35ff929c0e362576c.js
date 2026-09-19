@@ -1,0 +1,1 @@
+Object.defineProperty(window, 'ENV', { value: 'production', writable: false, configurable: false })

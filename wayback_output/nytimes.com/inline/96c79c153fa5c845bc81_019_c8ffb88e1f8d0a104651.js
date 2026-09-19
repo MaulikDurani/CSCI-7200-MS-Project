@@ -1,0 +1,1 @@
+{"showDuration":true,"share":{"url":"https://www.nytimes.com/video/us/100000010588602/brown-university-shooting-suspect-cctv.html","text":"Share this video"},"controls":["scrubber","play","fullscreen","mute","share","captions"]}

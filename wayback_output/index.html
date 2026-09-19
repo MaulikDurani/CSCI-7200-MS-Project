@@ -1,0 +1,237 @@
+<!doctype html>
+<title>Fingerprinting &amp; Tracking Timelines &mdash; Index</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface-1:      #fcfcfb;
+  --page:           #f9f9f7;
+  --text-primary:   #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted:     #898781;
+  --gridline:       #e1e0d9;
+  --border:         rgba(11,11,11,0.10);
+  --series-vendor:      #2a78d6;
+  --series-vendor-wash: #cde2fb;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --surface-1:      #1a1a19;
+    --page:           #0d0d0d;
+    --text-primary:   #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted:     #898781;
+    --gridline:       #2c2c2a;
+    --border:         rgba(255,255,255,0.10);
+    --series-vendor:      #3987e5;
+    --series-vendor-wash: #1c3552;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-1:      #1a1a19;
+  --page:           #0d0d0d;
+  --text-primary:   #ffffff;
+  --text-secondary: #c3c2b7;
+  --text-muted:     #898781;
+  --gridline:       #2c2c2a;
+  --border:         rgba(255,255,255,0.10);
+  --series-vendor:      #3987e5;
+  --series-vendor-wash: #1c3552;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding: 32px 20px 64px;
+}
+.wrap { max-width: 1100px; margin: 0 auto; }
+h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+.sub { color: var(--text-secondary); font-size: 13.5px; margin: 0 0 20px; max-width: 78ch; }
+.scroller {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-1);
+}
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--gridline); white-space: nowrap; }
+td:nth-child(5) { white-space: normal; min-width: 220px; }
+th { color: var(--text-secondary); font-weight: 500; font-size: 12px; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+th:nth-child(n+3), th:nth-child(-n+4) { text-align: right; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: color-mix(in oklab, var(--gridline) 40%, transparent); }
+a { color: var(--series-vendor); text-decoration: none; font-weight: 500; }
+a:hover { text-decoration: underline; }
+.tag { display: inline-block; padding: 1px 6px; border-radius: 4px; font-size: 11px; margin: 1px 3px 1px 0; }
+.tag.vendor { background: var(--series-vendor-wash); color: var(--series-vendor); }
+.none { color: var(--text-muted); font-size: 12px; }
+.note {
+  background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px;
+  padding: 10px 14px; color: var(--text-secondary); font-size: 12.5px; margin-top: 20px; max-width: 88ch;
+}
+</style>
+
+<div class="wrap">
+  <h1>Fingerprinting, data properties &amp; tracking &mdash; all domains</h1>
+  <p class="sub">One row per collected domain (or path, e.g. a login page collected separately from its
+  homepage). Click through for the full interactive timeline: fingerprinting vendors, concrete
+  device/browser/behavioral properties read, and tracking/analytics signals, per Wayback Machine snapshot.
+  Sorted by vendor count, most-fingerprinted first. See <a href="insights.html">cross-domain insights</a>
+  for aggregate charts (vendor adoption by year, most common vendors/properties across the corpus, ...).</p>
+
+  <div class="scroller">
+    <table>
+      <thead>
+        <tr>
+          <th>Domain</th>
+          <th>Years</th>
+          <th>Snapshots</th>
+          <th># Vendors</th>
+          <th>Vendors found</th>
+          <th># Properties</th>
+          <th># Tracking</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="cnn.com/fingerprint_timeline.html">cnn.com</a></td>
+          <td class="num">2016–2025</td>
+          <td class="num">20</td>
+          <td class="num">5</td>
+          <td><span class="tag vendor">Akamai Bot Manager</span><span class="tag vendor">Arkose Labs</span><span class="tag vendor">FingerprintJS</span><span class="tag vendor">Forter</span><span class="tag vendor">ThreatMetrix</span></td>
+          <td class="num">17</td>
+          <td class="num">21</td>
+        </tr>
+        <tr>
+          <td><a href="coinbase.com/fingerprint_timeline.html">coinbase.com</a></td>
+          <td class="num">2016–2025</td>
+          <td class="num">20</td>
+          <td class="num">4</td>
+          <td><span class="tag vendor">Sardine</span><span class="tag vendor">FingerprintJS</span><span class="tag vendor">ThreatMetrix</span><span class="tag vendor">PerimeterX / HUMAN Security</span></td>
+          <td class="num">22</td>
+          <td class="num">11</td>
+        </tr>
+        <tr>
+          <td><a href="paypal.com/signin/fingerprint_timeline.html">paypal.com/signin</a></td>
+          <td class="num">2016–2025</td>
+          <td class="num">20</td>
+          <td class="num">4</td>
+          <td><span class="tag vendor">DataDome</span><span class="tag vendor">Akamai Bot Manager</span><span class="tag vendor">Arkose Labs</span><span class="tag vendor">FingerprintJS</span></td>
+          <td class="num">22</td>
+          <td class="num">12</td>
+        </tr>
+        <tr>
+          <td><a href="ticketmaster.com/fingerprint_timeline.html">ticketmaster.com</a></td>
+          <td class="num">2016–2025</td>
+          <td class="num">18</td>
+          <td class="num">4</td>
+          <td><span class="tag vendor">Akamai Bot Manager</span><span class="tag vendor">Distil Networks / Imperva</span><span class="tag vendor">PerimeterX / HUMAN Security</span><span class="tag vendor">FingerprintJS</span></td>
+          <td class="num">14</td>
+          <td class="num">13</td>
+        </tr>
+        <tr>
+          <td><a href="coinbase.com/signin/fingerprint_timeline.html">coinbase.com/signin</a></td>
+          <td class="num">2016–2022</td>
+          <td class="num">14</td>
+          <td class="num">3</td>
+          <td><span class="tag vendor">Akamai Bot Manager</span><span class="tag vendor">FingerprintJS</span><span class="tag vendor">Sift Science</span></td>
+          <td class="num">17</td>
+          <td class="num">9</td>
+        </tr>
+        <tr>
+          <td><a href="draftkings.com/fingerprint_timeline.html">draftkings.com</a></td>
+          <td class="num">2016–2025</td>
+          <td class="num">19</td>
+          <td class="num">3</td>
+          <td><span class="tag vendor">ThreatMetrix</span><span class="tag vendor">FingerprintJS</span><span class="tag vendor">Rollbar (error monitoring)</span></td>
+          <td class="num">24</td>
+          <td class="num">14</td>
+        </tr>
+        <tr>
+          <td><a href="expedia.com/fingerprint_timeline.html">expedia.com</a></td>
+          <td class="num">2016–2025</td>
+          <td class="num">20</td>
+          <td class="num">2</td>
+          <td><span class="tag vendor">Akamai Bot Manager</span><span class="tag vendor">Arkose Labs</span></td>
+          <td class="num">10</td>
+          <td class="num">9</td>
+        </tr>
+        <tr>
+          <td><a href="linkedin.com/fingerprint_timeline.html">linkedin.com</a></td>
+          <td class="num">2016–2025</td>
+          <td class="num">20</td>
+          <td class="num">2</td>
+          <td><span class="tag vendor">Akamai Bot Manager</span><span class="tag vendor">Forter</span></td>
+          <td class="num">25</td>
+          <td class="num">7</td>
+        </tr>
+        <tr>
+          <td><a href="nike.com/fingerprint_timeline.html">nike.com</a></td>
+          <td class="num">2016–2025</td>
+          <td class="num">20</td>
+          <td class="num">2</td>
+          <td><span class="tag vendor">Akamai Bot Manager</span><span class="tag vendor">Rollbar (error monitoring)</span></td>
+          <td class="num">16</td>
+          <td class="num">13</td>
+        </tr>
+        <tr>
+          <td><a href="paypal.com/fingerprint_timeline.html">paypal.com</a></td>
+          <td class="num">2015–2025</td>
+          <td class="num">16</td>
+          <td class="num">2</td>
+          <td><span class="tag vendor">Arkose Labs</span><span class="tag vendor">Akamai Bot Manager</span></td>
+          <td class="num">19</td>
+          <td class="num">10</td>
+        </tr>
+        <tr>
+          <td><a href="chase.com/fingerprint_timeline.html">chase.com</a></td>
+          <td class="num">2016–2025</td>
+          <td class="num">18</td>
+          <td class="num">1</td>
+          <td><span class="tag vendor">Akamai Bot Manager</span></td>
+          <td class="num">11</td>
+          <td class="num">12</td>
+        </tr>
+        <tr>
+          <td><a href="irs.gov/fingerprint_timeline.html">irs.gov</a></td>
+          <td class="num">2016–2025</td>
+          <td class="num">19</td>
+          <td class="num">1</td>
+          <td><span class="tag vendor">Akamai Bot Manager</span></td>
+          <td class="num">7</td>
+          <td class="num">6</td>
+        </tr>
+        <tr>
+          <td><a href="match.com/fingerprint_timeline.html">match.com</a></td>
+          <td class="num">2020–2025</td>
+          <td class="num">11</td>
+          <td class="num">1</td>
+          <td><span class="tag vendor">Akamai Bot Manager</span></td>
+          <td class="num">9</td>
+          <td class="num">7</td>
+        </tr>
+        <tr>
+          <td><a href="nytimes.com/fingerprint_timeline.html">nytimes.com</a></td>
+          <td class="num">2016–2025</td>
+          <td class="num">20</td>
+          <td class="num">1</td>
+          <td><span class="tag vendor">DataDome</span></td>
+          <td class="num">16</td>
+          <td class="num">17</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    Generated by <code>build_index.py</code> from each domain's <code>signal_matrix.json</code>
+    (itself produced by <code>analyze_signals.py</code> from <code>wayback_collector.py</code>'s output).
+    Re-run after collecting/rescanning new domains to refresh this page. This is a keyword-based screening
+    tool, not a verified classifier &mdash; see the caveats on each domain's own timeline page before citing
+    a number from this table.
+  </div>
+</div>

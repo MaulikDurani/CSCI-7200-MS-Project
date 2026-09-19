@@ -1,0 +1,1 @@
+window.monetateQ.push(["setPageType", "tmus_home"]);

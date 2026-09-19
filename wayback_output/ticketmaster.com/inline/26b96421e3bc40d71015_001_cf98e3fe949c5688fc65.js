@@ -1,0 +1,1 @@
+var tmInitPromise = fetch('/api/init' + window.location.search, { method: 'post', headers: { 'content-type': "application/json" }, body: "{}"  }).then(function(res) {return res.text();})

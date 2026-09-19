@@ -1,0 +1,55 @@
+(function initDotcomNavShared() {
+          var messages = {"hf_cookie_text_socialMedia":"Social media cookies offer the possibility to connect you to your social networks and share content from our website through social media. Advertising cookies (of third parties) collect information to help better tailor advertising to your interests, both within and beyond Nike websites. In some cases, these cookies involve the processing of your personal data. For more information about this processing of personal data, check our {privacyAndCookiePolicyHTML}. De-selecting these cookies may result in seeing advertising that is not as relevant to you or you not being able to link effectively with Facebook, Twitter, or other social networks and/or not allowing you to share content on social media.","hf_cookie_label_yourCookieSettings":"Your Cookie Settings","hf_cookie_text_moreInformation":"More Information","hf_cookie_label_functional":"Functional","hf_cookie_text_functional":"These cookies are required for basic site functionality and are therefore always enabled. These include cookies that allow you to be remembered as you explore the site within a single session or, if you request, from session to session. They help make the shopping cart and checkout process possible as well as assist in security issues and conforming to regulations.","hf_cookie_label_privacyPolicy":"Privacy & Cookie Policy","hf_cookie_text_footer":"You can always change your preference by visiting the \"Cookie Settings\" at the bottom of the page. View {privacyAndCookiePolicyHTML} for full details.","hf_cookie_title_cookieSettings":"Your Cookie Settings","hf_cookie_text_policy":"Nike asks you to accept cookies for performance, social media and advertising purposes. Social media and advertising cookies of third parties are used to offer you social media functionalities and personalized ads. To get more information or amend your preferences, press the ‘more information’ button or visit \"Cookie Settings\" at the bottom of the website. To get more information about these cookies and the processing of your personal data, check our {privacyAndCookiePolicyHTML}. Do you accept these cookies and the processing of personal data involved?","hf_cookie_text_performance":"These cookies allow us to improve the site’s functionality by tracking usage on this website. In some cases these cookies improve the speed with which we can process your request, allow us to remember site preferences you’ve selected. De-selecting these cookies may result in poorly-tailored recommendations and slow site performance.","hf_cookie_label_socialMedia":"Social Media and Advertising","hf_cookie_label_done":"Done","hf_cookie_label_cookieSettings":"Cookie Settings","hf_cookie_text_information":"Privacy & Cookie Policy","hf_cookie_label_performance":"Performance","hf_cookie_text_cookieAccept":"Yes, I Accept","pdp_crosssell_title":"YOU MIGHT ALSO LIKE","pdp_crosssell_nikeid_title":"YOU MIGHT ALSO LIKE","pdp_crosssell_cart_title":"YOU MIGHT ALSO LIKE","pdp_crosssell_nfl_title":"GET THE ULTIMATE","pdp_crosssell_jersey_title":"GET THE ULTIMATE","pdp_crosssell_jerseykids_title":"GET THE ULTIMATE","pdp_crosssell_nfl_title_suffix":"HOOKUP","pdp_crosssell_top_mens_products":"TOP MEN’S PRODUCTS","pdp_crosssell_top_womens_products":"TOP WOMEN’S PRODUCTS","pdp_crosssell_top_kids_products":"TOP KIDS’ PRODUCTS","pdp_crosssell_shop_all_nikeid":"SHOP ALL NIKE BY YOU","pdp_crosssell_nikeid_customize":"CUSTOMIZE YOUR OWN WITH NIKE BY YOU","pdp_crosssell_customize":"Customize","pdp_crosssell_nikeid_url":"http://www.nike.com/us/en_us/c/nikeid","pdp_crosssell_nikeid_button":"Shop All Nike By You","pdp_crosssell_colors":"Colors","pdp_crosssell_color":"Color","pdp_crosssell_players_available":"Players Available","pdp_crosssell_player_available":"Player Available","pdp_crosssell_widths_available":"Widths Available","pdp_crosssell_nfl_teams_available":"All NFL Teams Available","pdp_crosssell_buy_now":"Buy Now","pdp_crosssell_options":"Options","pdp_crosssell_first_ordinal_indicator":"st","pdp_crosssell_second_ordinal_indicator":"nd","pdp_crosssell_third_ordinal_indicator":"rd","hf_header_label_joinOrLogin":"Join / Log In To Nike⁠Plus Account","hf_header_label_myAccount":"My Account","hf_header_label_account":"Account","hf_header_label_liveChat":"Live Chat","hf_header_label_help":"Help","hf_header_label_acceptedPaymentTypes":"Accepted Payment Types","hf_header_label_copyright":"© 2019 Nike, Inc. All Rights Reserved","hf_header_label_selectACountry":"Selected Location","hf_header_label_secondaryNavigation":"Secondary Navigation","hf_header_label_search":"Search","pdp_buying_tools_add_to_wishlist":"Favorite","hf_visual_search_title":"TOP SUGGESTIONS","hf_visual_search_viewall":"View All","hf_visual_search_no_product_found":"No product suggestions found for {query}","pdp_nikeid_thumbnail_alt_text":"Design your own Nike By You product","browse_noMatchesFound":"No matches found.","browse_pleaseTryAnotherSearch":"Please try another search.","browse_crossSellPopItemLowerCase":"These popular items might interest you","browse_fallback_title":"Short time out needed","browse_fallback_message":"The page you were viewing was experiencing technical difficulties and we're working to resolve it. A quick refresh should get you back in play. Apologies for the inconvenience.","browse_fallback_refresh_button":"Refresh Now","hf_cookie_text_do_you_accept":"Do you accept these cookies and the processing of personal data involved?","test":"testing","hf_cookie_policy_banner":"Nike processes information about your visit using cookies to improve site performance, facilitate social media sharing and offer advertising tailored to your interests. By continuing to browse our site, you agree to the use of these cookies. For more information see our {privacyAndCookiePolicyHTML}. You can adjust your preferences in {cookieSettingsHTML}.","hf_cookie_policy_banner_ok":"OK","hf_cookie-policy_banner_ok":"OK","hf_cookie_text_socialMedia_2":"Social media cookies offer the possibility to connect you to your social networks and share content from our website through social media. Advertising cookies (of third parties) collect information to help better tailor advertising to your interests, both within and beyond Nike websites. In some cases, these cookies involve the processing of your personal data. For more information about this processing of personal data, check our {privacyAndCookiePolicyHTML}. De-selecting these cookies may result in seeing advertising that is not as relevant to you or you not being able to link effectively with Facebook, Twitter, or other social networks and/or not allowing you to share content on social media.","hf-geomismatch-chooseLocation":"Choose Location","hf-geomismatch-confirm":"Confirm","hf-geomismatch-message":"Update your location to shop products available in {country}","hf-geomismatch-title":"Confirm your Location","hf_title_join_nikeplus":"SIGN IN TO NIKE⁠PLUS","hf_message_join_nikeplus":"Join NikePlus to enjoy the best of Nike with our family of apps, free shipping, access to coaching, global events and more.","hf_header_label_nikeSwooshLogo":"Nike Home Page","hf-geoselection-title":"Select your Location","hf_header_label_hurleyLogo":"Hurley Home Page","pdp_NBYCustomize":"Customize","hf-header-label-carticon":"Cart Items","hf-header-label-countryicon":"Selected Location","hf-geomismatch-prompt":"We think you are in {country}. Update your location?","hf_header_label_resetSearch":"Reset Search"};
+          var initialState = {"@unite":{"accessLevel":"D","additionalAddresses":[],"billingAddressGUID":null,"credentials":null,"error":null,"initialized":false,"profile":{},"sessionData":{},"shippingAddress":null,"swooshAccess":false,"view":"none","isModalOpen":false,"isSwooshUser":false,"isMobileVerified":false,"isLoggedIn":false,"facebookLoaded":false},"headerFooter":{"cartCount":0,"country":"US","language":"en","locale":{"urlParam":"en","language":"en","intl":"en-US","langRegion":"en-US","hreflang":"en-US","default":true},"currency":"USD","keyboardContext":true,"initialized":false,"headerGlyphClass":"g72-swoosh","inboxMessageCount":0,"env":"prod","ecn":"75"},"visualSearch":{"visualSearchActive":false,"visualSearchFetching":false,"visualSearchFetched":null,"visualSearchItems":[],"visualSearchTotal":0,"visualSearchText":"","visualSearchSuggestions":[],"visualSearchSuggestion":-1},"headerOverlay":{"activeModalView":null,"overlayActive":false,"mobileMenuActive":false,"bannerActive":false,"geomismatchActive":false},"@carts":{"meta":{"appId":null,"config":{"validIds":[],"percent":0,"ignoreCartCount":false,"vasReady":false,"jcartOnly":false}},"bucketing":{"bucket":"jcart"},"cart":{"brand":"NIKE","channel":"NIKECOM","country":"US","currency":"USD","id":null,"items":[],"totals":{"quantity":0,"total":0,"subtotal":0},"links":{"self":{"ref":""}},"resourceType":"cart"},"totals":{"quantity":0,"total":0,"subtotal":0},"locale":{},"inFlight":[],"errors":[],"itemIds":[]}};
+          var metadata = {"generationId":"b5e00207-2d55-4a7f-9d79-6bfe8d3eebdd","timestamp":"2019-12-15T16:36:22.878Z","services":[]};
+          var dotcomNavInstance = null;
+          var queue = [initDotcomNav];
+
+          function initDotcomNav(dotcomNav) {
+            dotcomNav.init({
+              env: 'prod',
+              clientVersion: '4.26.1',
+              metadata: metadata,
+              messages: messages,
+              initialState: initialState,
+              country: 'US',
+              language: 'en',
+            });
+          }
+          function getQueue() {
+            return queue;
+          }
+          function NikeDotcomNavReady(callback) {
+            if (dotcomNavInstance) {
+              callback(dotcomNavInstance);
+            } else if (queue.indexOf(callback) === -1) {
+              queue.push(callback);
+            }
+          }
+          function checkDOM(callback) {
+            if (document.readyState === "loading") {
+              document.addEventListener("DOMContentLoaded", callback);
+            } else {
+              callback();
+            }
+          }
+          function drainQueue(dotcomNav, done) {
+            checkDOM(function onDOMContentLoaded() {
+              dotcomNavInstance = dotcomNav;
+              while(queue.length) {
+                var next = queue.shift();
+                next(dotcomNav);
+              }
+              done();
+            });
+          }
+          function register(configurationName, metadata) {
+            NikeDotcomNavReady(function(dotcomNav) {
+              dotcomNav.register(configurationName, metadata);
+            })
+          }
+          NikeDotcomNavReady.getQueue = getQueue;
+          NikeDotcomNavReady.drainQueue = drainQueue;
+          NikeDotcomNavReady.register = register;
+          window.NikeDotcomNavReady = NikeDotcomNavReady;
+        })();

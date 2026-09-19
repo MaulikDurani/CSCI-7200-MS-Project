@@ -1,0 +1,1 @@
+WBD.UserConsent.addScript({"async":true,"name":"Chartbeat MAB","src":"https://static.chartbeat.com/js/chartbeat_mab.js"}, ["data-store","measure-content"])

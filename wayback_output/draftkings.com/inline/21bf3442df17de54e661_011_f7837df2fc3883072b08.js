@@ -1,0 +1,27 @@
+var vs = {
+        overridenMobileDevice: false,
+        pusherKey: '3f6baac53b2747c2588c',
+        pusherWsHost: 'ws-draftkings.pusher.com',
+        pusherHttpHost: 'sockjs-draftkings.pusher.com',
+        channelSuffix: '',
+        
+        abacusChannelPrefix: "",
+        pusherEnabled: true,
+        pusherClientLogging: false,
+        pusherInitialDelay: 8000,
+        pusherToppsChannelEnable: false,
+        loadTimeoutMs: 3000,
+        recaptchaSiteKey: '6Lfq3A0TAAAAAHdhp5VB82yKBp-gmi6R-fRvwHZN',
+        enableCaptcha: 'True',
+        userName: '',
+        userId: null,
+        scoreserver: false,
+        tmxProfilingEnabled: true,
+        tmxServer: 'https://tmximg.draftkings.com/',
+        cacheBuster: 914,
+        cookieDomain: '.draftkings.com',
+        restrictedStates: [{"StateAbbreviation":"AZ","StateId":4,"IsRestricted":true,"IsPayPalRestricted":true,"CountryId":1,"Name":"Arizona"},{"StateAbbreviation":"IA","StateId":19,"IsRestricted":true,"IsPayPalRestricted":true,"CountryId":1,"Name":"Iowa"},{"StateAbbreviation":"LA","StateId":22,"IsRestricted":true,"IsPayPalRestricted":true,"CountryId":1,"Name":"Louisiana"},{"StateAbbreviation":"MT","StateId":30,"IsRestricted":true,"IsPayPalRestricted":true,"CountryId":1,"Name":"Montana"},{"StateAbbreviation":"NV","StateId":32,"IsRestricted":true,"IsPayPalRestricted":true,"CountryId":1,"Name":"Nevada"},{"StateAbbreviation":"WA","StateId":53,"IsRestricted":true,"IsPayPalRestricted":true,"CountryId":1,"Name":"Washington"}],
+        locale: {"US":true,"UK":false,"AmericanFootballName":"Football","SoccerName":"Soccer","SoccerAbbreviation":"SOC","CurrencySymbol":"$","UserLanguage":"en-US"},
+        geoComplyMaxRetries : 5,
+        userVerifiedDeposit: false
+    };

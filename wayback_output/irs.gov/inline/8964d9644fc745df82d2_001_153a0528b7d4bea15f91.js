@@ -1,0 +1,1 @@
+var dataLayer = [{"entityLanguage":"en","entityCountry":"US","siteName":"Internal Revenue Service","entityType":"node","entityBundle":"pup_home_page","entityId":"58476","entityTitle":"Home","entityLangcode":"en","entityVid":"1077921","entityCreated":"1528516479","entityStatus":"1","primaryCategory":"node","subCategory1":"58476","userUid":0}];

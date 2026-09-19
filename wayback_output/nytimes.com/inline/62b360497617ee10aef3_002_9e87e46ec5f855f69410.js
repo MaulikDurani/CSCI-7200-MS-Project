@@ -1,0 +1,9 @@
+window.NYT_ENVIRONMENT = 'prd';
+      window.NYT_RELEASE = 'beff53981f2d44d01cab482495b04cb6649a3273';
+      window.JKIDD_PATH = 'https://a.nytimes.com/svc/nyt/data-layer';
+      window.WEDDINGS_PATH = 'https://content.api.nytimes.com';
+      window.GDPR_PATH = 'https://us-central1-nyt-wfvi-prd.cloudfunctions.net/gdpr-email-form';
+      window.SENTRY_SAMPLE_RATE = 10;
+      window.EXPERIMENTAL_ROUTE_PREFIX = '';
+      window.ABRA_ET_URL = '//et.nytimes.com';
+      document.domain = 'nytimes.com';
