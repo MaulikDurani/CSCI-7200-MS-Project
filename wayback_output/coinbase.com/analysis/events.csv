@@ -1,0 +1,54 @@
+event,detail,lineage,key,from_snapshot,to_snapshot,gap_snapshots,gap_listed_but_unfetched,similarity,cosmetic_only,prev_sha,new_sha
+lineage_first_seen_with_signals,"mimetypes,screen,timezone",16,www.googleadservices.com/pagead/conversion.js,,20181216002453,,,,,,c635ded98a0b
+category_added,dpr,17,www2.coinbase.com/static/js/bundle.{h}.js,20181216002453,20190115235753,0,0,0.0002,False,e298c6020e13,65950927eec9
+category_added,fonts,17,www2.coinbase.com/static/js/bundle.{h}.js,20181216002453,20190115235753,0,0,0.0002,False,e298c6020e13,65950927eec9
+category_added,key_listener,17,www2.coinbase.com/static/js/bundle.{h}.js,20181216002453,20190115235753,0,0,0.0002,False,e298c6020e13,65950927eec9
+category_added,language,17,www2.coinbase.com/static/js/bundle.{h}.js,20181216002453,20190115235753,0,0,0.0002,False,e298c6020e13,65950927eec9
+category_added,mimetypes,17,www2.coinbase.com/static/js/bundle.{h}.js,20181216002453,20190115235753,0,0,0.0002,False,e298c6020e13,65950927eec9
+category_added,mouse_listener,17,www2.coinbase.com/static/js/bundle.{h}.js,20181216002453,20190115235753,0,0,0.0002,False,e298c6020e13,65950927eec9
+category_added,plugins,17,www2.coinbase.com/static/js/bundle.{h}.js,20181216002453,20190115235753,0,0,0.0002,False,e298c6020e13,65950927eec9
+category_added,screen,17,www2.coinbase.com/static/js/bundle.{h}.js,20181216002453,20190115235753,0,0,0.0002,False,e298c6020e13,65950927eec9
+category_added,timezone,17,www2.coinbase.com/static/js/bundle.{h}.js,20181216002453,20190115235753,0,0,0.0002,False,e298c6020e13,65950927eec9
+category_added,touch_listener,17,www2.coinbase.com/static/js/bundle.{h}.js,20181216002453,20190115235753,0,0,0.0002,False,e298c6020e13,65950927eec9
+tier_changed,none->isolated,17,www2.coinbase.com/static/js/bundle.{h}.js,20181216002453,20190115235753,0,0,0.0002,False,e298c6020e13,65950927eec9
+lineage_first_seen_with_signals,"language,timezone",18,www.googletagmanager.com/gtag/js,,20181216002453,,,,,,9e6900267780
+lineage_first_seen_with_signals,"cpu,dpr,language,platform,plugins,screen,timezone",26,assets.coinbase.com/assets/main-{h}.chunk.js,,20191215103353,,,,,,060e4ba5b98c
+category_removed,cpu,26,assets.coinbase.com/assets/main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2409,False,d9d1b686ae7c,6e37c7015ae0
+category_removed,dpr,26,assets.coinbase.com/assets/main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2409,False,d9d1b686ae7c,6e37c7015ae0
+category_removed_uncertain,platform [API name still in source: may be hidden by obfuscation],26,assets.coinbase.com/assets/main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2409,False,d9d1b686ae7c,6e37c7015ae0
+category_removed,plugins,26,assets.coinbase.com/assets/main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2409,False,d9d1b686ae7c,6e37c7015ae0
+category_removed,screen,26,assets.coinbase.com/assets/main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2409,False,d9d1b686ae7c,6e37c7015ae0
+category_removed,timezone,26,assets.coinbase.com/assets/main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2409,False,d9d1b686ae7c,6e37c7015ae0
+tier_changed,bundle->isolated,26,assets.coinbase.com/assets/main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2409,False,d9d1b686ae7c,6e37c7015ae0
+lineage_first_seen_with_signals,"audio,canvas,cpu,dnt,dpr,language,media_devices,memory,mimetypes,platform,plugins,screen,timezone,touch,webdriver,webgl",27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,,20191215103353,,,,,,b6ab29b99ee8
+category_added,connection,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+category_removed,audio,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+category_removed,canvas,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+category_removed,dnt,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+category_removed,dpr,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+category_removed,media_devices,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+category_removed_uncertain,platform [API name still in source: may be hidden by obfuscation],27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+category_removed_uncertain,plugins [API name still in source: may be hidden by obfuscation],27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+category_removed,screen,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+category_removed,touch,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+category_removed,webdriver,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+category_removed,webgl,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+tier_changed,identifier_forming->isolated,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+vendor_evidence_changed,FingerprintJS: sdk_code->None,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20200115233505,20201216013413,0,0,0.2652,False,baa240b065e2,c66ba5a2dc46
+category_added,key_listener,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20210115111123,20211216005223,0,0,0.5816,False,424e46e3fb2f,920c3718d159
+category_added,mouse_listener,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20210115111123,20211216005223,0,0,0.5816,False,424e46e3fb2f,920c3718d159
+category_added,touch_listener,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20210115111123,20211216005223,0,0,0.5816,False,424e46e3fb2f,920c3718d159
+tier_changed,isolated->cluster,27,assets.coinbase.com/assets/vendors~main-{h}.chunk.js,20210115111123,20211216005223,0,0,0.5816,False,424e46e3fb2f,920c3718d159
+lineage_first_seen_with_signals,key_listener,36,assets.coinbase.com/assets/cds-{h}.chunk.js,,20211216005223,,,,,,f8ee3839745c
+category_added,language,39,assets.coinbase.com/assets/cbcomponents-{h}.js,20231215223906,20240115223440,0,0,0.9661,False,29ec2f47dbc7,00280ffe9104
+tier_changed,none->isolated,39,assets.coinbase.com/assets/cbcomponents-{h}.js,20231215223906,20240115223440,0,0,0.9661,False,29ec2f47dbc7,00280ffe9104
+lineage_first_seen_with_signals,"key_listener,mouse_listener",43,assets.coinbase.com/assets/cds-{h}.js,,20221216000911,,,,,,5cfddbbea998
+vendor_evidence_changed,Sardine: None->text_mention,44,assets.coinbase.com/assets/persistedqueries-{h}.js,20230115224106,20231215223906,0,0,0.0098,False,47241a3f7ec4,9c9c8a2072c4
+lineage_first_seen_with_signals,platform,45,assets.coinbase.com/assets/vendorcontentful-{h}.js,,20221216000911,,,,,,136077b2fe52
+lineage_first_seen_with_signals,connection,46,assets.coinbase.com/assets/instantapihooks-{h}.js,,20221216000911,,,,,,a595a6403052
+vendor_evidence_changed,Sardine: None->config_or_flag,47,inline#001,20221216000911,20231215223906,1,0,0.7219,False,e278f199c661,898b081a7174
+vendor_evidence_changed,ThreatMetrix: None->config_or_flag,47,inline#001,20221216000911,20231215223906,1,0,0.7219,False,e278f199c661,898b081a7174
+vendor_evidence_changed,ThreatMetrix: config_or_flag->None,47,inline#001,20240115223440,20241215163846,0,0,0.6424,False,176e1b1f3223,7f6d7bb001e9
+lineage_first_seen_with_signals,"client_hints,connection,cpu,dpr,key_listener,language,memory,mimetypes,mouse_listener,platform,timezone,touch,touch_listener",52,assets.coinbase.com/assets/vendors~main-{h}.js,,20231215223906,,,,,,04adfd778114
+lineage_first_seen_with_signals,"client_hints,connection,cpu,dpr,key_listener,language,memory,mimetypes,mouse_listener,platform,timezone,touch,touch_listener",54,www.coinbase.com/assets/sw-cache/e_BgKb2vM3.js,,20241215163846,,,,,,403cc94eb4c9
+lineage_first_seen_with_signals,"client_hints,connection,cpu,key_listener,language,memory,mouse_listener,platform,timezone,touch,touch_listener",56,www.coinbase.com/assets/sw-cache/e_cDisMaPQ.js,,20251215235934,,,,,,196751dcca9d
