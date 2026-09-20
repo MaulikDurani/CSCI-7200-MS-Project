@@ -1,0 +1,13 @@
+{
+ "site": "walmart.com",
+ "snapshots": [],
+ "fetch_cap_estimate": null,
+ "n_files": 0,
+ "coverage": [],
+ "lineages": [],
+ "events": [],
+ "vendor_matrix": {},
+ "unfetched_vendor_candidates": {},
+ "parse_suspect_files": 0,
+ "runtime_seconds": 0.0
+}

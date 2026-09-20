@@ -1,0 +1,17 @@
+event,detail,lineage,key,from_snapshot,to_snapshot,gap_snapshots,gap_listed_but_unfetched,similarity,cosmetic_only,prev_sha,new_sha
+lineage_first_seen_with_signals,platform,1,www.chase.com/c/{stamp}/etc/designs/chase-ux/clientlibs/require/js/require.min.js,,20160116001035,,,,,,5f984366ad39
+lineage_first_seen_with_signals,"key_listener,mouse_listener,platform,touch_listener",2,www.chase.com/c/{stamp}/etc/designs/chase-ux/clientlibs/chase-ux/js/dist/chase-ux.min.js,,20160116001035,,,,,,6f7c5eabf18b
+category_added,timezone,2,www.chase.com/c/{stamp}/etc/designs/chase-ux/clientlibs/chase-ux/js/dist/chase-ux.min.js,20170117203533,20171215232305,0,0,0.7842,False,81494814e910,9d05e5807aff
+lineage_first_seen_with_signals,"plugins,screen",3,www.chase.com/c/{stamp}/apps/chase/clientlibs/foundation/scripts/Reporting.js,,20160116001035,,,,,,2bf9bddba9e7
+category_added,timezone,3,www.chase.com/c/{stamp}/apps/chase/clientlibs/foundation/scripts/Reporting.js,20190115211730,20191216000513,0,0,0.3812,False,9b964bdf5145,ae56b12e1902
+category_removed,plugins,3,www.chase.com/c/{stamp}/apps/chase/clientlibs/foundation/scripts/Reporting.js,20231216000729,20250116010952,0,0,0.8704,False,8cfd1ad0b93c,c5d079bc5908
+lineage_first_seen_with_signals,"key_listener,mouse_listener,platform,touch_listener",19,www.chase.com/c/{stamp}/etc/designs/chase-ux/clientlibs/chase-ux/js/dist/home.min.js,,20191216000513,,,,,,84b9e38235a1
+lineage_first_seen_with_signals,"dpr,key_listener,mouse_listener,platform,screen,timezone,touch_listener,webgl",21,www.chase.com/c/{stamp}/etc/designs/chase-ux/clientlibs/chase-ux/js/dist/index.min.js,,20201216023233,,,,,,640d266e1765
+category_added,language,21,www.chase.com/c/{stamp}/etc/designs/chase-ux/clientlibs/chase-ux/js/dist/index.min.js,20210115202539,20211215212557,0,0,0.8414,False,640d266e1765,c288c3635a9f
+category_added,client_hints,21,www.chase.com/c/{stamp}/etc/designs/chase-ux/clientlibs/chase-ux/js/dist/index.min.js,20230116011808,20231216000729,0,0,0.8236,False,bdadca138858,0cbae30b95fa
+category_removed_uncertain,mouse_listener [API name still in source: may be hidden by obfuscation],21,www.chase.com/c/{stamp}/etc/designs/chase-ux/clientlibs/chase-ux/js/dist/index.min.js,20231216000729,20250116010952,0,0,0.9381,False,0cbae30b95fa,dbdb8b7e9683
+category_removed_uncertain,touch_listener [API name still in source: may be hidden by obfuscation],21,www.chase.com/c/{stamp}/etc/designs/chase-ux/clientlibs/chase-ux/js/dist/index.min.js,20231216000729,20250116010952,0,0,0.9381,False,0cbae30b95fa,dbdb8b7e9683
+lineage_first_seen_with_signals,"cookie_enabled,dnt,screen",24,www.chase.com/ruxitagentjs_ICA27SVfhqrux_{h}.js,,20211215212557,,,,,,25b49b5b2b55
+lineage_first_seen_with_signals,"connection,cookie_enabled,dnt,screen",28,www.chase.com/ruxitagentjs_ICA27NQVfhqrux_{h}.js,,20231216000729,,,,,,010361358b45
+lineage_first_seen_with_signals,"screen,timezone",39,www.chase.com/hp/_next/static/chunks/663-{h}.js,,20251216005108,,,,,,ed6a917279da
+lineage_first_seen_with_signals,"key_listener,language",40,www.chase.com/hp/_next/static/chunks/727-{h}.js,,20251216005108,,,,,,284a069facc0
