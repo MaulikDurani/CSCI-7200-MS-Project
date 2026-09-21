@@ -1,0 +1,170 @@
+[Q1] You are analysing archived website JavaScript to explain why the set of scripts on a page changed between two snapshots.
+
+RULES
+- Use ONLY the EVIDENCE below. Do not use outside knowledge about the company or its history.
+- Quote or cite specific evidence items for every claim.
+- If the evidence does not support a conclusion, answer "unclear". If the coverage warning applies, consider "measurement_artifact".
+
+DEFINITIONS
+- new_lineage_fraction: share of this snapshot's fetched external scripts that had never appeared in any earlier snapshot.
+- technology_markers: strings found inside the saved files (for example "next.js" means Next.js paths or data were found).
+
+EVIDENCE
+{
+ "site": "coinbase.com",
+ "interval": {
+  "previous_snapshot": "2022-01",
+  "this_snapshot": "2022-12",
+  "days_between": 335
+ },
+ "new_lineage_fraction": 0.8,
+ "coverage": {
+  "scripts_listed_prev": 8,
+  "scripts_fetched_prev": 8,
+  "scripts_listed_now": 12,
+  "scripts_fetched_now": 10,
+  "inline_scripts_prev": 3,
+  "inline_scripts_now": 4,
+  "warning": "The crawler fetched only the first ~10 scripts in page order at these snapshots. A reordered or grown page can make old scripts look new, so this fraction may reflect page order, not a real change."
+ },
+ "new_scripts": {
+  "count": 8,
+  "largest": [
+   {
+    "script": "assets.coinbase.com/assets/cds-{h}.js",
+    "kb": 674,
+    "signal_categories": [
+     "key_listener",
+     "mouse_listener"
+    ]
+   },
+   {
+    "script": "assets.coinbase.com/assets/vendorsdatalayer-{h}.js",
+    "kb": 258,
+    "signal_categories": []
+   },
+   {
+    "script": "assets.coinbase.com/assets/react-{h}.js",
+    "kb": 142,
+    "signal_categories": [],
+    "header_comment": "/*! For license information please see react-4af63da99d3f77f7fbd1.js.LICENSE.txt */"
+   },
+   {
+    "script": "assets.coinbase.com/assets/persistedqueries-{h}.js",
+    "kb": 93,
+    "signal_categories": []
+   },
+   {
+    "script": "assets.coinbase.com/assets/cbcomponents-{h}.js",
+    "kb": 70,
+    "signal_categories": []
+   },
+   {
+    "script": "assets.coinbase.com/assets/instantapihooks-{h}.js",
+    "kb": 40,
+    "signal_categories": [
+     "connection"
+    ]
+   },
+   {
+    "script": "assets.coinbase.com/assets/cbcookiemanager-{h}.js",
+    "kb": 32,
+    "signal_categories": []
+   },
+   {
+    "script": "assets.coinbase.com/assets/vendorcontentful-{h}.js",
+    "kb": 31,
+    "signal_categories": [
+     "platform"
+    ]
+   }
+  ]
+ },
+ "scripts_no_longer_present": {
+  "count": 6,
+  "largest": [
+   {
+    "script": "assets.coinbase.com/assets/vendors~main-{h}.chunk.js",
+    "kb": 388
+   },
+   {
+    "script": "assets.coinbase.com/assets/cds-{h}.chunk.js",
+    "kb": 284
+   },
+   {
+    "script": "assets.coinbase.com/assets/vendorsdatalayer-{h}.chunk.js",
+    "kb": 271
+   },
+   {
+    "script": "assets.coinbase.com/assets/vendorsreact-{h}.chunk.js",
+    "kb": 154
+   },
+   {
+    "script": "assets.coinbase.com/assets/main-{h}.chunk.js",
+    "kb": 107
+   },
+   {
+    "script": "assets.coinbase.com/assets/polyfill-{h}.chunk.js",
+    "kb": 15
+   }
+  ]
+ },
+ "change_events_at_boundary": {
+  "counts": {
+   "lineage_first_seen_with_signals": 3
+  },
+  "examples": [
+   "lineage_first_seen_with_signals: key_listener,mouse_listener (assets.coinbase.com/assets/cds-{h}.js)",
+   "lineage_first_seen_with_signals: platform (assets.coinbase.com/assets/vendorcontentful-{h}.js)",
+   "lineage_first_seen_with_signals: connection (assets.coinbase.com/assets/instantapihooks-{h}.js)"
+  ]
+ },
+ "technology_markers": {
+  "appeared": [],
+  "disappeared": [
+   "google analytics / gtag",
+   "optimizely"
+  ],
+  "present_in_both": [
+   "google tag manager",
+   "graphql / apollo",
+   "react (runtime marker)",
+   "webpack runtime",
+   "wordpress"
+  ],
+  "files_with_marker_prev": {
+   "webpack runtime": 8,
+   "react (runtime marker)": 1,
+   "graphql / apollo": 5,
+   "google tag manager": 3,
+   "google analytics / gtag": 1,
+   "optimizely": 1,
+   "wordpress": 2
+  },
+  "files_with_marker_now": {
+   "webpack runtime": 10,
+   "react (runtime marker)": 1,
+   "graphql / apollo": 5,
+   "wordpress": 2,
+   "google tag manager": 2
+  }
+ }
+}
+
+CHANGE TYPES (pick the single best one)
+  - front_end_replatform: the front end was rebuilt on a different framework or stack (many scripts replaced, framework markers change)
+  - build_toolchain_change: same product, different bundler or build output (chunk naming, code splitting) without a framework change
+  - vendor_service_added: a third-party service (analytics, personalization, fraud, monitoring, ads) starts to appear
+  - vendor_service_removed: a third-party service stops appearing
+  - library_upgrade: existing libraries replaced by newer versions
+  - tag_or_analytics_change: the tag manager or analytics/measurement set-up changed
+  - hosting_or_cdn_change: scripts moved to a different host, CDN or path scheme
+  - measurement_artifact: the spike is probably produced by the fetch cap, missing captures or renamed files, not by a real change
+  - unclear: the evidence does not support a conclusion
+
+Return ONLY a JSON object with exactly these keys:
+{"change_type": "<one of the change type names above>",
+ "supporting_evidence": ["<short quotes or paraphrases of evidence items>"],
+ "contradicting_or_missing_evidence": ["<what does not fit, or what you would need to be sure>"],
+ "possible_measurement_artifact": {"is_possible": true or false, "why": "<one sentence>"},
+ "confidence": "low" or "medium" or "high"}

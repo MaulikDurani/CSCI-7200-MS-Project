@@ -1,0 +1,15 @@
+[Q3] Answer from your own knowledge only. You have no internet access.
+
+A change was observed in archived copies of the website coinbase.com at some point between 2019-01 and 2019-12. Technical observation: 5 of the fetched external scripts were new (fraction 1.00) and 4 earlier scripts no longer appeared. Technology markers disappeared: jquery. Vendor evidence changed for: FingerprintJS.
+
+Question: ignoring the specific company, which browser, regulatory, or industry-wide developments in or near this window could produce a similar change on many unrelated websites? Consider browser releases that removed or restricted features, privacy or consent regulation, changes in third-party vendor products or their distribution, and shifts in front-end tooling.
+
+RULES
+- Do not invent. If you do not reliably know, return an empty list and say so in knowledge_note.
+- how_sure must be one of: recalled_confident, recalled_unsure, guess.
+- Do not give URLs.
+
+Return ONLY a JSON object:
+{"knowledge_note": "<what you do and do not know about this period>",
+ "developments": [{"description": "<what happened>", "approx_date": "<YYYY or YYYY-MM>", "how_sure": "recalled_confident" or "recalled_unsure" or "guess", "why_related": "<how it could explain the technical observation>"}],
+ "test_to_separate_company_vs_industry": "<one sentence: what data would show whether this is company-specific or industry-wide>"}

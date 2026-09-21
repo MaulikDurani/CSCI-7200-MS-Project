@@ -1,0 +1,114 @@
+[Q1] You are analysing archived website JavaScript to explain why the set of scripts on a page changed between two snapshots.
+
+RULES
+- Use ONLY the EVIDENCE below. Do not use outside knowledge about the company or its history.
+- Quote or cite specific evidence items for every claim.
+- If the evidence does not support a conclusion, answer "unclear". If the coverage warning applies, consider "measurement_artifact".
+
+DEFINITIONS
+- new_lineage_fraction: share of this snapshot's fetched external scripts that had never appeared in any earlier snapshot.
+- technology_markers: strings found inside the saved files (for example "next.js" means Next.js paths or data were found).
+
+EVIDENCE
+{
+ "site": "coinbase.com",
+ "interval": {
+  "previous_snapshot": "2018-01",
+  "this_snapshot": "2018-12",
+  "days_between": 334
+ },
+ "new_lineage_fraction": 0.75,
+ "coverage": {
+  "scripts_listed_prev": 2,
+  "scripts_fetched_prev": 2,
+  "scripts_listed_now": 4,
+  "scripts_fetched_now": 4,
+  "inline_scripts_prev": 8,
+  "inline_scripts_now": 6
+ },
+ "new_scripts": {
+  "count": 3,
+  "largest": [
+   {
+    "script": "www.googletagmanager.com/gtag/js",
+    "kb": 89,
+    "signal_categories": [
+     "language",
+     "timezone"
+    ],
+    "header_comment": "// Copyright 2012 Google Inc. All rights reserved."
+   },
+   {
+    "script": "www.googleadservices.com/pagead/conversion.js",
+    "kb": 24,
+    "signal_categories": [
+     "mimetypes",
+     "screen",
+     "timezone"
+    ]
+   },
+   {
+    "script": "www2.coinbase.com/static/js/bundle.{h}.js",
+    "kb": 5,
+    "signal_categories": []
+   }
+  ]
+ },
+ "scripts_no_longer_present": {
+  "count": 1,
+  "largest": [
+   {
+    "script": "www.coinbase.com/assets/jquery-{h}.js",
+    "kb": 98
+   }
+  ]
+ },
+ "change_events_at_boundary": {
+  "counts": {
+   "lineage_first_seen_with_signals": 2
+  },
+  "examples": [
+   "lineage_first_seen_with_signals: mimetypes,screen,timezone (www.googleadservices.com/pagead/conversion.js)",
+   "lineage_first_seen_with_signals: language,timezone (www.googletagmanager.com/gtag/js)"
+  ]
+ },
+ "technology_markers": {
+  "appeared": [
+   "google tag manager",
+   "jquery"
+  ],
+  "disappeared": [
+   "requirejs"
+  ],
+  "present_in_both": [
+   "google analytics / gtag"
+  ],
+  "files_with_marker_prev": {
+   "requirejs": 1,
+   "google analytics / gtag": 2
+  },
+  "files_with_marker_now": {
+   "jquery": 1,
+   "google tag manager": 3,
+   "google analytics / gtag": 3
+  }
+ }
+}
+
+CHANGE TYPES (pick the single best one)
+  - front_end_replatform: the front end was rebuilt on a different framework or stack (many scripts replaced, framework markers change)
+  - build_toolchain_change: same product, different bundler or build output (chunk naming, code splitting) without a framework change
+  - vendor_service_added: a third-party service (analytics, personalization, fraud, monitoring, ads) starts to appear
+  - vendor_service_removed: a third-party service stops appearing
+  - library_upgrade: existing libraries replaced by newer versions
+  - tag_or_analytics_change: the tag manager or analytics/measurement set-up changed
+  - hosting_or_cdn_change: scripts moved to a different host, CDN or path scheme
+  - measurement_artifact: the spike is probably produced by the fetch cap, missing captures or renamed files, not by a real change
+  - unclear: the evidence does not support a conclusion
+
+Return ONLY a JSON object with exactly these keys:
+{"change_type": "<one of the change type names above>",
+ "supporting_evidence": ["<short quotes or paraphrases of evidence items>"],
+ "contradicting_or_missing_evidence": ["<what does not fit, or what you would need to be sure>"],
+ "possible_measurement_artifact": {"is_possible": true or false, "why": "<one sentence>"},
+ "confidence": "low" or "medium" or "high"}

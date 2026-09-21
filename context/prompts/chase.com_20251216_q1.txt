@@ -1,0 +1,171 @@
+[Q1] You are analysing archived website JavaScript to explain why the set of scripts on a page changed between two snapshots.
+
+RULES
+- Use ONLY the EVIDENCE below. Do not use outside knowledge about the company or its history.
+- Quote or cite specific evidence items for every claim.
+- If the evidence does not support a conclusion, answer "unclear". If the coverage warning applies, consider "measurement_artifact".
+
+DEFINITIONS
+- new_lineage_fraction: share of this snapshot's fetched external scripts that had never appeared in any earlier snapshot.
+- technology_markers: strings found inside the saved files (for example "next.js" means Next.js paths or data were found).
+
+EVIDENCE
+{
+ "site": "chase.com",
+ "interval": {
+  "previous_snapshot": "2025-01",
+  "this_snapshot": "2025-12",
+  "days_between": 334
+ },
+ "new_lineage_fraction": 1.0,
+ "coverage": {
+  "scripts_listed_prev": 4,
+  "scripts_fetched_prev": 4,
+  "scripts_listed_now": 12,
+  "scripts_fetched_now": 10,
+  "inline_scripts_prev": 15,
+  "inline_scripts_now": 19
+ },
+ "new_scripts": {
+  "count": 10,
+  "largest": [
+   {
+    "script": "www.chase.com/hp/_next/static/chunks/663-{h}.js",
+    "kb": 732,
+    "signal_categories": [
+     "screen",
+     "timezone"
+    ]
+   },
+   {
+    "script": "www.chase.com/hp/_next/static/chunks/{h}.js",
+    "kb": 201,
+    "signal_categories": []
+   },
+   {
+    "script": "www.chase.com/hp/_next/static/chunks/727-{h}.js",
+    "kb": 180,
+    "signal_categories": [
+     "key_listener",
+     "language"
+    ]
+   },
+   {
+    "script": "www.chase.com/hp/_next/static/chunks/{h}.js",
+    "kb": 173,
+    "signal_categories": []
+   },
+   {
+    "script": "www.chase.com/hp/_next/static/chunks/115-{h}.js",
+    "kb": 123,
+    "signal_categories": []
+   },
+   {
+    "script": "www.chase.com/hp/_next/static/chunks/polyfills-{h}.js",
+    "kb": 113,
+    "signal_categories": []
+   },
+   {
+    "script": "www.chase.com/hp/_next/static/chunks/{h}.js",
+    "kb": 19,
+    "signal_categories": []
+   },
+   {
+    "script": "www.chase.com/hp/_next/static/chunks/app/error-{h}.js",
+    "kb": 9,
+    "signal_categories": []
+   },
+   {
+    "script": "www.chase.com/hp/_next/static/chunks/main-app-{h}.js",
+    "kb": 0,
+    "signal_categories": []
+   },
+   {
+    "script": "www.chase.com/hp/_next/static/chunks/app/page-{h}.js",
+    "kb": 0,
+    "signal_categories": []
+   }
+  ]
+ },
+ "scripts_no_longer_present": {
+  "count": 4,
+  "largest": [
+   {
+    "script": "www.chase.com/c/{stamp}/etc/designs/chase-ux/clientlibs/chase-ux/js/dist/index.min.js",
+    "kb": 395
+   },
+   {
+    "script": "www.chase.com/c/{stamp}/etc/designs/chase-ux/clientlibs/jquery/js/jquery-{v}.min.js",
+    "kb": 97
+   },
+   {
+    "script": "www.chase.com/c/{stamp}/apps/chase/clientlibs/foundation/scripts/Reporting.js",
+    "kb": 95
+   },
+   {
+    "script": "www.chase.com/c/{stamp}/etc/designs/chase-ux/clientlibs/require/js/require.min.js",
+    "kb": 15
+   }
+  ]
+ },
+ "vendor_evidence_changes": {
+  "Adobe Target": {
+   "previous": "sdk_code",
+   "now": null
+  }
+ },
+ "change_events_at_boundary": {
+  "counts": {
+   "lineage_first_seen_with_signals": 2
+  },
+  "examples": [
+   "lineage_first_seen_with_signals: screen,timezone (www.chase.com/hp/_next/static/chunks/663-{h}.js)",
+   "lineage_first_seen_with_signals: key_listener,language (www.chase.com/hp/_next/static/chunks/727-{h}.js)"
+  ]
+ },
+ "technology_markers": {
+  "appeared": [
+   "next.js",
+   "react (runtime marker)",
+   "webpack runtime"
+  ],
+  "disappeared": [
+   "adobe target",
+   "google analytics / gtag",
+   "requirejs"
+  ],
+  "present_in_both": [
+   "AEM clientlibs (/etc/designs, clientlibs)"
+  ],
+  "files_with_marker_prev": {
+   "requirejs": 5,
+   "google analytics / gtag": 2,
+   "adobe target": 3,
+   "AEM clientlibs (/etc/designs, clientlibs)": 3
+  },
+  "files_with_marker_now": {
+   "webpack runtime": 9,
+   "react (runtime marker)": 2,
+   "AEM clientlibs (/etc/designs, clientlibs)": 5,
+   "next.js": 3
+  }
+ }
+}
+
+CHANGE TYPES (pick the single best one)
+  - front_end_replatform: the front end was rebuilt on a different framework or stack (many scripts replaced, framework markers change)
+  - build_toolchain_change: same product, different bundler or build output (chunk naming, code splitting) without a framework change
+  - vendor_service_added: a third-party service (analytics, personalization, fraud, monitoring, ads) starts to appear
+  - vendor_service_removed: a third-party service stops appearing
+  - library_upgrade: existing libraries replaced by newer versions
+  - tag_or_analytics_change: the tag manager or analytics/measurement set-up changed
+  - hosting_or_cdn_change: scripts moved to a different host, CDN or path scheme
+  - measurement_artifact: the spike is probably produced by the fetch cap, missing captures or renamed files, not by a real change
+  - unclear: the evidence does not support a conclusion
+
+Return ONLY a JSON object with exactly these keys:
+{"change_type": "<one of the change type names above>",
+ "supporting_evidence": ["<short quotes or paraphrases of evidence items>"],
+ "contradicting_or_missing_evidence": ["<what does not fit, or what you would need to be sure>"],
+ "possible_measurement_artifact": {"is_possible": true or false, "why": "<one sentence>"},
+ "confidence": "low" or "medium" or "high"}

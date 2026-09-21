@@ -1,0 +1,622 @@
+{
+ "model": "qwen2.5:14b",
+ "threshold": 0.5,
+ "knowledge_cutoff": "2023-12",
+ "spikes": [
+  {
+   "site": "coinbase.com",
+   "company": "Coinbase",
+   "snapshot": "20181216002453",
+   "previous_snapshot": "20180116010725",
+   "fraction": 0.75,
+   "reliability": "normal",
+   "evidence": {
+    "site": "coinbase.com",
+    "interval": {
+     "previous_snapshot": "2018-01",
+     "this_snapshot": "2018-12",
+     "days_between": 334
+    },
+    "new_lineage_fraction": 0.75,
+    "coverage": {
+     "scripts_listed_prev": 2,
+     "scripts_fetched_prev": 2,
+     "scripts_listed_now": 4,
+     "scripts_fetched_now": 4,
+     "inline_scripts_prev": 8,
+     "inline_scripts_now": 6
+    },
+    "new_scripts": {
+     "count": 3,
+     "largest": [
+      {
+       "script": "www.googletagmanager.com/gtag/js",
+       "kb": 89,
+       "signal_categories": [
+        "language",
+        "timezone"
+       ],
+       "header_comment": "// Copyright 2012 Google Inc. All rights reserved."
+      },
+      {
+       "script": "www.googleadservices.com/pagead/conversion.js",
+       "kb": 24,
+       "signal_categories": [
+        "mimetypes",
+        "screen",
+        "timezone"
+       ]
+      },
+      {
+       "script": "www2.coinbase.com/static/js/bundle.{h}.js",
+       "kb": 5,
+       "signal_categories": []
+      }
+     ]
+    },
+    "scripts_no_longer_present": {
+     "count": 1,
+     "largest": [
+      {
+       "script": "www.coinbase.com/assets/jquery-{h}.js",
+       "kb": 98
+      }
+     ]
+    },
+    "change_events_at_boundary": {
+     "counts": {
+      "lineage_first_seen_with_signals": 2
+     },
+     "examples": [
+      "lineage_first_seen_with_signals: mimetypes,screen,timezone (www.googleadservices.com/pagead/conversion.js)",
+      "lineage_first_seen_with_signals: language,timezone (www.googletagmanager.com/gtag/js)"
+     ]
+    },
+    "technology_markers": {
+     "appeared": [
+      "google tag manager",
+      "jquery"
+     ],
+     "disappeared": [
+      "requirejs"
+     ],
+     "present_in_both": [
+      "google analytics / gtag"
+     ],
+     "files_with_marker_prev": {
+      "requirejs": 1,
+      "google analytics / gtag": 2
+     },
+     "files_with_marker_now": {
+      "jquery": 1,
+      "google tag manager": 3,
+      "google analytics / gtag": 3
+     }
+    }
+   },
+   "model": "qwen2.5:14b",
+   "q1": {
+    "change_type": "vendor_service_added",
+    "confidence": "high",
+    "supporting_evidence": [
+     "new_lineage_fraction of 0.75 indicates a significant change in the scripts used",
+     "new_scripts includes Google Tag Manager and Google Ad Services which are third-party services"
+    ],
+    "contradicting_or_missing_evidence": [
+     "scripts_no_longer_present only shows one script being removed, which is not significant enough to contradict the addition of new services"
+    ],
+    "possible_measurement_artifact": {
+     "is_possible": false,
+     "why": "The coverage and script counts suggest a consistent capture method, reducing the likelihood of measurement artifacts"
+    },
+    "warnings": [],
+    "repeats": 1,
+    "agreement": 1.0,
+    "votes": {
+     "vendor_service_added": 1
+    }
+   },
+   "knowledge_cutoff_status": "before",
+   "verification_queries": [
+    "\"Coinbase\" press release 2018",
+    "\"coinbase.com\" new website OR redesign OR relaunch 2018",
+    "\"Coinbase\" engineering blog platform migration 2018",
+    "\"Coinbase\" launches OR announces new 2018",
+    "\"Coinbase\" acquisition OR partnership 2018"
+   ],
+   "q2": {
+    "knowledge_note": "I do not have specific information about the exact technical changes or developments that occurred at Coinbase within the specified time window. However, I can provide general information about the period that might be relevant.",
+    "developments": [
+     {
+      "description": "Coinbase likely made improvements to its user interface and user experience, possibly including the adoption of new JavaScript libraries and tools to enhance performance and functionality.",
+      "approx_date": "2018",
+      "how_sure": "recalled_unsure",
+      "why_related": "The adoption of Google Tag Manager and jQuery, along with the removal of RequireJS, suggests a shift towards more modern web development practices and tools that could improve site performance and user experience."
+     },
+     {
+      "description": "Coinbase may have updated its compliance and security measures to adhere to new regulations or to enhance fraud prevention.",
+      "approx_date": "2018",
+      "how_sure": "recalled_unsure",
+      "why_related": "Changes in technology and scripts could be part of a broader effort to improve security and compliance, which often involves updating backend and frontend technologies."
+     }
+    ]
+   },
+   "q3": {
+    "knowledge_note": "I do not have specific knowledge about the exact changes made to coinbase.com during the period from 2018-01 to 2018-12. However, I can provide general insights about browser, regulatory, and industry-wide developments that could have influenced website changes during this time.",
+    "developments": [
+     {
+      "description": "Google Chrome and other major browsers continued to phase out support for certain web technologies, such as the removal of support for NPAPI plugins (which was already in progress but had implications for web developers).",
+      "approx_date": "2018",
+      "how_sure": "recalled_confident",
+      "why_related": "The removal of support for NPAPI plugins and other deprecated technologies could have prompted websites to update their scripts and dependencies to ensure compatibility with modern browsers."
+     },
+     {
+      "description": "The General Data Protection Regulation (GDPR) came into effect in May 2018, which had a significant impact on how websites handle user data and privacy.",
+      "approx_date": "2018-05",
+      "how_sure": "recalled_confident",
+      "why_related": "GDPR compliance might have led to the adoption of new technologies like Google Tag Manager for better data management and tracking, while older technologies like RequireJS might have been phased out due to concerns over data privacy and consent."
+     },
+     {
+      "description": "There was a growing trend towards using front-end frameworks and libraries like jQuery for simplifying web development and improving user experience.",
+      "approx_date": "2018",
+      "how_sure": "recalled_confident",
+      "why_related": "The adoption of jQuery and other front-end tools could have been driven by the need for more efficient and user-friendly web development practices."
+     }
+    ],
+    "test_to_separate_company_vs_industry": "To determine whether the changes observed on coinbase.com were company-specific or industry-wide, one could analyze similar changes across multiple unrelated websites during the same period."
+   }
+  },
+  {
+   "site": "coinbase.com",
+   "company": "Coinbase",
+   "snapshot": "20191215103353",
+   "previous_snapshot": "20190115235753",
+   "fraction": 1.0,
+   "reliability": "normal",
+   "evidence": {
+    "site": "coinbase.com",
+    "interval": {
+     "previous_snapshot": "2019-01",
+     "this_snapshot": "2019-12",
+     "days_between": 334
+    },
+    "new_lineage_fraction": 1.0,
+    "coverage": {
+     "scripts_listed_prev": 4,
+     "scripts_fetched_prev": 4,
+     "scripts_listed_now": 5,
+     "scripts_fetched_now": 5,
+     "inline_scripts_prev": 6,
+     "inline_scripts_now": 1
+    },
+    "new_scripts": {
+     "count": 5,
+     "largest": [
+      {
+       "script": "assets.coinbase.com/assets/vendors~main-{h}.chunk.js",
+       "kb": 682,
+       "signal_categories": [
+        "audio",
+        "canvas",
+        "cpu",
+        "dnt",
+        "dpr",
+        "language",
+        "media_devices",
+        "memory",
+        "mimetypes",
+        "platform",
+        "plugins",
+        "screen",
+        "timezone",
+        "touch",
+        "webdriver",
+        "webgl"
+       ],
+       "vendor_evidence": {
+        "FingerprintJS": "sdk_code"
+       },
+       "header_comment": "/*! For license information please see vendors~main-5980ba757d1b646554fe.chunk.js.LICENSE */"
+      },
+      {
+       "script": "assets.coinbase.com/assets/main-{h}.chunk.js",
+       "kb": 221,
+       "signal_categories": [
+        "cpu",
+        "dpr",
+        "language",
+        "platform",
+        "plugins",
+        "screen",
+        "timezone"
+       ]
+      },
+      {
+       "script": "assets.coinbase.com/assets/react-{h}.chunk.js",
+       "kb": 145,
+       "signal_categories": [],
+       "header_comment": "/*! For license information please see react-5e48b776c2301d59271a.chunk.js.LICENSE */"
+      },
+      {
+       "script": "assets.coinbase.com/assets/polyfill-{h}.chunk.js",
+       "kb": 129,
+       "signal_categories": []
+      },
+      {
+       "script": "assets.coinbase.com/assets/webpack-runtime-{h}.js",
+       "kb": 20,
+       "signal_categories": []
+      }
+     ]
+    },
+    "scripts_no_longer_present": {
+     "count": 4,
+     "largest": [
+      {
+       "script": "www2.coinbase.com/static/js/bundle.{h}.js",
+       "kb": 3148
+      },
+      {
+       "script": "www.googletagmanager.com/gtag/js",
+       "kb": 94
+      },
+      {
+       "script": "www.googleadservices.com/pagead/conversion.js",
+       "kb": 25
+      },
+      {
+       "script": "www.coinbase.com/assets/vendor/ada.{h}.js",
+       "kb": 10
+      }
+     ]
+    },
+    "vendor_evidence_changes": {
+     "FingerprintJS": {
+      "previous": null,
+      "now": "sdk_code"
+     }
+    },
+    "change_events_at_boundary": {
+     "counts": {
+      "lineage_first_seen_with_signals": 2
+     },
+     "examples": [
+      "lineage_first_seen_with_signals: cpu,dpr,language,platform,plugins,screen,timezone (assets.coinbase.com/assets/main-{h}.chunk.js)",
+      "lineage_first_seen_with_signals: audio,canvas,cpu,dnt,dpr,language,media_devices,memory,mimetypes,platform,plugins,screen,timezone,touch,webdriver,we\u2026"
+     ]
+    },
+    "technology_markers": {
+     "appeared": [],
+     "disappeared": [
+      "jquery"
+     ],
+     "present_in_both": [
+      "google analytics / gtag",
+      "google tag manager",
+      "react (runtime marker)",
+      "webpack runtime"
+     ],
+     "files_with_marker_prev": {
+      "webpack runtime": 1,
+      "react (runtime marker)": 1,
+      "google tag manager": 4,
+      "google analytics / gtag": 4,
+      "jquery": 1
+     },
+     "files_with_marker_now": {
+      "webpack runtime": 5,
+      "react (runtime marker)": 1,
+      "google tag manager": 2,
+      "google analytics / gtag": 1
+     }
+    }
+   },
+   "model": "qwen2.5:14b",
+   "q1": {
+    "change_type": "build_toolchain_change",
+    "confidence": "high",
+    "supporting_evidence": [
+     "new_lineage_fraction: 1.0, indicating all scripts in the new snapshot are new",
+     "new_scripts include webpack-runtime-{h}.js and several chunk files with signal categories",
+     "scripts_no_longer_present include bundle.js and other specific scripts",
+     "technology_markers show webpack runtime present in both snapshots but with different counts"
+    ],
+    "contradicting_or_missing_evidence": [
+     "no clear evidence of a front_end_replatform or library_upgrade",
+     "vendor_service_added or vendor_service_removed are not supported by the evidence"
+    ],
+    "possible_measurement_artifact": {
+     "is_possible": false,
+     "why": "The change in scripts is consistent across multiple files and does not appear to be due to a fetch cap or missing captures."
+    },
+    "warnings": [],
+    "repeats": 1,
+    "agreement": 1.0,
+    "votes": {
+     "build_toolchain_change": 1
+    }
+   },
+   "knowledge_cutoff_status": "before",
+   "verification_queries": [
+    "\"Coinbase\" press release 2019",
+    "\"coinbase.com\" new website OR redesign OR relaunch 2019",
+    "\"Coinbase\" engineering blog platform migration 2019",
+    "\"Coinbase\" launches OR announces new 2019",
+    "\"Coinbase\" acquisition OR partnership 2019"
+   ],
+   "q2": {
+    "knowledge_note": "I do not have specific information about the exact technical changes or developments that occurred at Coinbase within the specified time window. However, I can provide general information about significant events that might have occurred around that time.",
+    "developments": [
+     {
+      "description": "Coinbase introduced new privacy features and updated its user interface to enhance user experience.",
+      "approx_date": "2019",
+      "how_sure": "recalled_unsure",
+      "why_related": "The introduction of new privacy features and UI updates could explain the changes in vendor evidence and the disappearance of certain technologies."
+     },
+     {
+      "description": "Coinbase possibly migrated to a new technology stack or updated its existing one, which could have led to the removal of jQuery and the introduction of new scripts.",
+      "approx_date": "2019",
+      "how_sure": "guess",
+      "why_related": "A technology stack update would explain the removal of jQuery and the introduction of new scripts and vendor evidence."
+     }
+    ]
+   },
+   "q3": {
+    "knowledge_note": "I do not have specific knowledge about the exact changes made to coinbase.com during the period from 2019-01 to 2019-12. However, I can provide general developments that could have influenced many websites during this time.",
+    "developments": [
+     {
+      "description": "Introduction of stricter privacy regulations such as the California Consumer Privacy Act (CCPA) and the General Data Protection Regulation (GDPR) enforcement in Europe.",
+      "approx_date": "2019",
+      "how_sure": "recalled_confident",
+      "why_related": "These regulations could have prompted websites to change their third-party scripts and technologies to comply with new privacy standards."
+     },
+     {
+      "description": "Shift towards privacy-focused features in major browsers like Chrome and Firefox, including the deprecation of third-party cookies and the introduction of privacy APIs.",
+      "approx_date": "2019",
+      "how_sure": "recalled_confident",
+      "why_related": "Browsers' privacy features could have influenced websites to adopt new technologies and scripts that are more privacy-friendly."
+     },
+     {
+      "description": "Changes in third-party vendor products and their distribution, such as updates to FingerprintJS to comply with privacy regulations.",
+      "approx_date": "2019",
+      "how_sure": "recalled_confident",
+      "why_related": "Third-party vendors often update their products to comply with new regulations and privacy standards, which can affect how websites integrate these tools."
+     }
+    ],
+    "test_to_separate_company_vs_industry": "Checking if other websites in the same period also removed jQuery and changed their third-party scripts would indicate whether this is a company-specific change or an industry-wide trend."
+   }
+  },
+  {
+   "site": "coinbase.com",
+   "company": "Coinbase",
+   "snapshot": "20221216000911",
+   "previous_snapshot": "20220115100458",
+   "fraction": 0.8,
+   "reliability": "low",
+   "evidence": {
+    "site": "coinbase.com",
+    "interval": {
+     "previous_snapshot": "2022-01",
+     "this_snapshot": "2022-12",
+     "days_between": 335
+    },
+    "new_lineage_fraction": 0.8,
+    "coverage": {
+     "scripts_listed_prev": 8,
+     "scripts_fetched_prev": 8,
+     "scripts_listed_now": 12,
+     "scripts_fetched_now": 10,
+     "inline_scripts_prev": 3,
+     "inline_scripts_now": 4,
+     "warning": "The crawler fetched only the first ~10 scripts in page order at these snapshots. A reordered or grown page can make old scripts look new, so this fraction may reflect page order, not a real change."
+    },
+    "new_scripts": {
+     "count": 8,
+     "largest": [
+      {
+       "script": "assets.coinbase.com/assets/cds-{h}.js",
+       "kb": 674,
+       "signal_categories": [
+        "key_listener",
+        "mouse_listener"
+       ]
+      },
+      {
+       "script": "assets.coinbase.com/assets/vendorsdatalayer-{h}.js",
+       "kb": 258,
+       "signal_categories": []
+      },
+      {
+       "script": "assets.coinbase.com/assets/react-{h}.js",
+       "kb": 142,
+       "signal_categories": [],
+       "header_comment": "/*! For license information please see react-4af63da99d3f77f7fbd1.js.LICENSE.txt */"
+      },
+      {
+       "script": "assets.coinbase.com/assets/persistedqueries-{h}.js",
+       "kb": 93,
+       "signal_categories": []
+      },
+      {
+       "script": "assets.coinbase.com/assets/cbcomponents-{h}.js",
+       "kb": 70,
+       "signal_categories": []
+      },
+      {
+       "script": "assets.coinbase.com/assets/instantapihooks-{h}.js",
+       "kb": 40,
+       "signal_categories": [
+        "connection"
+       ]
+      },
+      {
+       "script": "assets.coinbase.com/assets/cbcookiemanager-{h}.js",
+       "kb": 32,
+       "signal_categories": []
+      },
+      {
+       "script": "assets.coinbase.com/assets/vendorcontentful-{h}.js",
+       "kb": 31,
+       "signal_categories": [
+        "platform"
+       ]
+      }
+     ]
+    },
+    "scripts_no_longer_present": {
+     "count": 6,
+     "largest": [
+      {
+       "script": "assets.coinbase.com/assets/vendors~main-{h}.chunk.js",
+       "kb": 388
+      },
+      {
+       "script": "assets.coinbase.com/assets/cds-{h}.chunk.js",
+       "kb": 284
+      },
+      {
+       "script": "assets.coinbase.com/assets/vendorsdatalayer-{h}.chunk.js",
+       "kb": 271
+      },
+      {
+       "script": "assets.coinbase.com/assets/vendorsreact-{h}.chunk.js",
+       "kb": 154
+      },
+      {
+       "script": "assets.coinbase.com/assets/main-{h}.chunk.js",
+       "kb": 107
+      },
+      {
+       "script": "assets.coinbase.com/assets/polyfill-{h}.chunk.js",
+       "kb": 15
+      }
+     ]
+    },
+    "change_events_at_boundary": {
+     "counts": {
+      "lineage_first_seen_with_signals": 3
+     },
+     "examples": [
+      "lineage_first_seen_with_signals: key_listener,mouse_listener (assets.coinbase.com/assets/cds-{h}.js)",
+      "lineage_first_seen_with_signals: platform (assets.coinbase.com/assets/vendorcontentful-{h}.js)",
+      "lineage_first_seen_with_signals: connection (assets.coinbase.com/assets/instantapihooks-{h}.js)"
+     ]
+    },
+    "technology_markers": {
+     "appeared": [],
+     "disappeared": [
+      "google analytics / gtag",
+      "optimizely"
+     ],
+     "present_in_both": [
+      "google tag manager",
+      "graphql / apollo",
+      "react (runtime marker)",
+      "webpack runtime",
+      "wordpress"
+     ],
+     "files_with_marker_prev": {
+      "webpack runtime": 8,
+      "react (runtime marker)": 1,
+      "graphql / apollo": 5,
+      "google tag manager": 3,
+      "google analytics / gtag": 1,
+      "optimizely": 1,
+      "wordpress": 2
+     },
+     "files_with_marker_now": {
+      "webpack runtime": 10,
+      "react (runtime marker)": 1,
+      "graphql / apollo": 5,
+      "wordpress": 2,
+      "google tag manager": 2
+     }
+    }
+   },
+   "model": "qwen2.5:14b",
+   "q1": {
+    "change_type": "vendor_service_removed",
+    "confidence": "medium",
+    "supporting_evidence": [
+     "disappeared: google analytics / gtag",
+     "disappeared: optimizely"
+    ],
+    "contradicting_or_missing_evidence": [
+     "new_lineage_fraction: 0.8 suggests a significant change, but does not specify the nature of the change"
+    ],
+    "possible_measurement_artifact": {
+     "is_possible": true,
+     "why": "The crawler fetched only the first ~10 scripts in page order, which may not reflect a real change."
+    },
+    "warnings": [],
+    "repeats": 1,
+    "agreement": 1.0,
+    "votes": {
+     "vendor_service_removed": 1
+    }
+   },
+   "knowledge_cutoff_status": "before",
+   "verification_queries": [
+    "\"Coinbase\" press release 2022",
+    "\"coinbase.com\" new website OR redesign OR relaunch 2022",
+    "\"Coinbase\" engineering blog platform migration 2022",
+    "\"Coinbase\" launches OR announces new 2022",
+    "\"Coinbase\" acquisition OR partnership 2022"
+   ],
+   "q2": {
+    "knowledge_note": "I do not have specific information about the exact technical changes or developments that occurred on Coinbase's website during the specified period. However, I can provide general information about significant events that might be relevant.",
+    "developments": [
+     {
+      "description": "Coinbase launched its NFT marketplace in August 2021, but it could have had implications for the website's technical stack in 2022.",
+      "approx_date": "2021-08",
+      "how_sure": "recalled_confident",
+      "why_related": "The launch of a new product might have necessitated changes to the website's infrastructure and analytics tools."
+     },
+     {
+      "description": "Coinbase introduced a new feature called 'Coinbase Pay' in 2022, which allows users to buy and sell cryptocurrencies directly from their bank accounts.",
+      "approx_date": "2022",
+      "how_sure": "recalled_unsure",
+      "why_related": "The introduction of new features often requires updates to the website's technical stack, including analytics and tracking tools."
+     },
+     {
+      "description": "Coinbase made changes to its privacy policy and terms of service in 2022, which could have affected the use of certain analytics tools.",
+      "approx_date": "2022",
+      "how_sure": "recalled_unsure",
+      "why_related": "Compliance changes might have led to the removal of certain analytics tools like Google Analytics and Optimizely."
+     }
+    ]
+   },
+   "q3": {
+    "knowledge_note": "I do not have specific knowledge about the exact changes made to Coinbase's website during the specified period. However, I can provide general developments that could have influenced many websites during this time.",
+    "developments": [
+     {
+      "description": "Increased focus on privacy and data protection regulations such as GDPR and CCPA.",
+      "approx_date": "2022",
+      "how_sure": "recalled_confident",
+      "why_related": "These regulations may have prompted websites to remove or modify third-party scripts like Google Analytics and Optimizely to comply with stricter privacy requirements."
+     },
+     {
+      "description": "Shift towards privacy-focused features in major browsers.",
+      "approx_date": "2022",
+      "how_sure": "recalled_confident",
+      "why_related": "Browsers like Chrome and Firefox have been implementing privacy features that restrict third-party cookies and tracking, which could have led to the removal of scripts like Google Analytics."
+     },
+     {
+      "description": "Changes in third-party vendor products or their distribution.",
+      "approx_date": "2022",
+      "how_sure": "recalled_unsure",
+      "why_related": "Third-party vendors might have updated their services or deprecated certain features, leading to the removal of scripts like Google Analytics and Optimizely."
+     },
+     {
+      "description": "Shift towards more modern front-end tooling and frameworks.",
+      "approx_date": "2022",
+      "how_sure": "recalled_unsure",
+      "why_related": "The adoption of newer front-end technologies and frameworks might have led to the removal of older scripts and the addition of new ones."
+     }
+    ],
+    "test_to_separate_company_vs_industry": "Checking if other websites in the same period have similar changes in third-party scripts would indicate if this is an industry-wide trend."
+   }
+  }
+ ],
+ "alignment": null
+}
