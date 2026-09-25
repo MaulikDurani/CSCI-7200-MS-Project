@@ -10,9 +10,20 @@ WHAT IT DOES (per site directory)
   2. Signal-read detection on a real JS parse (tree-sitter), with scope-aware
      alias resolution (`var n = navigator; n.plugins`). Reports a direct-only
      set (lower bound) and a scoped set (includes resolved aliases).
-  3. Window-based tightness: the smallest span of source (bytes) that contains
-     K distinct signal categories. Replaces "categories per function", which
-     mistakes a whole-script wrapper for a tight bundle.
+  3. Tightness, in three layers. (a) Window: the smallest span of source
+     (bytes) that contains K distinct signal categories -- replaces
+     "categories per function", which mistakes a whole-script wrapper for a
+     tight bundle. (b) Structural cohesion: the AST lowest-common-ancestor
+     of the hits in that window, checked for whether it sits inside a single
+     function and how many sibling statement slots it spans -- this catches
+     the case a byte window alone cannot: several unrelated statements that
+     happen to be byte-adjacent (e.g. from minifier concatenation of
+     unrelated vendor snippets) rather than one cohesive routine; such hits
+     are downgraded to "bundle_loose" instead of "bundle". (c) Convergence:
+     whether several categories' values are combined into the same array,
+     object literal, or call's arguments (directly, or through one hop of a
+     local variable) -- the strongest tier, "collector", since it shows the
+     values are deliberately gathered together, not just read nearby.
   4. Vendor mention classifier: every vendor-name hit is typed as sdk_code,
      code_reference, loader_reference, config_or_flag, network_hint,
      text_mention or noise (token-boundary failure, e.g. "Comforter").
@@ -69,6 +80,8 @@ SPAN_KS = (3, 4, 6, 8, 10, 12, 15)
 FUZZY_EXTERNAL_MIN = 0.85      # anchor similarity to link renamed externals
 FUZZY_INLINE_MIN = 0.50        # ... and inline scripts
 MAX_MENTIONS_PER_VENDOR = 300
+STMT_SPAN_TIGHT = 8            # <= this many LCA sibling slots spanned = "structurally tight"
+CONVERGENCE_MIN_CATEGORIES = 3 # distinct categories landing in one array/object/call = a "collector"
 
 # --------------------------------------------------------------------------
 # Signal tables (Python dicts: no prototype-key collisions)
@@ -289,7 +302,7 @@ def _dfs(root, src, want_anchors):
                 name = txt.decode("utf-8", "replace")
                 cat = BARE_IDENTS.get(name)
                 if cat:
-                    ctx.direct_hits.append((node.start_byte, cat))
+                    ctx.direct_hits.append((node.start_byte, cat, node))
                 elif name == "XMLHttpRequest":
                     ctx.sinks["xhr"] += 1
                 elif name == "fetch":
@@ -385,7 +398,7 @@ def _dfs(root, src, want_anchors):
                 if pn.decode("ascii", "ignore") in LISTEN_CALLS and args and args[0].type == "string":
                     cat = LISTEN_EVENTS.get(_str_value(src, args[0]))
                     if cat:
-                        ctx.direct_hits.append((node.start_byte, cat))
+                        ctx.direct_hits.append((node.start_byte, cat, node))
         elif t == "member_expression" or t == "subscript_expression":
             ctx.mem_total += 1
             obj = node.child_by_field_name("object")
@@ -399,12 +412,12 @@ def _dfs(root, src, want_anchors):
                     ctx.mem_opaque += 1
             if pname is not None and obj is not None and (
                     pname in NAV_ONLY or pname in ANY_OBJ or pname in SCREEN_PROPS):
-                ctx.items.append((node.start_byte, pname, obj, scope))
+                ctx.items.append((node.start_byte, pname, obj, scope, node))
         elif t == "string":
             v = _str_value(src, node)
             cat = STRING_HITS.get(v)
             if cat:
-                ctx.direct_hits.append((node.start_byte, cat))
+                ctx.direct_hits.append((node.start_byte, cat, node))
 
         for c in reversed(node.children):
             stack.append((c, new_scope))
@@ -482,9 +495,9 @@ def _propagate_aliases(src, ctx):
 
 
 def _resolve_hits(src, ctx):
-    hits = list(ctx.direct_hits)            # (offset, cat) -- always direct
-    aliased_hits = []                        # (offset, cat) -- only via alias
-    for off, pname, obj, scope in ctx.items:
+    hits = list(ctx.direct_hits)            # (offset, cat, node) -- always direct
+    aliased_hits = []                        # (offset, cat, node) -- only via alias
+    for off, pname, obj, scope, node in ctx.items:
         if pname in SCREEN_PROPS:
             ok, direct = _like(src, obj, scope, "screen")
             cat = "screen"
@@ -495,11 +508,15 @@ def _resolve_hits(src, ctx):
             ok, direct, cat = True, True, ANY_OBJ[pname]
         if not ok:
             continue
-        (hits if direct else aliased_hits).append((off, cat))
+        (hits if direct else aliased_hits).append((off, cat, node))
     return hits, aliased_hits
 
 
 def _min_span(hits, K):
+    """Smallest byte window containing K distinct categories. `hits` is
+    sorted (offset, cat, node) triples. Returns (span, start, end, cats, l, r)
+    -- l/r are indices into `hits` so the caller can recover which nodes are
+    in the window, for the structural checks below."""
     n = len(hits)
     cnt, d, l, best = {}, 0, 0, None
     for r in range(n):
@@ -510,7 +527,7 @@ def _min_span(hits, K):
         while d >= K:
             span = hits[r][0] - hits[l][0]
             if best is None or span < best[0]:
-                best = (span, hits[l][0], hits[r][0], sorted({h[1] for h in hits[l:r + 1]}))
+                best = (span, hits[l][0], hits[r][0], sorted({h[1] for h in hits[l:r + 1]}), l, r)
             cl = hits[l][1]
             cnt[cl] -= 1
             if cnt[cl] == 0:
@@ -519,9 +536,160 @@ def _min_span(hits, K):
     return best
 
 
-def _tightness(scoped_hits, hash_offsets):
-    hits = sorted(scoped_hits)
-    ncat = len({c for _o, c in hits})
+# --------------------------------------------------------------------------
+# Structural cohesion: is a set of hits actually one syntactic unit, or just
+# physically nearby (e.g. because a minifier concatenated unrelated vendor
+# snippets back to back)? We answer this with the AST rather than bytes:
+# find the lowest common ancestor (LCA) of the hit nodes, and measure how
+# many of the LCA's immediate child slots ("statements") the hits are spread
+# across. Two hits in the same object literal or the same 3-line function
+# have a small stmt-span regardless of how the file is formatted; two hits
+# that are merely byte-adjacent because of unrelated concatenated code
+# usually have a large one, because the LCA has to climb up to something
+# broad (often Program) to cover both, and many sibling statements sit
+# between them.
+# --------------------------------------------------------------------------
+def _lca2(a, b):
+    """Pairwise lowest common ancestor of two tree-sitter nodes."""
+    anc_a = set()
+    n = a
+    while n is not None:
+        anc_a.add(n.id)
+        n = n.parent
+    n = b
+    while n is not None and n.id not in anc_a:
+        n = n.parent
+    return n  # None only if the nodes are from different trees
+
+
+def _lca(nodes):
+    lca = nodes[0]
+    for other in nodes[1:]:
+        lca = _lca2(lca, other)
+        if lca is None:
+            return None
+    return lca
+
+
+def _enclosed_in_function(node):
+    """Does `node` sit inside a function body (as opposed to top-level
+    module/script code)? Hits that cohere only at Program scope are weaker
+    evidence of a deliberate routine than hits that share a function."""
+    n = node
+    while n is not None:
+        if n.type in FUNC_TYPES:
+            return True
+        n = n.parent
+    return False
+
+
+def _lca_stmt_span(lca, nodes):
+    """How many of the LCA's immediate named children contain a hit. 1 means
+    all hits sit in the same single statement/element; a large number means
+    they're scattered across many siblings even if the LCA itself is small."""
+    if lca is None:
+        return None
+    touched = set()
+    for node in nodes:
+        n = node
+        while n is not None and n.parent is not None and n.parent.id != lca.id:
+            n = n.parent
+        if n is not None and n.id != lca.id:
+            touched.add(n.id)
+    return len(touched) or 1
+
+
+def _structural_info(hits_window):
+    """hits_window: list of (offset, cat, node). Returns None if <2 nodes."""
+    nodes = [h[2] for h in hits_window]
+    if len(nodes) < 2:
+        return None
+    lca = _lca(nodes)
+    if lca is None:
+        return None
+    return {
+        "lca_type": lca.type,
+        "lca_bytes": lca.end_byte - lca.start_byte,
+        "stmt_span": _lca_stmt_span(lca, nodes),
+        "in_function": _enclosed_in_function(lca),
+    }
+
+
+# --------------------------------------------------------------------------
+# Sink convergence: do several *different* signal categories' values end up
+# as elements of the same array literal, properties of the same object
+# literal, or arguments to the same call? That's direct structural evidence
+# that the values are being deliberately combined (a "collector"), rather
+# than merely read near each other -- without needing real taint tracking.
+# We check the hit node itself, and one hop through a local variable
+# (`var ua = navigator.userAgent; collect(ua, ...)`), by name only (no full
+# scope resolution) -- a pragmatic approximation in keeping with the rest of
+# this tool's heuristics.
+# --------------------------------------------------------------------------
+def _collect_use_sites(root):
+    """Yield (kind, container_node, value_node) for every expression that
+    sits directly in an object-property value, array-element, or
+    call-argument position, anywhere in the file."""
+    stack = [root]
+    while stack:
+        n = stack.pop()
+        p = n.parent
+        if p is not None:
+            if p.type == "pair":
+                v = p.child_by_field_name("value")
+                if v is not None and v.id == n.id:
+                    yield ("object", p.parent, n)
+            elif p.type == "arguments":
+                yield ("call", p.parent, n)
+            elif p.type == "array":
+                yield ("array", p, n)
+        for c in n.children:
+            stack.append(c)
+
+
+def _detect_convergence(root, src, scoped_hits, decls):
+    """Find array/object/call sites where >= CONVERGENCE_MIN_CATEGORIES
+    distinct signal categories are combined, either directly or through a
+    one-hop local variable (`var x = navigator.foo` then `x` used as an
+    element/property/argument). Returns convergence sites, strongest
+    (most categories) first."""
+    hit_node_cat = {node.id: cat for _o, cat, node in scoped_hits}
+    name_to_cat = {}
+    for _scope, name, val in decls:
+        v = _unwrap(val)
+        if v is not None and v.id in hit_node_cat:
+            name_to_cat[name] = hit_node_cat[v.id]
+
+    groups = defaultdict(dict)          # (kind, container_id) -> {cat: node}
+    container_by_key = {}
+    for kind, container, value in _collect_use_sites(root):
+        cat = hit_node_cat.get(value.id)
+        if cat is None and value.type == "identifier":
+            cat = name_to_cat.get(_t(src, value).decode("utf-8", "replace"))
+        if cat is None:
+            continue
+        key = (kind, container.id)
+        container_by_key[key] = container
+        groups[key].setdefault(cat, value)
+
+    sites = []
+    for key, cats in groups.items():
+        if len(cats) >= CONVERGENCE_MIN_CATEGORIES:
+            kind, _cid = key
+            container = container_by_key[key]
+            sites.append({
+                "kind": kind, "offset": container.start_byte,
+                "categories": sorted(cats),
+                "snippet": _snippet(src, container.start_byte, min(container.end_byte, container.start_byte + 40), w=20),
+            })
+    sites.sort(key=lambda s: -len(s["categories"]))
+    return sites
+
+
+def _tightness(root, src, scoped_hits, hash_offsets, decls):
+    """scoped_hits: list of (offset, cat, node)."""
+    hits = sorted(scoped_hits, key=lambda h: h[0])
+    ncat = len({c for _o, c, _n in hits})
     spans, win = {}, None
     for K in SPAN_KS:
         if K > ncat:
@@ -533,19 +701,36 @@ def _tightness(scoped_hits, hash_offsets):
                 win = (K, b)
     k_in_window = win[0] if win else 0
     hash_near = False
+    structural = None
     if win:
-        _K, (_sp, s, e, _c) = win
+        _K, (_sp, s, e, _c, l, r) = win
         hash_near = any(s - HASH_NEAR_BYTES <= o <= e + HASH_NEAR_BYTES for o in hash_offsets)
+        structural = _structural_info(hits[l:r + 1])
+
+    convergence = _detect_convergence(root, src, scoped_hits, decls) if ncat >= CONVERGENCE_MIN_CATEGORIES else []
+
+    structurally_tight = bool(structural and structural["in_function"]
+                               and structural["stmt_span"] <= STMT_SPAN_TIGHT)
+
     if ncat == 0:
         tier = "none"
+    elif convergence:
+        tier = "collector"
     elif k_in_window >= BUNDLE_MIN_CATEGORIES:
-        tier = "identifier_forming" if hash_near else "bundle"
+        if hash_near:
+            tier = "identifier_forming"
+        elif structurally_tight:
+            tier = "bundle"
+        else:
+            tier = "bundle_loose"   # byte-close, but not structurally cohesive -- likely coincidental adjacency
     elif k_in_window >= CLUSTER_MIN_CATEGORIES:
         tier = "cluster"
     else:
         tier = "isolated"
+
     out = {"tier": tier, "span_bytes_by_k": spans, "k_within_window": k_in_window,
-           "hash_near_bundle": hash_near}
+           "hash_near_bundle": hash_near, "structural": structural,
+           "convergence": convergence or []}
     if win:
         out["tightest_window"] = {"k": win[0], "span": win[1][0], "start_offset": win[1][1],
                                   "categories": win[1][3]}
@@ -708,11 +893,11 @@ def analyze_file(path, kind, vendors):
     res.update({
         "norm_hash": norm,
         "parse_suspect": bool(root.has_error),
-        "categories_direct": sorted({c for _o, c in direct}),
-        "categories_scoped": sorted({c for _o, c in scoped}),
-        "category_counts_scoped": dict(Counter(c for _o, c in scoped)),
-        "alias_only_categories": sorted({c for _o, c in scoped} - {c for _o, c in direct}),
-        "tightness": _tightness(scoped, ctx.hash_offsets),
+        "categories_direct": sorted({c for _o, c, _n in direct}),
+        "categories_scoped": sorted({c for _o, c, _n in scoped}),
+        "category_counts_scoped": dict(Counter(c for _o, c, _n in scoped)),
+        "alias_only_categories": sorted({c for _o, c, _n in scoped} - {c for _o, c, _n in direct}),
+        "tightness": _tightness(root, raw, scoped, ctx.hash_offsets, ctx.decls),
         "hash_constants": sorted(ctx.hash_consts),
         "opacity": round(ctx.mem_opaque / ctx.mem_total, 3) if ctx.mem_total else 0.0,
         "sinks": dict(ctx.sinks),
@@ -982,6 +1167,8 @@ def analyze_site(site_dir, out_dir, vendors, quiet=False):
                    "bytes": a["bytes"], "sha256": a["sha256"][:12], "norm_hash": a["norm_hash"][:12],
                    "tier": a["tightness"]["tier"], "opacity": a["opacity"],
                    "span_k6": a["tightness"]["span_bytes_by_k"].get(6),
+                   "converges": ";".join(sorted({cat for site in a["tightness"]["convergence"]
+                                                  for cat in site["categories"]})),
                    "categories_scoped": a["categories_scoped"],
                    "categories_direct": a["categories_direct"],
                    "vendors": {vn: d["strongest"] for vn, d in a["vendors"].items()},
@@ -1061,7 +1248,7 @@ def write_outputs(out, R, version_rows, events, snapshot_signals, vendor_matrix,
         for e in events:
             w.writerow({k: e.get(k, "") for k in ev_cols})
     vcols = ["lineage", "key", "kind", "version", "first", "last", "n_snapshots", "bytes", "sha256", "norm_hash",
-             "similarity_to_prev", "cosmetic_only", "tier", "span_k6", "opacity", "categories_direct",
+             "similarity_to_prev", "cosmetic_only", "tier", "span_k6", "converges", "opacity", "categories_direct",
              "categories_scoped", "vendors"]
     with open(out / "versions.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=vcols)
@@ -1127,13 +1314,13 @@ def write_outputs(out, R, version_rows, events, snapshot_signals, vendor_matrix,
         if not any(v["categories_scoped"] for v in vs):
             continue
         L.append("### %s  (lineage %d, %s)\n" % (lin["key"][:100], lin["id"], lin["kind"]))
-        L.append("| ver | span | snaps | KB | tier | k6 span B | opacity | categories (scoped; +alias-only) | sim | cosmetic |")
-        L.append("|---|---|---|---|---|---|---|---|---|---|")
+        L.append("| ver | span | snaps | KB | tier | k6 span B | converges | opacity | categories (scoped; +alias-only) | sim | cosmetic |")
+        L.append("|---|---|---|---|---|---|---|---|---|---|---|")
         for v in vs:
             alias_only = sorted(set(v["categories_scoped"]) - set(v["categories_direct"]))
-            L.append("| %d | %s..%s | %d | %d | %s | %s | %.2f | %s%s | %s | %s |" % (
+            L.append("| %d | %s..%s | %d | %d | %s | %s | %s | %.2f | %s%s | %s | %s |" % (
                 v["version"], fmt_ts(v["first"]), fmt_ts(v["last"]), v["n_snapshots"], v["bytes"] // 1000, v["tier"],
-                v["span_k6"] if v["span_k6"] is not None else "-", v["opacity"],
+                v["span_k6"] if v["span_k6"] is not None else "-", v["converges"] or "-", v["opacity"],
                 ",".join(v["categories_scoped"]) or "-", (" (+%s)" % ",".join(alias_only)) if alias_only else "",
                 v["similarity_to_prev"] if v["similarity_to_prev"] is not None else "", "yes" if v["cosmetic_only"] else ("no" if v["cosmetic_only"] is False else "")))
         L.append("")

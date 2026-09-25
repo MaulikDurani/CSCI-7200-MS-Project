@@ -1,0 +1,1 @@
+(self.__next_s=self.__next_s||[]).push(["/apps/chase/clientlibs/foundation/scripts/Reporting.js",{}])

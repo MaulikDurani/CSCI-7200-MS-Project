@@ -1,0 +1,1 @@
+(self.__next_s=self.__next_s||[]).push([0,{"children":"var tagManagerConfig = { tagServer: \"https://www.chase.com\" };\n        var analyticsLiteConfig = { svcDomain: \"https://secure.chase.com\" };","id":"tag-manager"}])

@@ -1,0 +1,1 @@
+window.globalWorkerMessages = window.globalWorkerMessages || [];var patch = {environment: "prod",publish_sampling_rate: 0.01};window.SERVICE_WORKER_CONFIGURATION = !!window.SERVICE_WORKER_CONFIGURATION? Object.assign(window.SERVICE_WORKER_CONFIGURATION, patch): patch;window.globalWorkerMessages.push({command: 'UNREGISTER_SERVICE_WORKER'});

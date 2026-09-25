@@ -1,0 +1,61 @@
+event,detail,lineage,key,from_snapshot,to_snapshot,gap_snapshots,gap_listed_but_unfetched,similarity,cosmetic_only,prev_sha,new_sha
+lineage_first_seen_with_signals,screen,1,i5.walmartimages.com/dfw/{h}/k2-_1cf91030-5b66-42d4-88af-42da1d47cf61{v}.js,,20160215230835,,,,,,4a520b7bf2c4
+lineage_first_seen_with_signals,screen,3,i5.walmartimages.com/dfw/{h}/k2-_ce6b2cd5-7246-488c-9811-0f03b44ffd05{v}.js,,20160215230835,,,,,,0d181b978473
+lineage_first_seen_with_signals,platform,7,i5.walmartimages.com/dfw/{h}/k2-_e3db6f3f-bb49-4b26-ad59-3ab8987390ea{v}.js,,20160215230835,,,,,,c6f38a257847
+lineage_first_seen_with_signals,"mimetypes,plugins,screen,timezone",8,www.google.com/adsense/search/ads.js,,20160215230835,,,,,,324339dbfd6e
+tier_changed,isolated->cluster [category set unchanged: layout-only],8,www.google.com/adsense/search/ads.js,20160416000133,20160616031235,0,0,0.9199,False,ba4903cd616b,fc1605ee210d
+lineage_first_seen_with_signals,"fonts,screen,touch,touch_listener",34,i5.walmartimages.com/dfw/{h}/dfc7895c-3f8f-4ece-a3a3-73ed8ee894ce/v1/hp.bundle.{h}.js,,20160815211923,,,,,,c3117bf8274c
+vendor_evidence_changed,Forter: None->noise,40,inline#004,20170416001324,20170615235825,0,0,0.6862,False,9db09ecc3359,0539c2cb56a9
+vendor_evidence_changed,Forter: noise->None,40,inline#004,20170615235825,20170816015639,0,0,0.7365,False,0539c2cb56a9,01696d4eac7d
+vendor_evidence_changed,Forter: None->noise,40,inline#004,20170816015639,20171015235521,0,0,0.7122,False,01696d4eac7d,85ce99a4f0ba
+vendor_evidence_changed,Forter: noise->None,40,inline#004,20171015235521,20180215235443,0,0,0.5538,False,85ce99a4f0ba,7a61af9253f3
+lineage_first_seen_with_signals,"fonts,screen,touch,touch_listener",47,i5.walmartimages.com/dfw/{h}/5be6957d-1347-41d5-9d1f-70c80a1483f0/v1/hp.bundle.{h}.js,,20161016015707,,,,,,12c2f173d865
+lineage_first_seen_with_signals,"fonts,screen,touch,touch_listener",52,i5.walmartimages.com/dfw/{h}/cb251014-4cfa-4900-9ddf-457d1e86c893/v1/hp.bundle.{h}.js,,20170216014839,,,,,,05af12883f21
+lineage_first_seen_with_signals,"dpr,screen,timezone",53,i5.walmartimages.com/dfw/{h}/5ad3ae5d-ac03-43f4-b9c0-c5db5cffdefa/v1/tealeaf.min.js,,20170216014839,,,,,,a98b77e9ac56
+obfuscation_shift,opacity 0.11->0.00,54,inline#002,20180615233140,20180816024558,0,0,0.5121,False,dab5adf200d7,a0f29eb27aa9
+lineage_first_seen_with_signals,"fonts,key_listener,screen,touch,touch_listener",60,i5.walmartimages.com/dfw/{h}/07fe1dcc-7e95-4de2-ad11-1e59bc6fb291/v1/hp.bundle.{h}.js,,20170615235825,,,,,,32e989277aa6
+category_added,mouse_listener,60,i5.walmartimages.com/dfw/{h}/07fe1dcc-7e95-4de2-ad11-1e59bc6fb291/v1/hp.bundle.{h}.js,20170615235825,20170816015639,0,0,0.8803,False,32e989277aa6,405f04e47859
+tier_changed,isolated->cluster,60,i5.walmartimages.com/dfw/{h}/07fe1dcc-7e95-4de2-ad11-1e59bc6fb291/v1/hp.bundle.{h}.js,20170615235825,20170816015639,0,0,0.8803,False,32e989277aa6,405f04e47859
+category_added,cookie_enabled,60,i5.walmartimages.com/dfw/{h}/07fe1dcc-7e95-4de2-ad11-1e59bc6fb291/v1/hp.bundle.{h}.js,20171015235521,20180215235443,0,0,0.8954,False,e48eb4a9a1a4,a0c5ebef90ce
+category_added,cookie_enabled,63,inline#009,20171015235521,20180215235443,0,0,0.9914,False,425e6a0aaf65,c79c729d82ff
+tier_changed,none->isolated,63,inline#009,20171015235521,20180215235443,0,0,0.9914,False,425e6a0aaf65,c79c729d82ff
+lineage_first_seen_with_signals,"fonts,key_listener,mouse_listener,touch,touch_listener",70,i5.walmartimages.com/dfw/{h}/42005988-bf2a-46a8-bd5b-4e4b68e10067/v1/hp.bundle.{h}.js,,20180615233140,,,,,,1e1069d94ccb
+lineage_first_seen_with_signals,"key_listener,mouse_listener,touch,touch_listener",71,i5.walmartimages.com/dfw/{h}/064029c8-5451-4090-8c09-a70bb9898959/v1/hp.bundle.{h}.js,,20180816024558,,,,,,08423ca13812
+obfuscation_shift,opacity 0.11->0.00,75,inline#002,20190215234656,20190415170616,0,0,0.6009,False,045db2edffcc,9da00f83d362
+lineage_first_seen_with_signals,"key_listener,mouse_listener,touch_listener",79,i5.wal.co/dfw/{h}/d260bca7-a88f-49d2-8036-2580c4b8a4d5/v1/hp.bundle.{h}.js-{h}.js,,20190415170616,,,,,,81ec17a01535
+category_added,cookie_enabled,79,i5.wal.co/dfw/{h}/d260bca7-a88f-49d2-8036-2580c4b8a4d5/v1/hp.bundle.{h}.js-{h}.js,20191015225024,20200215235553,0,0,0.8652,False,721f22a15b2e,8d3647b47f79
+category_removed,cookie_enabled,79,i5.wal.co/dfw/{h}/d260bca7-a88f-49d2-8036-2580c4b8a4d5/v1/hp.bundle.{h}.js-{h}.js,20200415232301,20200616001234,0,0,0.8899,False,4b510355d537,c3a14beaf278
+category_added,cookie_enabled,79,i5.wal.co/dfw/{h}/d260bca7-a88f-49d2-8036-2580c4b8a4d5/v1/hp.bundle.{h}.js-{h}.js,20200616001234,20200816000127,0,0,0.9041,False,c3a14beaf278,47b5cd419090
+obfuscation_shift,opacity 0.00->0.10,80,inline#000,20191015225024,20200215235553,0,0,0.5625,False,b3b340fcdfc1,ba93e163b471
+lineage_first_seen_with_signals,"cookie_enabled,key_listener",101,inline#017,,20190615230830,,,,,,001a5f5ed36e
+category_added,touch_listener,101,inline#017,20200415232301,20200616001234,0,0,0.7782,False,54b92797d9e6,eb507ed4f6ae
+vendor_evidence_changed,PerimeterX/HUMAN: None->config_or_flag,113,inline#011,20201015234826,20210215232445,0,0,0.8834,False,8f4aa62e1faf,aaf9d2d68f5f
+lineage_first_seen_with_signals,memory,131,www.walmart.com/sw-check.js,,20201015234826,,,,,,590a753ad26f
+lineage_first_seen_with_signals,"battery,cookie_enabled,dnt,language,mimetypes,platform,plugins,screen,timezone,touch",133,www.walmart.com/px/PXu6b0qd2S/init.js,,20201015234826,,,,,,32754ede1f39
+category_added,audio,133,www.walmart.com/px/PXu6b0qd2S/init.js,20210215232445,20210415235244,0,0,0.5173,False,58204e58091a,626e0ef01bdb
+category_added,canvas,133,www.walmart.com/px/PXu6b0qd2S/init.js,20210215232445,20210415235244,0,0,0.5173,False,58204e58091a,626e0ef01bdb
+category_added,cpu,133,www.walmart.com/px/PXu6b0qd2S/init.js,20210215232445,20210415235244,0,0,0.5173,False,58204e58091a,626e0ef01bdb
+category_added,dpr,133,www.walmart.com/px/PXu6b0qd2S/init.js,20210215232445,20210415235244,0,0,0.5173,False,58204e58091a,626e0ef01bdb
+category_added,webgl,133,www.walmart.com/px/PXu6b0qd2S/init.js,20210215232445,20210415235244,0,0,0.5173,False,58204e58091a,626e0ef01bdb
+tier_changed,bundle->bundle_loose,133,www.walmart.com/px/PXu6b0qd2S/init.js,20210215232445,20210415235244,0,0,0.5173,False,58204e58091a,626e0ef01bdb
+category_added,connection,133,www.walmart.com/px/PXu6b0qd2S/init.js,20210415235244,20210616031315,0,0,0.5922,False,626e0ef01bdb,ba7bd7eb1ae5
+category_added,memory,133,www.walmart.com/px/PXu6b0qd2S/init.js,20210415235244,20210616031315,0,0,0.5922,False,626e0ef01bdb,ba7bd7eb1ae5
+tier_changed,bundle_loose->bundle [category set unchanged: layout-only],133,www.walmart.com/px/PXu6b0qd2S/init.js,20210616031315,20210816015359,0,0,0.6827,False,ba7bd7eb1ae5,624e24320fee
+category_added,client_hints,133,www.walmart.com/px/PXu6b0qd2S/init.js,20220216000754,20240815234606,12,11,0.2789,False,8af0d67f754a,75bfc354a3d8
+category_removed_uncertain,battery [API name still in source: may be hidden by obfuscation],133,www.walmart.com/px/PXu6b0qd2S/init.js,20220216000754,20240815234606,12,11,0.2789,False,8af0d67f754a,75bfc354a3d8
+category_removed_uncertain,connection [API name still in source: may be hidden by obfuscation],133,www.walmart.com/px/PXu6b0qd2S/init.js,20220216000754,20240815234606,12,11,0.2789,False,8af0d67f754a,75bfc354a3d8
+category_removed_uncertain,cookie_enabled [API name still in source: may be hidden by obfuscation],133,www.walmart.com/px/PXu6b0qd2S/init.js,20220216000754,20240815234606,12,11,0.2789,False,8af0d67f754a,75bfc354a3d8
+category_removed_uncertain,dnt [API name still in source: may be hidden by obfuscation],133,www.walmart.com/px/PXu6b0qd2S/init.js,20220216000754,20240815234606,12,11,0.2789,False,8af0d67f754a,75bfc354a3d8
+category_removed_uncertain,language [API name still in source: may be hidden by obfuscation],133,www.walmart.com/px/PXu6b0qd2S/init.js,20220216000754,20240815234606,12,11,0.2789,False,8af0d67f754a,75bfc354a3d8
+category_removed_uncertain,memory [API name still in source: may be hidden by obfuscation],133,www.walmart.com/px/PXu6b0qd2S/init.js,20220216000754,20240815234606,12,11,0.2789,False,8af0d67f754a,75bfc354a3d8
+category_removed_uncertain,timezone [API name still in source: may be hidden by obfuscation],133,www.walmart.com/px/PXu6b0qd2S/init.js,20220216000754,20240815234606,12,11,0.2789,False,8af0d67f754a,75bfc354a3d8
+obfuscation_shift,opacity 0.27->0.38,133,www.walmart.com/px/PXu6b0qd2S/init.js,20220216000754,20240815234606,12,11,0.2789,False,8af0d67f754a,75bfc354a3d8
+tier_changed,bundle->cluster [category set unchanged: layout-only],133,www.walmart.com/px/PXu6b0qd2S/init.js,20250616000717,20250815234413,0,0,0.4677,False,144a10f06e26,8708efa05d72
+obfuscation_shift,opacity 0.37->0.24,133,www.walmart.com/px/PXu6b0qd2S/init.js,20250616000717,20250815234413,0,0,0.4677,False,144a10f06e26,8708efa05d72
+tier_changed,cluster->isolated [category set unchanged: layout-only],133,www.walmart.com/px/PXu6b0qd2S/init.js,20250815234413,20251016001056,0,0,0.8076,False,8708efa05d72,dcf27afc2162
+lineage_first_seen_with_signals,"mouse_listener,touch_listener",146,i5.wal.co/dfw/{h}/6a06ecee-136f-4d35-ae79-c24ea2fd052a/v2/_next/static/chunks/114.{h}.js-{h}-br.js,,20211016003802,,,,,,9df2a008bb40
+lineage_first_seen_with_signals,"key_listener,mouse_listener,platform,touch,touch_listener",161,i5.wal.co/dfw/{h}/1b1dbdda-63a0-4961-821c-9755061344b3/v2/en-US/_next/static/chunks/75565.{h}.js-{h}-br.js,,20220416002944,,,,,,673b2492faf1
+lineage_first_seen_with_signals,"key_listener,mouse_listener,platform,touch,touch_listener",178,i5.walmartimages.com/dfw/{h}/e7d5cc0a-24e7-4564-a9e9-22ee7844298e/v2/en-US/_next/static/chunks/livingdesign_deprecated-components.{h}.js,,20220816001416,,,,,,13719e4c3672
+vendor_evidence_changed,Forter: None->noise,219,inline#006,20250815234413,20251016001056,0,0,0.6225,False,c939028ec11e,52e2656ffd62
+lineage_first_seen_with_signals,"dpr,language",237,i5.walmartimages.com/dfw/{h}/6103bf09-1842-40f1-85a3-3735aa35ea91/v2/en-US/_next/static/chunks/wplus_pause-membership-page_pause-membership-context-{h}.js,,20240615233652,,,,,,0803e47d5e61
+lineage_first_seen_with_signals,"client_hints,touch",242,i5.walmartimages.com/dfw/{h}/6a7a7336-9e08-4280-99f7-482d032a6979/v2/en-US/_next/static/chunks/node_modules_.pnpm_react-device-detect@{v}_react-dom@{v}_react@{v}_node_modules_react-device-detect_dist_lib-{h}.js,,20240815234606,,,,,,1cd2392198d4

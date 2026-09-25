@@ -1,0 +1,2 @@
+if(window.supportsDynamicImport){try{import("//i5.walmartimages.com/dfw/63fd9f59-9e45/58e74103-bdbb-4f1f-b8f3-3daa579a7895/v1/footer-js.es.9089a8c3.js").catch(function(e){});}
+    catch(e){console.log("Dynamic import doesn't support")}}

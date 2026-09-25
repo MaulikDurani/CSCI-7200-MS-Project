@@ -1,0 +1,14 @@
+requirejs.config({
+          baseUrl: '/c/062418/etc/designs/chase-ux/clientlibs/chase-ux/js',
+          paths: {
+              "adservice": "https://sites.chase.com/apps/campaignmanagement/clientlibs/slotplacement/js/decisionengine.min",
+              "slotplacement/slotplacementconfig" : "https://sites.chase.com/services/campaignmanagement/clientconfig.adframeworkconfig",
+              "content/conf/appsconfig": tagManagerConfig.tagServer + "/etc/chase/appsconfig"
+          }
+      });
+      define("jquery", [], function () { return jQuery; });
+      define("slotplacement/clientconfig", function() {
+        return {
+          timeout : "4000"
+        }
+      });

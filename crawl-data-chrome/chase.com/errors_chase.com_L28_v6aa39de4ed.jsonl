@@ -1,0 +1,38 @@
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: net::ERR_FAILED", "t": 1790207511.3560872}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: net::ERR_FAILED", "t": 1790207511.3567045}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: net::ERR_FAILED", "t": 1790207511.3571184}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: net::ERR_FAILED", "t": 1790207511.357464}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790207511.3579922}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790207511.3583946}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790207511.3587928}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790207511.3591588}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "pageerror", "message": "requirejs is not defined", "t": 1790207511.359456}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790207511.359796}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "pageerror", "message": "require is not defined", "t": 1790207511.360072}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "pageerror", "message": "require is not defined", "t": 1790207511.3602862}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "pageerror", "message": "require is not defined", "t": 1790207511.3608632}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "pageerror", "message": "require is not defined", "t": 1790207511.3614335}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790207511.3618455}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: net::ERR_FAILED", "t": 1790207511.3775356}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "pageerror", "message": "CHASE is not defined", "t": 1790207511.3778327}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.warning", "message": "The resource https://s2.go-mpulse.net/boomerang/9GMXG-P9JCU-47Q2G-PYE6D-MR9ML was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", "t": 1790207519.3851352}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: net::ERR_FAILED", "t": 1790207519.388049}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: net::ERR_FAILED", "t": 1790207519.4099226}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: net::ERR_FAILED", "t": 1790207519.410342}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: net::ERR_FAILED", "t": 1790207519.4108965}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: net::ERR_FAILED", "t": 1790207519.411239}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790207519.4116428}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790207519.4119997}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790207519.4123373}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790207519.4127908}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "pageerror", "message": "requirejs is not defined", "t": 1790207519.4131002}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790207519.4134164}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "pageerror", "message": "require is not defined", "t": 1790207519.4136982}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "pageerror", "message": "require is not defined", "t": 1790207519.4139342}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "pageerror", "message": "require is not defined", "t": 1790207519.4145653}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "pageerror", "message": "require is not defined", "t": 1790207519.4150999}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "pageerror", "message": "CHASE is not defined", "t": 1790207519.4153166}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790207519.4156294}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: net::ERR_FAILED", "t": 1790207527.4197545}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.warning", "message": "The resource https://s2.go-mpulse.net/boomerang/9GMXG-P9JCU-47Q2G-PYE6D-MR9ML was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", "t": 1790207527.423859}
+{"job_id": "chase.com_L28_v6aa39de4ed", "kind": "console.error", "message": "Failed to load resource: net::ERR_FAILED", "t": 1790207527.4252377}

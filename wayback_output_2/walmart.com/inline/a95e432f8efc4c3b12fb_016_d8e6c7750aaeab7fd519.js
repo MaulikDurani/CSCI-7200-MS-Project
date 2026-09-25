@@ -1,0 +1,1 @@
+System.import("//i5.walmartimages.com/dfw/63fd9f59-2231/660773f4-b401-4df9-a4f6-e7d7d1f9ba2b/v1/footer-vanilla-js.system.8d171d7a.js")

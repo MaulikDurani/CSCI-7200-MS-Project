@@ -1,0 +1,1 @@
+if(!window.supportsDynamicImport){System.import("//i5.walmartimages.com/dfw/63fd9f59-16f4/a994565b-92ec-4d64-8720-cf373a262242/v1/footer-js.system.55a45ecb.js");}

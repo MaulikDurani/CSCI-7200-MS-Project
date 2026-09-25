@@ -1,0 +1,1 @@
+window._exp=window._Dyn.create("#tb-djs-wml-exp-data").get("expData");

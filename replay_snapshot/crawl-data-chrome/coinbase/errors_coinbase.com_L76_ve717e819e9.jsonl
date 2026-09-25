@@ -1,0 +1,6 @@
+{"job_id": "coinbase.com_L76_ve717e819e9", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790342295.1007783}
+{"job_id": "coinbase.com_L76_ve717e819e9", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790342295.151543}
+{"job_id": "coinbase.com_L76_ve717e819e9", "kind": "pageerror", "message": "Unexpected eval or arguments in strict mode", "t": 1790342295.4359303}
+{"job_id": "coinbase.com_L76_ve717e819e9", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790342307.5400612}
+{"job_id": "coinbase.com_L76_ve717e819e9", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790342307.5907514}
+{"job_id": "coinbase.com_L76_ve717e819e9", "kind": "pageerror", "message": "Unexpected eval or arguments in strict mode", "t": 1790342307.8705795}

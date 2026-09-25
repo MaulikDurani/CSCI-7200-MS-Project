@@ -1,0 +1,1 @@
+window._setReduxState = function() {window.__WML_REDUX_INITIAL_STATE__ = JSON.parse(document.getElementById("tb-djs-wml-redux-state").textContent)};

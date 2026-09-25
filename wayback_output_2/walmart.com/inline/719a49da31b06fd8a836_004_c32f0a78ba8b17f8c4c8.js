@@ -1,0 +1,1 @@
+!function(){var n=window._Dyn=function(t){var n=(document.querySelector(t)||{}).innerHTML;try{this._data=n?JSON.parse(n):null}catch(t){this._data=null}};n.prototype.get=function(t){var n,e,r=this._data;for(n=t?t.split("."):[],e=0;e<n.length;e++){if(!r)return r;r=r[n[e]]}return r},n._cache={},n.create=function(t){return n._cache[t]=n._cache[t]||new n(t)}}();

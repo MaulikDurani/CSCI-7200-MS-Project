@@ -1,0 +1,1 @@
+var _bcq = _bcq || [];_bcq.push(['_setOptions', { start_time: (new Date()).getTime(), bd: 'beacon.walmart.com', bh: 'beacon.lightestwithqm.walmart.com', sv: '1.0.67' }]);

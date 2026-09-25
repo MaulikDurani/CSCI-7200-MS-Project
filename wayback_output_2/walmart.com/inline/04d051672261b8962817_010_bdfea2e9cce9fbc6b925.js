@@ -1,0 +1,4 @@
+var w=window;
+                    if(w.performance||w.mozPerformance||w.msPerformance||w.webkitPerformance){var d=document,AKSB=AKSB||{};AKSB.q=[];AKSB.mark=function(a,b){AKSB.q.push(["mark",a,b||(new Date).getTime()])};AKSB.measure=function(a,b,c){AKSB.q.push(["measure",a,b,c||(new Date).getTime()])};AKSB.done=function(a){AKSB.q.push(["done",a])};AKSB.mark("firstbyte",(new Date).getTime());AKSB.prof={custid:"271787",ustr:"UNKNOWN",originlat:0,clientrtt:4,ghostip:"63.80.12.213",
+                    ipv6:false,pct:10,clientip:"207.241.231.196",requestid:"25679211",protocol:"",blver:7,akM:"x",akN:"ae",akTT:"O",akTX:"1",akTI:"25679211",ai:"273102",ra:""};(function(a){var b=d.createElement("script");b.async="async";b.src=a;a=d.getElementsByTagName("script");a=a[a.length-1];a.parentNode.insertBefore(b,
+                    a)})(("https:"===d.location.protocol?"https:":"http:")+"//ds-aksb-a.akamaihd.net/aksb.min.js")};

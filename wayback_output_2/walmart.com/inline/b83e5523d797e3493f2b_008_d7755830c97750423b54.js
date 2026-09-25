@@ -1,0 +1,1 @@
+window._wml.typeAheadUrl="//www.walmart.com/search/autocomplete/v1/"

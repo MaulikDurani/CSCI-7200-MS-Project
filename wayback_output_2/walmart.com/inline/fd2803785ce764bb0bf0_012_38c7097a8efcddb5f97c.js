@@ -1,0 +1,2 @@
+!function(){var a=function(){var a,b,c,d,e=document;if(a=e.cookie.match(/customer=(.*?)(;|$)/),null!==a){try{b=JSON.parse(decodeURIComponent(a[1]))}catch(f){return}c=(b||{}).firstName,c&&(d=e.body.textContent?"textContent":"innerText",e.querySelector(".js-account-display-name")[d]=c.charAt(0).toUpperCase()+c.substr(1).toLowerCase(),e.querySelector(".js-account-logged-in").className+=" active",e.querySelector(".js-account-logged-out").className="js-account-logged-out")}};window._ATLAS_HEADER_ACCOUNT_NAME={init:a}}();
+      window._ATLAS_HEADER_ACCOUNT_NAME.init();

@@ -1,0 +1,52 @@
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308575.4398441}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308575.440501}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308575.4409833}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308575.4414754}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308575.4422412}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308575.4435837}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308577.5444193}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "Cannot read properties of undefined (reading 'iBt')", "t": 1790308577.610572}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "_____WB$wombat$check$this$function_____ is not defined", "t": 1790308577.6110935}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "_____WB$wombat$check$this$function_____ is not defined", "t": 1790308577.6147904}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "_____WB$wombat$check$this$function_____ is not defined", "t": 1790308577.6152956}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "_____WB$wombat$check$this$function_____ is not defined", "t": 1790308577.6163485}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "Cannot read properties of undefined (reading 'config')", "t": 1790308577.616593}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "_____WB$wombat$check$this$function_____ is not defined", "t": 1790308577.6328526}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "require is not a function", "t": 1790308577.6331556}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "require is not a function", "t": 1790308577.6333876}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "require is not a function", "t": 1790308577.6336234}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "require is not a function", "t": 1790308577.6340141}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "require is not a function", "t": 1790308577.6377761}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "Cannot read properties of undefined (reading 'disablePageLevelReporting')", "t": 1790308577.6604068}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308579.6459372}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.warning", "message": "The resource http://localhost:50961/chase_com/20220816005055oe_/https://www.chase.com/c/080522/etc/designs/chase-ux/css/fonts/opensans-light.woff was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", "t": 1790308587.6495872}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.warning", "message": "The resource http://localhost:50961/chase_com/20220816005055oe_/https://www.chase.com/c/080522/etc/designs/chase-ux/css/fonts/opensans-semibold.woff was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", "t": 1790308587.650512}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.warning", "message": "The resource http://localhost:50961/chase_com/20220816005055oe_/https://www.chase.com/c/080522/etc/designs/chase-ux/css/fonts/opensans-bold.woff was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", "t": 1790308587.6510828}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.warning", "message": "The resource http://localhost:50961/chase_com/20220816005055oe_/https://www.chase.com/c/080522/etc/designs/chase-ux/css/fonts/opensans.woff was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", "t": 1790308587.6516798}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "Cannot read properties of undefined (reading 'bcv')", "t": 1790308587.6628838}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "_____WB$wombat$check$this$function_____ is not defined", "t": 1790308589.6805863}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308591.7921236}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308591.7945893}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308591.7961907}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308591.797179}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308591.799969}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308591.801199}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308593.8626747}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "Cannot read properties of undefined (reading 'iBt')", "t": 1790308593.9924343}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "_____WB$wombat$check$this$function_____ is not defined", "t": 1790308593.992751}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "_____WB$wombat$check$this$function_____ is not defined", "t": 1790308593.9929664}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "_____WB$wombat$check$this$function_____ is not defined", "t": 1790308593.993182}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "_____WB$wombat$check$this$function_____ is not defined", "t": 1790308593.9934194}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "Cannot read properties of undefined (reading 'config')", "t": 1790308593.9936197}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "_____WB$wombat$check$this$function_____ is not defined", "t": 1790308593.9971642}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "require is not a function", "t": 1790308593.997426}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "require is not a function", "t": 1790308593.9976387}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "require is not a function", "t": 1790308593.997865}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "require is not a function", "t": 1790308593.99809}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "require is not a function", "t": 1790308594.0010026}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "pageerror", "message": "Cannot read properties of undefined (reading 'disablePageLevelReporting')", "t": 1790308594.0066442}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.error", "message": "Failed to load resource: the server responded with a status of 404 (Not Found)", "t": 1790308595.9951549}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.warning", "message": "The resource http://localhost:50961/chase_com/20220816005055oe_/https://www.chase.com/c/080522/etc/designs/chase-ux/css/fonts/opensans-light.woff was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", "t": 1790308603.9995918}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.warning", "message": "The resource http://localhost:50961/chase_com/20220816005055oe_/https://www.chase.com/c/080522/etc/designs/chase-ux/css/fonts/opensans-semibold.woff was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", "t": 1790308604.0009048}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.warning", "message": "The resource http://localhost:50961/chase_com/20220816005055oe_/https://www.chase.com/c/080522/etc/designs/chase-ux/css/fonts/opensans-bold.woff was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", "t": 1790308604.001711}
+{"job_id": "chase.com_L28_vfa5a10751c", "kind": "console.warning", "message": "The resource http://localhost:50961/chase_com/20220816005055oe_/https://www.chase.com/c/080522/etc/designs/chase-ux/css/fonts/opensans.woff was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.", "t": 1790308604.0023794}

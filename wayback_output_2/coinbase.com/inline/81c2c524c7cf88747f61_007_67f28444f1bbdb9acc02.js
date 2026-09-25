@@ -1,0 +1,1 @@
+window.adaBot = new AdaChaperone('coinbase');

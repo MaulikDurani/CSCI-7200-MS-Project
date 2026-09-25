@@ -1,0 +1,1 @@
+(function(a){if(!window._wml)window._wml=a||{};var b=window._wml.cdn||{};window._wml.cdn=b;b.update=function(a){var b=a.md;for(var c in b){if(this.md[c]){console.error("CDN map already exist:",c)}else{this.md[c]=b[c]}}};b.map=function(a){for(var b in this.md){if(b.indexOf(a)>=0){return this.md[b]}}console.error("CDN map not found:",a)};if(!b.md)b.md={}})({});

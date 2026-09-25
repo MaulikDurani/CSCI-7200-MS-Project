@@ -1,0 +1,1 @@
+window.TB_CDN_Config = window.TB_CDN_Config || {DomainList: ['t9.wal.co', 'ec-us.wal.co', 'll-us.wal.co', 'us-i1.tb.wal.co', 'nb-us.wal.co', 'is-us.wal.co', 'cf-us.wal.co'], BeaconHost: 'beacon.walmart.com'};

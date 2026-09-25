@@ -1,0 +1,1 @@
+{"now":1555375641534,"isMobile":false,"storeData":{"locale":{"country":"US","currency":"USD","design_system_variant":"true","locale":"en","show_cookies_message":"","show_gdpr":"false"},"experiments":{"designSystemVariant":"true"}}}

@@ -1,0 +1,1 @@
+{"now":1550280195336,"storeData":{"locale":{"country":"US","currency":"USD","homepage_variant":"control","locale":"en","show_cookies_message":"","signup_experiment":"modal"},"experiments":{"signupExperiment":"modal","signupVariant":"v2","homepageVariant":"control"}}}

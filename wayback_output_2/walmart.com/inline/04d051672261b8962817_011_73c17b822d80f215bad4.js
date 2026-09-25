@@ -1,0 +1,10 @@
+window._entry(function() {
+    define("header/analytics-data", {"headerLHNlistNameId":["LHN-1-CD","LHN-2","LHN-3","LHN-4","LHN-5","LHN-6","LHN-7","LHN-8","LHN-9","LHN-10","LHN-11","LHN-12","LHN-13","LHN-14","LHN-15-OD"],"moduleDisplayOrder":[1,2,3,4,5,6],"pageType":"Header","headerLHNlistName":["Father's Day Savings","Electronics & Office","Movies, Music & Books","Home, Furniture & Patio","Home Improvement","Clothing, Shoes & Jewelry","Baby & Toddler","Toys & Video Games","Food, Household & Pets","Health, Beauty & Pharmacy","Sports, Fitness & Outdoors","Auto & Tires","Photo, Gifts & Personalized Shop","Crafts & Party Supplies","See All Departments"],"moduleType":["GlobalEyebrowNav","GlobalAccountFlyout","GlobalSearch","GlobalLefthandNav","GlobalSecondaryNav","GlobalMarketingMessages"],"moduleVersion":[12,5,3,10,4,1],"moduleName":["DESKTOP 9.21 Global Header - Eyebrow Nav","Global Header - Global My Account Flyout Module","Global Header  06.05.15 Search Dropdown  ","June 11 Global Nav Flyout","Desktop 3.01.16 Second Nav 4: Savings Showcase / My Local Store / PUT / Tips &amp;amp; Ideas","6.14.16 12AM Global Header - Free Grocery Pickup / Shipping Pass / WMCC / Free Shipping / Free Pickup"],"modulePublishedDate":[1456789072019,1458013040683,1461620822016,1466021074781,1462318140475,1465858491525],"moduleId":["22d42770-6953-4405-9eaa-b34939f3db4d","c82f9823-f723-40b4-9b1a-c82a1b490af3","56074e92-06db-4890-b5cd-2f87dc7327c4","d2ae1e27-2439-4bca-9f87-a02e24eea83c","8f989cb2-4546-4bca-b127-de63df508e8e","2522a1b2-38c0-4533-865d-04bc2546415d"],"moduleZoneId":["headerZone1","headerZone10","headerZone2","headerZone3","headerZone4","headerZone5"]});
+    
+      
+        require(["header/header"], function () {
+          require(["header/header-deferred"]);
+        });
+      
+    
+  });

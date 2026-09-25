@@ -1,0 +1,1 @@
+_wml.perf.mark("after-bundle")

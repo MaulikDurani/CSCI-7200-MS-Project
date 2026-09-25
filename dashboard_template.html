@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fingerprint evidence dossier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f1e9;
+    --bg-panel: #ffffff;
+    --bg-raised: #ece8dd;
+    --text: #211f1a;
+    --text-dim: #6b6a63;
+    --border: #d9d4c6;
+    --gold: #9c7a2e;
+    --gold-bg: #f3e6c4;
+    --teal: #3d7d70;
+    --teal-bg: #d9ece7;
+    --rose: #a34a4a;
+    --rose-bg: #f5dddb;
+    --slate: #5b6472;
+    --slate-bg: #e4e7ec;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14171d;
+      --bg-panel: #1a1e26;
+      --bg-raised: #20242d;
+      --text: #e9e6dd;
+      --text-dim: #9297a3;
+      --border: #2a2f3a;
+      --gold: #d4b06a;
+      --gold-bg: #3a3220;
+      --teal: #6fb3a3;
+      --teal-bg: #1c3733;
+      --rose: #d38080;
+      --rose-bg: #3a2426;
+      --slate: #9aa3b2;
+      --slate-bg: #262b34;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14171d;
+    --bg-panel: #1a1e26;
+    --bg-raised: #20242d;
+    --text: #e9e6dd;
+    --text-dim: #9297a3;
+    --border: #2a2f3a;
+    --gold: #d4b06a;
+    --gold-bg: #3a3220;
+    --teal: #6fb3a3;
+    --teal-bg: #1c3733;
+    --rose: #d38080;
+    --rose-bg: #3a2426;
+    --slate: #9aa3b2;
+    --slate-bg: #262b34;
+  }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .mono { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+  h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 500; margin: 0; }
+  a { color: inherit; }
+
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 2.5rem 1.5rem 5rem; }
+
+  header.masthead {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+  header.masthead h1 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); letter-spacing: -0.01em; }
+  header.masthead .sub { color: var(--text-dim); font-size: 0.92rem; margin-top: 0.35rem; }
+  .theme-toggle {
+    background: var(--bg-raised);
+    border: 1px solid var(--border);
+    color: var(--text-dim);
+    border-radius: 6px;
+    padding: 0.4rem 0.7rem;
+    font-size: 0.8rem;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .theme-toggle:hover { color: var(--text); }
+
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.9rem;
+  }
+  .tab {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text-dim);
+    border-radius: 5px;
+    padding: 0.45rem 0.85rem;
+    font-size: 0.85rem;
+    font-family: inherit;
+    cursor: pointer;
+  }
+  .tab:hover { color: var(--text); border-color: var(--text-dim); }
+  .tab.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+
+  table.overview { width: 100%; border-collapse: collapse; font-size: 0.86rem; margin-bottom: 1rem; }
+  table.overview th, table.overview td { text-align: left; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--border); }
+  table.overview th { color: var(--text-dim); font-weight: 600; font-size: 0.75rem; }
+  table.overview tr:last-child td { border-bottom: none; }
+  table.overview .num { font-family: "IBM Plex Mono", monospace; }
+
+  .statline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    margin-bottom: 2rem;
+    font-size: 0.85rem;
+  }
+  .statline div { background: var(--bg-panel); padding: 0.85rem 1rem; }
+  .statline .num { font-family: "Fraunces", serif; font-size: 1.5rem; display: block; line-height: 1.1; }
+  .statline .lbl { color: var(--text-dim); font-size: 0.78rem; margin-top: 0.15rem; display: block; }
+
+  .finding {
+    border: 1px solid var(--gold);
+    background: var(--gold-bg);
+    border-radius: 4px;
+    padding: 1.1rem 1.3rem;
+    margin-bottom: 2.25rem;
+    font-size: 0.95rem;
+  }
+  .finding .tag { font-size: 0.72rem; color: var(--gold); font-weight: 600; margin-bottom: 0.4rem; display: block; }
+  .finding p { margin: 0.4rem 0 0; }
+  .finding code { font-family: "IBM Plex Mono", monospace; font-size: 0.85em; }
+
+  .empty-state {
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    color: var(--text-dim);
+    font-size: 0.92rem;
+  }
+
+  .layout { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 1.75rem; align-items: start; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+
+  .lineage-block { margin-bottom: 1.75rem; }
+  .lineage-block h2 { font-size: 1.05rem; margin-bottom: 0.2rem; word-break: break-all; }
+  .lineage-block .meta { color: var(--text-dim); font-size: 0.8rem; margin-bottom: 0.75rem; }
+
+  .strip { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .chip {
+    border: 1px solid var(--border);
+    background: var(--bg-panel);
+    border-radius: 5px;
+    padding: 0.4rem 0.55rem;
+    cursor: pointer;
+    font-size: 0.78rem;
+    text-align: left;
+    min-width: 64px;
+    transition: border-color 0.12s ease, transform 0.12s ease;
+  }
+  .chip:hover { border-color: var(--text-dim); }
+  .chip.active { border-color: var(--text); border-width: 1.5px; transform: translateY(-1px); }
+  .chip .v { font-family: "IBM Plex Mono", monospace; color: var(--text-dim); font-size: 0.7rem; display: block; }
+  .chip .tier-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 0.35rem; vertical-align: middle; }
+  .tier-collector { background: var(--rose); }
+  .tier-bundle { background: var(--gold); }
+  .tier-cluster { background: var(--slate); }
+  .tier-identifier_forming { background: var(--rose); }
+
+  .panel { background: var(--bg-panel); border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem; }
+  .panel h3 { font-size: 1.15rem; margin-bottom: 0.15rem; }
+  .panel .subtitle { color: var(--text-dim); font-size: 0.82rem; margin-bottom: 1.25rem; word-break: break-all; }
+
+  .row { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; border-bottom: 1px solid var(--border); font-size: 0.88rem; }
+  .row:last-child { border-bottom: none; }
+  .row .k { color: var(--text-dim); }
+  .row .v { text-align: right; font-family: "IBM Plex Mono", monospace; font-size: 0.82rem; }
+
+  .badge { display: inline-block; border-radius: 4px; padding: 0.15rem 0.5rem; font-size: 0.75rem; font-weight: 500; }
+  .badge.tier-collector, .badge.tier-identifier_forming { background: var(--rose-bg); color: var(--rose); }
+  .badge.tier-bundle { background: var(--gold-bg); color: var(--gold); }
+  .badge.tier-cluster { background: var(--slate-bg); color: var(--slate); }
+  .badge.yes { background: var(--teal-bg); color: var(--teal); }
+  .badge.no { background: var(--slate-bg); color: var(--slate); }
+
+  .section-title { font-size: 0.72rem; color: var(--text-dim); margin: 1.4rem 0 0.5rem; font-weight: 600; letter-spacing: 0.01em; }
+  .section-title:first-of-type { margin-top: 0; }
+
+  .cat-list { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .cat-pill { font-family: "IBM Plex Mono", monospace; font-size: 0.72rem; background: var(--bg-raised); border: 1px solid var(--border); border-radius: 3px; padding: 0.15rem 0.45rem; color: var(--text-dim); }
+
+  .diag-box { background: var(--rose-bg); border: 1px solid var(--rose); border-radius: 4px; padding: 0.8rem 1rem; font-size: 0.85rem; color: var(--rose); margin-top: 0.5rem; }
+  .diag-box.clean { background: var(--teal-bg); border-color: var(--teal); color: var(--teal); }
+
+  .errlist { font-family: "IBM Plex Mono", monospace; font-size: 0.75rem; color: var(--text-dim); background: var(--bg-raised); border-radius: 4px; padding: 0.6rem 0.75rem; margin-top: 0.4rem; }
+  .errlist div { padding: 0.1rem 0; }
+
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 0.78rem; }
+
+  .guide h2 { font-size: 1.3rem; margin-bottom: 0.6rem; }
+  .guide > section { margin-bottom: 2.2rem; }
+  .guide p { margin: 0 0 0.7rem; font-size: 0.92rem; }
+  .guide .lede { color: var(--text-dim); font-size: 0.95rem; max-width: 68ch; }
+  .def-row {
+    display: grid;
+    grid-template-columns: minmax(140px, 200px) 1fr;
+    gap: 1rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.88rem;
+    align-items: baseline;
+  }
+  .def-row:last-child { border-bottom: none; }
+  .def-row .term { font-weight: 600; }
+  .def-row .term.mono { font-weight: 500; }
+  .def-row .desc { color: var(--text-dim); }
+  .def-row .desc strong { color: var(--text); font-weight: 600; }
+  .caveat {
+    border: 1px solid var(--rose);
+    background: var(--rose-bg);
+    border-radius: 4px;
+    padding: 1.1rem 1.3rem;
+    font-size: 0.92rem;
+    color: var(--rose);
+  }
+  .caveat strong { color: var(--rose); }
+  .tier-legend { display: flex; flex-direction: column; gap: 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div>
+      <h1>Fingerprint evidence dossier</h1>
+      <div class="sub" id="header-sub">—</div>
+    </div>
+    <button class="theme-toggle" id="theme-toggle" type="button">Dark / Light</button>
+  </header>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div id="overview-view"></div>
+  <div id="site-view"></div>
+  <div id="guide-view"></div>
+
+  <footer>Static + dynamic fingerprint evidence — fp_flow_analyzer.py (structural) merged with
+  chrome_crawl.py / pywb replay (runtime), where available. Structural tiers are heuristic;
+  dynamic evidence reflects one replayed visit pair per version, not a live production session.
+  Sites with no dynamically-replayed versions show static structural evidence only.</footer>
+
+</div>
+
+<script>
+const SITES = __DASHBOARD_DATA__;
+
+const $ = (sel, root=document) => root.querySelector(sel);
+const $$ = (sel, root=document) => Array.from(root.querySelectorAll(sel));
+
+let activeTab = "overview";
+
+function fmtTs(ts) {
+  if (!ts) return "—";
+  return ts.slice(0,4) + "-" + ts.slice(4,6) + "-" + ts.slice(6,8);
+}
+function shortKey(key) {
+  const parts = key.split("/");
+  return parts[parts.length - 1];
+}
+
+function siteStats(site) {
+  const totalVersions = site.lineages.reduce((s, l) => s + l.versions.length, 0);
+  const totalCalls = site.lineages.reduce((s, l) => s + l.versions.reduce((s2, v) => s2 + (v.dynamic ? v.dynamic.api_calls.total_calls : 0), 0), 0);
+  const vendors = Object.keys(site.vendor_matrix || {});
+  return { totalVersions, totalCalls, vendors };
+}
+
+function renderTabs() {
+  const tabsEl = $("#tabs");
+  const buttons = [{ id: "overview", label: "Overview" }].concat(
+    SITES.map(s => ({ id: s.site, label: s.site })),
+    [{ id: "guide", label: "How to read this" }]
+  );
+  tabsEl.innerHTML = "";
+  buttons.forEach(b => {
+    const btn = document.createElement("button");
+    btn.className = "tab" + (b.id === activeTab ? " active" : "");
+    btn.textContent = b.label;
+    btn.addEventListener("click", () => { activeTab = b.id; renderTabs(); renderActive(); });
+    tabsEl.appendChild(btn);
+  });
+}
+
+function renderOverview() {
+  const totalSites = SITES.length;
+  const totalLineagesTracked = SITES.reduce((s, x) => s + (x.n_lineages_total || 0), 0);
+  const totalDynLineages = SITES.reduce((s, x) => s + x.lineages.length, 0);
+  $("#header-sub").textContent = `${totalSites} site${totalSites === 1 ? "" : "s"} \u00b7 ${totalLineagesTracked} script lineages tracked \u00b7 ${totalDynLineages} with dynamic confirmation`;
+
+  let rows = "";
+  SITES.forEach(site => {
+    const { totalVersions, totalCalls, vendors } = siteStats(site);
+    rows += `<tr>
+      <td>${site.site}</td>
+      <td class="num">${site.n_lineages_total || 0}</td>
+      <td class="num">${site.lineages.length}</td>
+      <td class="num">${totalVersions}</td>
+      <td class="num">${totalCalls}</td>
+      <td>${vendors.length ? vendors.join(", ") : "\u2014"}</td>
+    </tr>`;
+  });
+
+  $("#overview-view").innerHTML = `
+    <table class="overview">
+      <thead><tr>
+        <th>Site</th><th>Lineages tracked</th><th>Dyn. confirmed lineages</th>
+        <th>Dyn. versions replayed</th><th>Confirmed API calls</th><th>Vendor evidence</th>
+      </tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+  `;
+}
+
+function renderSite(site) {
+  const { totalVersions, totalCalls, vendors } = siteStats(site);
+  const totalErrors = site.lineages.reduce((s, l) => s + l.versions.reduce((s2, v) => s2 + (v.dynamic ? v.dynamic.errors.total : 0), 0), 0);
+
+  $("#header-sub").textContent = `${site.site} \u00b7 ${site.n_lineages_total || 0} script lineages tracked \u00b7 ${site.lineages.length} with dynamic confirmation`;
+
+  if (site.lineages.length === 0) {
+    $("#site-view").innerHTML = `<div class="empty-state">No dynamically-replayed versions for ${site.site} yet \u2014
+      structural (static) analysis only. Run the Chrome/pywb replay pipeline against this site to populate this view.</div>`;
+    return;
+  }
+
+  const stats = [
+    [totalVersions, "versions replayed"],
+    [totalCalls, "instrumented API calls"],
+    [totalErrors, "console/page errors"],
+    [vendors.length ? vendors.join(", ") : "none", "vendor evidence"],
+  ];
+  const statlineHtml = stats.map(([n, l]) =>
+    `<div><span class="num">${n}</span><span class="lbl">${l}</span></div>`).join("");
+
+  const lineageBlocks = site.lineages.map(lin => {
+    const firstTs = lin.versions[0].first, lastTs = lin.versions[lin.versions.length - 1].last;
+    const chips = lin.versions.map(v =>
+      `<button class="chip" data-lineage="${lin.id}" data-version="${v.version}">
+        <span class="tier-dot tier-${v.tier}"></span>v${v.version}<span class="v">${fmtTs(v.first)}</span>
+      </button>`).join("");
+    return `<div class="lineage-block">
+      <h2 class="mono">${shortKey(lin.key)}</h2>
+      <div class="meta">lineage ${lin.id} \u00b7 ${lin.versions.length} version${lin.versions.length===1?"":"s"} \u00b7 ${fmtTs(firstTs)} \u2192 ${fmtTs(lastTs)}</div>
+      <div class="strip" data-lineage="${lin.id}">${chips}</div>
+    </div>`;
+  }).join("");
+
+  $("#site-view").innerHTML = `
+    <div class="statline">${statlineHtml}</div>
+    <div class="layout">
+      <div id="lineages">${lineageBlocks}</div>
+      <div class="panel" id="detail"></div>
+    </div>
+  `;
+
+  $$("#lineages .chip").forEach(chip => {
+    chip.addEventListener("click", () => {
+      const lin = site.lineages.find(l => String(l.id) === chip.dataset.lineage);
+      const v = lin.versions.find(x => String(x.version) === chip.dataset.version);
+      selectVersion(lin, v, chip);
+    });
+  });
+
+  const firstLin = site.lineages[0];
+  const firstChip = $(`#lineages .chip[data-lineage="${firstLin.id}"][data-version="${firstLin.versions[0].version}"]`);
+  selectVersion(firstLin, firstLin.versions[0], firstChip);
+}
+
+function selectVersion(lin, v, chipEl) {
+  $$("#lineages .chip").forEach(c => c.classList.remove("active"));
+  if (chipEl) chipEl.classList.add("active");
+
+  const catList = (arr) => (arr && arr.length)
+    ? `<div class="cat-list">${arr.map(c => `<span class="cat-pill">${c}</span>`).join("")}</div>`
+    : `<span class="row k">none</span>`;
+
+  let dynHtml = `<div class="section-title">Dynamic replay</div>
+    <div class="empty-state" style="padding:1.2rem;">Not dynamically replayed \u2014 static evidence only.</div>`;
+
+  if (v.dynamic) {
+    const dyn = v.dynamic, sp = dyn.storage_persistence, diag = dyn.diagnostics, net = dyn.network;
+    const diagClean = !diag.likely_cause_of_missing_calls;
+    const errLines = [
+      ...(dyn.errors.pageerrors || []).map(m => "pageerror: " + m),
+      ...(dyn.errors.console_errors || []).map(m => "console: " + m),
+    ];
+    dynHtml = `
+      <div class="section-title">Dynamic replay \u2014 job ${dyn.job_id}</div>
+      <div class="row"><span class="k">Shim attached</span><span class="v"><span class="badge ${diag.shim_loaded ? 'yes' : 'no'}">${diag.shim_loaded ? 'yes' : 'no'}</span></span></div>
+      <div class="row"><span class="k">API calls captured</span><span class="v">${dyn.api_calls.total_calls}</span></div>
+      <div class="row"><span class="k">Requests (allowed / blocked)</span><span class="v">${net.requests_allowed} / ${net.requests_blocked}</span></div>
+      <div class="row"><span class="k">JS / console errors</span><span class="v">${dyn.errors.total}</span></div>
+      <div class="row"><span class="k">localStorage persisted (v1\u2192v2)</span><span class="v">${(sp.localStorage_persisted_unchanged && sp.localStorage_persisted_unchanged.length) ? sp.localStorage_persisted_unchanged.join(", ") : "none"}</span></div>
+      <div class="row"><span class="k">Canvas probe stable</span><span class="v"><span class="badge ${sp.canvas_probe_stable_across_visits ? 'yes' : 'no'}">${sp.canvas_probe_stable_across_visits ? 'yes' : 'no'}</span></span></div>
+      <div class="diag-box ${diagClean ? 'clean' : ''}">
+        ${diagClean ? 'No diagnosed problem \u2014 instrumentation ran cleanly.' : diag.likely_cause_of_missing_calls}
+      </div>
+      ${errLines.length ? `<div class="errlist">${errLines.map(e => `<div>${e}</div>`).join("")}</div>` : ""}
+    `;
+  }
+
+  $("#detail").innerHTML = `
+    <h3 class="mono">${shortKey(lin.key)} \u2014 v${v.version}</h3>
+    <div class="subtitle">${lin.key}</div>
+    <div class="section-title">Static classification</div>
+    <div class="row"><span class="k">Tier</span><span class="v"><span class="badge tier-${v.tier}">${v.tier}</span></span></div>
+    <div class="row"><span class="k">Snapshot range</span><span class="v">${fmtTs(v.first)} \u2192 ${fmtTs(v.last)} (${v.n_snapshots})</span></div>
+    <div class="row"><span class="k">Size</span><span class="v">${(v.bytes/1000).toFixed(0)} KB</span></div>
+    <div class="row"><span class="k">Opacity</span><span class="v">${v.opacity}</span></div>
+    <div class="row"><span class="k">sha256</span><span class="v">${v.sha256}</span></div>
+    <div class="section-title">Categories (static)</div>
+    ${catList(v.categories_scoped)}
+    ${dynHtml}
+  `;
+}
+
+function renderGuide() {
+  $("#header-sub").textContent = "What the tiers, badges, and fields on the other tabs actually mean";
+
+  const tiers = [
+    ["none", "No signal reads found at all."],
+    ["isolated", "A few signals read, but far apart in the code \u2014 weakest positive signal."],
+    ["cluster", "Several signals read close together, but not tightly combined \u2014 moderate suspicion."],
+    ["bundle_loose", "Byte-close in the file, but structurally scattered (different functions/statements) \u2014 likely coincidental adjacency, e.g. from minifier concatenation, not a real collector."],
+    ["bundle", "Signals read within one small, structurally cohesive routine \u2014 strong candidate for a deliberate collector."],
+    ["identifier_forming", "Bundle-tier density plus a hash-constant (e.g. murmur3) nearby \u2014 looks like it's hashing signals into one ID."],
+    ["collector", "Static analysis found several categories' values landing directly in the same object literal, array, or function call \u2014 the strongest static evidence: not just proximity, demonstrated combination."],
+  ];
+  const tierRows = tiers.map(([t, desc]) =>
+    `<div class="def-row"><span class="term"><span class="badge tier-${t}">${t}</span></span><span class="desc">${desc}</span></div>`).join("");
+
+  const fields = [
+    ["Shim attached", "Whether the instrumentation successfully hooked into the page before any script ran. If <strong>no</strong>, nothing below this field can be trusted \u2014 the replay never got far enough to observe anything."],
+    ["API calls captured", "How many of the watched signal-reading calls were <strong>directly observed executing</strong> at runtime \u2014 not just present in the code. This is the difference between \"this pattern exists\" (static tier) and \"this pattern actually ran\" (dynamic confirmation)."],
+    ["Requests allowed / blocked", "Outgoing requests during replay, and how many were allowed through vs. denied by the isolated environment (only the local archive server is reachable). A high blocked count can starve a script of something it needs, producing errors that reflect the replay setup, not the live site."],
+    ["JS / console errors", "Errors seen during this replay. Some are genuine site behavior; others can be artifacts of replaying an archived page outside its original environment \u2014 check the actual error text before concluding the site itself is broken."],
+    ["localStorage persisted (v1\u2192v2)", "A <strong>key name</strong> whose value stayed identical across two visits in one browser profile \u2014 suggestive of a stable, reused identifier. This is a lead, not proof: check the <strong>actual value</strong> in the raw sidecar. A long, random-looking hex/base64 string is strong evidence of a device fingerprint; a short value like a flag or counter is weak evidence and probably unrelated."],
+    ["Canvas probe stable", "Whether a simple canvas render produced identical output across both visits. Usually trivially true (canvas rendering is deterministic by default) \u2014 weak evidence on its own, not a confirmation of anything site-specific."],
+  ];
+  const fieldRows = fields.map(([k, desc]) =>
+    `<div class="def-row"><span class="term">${k}</span><span class="desc">${desc}</span></div>`).join("");
+
+  $("#guide-view").innerHTML = `
+    <div class="guide">
+      <section>
+        <p class="lede">This dashboard combines two different kinds of evidence: <strong>static</strong> (a
+        structural pattern found in the archived code) and <strong>dynamic</strong> (that pattern actually
+        observed executing during a real, isolated browser replay). They answer different questions \u2014
+        static tells you what's <em>possible</em>, dynamic tells you what's <em>confirmed</em> \u2014 and
+        this page is worth reading before trusting a specific number on the other tabs.
+      </section>
+
+      <section>
+        <h2>Static tiers</h2>
+        <p>Assigned per script version by proximity/structure analysis of the code alone, no execution
+        involved. Ordered from weakest to strongest evidence:</p>
+        <div class="tier-legend">${tierRows}</div>
+      </section>
+
+      <section>
+        <h2>Dynamic replay fields</h2>
+        <p>Only present for versions that were actually replayed in an isolated browser (see the per-site
+        tabs \u2014 a version with no "Dynamic replay" section was never run this way, which is different
+        from having been run and found clean).</p>
+        ${fieldRows}
+      </section>
+
+      <section>
+        <h2>Vendor evidence</h2>
+        <p>A named vendor (e.g. shown in the Overview table) means that vendor's SDK signature was found
+        <strong>somewhere in that bundle</strong> \u2014 not that the vendor's code is responsible for every
+        signal read in it. Bundlers concatenate first-party and third-party code together into one file;
+        a canvas/webgl read sitting near a vendor's SDK code could belong to either.</p>
+      </section>
+
+      <section>
+        <h2>What this can't tell you on its own</h2>
+        <div class="caveat">
+          <strong>Absence of dynamic confirmation is not confirmation of absence.</strong> Zero API calls
+          captured usually means the replay didn't get far enough (a missing dependency, a blocked
+          request, a crash) \u2014 not that the site doesn't collect these signals for real users. Likewise,
+          the underlying browser APIs (canvas, WebGL, device memory, keystroke/mouse timing) are
+          <strong>identical whether the purpose is fraud/bot-detection or tracking/advertising</strong> \u2014
+          this tooling can show that signals are being combined and, where dynamically confirmed, that
+          they're actually read and sometimes persisted, but it cannot by itself determine <em>why</em>.
+          Telling those apart needs more than this dashboard: where the data is sent, whether an ID
+          persists across real sessions and devices (not just the two-visit check here), and the vendor's
+          own stated purpose.
+        </div>
+      </section>
+    </div>
+  `;
+}
+
+
+function renderActive() {
+  const overviewEl = $("#overview-view"), siteEl = $("#site-view"), guideEl = $("#guide-view");
+  overviewEl.style.display = "none"; siteEl.style.display = "none"; guideEl.style.display = "none";
+  if (activeTab === "overview") {
+    overviewEl.style.display = "";
+    renderOverview();
+  } else if (activeTab === "guide") {
+    guideEl.style.display = "";
+    renderGuide();
+  } else {
+    siteEl.style.display = "";
+    const site = SITES.find(s => s.site === activeTab);
+    renderSite(site);
+  }
+}
+
+(function initTheme() {
+  let saved = null;
+  try { saved = localStorage.getItem("fp-dashboard-theme"); } catch (e) {}
+  if (saved) document.documentElement.setAttribute("data-theme", saved);
+  $("#theme-toggle").addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-theme");
+    const next = cur === "dark" ? "light" : (cur === "light" ? null : "dark");
+    if (next) document.documentElement.setAttribute("data-theme", next);
+    else document.documentElement.removeAttribute("data-theme");
+    try {
+      if (next) localStorage.setItem("fp-dashboard-theme", next);
+      else localStorage.removeItem("fp-dashboard-theme");
+    } catch (e) {}
+  });
+})();
+
+renderTabs();
+renderActive();
+</script>
+</body>
+</html>
