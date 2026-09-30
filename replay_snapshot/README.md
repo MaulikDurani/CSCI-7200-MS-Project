@@ -97,7 +97,46 @@ sanity-check the sidecars before a full crawl.
 Note: pywb collection names may only contain letters/digits/underscore/
 hyphen (no dots) — `chrome_crawl.py` auto-sanitizes a domain-named
 `site_dir` (e.g. `chase.com` → `chase_com`) by default; pass `--collection`
-yourself if you want a different name.
+yourself if you want a different name. `--pywb-root` is resolved to an
+absolute path internally regardless of whether you pass it as relative —
+no need to pass an absolute path yourself.
+
+Note: `network_*.jsonl` now records both requests (`"kind": "request"`)
+and their actual responses (`"kind": "response"`, with `status`) — the
+earlier version only logged what was asked for, never what came back, so
+a 404 had no URL attached to it anywhere in this pipeline's own data.
+`merge_dynamic_results_chrome.py`'s `network.failed_responses` surfaces
+any non-2xx response directly. Re-run a crawl to get this data; old
+sidecars still parse fine (treated as all-requests, no failures known).
+
+Note: fixed a real stale-cache bug — `ensure_collection()` wrote its
+manifest *before* `wb-manager add` ran, so any run where indexing failed
+or was interrupted left behind a manifest that made every future call
+treat the collection as already-built and silently skip indexing forever
+(no CDX index, no error, no warning — replay would then 404 on every real
+captured page). The manifest is now written only after indexing genuinely
+succeeds, and the cache check itself verifies an index file actually
+exists before trusting it. **If you hit this** (an `indexes/` folder with
+nothing in it, or replay 404s on a page you know is archived), delete
+that site's `pywb-data` folder — or pass `--rebuild-collection` — once to
+clear the stale state; it won't recur after that with the fixed code.
+
+Note: fixed a second, more consequential stale-data bug — per-job sidecar
+files (`calls_/network_/storage_/errors_<job_id>.jsonl`) were append-only
+and never cleared between runs. Re-running `chrome_crawl.py` against the
+same `--data-dir` (e.g. resuming an interrupted crawl, or re-running after
+a code fix) silently mixed rows from different runs — possibly under
+different code versions and different pywb server ports — into the same
+file. This corrupted more than it looked: `storage_persistence`'s
+visit1-vs-visit2 comparison could end up comparing two visits from
+*different* crawl sessions, `network` port numbers could mismatch within
+what looked like one job, and error/call counts could include artifacts
+from an already-fixed prior run. `run_job()` now deletes a job's sidecar
+files at the very start of each run, so re-running always starts clean.
+**Any `analysis_with_dynamic_chrome.json` produced before this fix, from
+a `--data-dir` that was reused across multiple runs, should be treated as
+unreliable** — re-run the crawl with the fixed code before trusting any
+of its `storage_persistence` or per-job diagnostics.
 
 ---
 
