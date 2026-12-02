@@ -1,0 +1,1 @@
+window.highline = {"lazyLoadAll":true,"lazyLoadOnlyFirstCarouselPage":true};

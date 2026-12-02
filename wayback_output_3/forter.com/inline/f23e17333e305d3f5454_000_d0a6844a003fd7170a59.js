@@ -1,0 +1,1 @@
+{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.forter.com/#website","url":"https://www.forter.com/","name":"Forter","potentialAction":{"@type":"SearchAction","target":"https://www.forter.com/?s={search_term_string}","query-input":"required name=search_term_string"}}

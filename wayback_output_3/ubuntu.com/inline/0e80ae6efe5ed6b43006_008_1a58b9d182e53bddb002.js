@@ -1,0 +1,1 @@
+canonicalGlobalNav.createNav();

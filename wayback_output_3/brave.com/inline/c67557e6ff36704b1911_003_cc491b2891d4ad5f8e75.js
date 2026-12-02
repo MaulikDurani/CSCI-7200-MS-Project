@@ -1,0 +1,1 @@
+{"@context":"http:\/\/schema.org","@type":"Organization","url":"https:\/\/brave.com\/","sameAs":["https:\/\/www.facebook.com\/BraveSoftware\/","https:\/\/www.youtube.com\/bravesoftware","https:\/\/twitter.com\/brave"],"@id":"#organization","name":"Brave","logo":"https:\/\/brave.com\\/images\\/brave_icon_512x_twitter.png"}

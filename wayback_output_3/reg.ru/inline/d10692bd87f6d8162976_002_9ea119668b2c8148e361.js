@@ -1,0 +1,7 @@
+/*<![CDATA[*/
+var REGRU    = {"from_order":"","is_jwt_enabled":1,"mode":"register","webchat_from":"","is_ts":0,"visitor_group":"guest","www_url":"","user_id":"","is_production":1,"is_dev":0,"uuid":"","user":"","user_email":""},
+    Site     = {"Config":{"Seldon":{"Url":"https://basis.seldon.ru/ru/companies/fastsearch","IsEnabled":1,"PartnerId":14648},"Phones":{"Support":"8 800 555-34-78","Moscow":"+7 495 580-11-11"},"isNeedAxiosPendingCsrf":1,"Flags":{"inPayment":"","inWizard":""},"JS":{},"numberOfAvailableZones":750,"referralTransitionTimeout":"15","CSRFRegenPeriod":"1800","desktopWidth":1024,"Recaptcha":{"BanMinutes":"10","Key":"6LeRQqQdAAAAABKgI5J4PaKTrkWYM4MnSENjY0gc","MaxAttemts":"10","bruteforceLoginCaptcha":""},"CSRFRenewPeriod":"1500","cookieDomain":"reg.ru","adaptiveClass":"is_adaptive"},"TipWizards":"","App":{"Collections":{},"Views":{},"Tips":{},"isAdaptivePage":"1","BugReporter":{},"Models":{},"Auth":{"Managers":{},"Modules":{}}},"Analytics":{"ymCounterId":1379221,"IsEnabled":{"google":0},"Callbacks":{"google":[]},"EventHandlers":{}},"isProduction":1,"User":{"IsRetailOrAnonym":1,"ShopcartItemsSize":"","IsAuthorized":0,"IsReseller":0,"IsLLC":0},"Data":{}},
+    lang = 'ru', ru = true, en = '',    static_prefix = '',
+    EFFECT_URL = '//api.chat-effect.ru/widget/2.js',
+    ANALYTIC_URL = 'https://event-logger-bff.svc.reg.ru/';
+/*]]>*/

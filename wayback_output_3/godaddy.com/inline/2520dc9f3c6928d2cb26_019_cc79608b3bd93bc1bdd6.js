@@ -1,0 +1,1 @@
+(function(){function n(n){n.forEach(function(n){var t=new XMLHttpRequest;t.open("GET",n);t.send()})}window.cms=window.cms||{};window.cms.prefetchAssets=window.cms.prefetchAssets||{};window.cms.prefetchAssets.fetchAssets=n})()

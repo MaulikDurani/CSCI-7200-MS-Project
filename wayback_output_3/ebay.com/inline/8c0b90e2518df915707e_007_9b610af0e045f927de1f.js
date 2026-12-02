@@ -1,0 +1,1 @@
+window.addEventListener('load', function() { if ('serviceWorker' in navigator) { navigator.serviceWorker.register('https://www.ebay.com/sw.js', {scope: '/p'}).catch(function(ex) { /** TODO: tracking **/ }); } });

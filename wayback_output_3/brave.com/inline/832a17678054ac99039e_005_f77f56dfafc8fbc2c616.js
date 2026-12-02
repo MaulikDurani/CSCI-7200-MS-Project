@@ -1,0 +1,1 @@
+var et_animation_data = [{"class":"et_pb_fullwidth_header_0","style":"fade","repeat":"once","duration":"600ms","delay":"0ms","intensity":"50%","starting_opacity":"0%","speed_curve":"ease-in-out"},{"class":"et_pb_fullwidth_header_1","style":"fade","repeat":"once","duration":"600ms","delay":"0ms","intensity":"50%","starting_opacity":"0%","speed_curve":"ease-in-out"}];

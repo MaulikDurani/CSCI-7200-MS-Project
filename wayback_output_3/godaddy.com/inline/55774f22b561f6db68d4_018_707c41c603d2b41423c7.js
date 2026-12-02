@@ -1,0 +1,3 @@
+window.cms = window.cms || {};
+    window.cms.prefetchAssets = window.cms.prefetchAssets || {};
+    window.cms.prefetchAssets.domainSearch = ["https://img6.wsimg.com/domiqui-assets/static/a1ca939/client-search-page.min.js","https://img6.wsimg.com/domiqui-assets/static/a1ca939/prefetch.min.js","https://img6.wsimg.com/domiqui-assets/static/a1ca939/client-search-page.min.css","https://img6.wsimg.com/domiqui-assets/static/a1ca939/client-search-page-RTL.min.css","https://img6.wsimg.com/serpimg/img/solutionsimg/serp_animation_loader.gif","https://img6.wsimg.com/serpimg/img/solutionsimg/celebration/celebrate.gif"];

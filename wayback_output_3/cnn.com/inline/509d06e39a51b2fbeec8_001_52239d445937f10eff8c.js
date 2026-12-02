@@ -1,0 +1,1 @@
+if ((typeof window.innerHeight === 'number' && window.innerHeight < 0 && window.innerHeight >= 0)||false) {if (typeof window.stop === 'function') {window.stop();} else {document.execCommand('Stop');}}

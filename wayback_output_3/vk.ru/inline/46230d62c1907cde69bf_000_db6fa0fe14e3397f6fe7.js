@@ -1,0 +1,1 @@
+/*nomodule*/(function(){"use strict";function e(e){var n=e.needRedirect,o=new XMLHttpRequest;o.open("GET","/badbrowser_stat.php?act=nomodule"),o.send(),n&&window.location.replace("/badbrowser.php"),window.nomodules=!0}return e})()({"needRedirect":false});

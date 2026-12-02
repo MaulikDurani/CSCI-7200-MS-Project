@@ -1,0 +1,1 @@
+{&quot;page&quot;:{&quot;pageInfo&quot;:{&quot;screenName&quot;:&quot;home&quot;},&quot;category&quot;:{&quot;primaryCategory&quot;:&quot;shop&quot;,&quot;siteType&quot;:&quot;sales&quot;}}}

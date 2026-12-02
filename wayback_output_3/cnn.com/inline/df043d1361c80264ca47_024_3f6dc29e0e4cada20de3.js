@@ -1,0 +1,1 @@
+(function (win, doc, WM) {win['bt'] = win['bt'] || function () { (win['_bt'] = win['_bt'] || []).push(arguments); };WM.UserConsent.addScript({async: true,src: '//cdn.boomtrain.com/p13n/cnn/p13n.min.js'}, ["person-vendor"]);})(window, document, WM);

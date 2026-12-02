@@ -1,0 +1,1 @@
+_atrk_opts={atrk_acct:"5DiPo1IWhd1070",domain:"kaspersky.com",dynamic:!0};(function(){var a=document.createElement("script");a.type="text/javascript";a.async=!0;a.src="https://d31qbv1cthcecs.cloudfront.net/atrk.js";var b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(a,b)})();

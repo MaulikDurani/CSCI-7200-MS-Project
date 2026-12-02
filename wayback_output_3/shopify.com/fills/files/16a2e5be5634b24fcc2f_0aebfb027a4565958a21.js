@@ -1,0 +1,1 @@
+$(function(){new ShopifyMarketing.Video($(".background-video"))});

@@ -1,0 +1,1 @@
+var ajaxurl = "http://www.forter.com/wp-admin/admin-ajax.php"

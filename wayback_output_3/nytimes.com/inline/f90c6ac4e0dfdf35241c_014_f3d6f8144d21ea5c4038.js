@@ -1,0 +1,1 @@
+{"showDuration":true,"share":{"url":"https://www.nytimes.com/video/world/middleeast/100000010459336/gaza-city-struggle-ceasefire-life.html","text":"Share this video"}}

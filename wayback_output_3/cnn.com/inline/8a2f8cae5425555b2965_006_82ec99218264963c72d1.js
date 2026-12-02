@@ -1,0 +1,1 @@
+if (WM.UserConsent.inUserConsentState(["behavior-general","perf-general","person-general"], {id: "optimizely"}) === false) {window.optimizely = window.optimizely || [];window.optimizely.push({ 'type': 'disable' });console.log('Optimizely disabled.');}

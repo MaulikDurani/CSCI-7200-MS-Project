@@ -1,0 +1,1 @@
+function getFlexData() { return {"data":{"headline":"","summary":"","streamUrl":"https:\/\/www.youtube.com\/watch?v=WDh1f-FRffs"}}; }var NYTD=NYTD || {}; NYTD.FlexTypes = NYTD.FlexTypes || []; NYTD.FlexTypes.push({"target":"FT100000005497702","type":"Home Page Live Video - YouTube","data":{"headline":"","summary":"","streamUrl":"https:\/\/www.youtube.com\/watch?v=WDh1f-FRffs"}});

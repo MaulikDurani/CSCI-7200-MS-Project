@@ -1,0 +1,1 @@
+var GHpre = {userAuth:false,si:false}

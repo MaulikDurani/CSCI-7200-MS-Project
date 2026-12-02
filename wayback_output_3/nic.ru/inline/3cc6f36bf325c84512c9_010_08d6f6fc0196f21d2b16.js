@@ -1,0 +1,1 @@
+$('#domain_check_form input[name="js_on"]').val('on');

@@ -1,0 +1,1 @@
+if (typeof(AJS)!='undefined') AJS.footer();

@@ -1,0 +1,1 @@
+document.cookie="kaspUser\x3d1; expires\x3dFri, 31 Dec 9999 23:59:59 GMT; path\x3d/";

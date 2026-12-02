@@ -1,0 +1,1 @@
+{"@context":"http:\/\/schema.org","@type":"WebSite","url":"http:\/\/www.forter.com\/","name":"Forter - Frictionless Fraud Prevention","potentialAction":{"@type":"SearchAction","target":"http:\/\/www.forter.com\/?s={search_term_string}","query-input":"required name=search_term_string"}}

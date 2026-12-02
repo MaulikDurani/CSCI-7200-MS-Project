@@ -1,0 +1,1 @@
+var dataLayer = {"contentCountry":"JP","contentLanguage":"ja","localTimeZone":"","localTime":"Fri Oct 16 2020 04:11:18 GMT-0700 (Pacific Daylight Time)"};

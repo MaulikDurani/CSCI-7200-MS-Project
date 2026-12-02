@@ -1,0 +1,1 @@
+{"url":"https://static01.nyt.com/images/2025/10/15/world/middleeast/2239965664/2239965664-verticalTwoByThree735.jpg"}

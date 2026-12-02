@@ -1,0 +1,1 @@
+lazy.asyncLoad('https://img1.wsimg.com/cms/sales/js/sales-cms-20160204.min.js');

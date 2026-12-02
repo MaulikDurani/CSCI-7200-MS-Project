@@ -1,0 +1,1 @@
+uxel.urls.guiDomain = 'https://gui.godaddy.com/';

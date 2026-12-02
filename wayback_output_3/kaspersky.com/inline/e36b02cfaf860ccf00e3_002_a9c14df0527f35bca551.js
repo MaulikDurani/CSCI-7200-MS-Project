@@ -1,0 +1,1 @@
+/*<![CDATA[*/window.page={"componentChunkName":"component---src-wms-templates-page-template-jsx","jsonName":"index","path":"/"};window.dataPath="237/path---index-6a9-IwU0xiATDNVsr3EfVR3UMSVR8lE";/*]]>*/

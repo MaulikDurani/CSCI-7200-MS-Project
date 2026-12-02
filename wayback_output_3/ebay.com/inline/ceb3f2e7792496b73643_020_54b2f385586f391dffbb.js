@@ -1,0 +1,1 @@
+window._NUTS_CORR_ID_STORE = Object.assign(window._NUTS_CORR_ID_STORE||{},{"ads_platform_all_ads":"01K2R780ZNSCF01BTKKM0TBV8R"})

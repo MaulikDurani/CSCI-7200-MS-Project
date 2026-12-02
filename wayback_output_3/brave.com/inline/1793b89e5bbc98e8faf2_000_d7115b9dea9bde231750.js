@@ -1,0 +1,1 @@
+initLocalization({"de":"/de/","en":"/","es":"/es/","fil":"/fil/","fr":"/fr/","hi":"/hi/","id":"/id/","it":"/it/","ja":"/ja/","ko":"/ko/","nl":"/nl/","pl":"/pl/","pt":"/pt/","ru":"/ru/","vi":"/vi/","zh":"/zh/"});

@@ -1,0 +1,2 @@
+window._expDataLayer = window._expDataLayer || [];
+  window._expDataLayer.push({ 'schema': 'add_experiment', 'version': 'v1', 'data': { 'experiment_id': 'fos-homepage|dba37d0a-c4ea-4b23-a893-4ccc1d2ee69c', 'variant_id': 'abn-mcxmo-34613|b', 'experiment_type': 'abn' } });

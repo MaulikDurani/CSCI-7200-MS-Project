@@ -1,0 +1,1 @@
+window.domReady && window.domReady();

@@ -1,0 +1,113 @@
+var comboRetry = 0,	
+		    initOk = false,	
+		    clientAppVerifier,	
+		    clientAppTimeLimit = 7 * 1000; 
+	
+		
+		var displayError = function(){
+			var dialogWrapper = document.createElement('div');
+			dialogWrapper.classList.add('pageLoadingDialogWrapper');
+		
+			var dialog = document.createElement('div');
+			dialog.classList.add('pageLoadingDialog');
+		
+			dialog.innerHTML = '<h1>Oops!</h1><br/>An issue occurred while loading.<br/><br/>Please refresh the page.';
+		
+			dialogWrapper.appendChild(dialog);
+			(document.body || document.getElementsByTagName('body')[0]).appendChild(dialogWrapper);
+			dialog.onclick = function(){
+				document.location.reload();
+			};
+		}
+	
+		
+		var initFcn = function(Y) {
+		
+			Y.ClientApp.init({
+				initialView: {
+					name: 'sohp-slideshow-view',
+					params: {"whichTabIsActiveOnRender":"none","isOwner":false,"UA":{"isBot":true,"isSharingBot":false,"isUnsupportedBrowser":false,"isMobileBrowser":false,"isMobileOrTablet":false,"isFacebook":false,"isReallyUnsupportedBrowser":false,"os":"","isWebview":false,"isGooglePageSpeedMobile":false,"isGooglePageSpeedDesktop":false,"isEdge":false,"isOldWindows":false},"isMobile":false,"adConfig":{"billboard":[{"desc":"feed_billboard","name":"\/21833886396\/Flickr_FeedBillboard_Desktop_970x250","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_Feed_Desktop_Leaderboard"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_Feed_Mobile_Leaderboard"}},{"desc":"explore_billboard","name":"\/21833886396\/Flickr_Desktop_Banner_Explore_970x250","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_Desktop_Banner_Explore"}},{"desc":"trending_billboard","name":"\/21833886396\/Flickr_Desktop_Banner_Trending_970x250","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_Desktop_Banner_Trending"}},{"desc":"tags_billboard","name":"\/21833886396\/Flickr_Desktop_Banner_Tags_970x250","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_Desktop_Banner_Tags"}}],"feed":[{"desc":"feed_card_A","name":"\/21833886396\/Flickr_FeedCard_A_Desktop_300x250","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_FeedCard_A_Desktop_300x250"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_FeedCard_A_Mobile_300x250"}},{"desc":"feed_card_B","name":"\/21833886396\/Flickr_FeedCard_B_Desktop_300x250","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_FeedCard_B_Desktop_300x250"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_FeedCard_B_Mobile_300x250"}},{"desc":"feed_card_C","name":"\/21833886396\/Flickr_FeedCard_C_Desktop_300x250","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_FeedCard_C_Desktop_300x250"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_FeedCard_C_Mobile_300x250"}},{"desc":"feed_card_D","name":"\/21833886396\/Flickr_FeedCard_D_Desktop_300x250","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_FeedCard_D_Desktop_300x250"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_FeedCard_D_Mobile_300x250"}},{"desc":"feed_card_E","name":"\/21833886396\/Flickr_FeedCard_E_Desktop_300x250","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_FeedCard_E_Desktop_300x250"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_FeedCard_E_Mobile_300x250"}},{"desc":"feed_card_F","name":"\/21833886396\/Flickr_FeedCard_F_Desktop_300x250","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_FeedCard_F_Desktop_300x250"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_FeedCard_F_Mobile_300x250"}},{"desc":"feed_sidebar","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_FeedSidebar_Desktop"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_FeedSidebar_Mobile"}}],"interstitials":[{"desc":"photopage","name":"\/21833886396\/Flickr_PhotoStream_Desktop_Multi","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_PhotoStream_Desktop_Multi"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_PhotoStream_Mobile_Multi"},"ad_timer_start_value":5},{"desc":"upload_interstitial","name":"\/21833886396\/Flickr_Desktop_PhotoUpload","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_Desktop_PhotoUpload"}},{"desc":"download_interstitial","name":"\/21833886396\/Flickr_Desktop_Download_Interstitial","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_Desktop_Download_Interstitial"},"ad_timer_start_value":5}],"photopage":[{"desc":"photopage-card","name":"\/21833886396\/gpt-photopage-card","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_PhotoPage_Desktop_Sidebar"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_PhotoPage_Mobile_300x250"}},{"desc":"sticky-photopage-non-us-card","name":"\/21833886396\/Flickr_Desktop_Adhesion","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_Desktop_Adhesion"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_Mobile_Adhesion"}}],"search":[{"desc":"marquee-search","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_Search_Desktop"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_Search_Mobile"},"ad_unit_desktop_a":{"asc":"\/21833886396\/Flickr_Search_A_Desktop_300x250"},"ad_unit_desktop_b":{"asc":"\/21833886396\/Flickr_Search_B_Desktop_300x250"},"ad_unit_mobile_leaderboard":"\/21833886396\/Flickr_Search_Mobile_Leaderboard"}],"photolist":[{"desc":"photolist-grid-ad","name":"Photolist-grid-ad","ad_unit_desktop":{"asc":"\/21833886396\/Flickr_Desktop_PhotoList"},"ad_unit_mobile":{"asc":"\/21833886396\/Flickr_Mobile_PhotoList"}}]}}
+				},
+				modelExport: {"legend":[],"main":{"sohp-slideshow-photo-models":[{"data":{"_flickrModelRegistry":"sohp-slideshow-photo-models","photoList":{"data":[{"data":{"id":"52829922245","title":"Snow Beauty - MLK Embrace Monument, Boston Common, Boston, MA","userName":"Sean Sweeney","photoUrl":"\/photos\/ssweeney1\/52829922245","url":"https:\/\/combo.staticflickr.com\/ap\/build\/images\/sohp\/ybs2023\/Sean_Sweeney_Snow_Beauty.jpg"},"exportMetaType":"pojo"},{"data":{"id":"52915174617","title":"Back to The Future","userName":"Foggy Lens Photography","photoUrl":"\/photos\/44014619@N08\/52915174617","url":"https:\/\/combo.staticflickr.com\/ap\/build\/images\/sohp\/ybs2023\/Kris_Peterson_Back_to_The_Future.jpg"},"exportMetaType":"pojo"},{"data":{"id":"53399163811","title":"Tropical Tendril Treasure","userName":"Sally Rose Dolak","photoUrl":"\/photos\/193466818@N05\/53399163811","url":"https:\/\/combo.staticflickr.com\/ap\/build\/images\/sohp\/ybs2023\/Sally_Rose_Dolak_Tropical_Trendil_Treasure.jpg"},"exportMetaType":"pojo"},{"data":{"id":"53202841231","title":"Pigeons at Bolhao","userName":"Rui Palha","photoUrl":"\/photos\/ruipalha\/53202841231","url":"https:\/\/combo.staticflickr.com\/ap\/build\/images\/sohp\/ybs2023\/Rui_Palha_Pigeons_at_Bolhao.jpg"},"exportMetaType":"pojo"},{"data":{"id":"52878235119","title":"…wingsofvienna…","userName":"*ines_maria","photoUrl":"\/photos\/ines_maria\/52878235119","url":"https:\/\/combo.staticflickr.com\/ap\/build\/images\/sohp\/ybs2023\/ines_maria_wingsofvienna.jpg"},"exportMetaType":"pojo"},{"data":{"id":"52656881999","title":"Boet & Harvey","userName":"Barbara van der Linde","photoUrl":"\/photos\/barbaravanderlinde\/52656881999","url":"https:\/\/combo.staticflickr.com\/ap\/build\/images\/sohp\/ybs2023\/Barbara_van_der_Linde_Boet_and_Harvey.jpg"},"exportMetaType":"pojo"}],"exportMetaType":"array"},"id":"1"},"exportMetaType":"model"}]},"version":"cyclical-json@2.1.3"},
+				auth: auth,
+				reqId: reqId,
+				params: {"protocol":"https","buckets":{"photo_page":"scrappy_beta_signed_out","photostream_page":"reboot","albums_page":"reboot","favorites_page":"reboot","groups_page":"reboot_groups_members","explore_page":"reboot","celeb_search":"celeb_search","android_ads":"no_ad","zoom":"zoom","enable_wallart":"no_wallart_group","enable_subscription_discounts":"enabled","enable_personalized_group_recommendations":"coldstart_no_perso","rebuild_photo_count_star_photo_search_shard":"disabled","enable_aggregation":"no_agg_group","embedr_v2":"embedr_v1","native_sharing":"native_sharing","autosync_notifications":"autosync_pn_off","new_stats":"new_stats","feed_reskin":"reskin","autotags_mdbm":"current","photo_page_autotags":"show_autotags","shared_entity_views":"enabled","magic_view_cache_side":"side_a","magic_view_date_taken_sort":"date_taken","mobile_photo_page":"new_page","curation_tools":"default","gn_upload_icon":"enabled","embedr_v3":"embedr-v3","rebootify-tags":"rebootv1","rebootify-places":"classic","refetch_on_navigate":"enabled","signup_download_modal_test":"enabled","enable_album_sort_on_reboot":"disabled","flickvr":"enabled","follow_spam":"disabled","tumblr_embed_share":"enabled","camera_roll_preview":"no-cr-preview","photoscore_rank_in_search":"enable_photoscore_rank","buy_button_tests":"toolbar","photo_list_buy_button_tests":"control","reboot_xhr_lib_tests":"new","reboot_view_loading_tests":"blocking","rebootify_feed":"classic","reboot_notes":"notes","css_rollups":"rollups","html5_video":"video","signed_out_home_page":"optimized","signed_out_home_page_view_counting":"enabled","email_verify":"disabled","similarity_search":"disabled","rebootify_profile":"rebootwhelp","comment_flagging":"normal","flickr_photo_editor":"disabled","partner_account_banner":"disabled","thorn_moderation-videos":"disable-thorn","thorn_moderation_photos":"enable-thorn","feed_static_content":"disabled","digitalriver":"prodandrealorder","digitalrivercors":"disabled","checkout":"production","btdrmigration":"optinchargeimmediately","btdrmigrationzerodollar":"disabled","new_group_opt_out":"enabled","feedback_modal":"disabled","continuation_galleries":"disabled","new_cache_groups":"disabled","gdpr_data_request_ui":"disabled","xmen_double_writes":"disabled","legacy_pro_badge":"enabled","refencing_properk_updates":"enabled","refencing_announcement":"enabled","refencing_announcement_banner":"enabled","gift_pro":"enabled","upload-blocking":"enabled","enable-adobe-analytics":"enabled","enable-fb-pixel-analytics":"enabled","enable_footer_help_link_move":"disabled","enable_bulk_license_change_blocking":"enabled","dynamo_read":"enabled","identity_site":"login_picker","limited_time_pro_text":"disabled","backfill_photos_count_license_0":"disabled","dedup_web_uploadr":"disabled","enable_thanos_overlay":"enabledv2","disable_memcache_use":"disabled","enable_forced_migration":"disabled","enable_print_service":"enabled","enable_gh_jobs_page":"enabled","enable_create_groups":"enabled","enable_aws_account_search":"enabled","enable_aws_photo_search":"enabled","enable_aws_group_search":"enabled","enable_aws_group_discussion_search":"enabled","enable_aws_forums_search":"enabled","enable_events_page":"enabled","enable_black_friday_banner_campaign":"enabled","enable_new_notifications":"disabled","enable_read_new_notifications":"disabled","enable_push_notifications":"enabled","enable_sift_explore_photo_workflow":"disabled","force_new_notifications_output":"default","enable_synchronous_notifications_archiving":"disabled","enable_explore_v2":"disabled","enable_feed_2020":"disabled","enable_smugmug_perks":"disabled","enable_public_prints":"enabled_buy","enable_ad_interstitial_timer":"enabled","enable_spam_urls":"enabled","enable_search_page_ads":"enabled","enable_search_saved_queries":"disabled","enable_saved_searches":"disabled","enable_custom_text_parser":"disabled","enable_cookie_consent":"enabled_geo_blocking","enable_photo_page_comments_component":"disabled","enable_upload_notifications":"disabled","enable_stripe_for_subscriptions":"enabled_live","avalara_tax_environment":"live","bot_throttle":"not-blocking","enable_automoderation_workflow":"disabled","enable_bt_dr_to_stripe_migration":"enabled","enable_sticky_ads":"enabled-sticky-ads","enable_native_share":"enabled","enable_new_logo":"enabled","enable_audience_tgt":"enabled","enable_new_abuse_modal":"enabled","stripe_winback_campaign__for_paypal_users":"disabled","enable_sift_login":"disabled","group_beta_settings_toggle":"enabled","proxy_request_display":"disabled","proxy_request_display_testing":"disabled","advertising_identity_stitching":"disabled","health_check_enabled":"disabled","enable_selecta_widgets":"disabled","enable_blue_buddyicons":"disabled","enable_stripe_2_years_subscription":"enabled","enable_cancelation_flow_discount_test":"enabled","enable_gift_acceptance_flow":"enabled","enable_page_polyfills":"enabled","enable_privacy_perms_reboot":"disabled","enable_blockthrough_script_test":"disabled","enable_pro_hooks":"disabled","enable_camera_settings_search":"disabled","enable_force_feedback_modal":"disabled","enable_gift_checkout_refactor":"enabled","enable_search_sidebar":"enabled","enable_getty_photopage_widget":"enabled","enable_new_model_serialization":"enabled","enable_photo_license_history":"enabled","enable_test_ads":"disabled","disable_pear_packages":"enabled","enable_getty_signed_in":"enabled","enable_advanced_search_filters_modal":"enabled","enable_getty_view_more_tile":"enabled_search","enable_responsive_photo_page":"enabled","enable_getty_new_widgets":"enabled","enable_subscription_3ds":"enabled","enable_nextjs_stats":"enabled","enable_lambda_olt":"disabled","enable_login_signin_gift_pro":"enabled","enable_infolinks_new_unit_testing":"disabled","enable_photo_page_lightbox_updates":"enabled","enable_history_with_url":"enabled","enable_nextjs_mfy_2023":"enabled","enable_gift_price_increase_2024":"enabled","enable_price_increase_2024":"enabled","enable_photo_feed_event_sorting":"disabled","enable_real_badge_counts":"disabled","enable_photostream_card_layout":"disabled","enable_new_albums_header":"disabled","enable_subscriptions_payment_elements":"enabled","enable_getty_photo_interstitial":"disabled","enable_albums_improvements_2024":"enabled","enable_abandoned_carts_recovery":"disabled","enable_advertising_fallback_experiment":"enabled","enable_nextjs_webflow":"disabled"},"referrer":"default","flipper":{"buckets":true,"reboot_photo_page_optin_type":"forced_in","rebootify-groups-list":true,"rebootify-group-home":true,"rebootify-group-pool":true,"rebootify-group-discussion":true,"rebootify-group-discussions-list":true,"rebootify-group-members":true,"enable-scrappy-photo-page":true,"enable-scrappy-notes":true,"enable-scrappy-notes-deleting":true,"enable-scrappy-notes-editing":true,"enable-scrappy-notes-adding":true,"enable-csp":true,"enable-groups-optout":true,"browser-upgrade-interstitial":true,"enable-groups-discussion-optout":true,"native-sharing":true,"enable-album-download":true,"enable-just-your-album-download":true,"evict-models-on-navigate":true,"enable-people-groups":true,"enable-full-share-entity-page-rendering-for-bots":true,"enable-embedr-in-albums":true,"enable-non-blocking-css":true,"enable-shared-entity-download":true,"enable-new-mobile-photo-page":1,"enable-album-pagination":true,"enable-tag-page-link-on-photo-page":true,"enable-vr":true,"enable-vr-landing":true,"enable-tumblr-embed-share":true,"enable-signed-out-commenting":true,"enable-resource-performance-timing":true,"disable-uploadr-ads":true,"enable-xhr-lib-for-client-xhrs":true,"enable-developer-panel":true,"enable-2018-tos":true,"enable-sift-hermes-beacon":true,"enable-cognito-change-email-link":true,"enable-gift-pro":true,"enable-upload-blocking":true,"enable-upload-limit-messages":true,"disable-bulk-license-changes":true,"enable-photo-prints-prod-url":true,"enable-group-creation":true,"enable-two-step-zoom":true,"enable-ad-timer-lock":true,"enable-search-ads":true,"enable-cookie-consent-execution-hermes":true,"enable-stripe-checkout":true,"enable-geoblock-cookie-consent":true,"enable-group-beta-settings-toggle":true,"enable-photo-page-ad-experiment":"disabled","enable-pyir-2022":true,"enable-page-polyfills":true,"enable-prints-discovery-page":true,"enable-buy-others-prints":true,"enable-search-sidebar":true,"enable-license-history-modal":true,"enable-getty-view-more-search":true,"enable-getty-signed-in":true,"enable-advanced-search-filters-modal":true,"enable-getty-trend-tags-widget":true,"enable-getty-explore-widget":true,"enable-getty-tags-widget":true,"enable-email-notification-center-link":true,"enable-photo-page-lightbox-updates":true,"enable-photolist-scroll-history-with-url":true,"enable-gift-price-increase-2024":true,"enable-create-new-album-megamodal":true,"enable-albums-reorder":true,"enable-albums-search":true,"enable-new-albums-header":true,"enable-monthly-2ypro-offer":true,"enable-payment-update-with-elements":true,"enable-checkout-with-payment-elements":true,"enable-advertising-fallback-experiment":true},"lang":"en-US"},
+				routeTiming: 0,
+				routeConfig: {"module":"home-route","path":"\/","public":true}
+			})
+		
+			.then(function() {
+				clearTimeout(clientAppVerifier);
+				initOk = true;
+		
+				if (window.pageTiming) {
+					window.pageTiming.jsDone = new Date().getTime();
+				}
+			}, function (ex) {
+		
+				try {
+					var isUnsupportedBrowser = !!document.getElementById('banner-unsupported-browser-bc');
+		
+					if (isUnsupportedBrowser) {
+						sendRequest('flickr.hermes.clientapp.unsupportedbrowserinitfail', 'client app init fail on unsupported browser');
+						beaconError('Client app failure on unsupported browser: ' + (ex && ex.message ? ex.message : ex), window.location.href, ex);
+					} else {
+						sendRequest('flickr.hermes.clientapp.initfail', 'client app init fail');
+						beaconError('Client app failure: ' + (ex && ex.message ? ex.message : ex), window.location.href, ex);
+		
+					}
+				} catch (e) {
+					sendRequest('flickr.hermes.clientapp.initfail', 'client app init fail');
+					beaconError('Client app failure: ' + (ex && ex.message ? ex.message : ex), window.location.href, ex);
+		
+				}
+		
+			});
+		};
+	
+		var useSuccess = function (Y, status) {
+		
+			if (status && !status.success) {
+		
+				if (comboRetry === 0) {
+					comboRetry++;
+		
+					if (typeof console !== 'undefined' && console.warn) {
+						console.warn('There was an error loading client modules, retrying: ' + status.msg);
+					}
+		
+					if (sendRequest) {
+						sendRequest('flickr.hermes.clientapp.moduleretry', 'client app module loading fail, retrying');
+					}
+		
+					Y.use('client-app', 'sohp-slideshow-view', 'sohp-slideshow-photo-models',  useSuccess);
+		
+				} else {
+		
+					if (typeof console !== 'undefined' && console.error) {
+						console.error('There was an error loading client modules: ' + status.msg);
+					}
+		
+					if (sendRequest) {
+						sendRequest('flickr.hermes.clientapp.modulefail', 'client app module loading fail');
+					}
+		
+					beaconError('There was an error loading client modules: ' + JSON.stringify(typeof status === 'object' ? status : {}));
+		
+		
+					displayError();
+		
+				}
+			} else {
+				initFcn(Y);
+			}
+		};
+	
+	
+	
+			clientAppVerifier = setTimeout(function() {
+				if (!initOk) {
+				}
+			}, clientAppTimeLimit);
+	
+			app.yui.use('client-app', 'sohp-slideshow-view', 'sohp-slideshow-photo-models',  useSuccess);

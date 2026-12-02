@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html ng-app="kappGlobal">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/">
+    <title></title>
+    <link rel="stylesheet" type="text/css" href="/resources/template/css/main.min.css">
+    <meta http-equiv="content-style-type" content="text/css" />
+    <meta http-equiv="content-script-type" content="text/javascript" />
+    <meta name="fragment" content="!" />
+    
+    <!--[if IE]>
+        <link href="/resources/template/css/ie9-and-less.css" rel="stylesheet">
+    <![endif]-->
+    
+    <!--[if lte IE 9]>
+		<script type="text/javascript" src="/resources/template/js/site/history.min.js" defer="defer"></script>
+        <script type="text/javascript" src="/resources/template/js/site/ie9.js" defer="defer"></script>
+    <![endif]-->
+    
+    <script src="/resources/template/js/site/modernizr-custom.js"></script>
+</head>
+<body>
+<!-- SITE_EDIT_INIT -->
+    <ui-view></ui-view>
+    <script>
+		var IPCountry = 'US';
+
+		var pageSettings = {};
+		pageSettings = "/resources/template/html/p-homepage/index.html";
+		var pageTemplate = {};
+		pageTemplate = "/content/";
+    </script>
+
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script>window.jQuery || document.write('<script src="/resources/template/js/site/jquery.min.js"><\/script>')</script>
+    <script src="/resources/template/js/app/launch.min.js"></script>
+
+<script>
+    if(!kaspersky) var kaspersky = {};
+        kaspersky.trackPageViewOnLoad = 0;
+        kaspersky.isStaging = 0;  // should be 0 in production and 1 anywhere else
+</script>
+    
+<!-- Maxymiser script start -->
+<script type="text/javascript" src="//service.maxymiser.net/cdn/com.kaspersky/js/mmapi.js"></script>
+<!-- Maxymiser script end -->
+    
+<!-- Adobe Target script -->
+<script type="text/javascript" src="/resources/template/js/site/Adobetarget.js" defer="defer"></script>
+<!-- End Adobe Target script -->
+
+<!--Start GTM container script-->
+<script>(function (w, d, s, l, i) {
+    w[l] = w[l] || [];
+    w[l].push({
+        'gtm.start': new Date().getTime(), event: 'gtm.js'
+    });
+    var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+    j.async = true;
+    j.src = '//www.googletagmanager.com/gtm.js?id=' + i + dl;
+    f.parentNode.insertBefore(j, f);
+})(window, document, 'script', 'dataLayer', 'GTM-WZ7LJ3');
+</script>
+<!--End GTM container script-->
+    
+<script type="text/javascript" language="javascript" defer="defer" src="https://media.kaspersky.com/tracking/omniture/s_code_single_suite.js"></script>
+
+<!-- Page Settings:{"PageID":"tcm:250-295306-64", "PageTemplateID":"tcm:250-293802-128"} -->
+<!-- script type="text/javascript" language="javascript" defer="defer" src="http://hqcms-ng-dev.avp.ru/WebUI/Editors/SiteEdit/Views/Bootstrap/Bootstrap.aspx?mode=js" id="tridion.siteedit"></script -->
+
+</body>
+</html>

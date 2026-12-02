@@ -1,0 +1,1 @@
+{"@context":"https:\/\/schema.org","@type":"WebSite","@id":"#website","url":"https:\/\/brave.com\/","name":"Brave Browser","potentialAction":{"@type":"SearchAction","target":"https:\/\/brave.com\/?s={search_term_string}","query-input":"required name=search_term_string"}}

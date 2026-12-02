@@ -1,0 +1,1 @@
+uxel.urls.currencyList = 'https://www.godaddy.com/external/json/savepreferences.aspx';

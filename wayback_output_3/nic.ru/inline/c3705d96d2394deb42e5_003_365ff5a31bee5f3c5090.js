@@ -1,0 +1,1 @@
+(new Image()).src="//statad.ru/pix4nic.gif?r="+encodeURIComponent(document.referrer)+"&u="+encodeURIComponent(document.URL);

@@ -1,0 +1,146 @@
+document.addEventListener('DOMContentLoaded', function () {
+
+    var download_buttons = [
+		[
+			"div.website-referral a[href^='https://laptop-updates.brave.com']",
+			['trackEvent', 'Referral Downloads', 'Website', location.pathname]
+		],
+		[
+			"div.youtube-referral a[href^='https://laptop-updates.brave.com']",
+			['trackEvent', 'Referral Downloads', 'YouTube', location.pathname]
+		],
+		[
+			"div.twitch-referral a[href^='https://laptop-updates.brave.com']",
+			['trackEvent', 'Referral Downloads', 'Twitch', location.pathname]
+		],
+        [
+            ".download-dev [href*='Brave-Browser-Dev.dmg']",
+            ['trackEvent', 'Brave Core', 'Download Button', 'macOS (Dev)']
+        ],
+        [
+            ".download-dev [href*='BraveBrowserDevSetup.exe']",
+            ['trackEvent', 'Brave Core', 'Download Button', 'Win64 (Dev)']
+        ],
+        [
+            ".download-dev [href*='BraveBrowserDevSetup32.exe']",
+            ['trackEvent', 'Brave Core', 'Download Button', 'Win32 (Dev)']
+        ],
+        [
+            ".download-dev [href*='installing-brave.html#linux']",
+            ['trackEvent', 'Brave Core', 'Download Button', 'Linux Instructions (Dev)']
+        ],
+		[
+            ".download-beta [href*='Brave-Browser-Beta.dmg']",
+            ['trackEvent', 'Brave Core', 'Download Button', 'macOS (Beta)']
+        ],
+        [
+            ".download-beta [href*='BraveBrowserBetaSetup.exe']",
+            ['trackEvent', 'Brave Core', 'Download Button', 'Win64 (Beta)']
+        ],
+        [
+            ".download-beta [href*='BraveBrowserBetaSetup32.exe']",
+            ['trackEvent', 'Brave Core', 'Download Button', 'Win32 (Beta)']
+        ],
+        [
+            ".download-beta [href*='installing-brave.html#linux']",
+            ['trackEvent', 'Brave Core', 'Download Button', 'Linux Instructions (Beta)']
+        ],
+		[
+            ".download-nightly [href*='/latest/osx/nightly']",
+            ['trackEvent', 'Brave Core', 'Download Button', 'macOS (Beta)']
+        ],
+        [
+            ".download-nightly [href*='/latest/winx64/nightly']",
+            ['trackEvent', 'Brave Core', 'Download Button', 'Win64 (Beta)']
+        ],
+        [
+            ".download-nightly [href*='/latest/winia32/nightly']",
+            ['trackEvent', 'Brave Core', 'Download Button', 'Win32 (Beta)']
+        ],
+        [
+            ".download-nightly [href*='installing-brave.html#linux']",
+            ['trackEvent', 'Brave Core', 'Download Button', 'Linux Instructions (Beta)']
+        ],
+        [
+            '#et_mobile_nav_menu a[href$="/download/"]',
+            ['trackEvent', 'Research', 'Download Button', 'Sticky Navigation (Mobile)']
+        ],
+        [
+            '#top-menu-nav a[href$="/download/"]',
+            ['trackEvent', 'Research', 'Download Button', 'Sticky Navigation (Desktop)']
+        ],
+        [
+            'body.home .desktop-download-button a',
+            ['trackEvent', 'Research', 'Download Button', 'New Home Download (Desktop)']
+        ],
+        [
+            'body.home .mobile-download-button a',
+            ['trackEvent', 'Research', 'Download Button', 'New Home Download (Mobile)']
+        ],
+        [
+            'body.home .brave-the-web-button a',
+            ['trackEvent', 'Research', 'Download Button', 'Brave the Web Download']
+        ],
+        [
+            '#menu-footer a[href$="/download/"]',
+            ['trackEvent', 'Research', 'Download Button', 'Footer Link']
+        ],
+        [
+            '#btnDownload',
+            ['trackEvent', 'Brave Ads Trial', 'Download Button', 'Windows (Release)']
+        ],
+        [
+            '#btnDownload2',
+            ['trackEvent', 'Brave Ads Trial', 'Download Button', 'macOS (Release)']
+        ],
+		[
+			'#download-page .download-macOS.desktop',
+			['trackEvent', 'Brave Core', 'Download Button', 'macOS (Release)']
+		],
+		[
+			'#download-page .download-win32.desktop',
+			['trackEvent', 'Brave Core', 'Download Button', 'Win32 (Release)']
+		],
+		[
+			'#download-page .download-win64.desktop',
+			['trackEvent', 'Brave Core', 'Download Button', 'Win64 (Release)']
+		],
+		[
+			'#download-page .download-DUM.desktop',
+			['trackEvent', 'Brave Core', 'Download Button', 'Linux (Release)'],
+		]
+    ];
+	
+	let tracked_buttons = []
+
+    download_buttons.forEach(function (config) {
+        var button = document.querySelector(config[0])
+        if (!button) return;
+		if (tracked_buttons.includes(button)) {
+			console.log('Redundant selector. ' + config[1][3] + ' already found.')
+			return;
+		}
+		tracked_buttons.push(button)
+		console.log('Found selector: ' + config[0] + ', a.k.a. ' + config[1][3])
+		console.log(button)
+        button.addEventListener('click', function () {
+            if (!!button.disabled) return;
+            console.log('Processing selector: ' + config[0])
+            _paq.push(config[1]);
+        });
+    })
+
+  /* Add page IDs to opt pages into logo-inversion */
+  var logo_inversion = ['page-id-4178', 'page-id-5078']
+
+  var logo = document.querySelector('#logo')
+  var inverted = 'https://brave.com/fonts/brave_logo_white_reversed.svg'
+
+  logo && logo_inversion.forEach(function(classname) {
+    if (document.body.className.indexOf(classname) > -1) {
+      logo.src = inverted
+      return
+    }
+  })
+
+})

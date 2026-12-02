@@ -1,0 +1,1 @@
+Tumblr.EXISTING_TAGS = [];

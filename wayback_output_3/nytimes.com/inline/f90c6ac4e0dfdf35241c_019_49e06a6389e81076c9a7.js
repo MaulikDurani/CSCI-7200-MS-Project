@@ -1,0 +1,1 @@
+{"showDuration":true,"share":{"url":"https://www.nytimes.com/video/podcasts/100000010452514/how-malala-changed-her-mind-about-marriage.html","text":"Share this video"}}

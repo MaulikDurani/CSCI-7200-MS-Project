@@ -1,0 +1,1 @@
+{"url":"https://static01.nyt.com/images/2025/08/08/arts/satellites/satellites-verticalTwoByThree735.png"}

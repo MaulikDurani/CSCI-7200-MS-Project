@@ -1,0 +1,1 @@
+self.__BUILD_MANIFEST = (function(a){return {"/":[a],"/[...page]":[a],"/index":[a],"/link-share-gateway":[a]}}("static\u002Fchunks\u002F316695c6.60d73cc3c7efcefe9eaf.js"));self.__BUILD_MANIFEST_CB && self.__BUILD_MANIFEST_CB()

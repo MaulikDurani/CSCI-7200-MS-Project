@@ -1,0 +1,1 @@
+;try{(function(){"use strict";function e({needRedirect:e}){const n=new XMLHttpRequest;n.open("GET","/badbrowser_stat.php?act=nomodule"),n.send(),e&&window.location.replace("/badbrowser.php"),window.nomodules=!0}return e})()({"needRedirect":false});} catch (e) {e.__inline_tag = "nomodule.js"; e.name = `[nomodule.js] ${e.name}`; throw e;};

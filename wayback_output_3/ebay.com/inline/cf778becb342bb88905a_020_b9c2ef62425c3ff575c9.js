@@ -1,0 +1,1 @@
+(function(scope){var CosHeaders={"X_EBAY_C_TRACKING":"guid=ea5ddf381990a0d5e9d72152ff98421a,pageid=4587441,cobrandId=0"};scope.cosHeadersInfo={getCosHeaders:function(){return CosHeaders;},getTrackingHeaders:function(){return CosHeaders.X_EBAY_C_TRACKING;}};})(window)

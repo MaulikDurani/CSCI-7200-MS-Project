@@ -1,0 +1,1 @@
+"use strict";document.addEventListener("DOMContentLoaded",function(){var downloadInfoAccordion=new Accordion(document.querySelector("#mac-options"));downloadInfoAccordion.closeAll();});

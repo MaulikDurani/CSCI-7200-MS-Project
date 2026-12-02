@@ -1,0 +1,1 @@
+var oPageSiteSpeedInfo = {iST:(new Date()).getTime()};

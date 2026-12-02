@@ -1,0 +1,1 @@
+promotronOpts= {minlimit:4,maxlimit:11}

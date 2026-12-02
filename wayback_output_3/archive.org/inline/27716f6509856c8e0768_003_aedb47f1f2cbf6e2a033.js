@@ -1,0 +1,1 @@
+AJS.cgi_args = {"ands":[],"minday":"06/04/2009","maxday":"06/16/2018"}

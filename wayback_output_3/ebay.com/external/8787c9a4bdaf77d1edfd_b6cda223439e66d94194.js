@@ -1,0 +1,1 @@
+$_mod.def("/highlnfe$18.9.2/src/pages/index/template.marko.init",function(){window.$initComponents&&window.$initComponents()});$_mod.run("/highlnfe$18.9.2/src/pages/index/template.marko.init");

@@ -1,0 +1,5 @@
+"use strict";(function(){// NYT app detection code
+var a=!!(// sometimes this query param is present
+-1<window.location.search.indexOf("nytapp")||// usually the user agent is set
+window.navigator.userAgent.match(/nyt[-_]?(?:ios|android)/i)||// on hybrid articles in android, the user agent and qs is missing
+window.navigator.userAgent.match(/android/i)&&window.__HYBRID__),b=null!==document.querySelector(".nytapp-home-interactive"),c=-1<window.navigator.userAgent.indexOf("Android"),d=!!window.navigator.userAgent.match(/iP(hone|ad)/i);a&&c&&document.querySelector("html").classList.add("nytapp-android"),a&&d&&document.querySelector("html").classList.add("nytapp-ios"),!document.querySelector("#programming-list")&&window.NYTG&&window.NYTG.enqueue&&setTimeout(function(){function a(){var a=b.offsetHeight;window.NYTG.enqueue(JSON.stringify({id:0,type:"resize",options:{height:a}}))}var b=document.querySelector("#g-olympics-hp-navs"),c=window.innerWidth;window.addEventListener("resize",function(){window.innerWidth!=c&&(c=window.innerWidth,a())}),a()},1e3)})();

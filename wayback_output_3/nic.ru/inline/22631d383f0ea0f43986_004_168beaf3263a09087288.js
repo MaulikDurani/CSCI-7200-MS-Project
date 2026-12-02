@@ -1,0 +1,1 @@
+(window.Image ? (new Image()) : document.createElement('img')).src = location.protocol + '//vk.com/rtrg?r=JaBcUe*AfEdhqEue/XrRvEv1WEu/lyefZ*D6rlSTSEGve7F/IDrW/3R0zNVOAK7uly5sOBFegiW*qDdilnj9QS0TRlWeKXtFZW896BivMb3NQwhU8Fi6WRnYEt9RCxw2xIdaulpzLH7wwNufreHM3PwBLbK1QJIxwAjECI36MBw-';

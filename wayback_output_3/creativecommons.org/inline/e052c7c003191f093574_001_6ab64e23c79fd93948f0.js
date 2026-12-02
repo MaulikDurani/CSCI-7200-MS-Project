@@ -1,0 +1,1 @@
+{"@context":"http:\/\/schema.org","@type":"Organization","url":"https:\/\/creativecommons.org\/","sameAs":["https:\/\/www.facebook.com\/creativecommons","https:\/\/twitter.com\/creativecommons"],"name":"Creative Commons","logo":""}

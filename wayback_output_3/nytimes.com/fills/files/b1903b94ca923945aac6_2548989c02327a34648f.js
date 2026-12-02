@@ -1,0 +1,1 @@
+window.t=window.setTimeout(function postLoad(){var e=window.location.href.indexOf('?'),f=window.location.href.indexOf('//'),g=window.location.href.indexOf('/',f+2),t=window.location.href.substr(g+1,e-g-1),n='/'+t+'?ret=html&dt=0&postload=1&r='+parseInt(99999999*Math.random(),10);frames&&frames.__bwframe&&frames.__bwframe.location.replace(n)},5000)

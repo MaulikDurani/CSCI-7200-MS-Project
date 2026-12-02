@@ -1,0 +1,1 @@
+CNN.Features.enableGigyaLogin = CNN.UserConsent.inUserConsentState(["social"]);

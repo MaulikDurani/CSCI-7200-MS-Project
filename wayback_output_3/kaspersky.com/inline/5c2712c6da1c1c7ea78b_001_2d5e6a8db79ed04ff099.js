@@ -1,0 +1,1 @@
+window.jQuery || document.write('<script src="/resources/template/js/site/jquery.min.js"><\/script>')

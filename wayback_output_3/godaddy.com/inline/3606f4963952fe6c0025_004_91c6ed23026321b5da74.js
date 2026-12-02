@@ -1,0 +1,2 @@
+window._expDataLayer = window._expDataLayer || [];
+window._expDataLayer.push({ 'schema': 'add_experiment', 'version': 'v1', 'data': { 'experiment_id': 'fos-homepage|19adecc1-0290-4a14-8525-0b2b8c0e557f', 'variant_id': 'b',  'slot_name': 'abn_danica_v_help_me_split_test', 'experiment_type': 'abn' } });

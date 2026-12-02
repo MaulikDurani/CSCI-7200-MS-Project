@@ -1,0 +1,1 @@
+window.magnum.processFlags(["limitFabrikSave","moreFollowSuggestions","unfollowComments","allTheEmphases","videoVHSCover","videoVHSHomepageCover","videoVHSHomepageNewControls","videoVHSNewControls","videoVHSEmbeddedOnly","additionalOpinionRegions","hpViewability","freeTrial","hpPrototype","useCollectionApiForWell","weatherLocation","fabrikWebsocketsOnly","NYTExperiment"]);

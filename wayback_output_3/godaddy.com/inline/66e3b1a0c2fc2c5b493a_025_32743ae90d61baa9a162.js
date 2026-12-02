@@ -1,0 +1,1 @@
+(function(){window.addEventListener("load",()=>{const n=document.querySelectorAll(".faq-item"),t=t=>{n.forEach(n=>{t.id!==n.id&&n.removeAttribute("open")})};n.forEach(n=>{n.addEventListener("toggle",()=>{n.open&&t(n)})})})})()

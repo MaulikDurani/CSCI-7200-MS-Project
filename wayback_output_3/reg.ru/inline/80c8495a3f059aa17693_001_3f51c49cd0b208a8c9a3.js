@@ -1,0 +1,5 @@
+/*<![CDATA[*/
+var REGRU = {"from_order":"","mode":"register","site_url_prefix_hosting":"https://hosting.reg.ru","is_production":"1","chat_url":"https://webchat.reg.ru/","site_url_prefix_main":"","user":"","user_id":"","visitor_group":"guest"},
+    Site  = {"App":{"Auth":{"Modules":{},"Managers":{}},"Collections":{},"Views":{},"Models":{}},"Analytics":{"EventHandlers":{},"Ecommerce":{"addProduct":{},"addImpression":{}},"IsEnabled":{"google":0,"ecommerce":"1"}},"User":{"ShopcartItemsSize":"","IsRetailOrAnonym":"1","IsReseller":""},"Data":{},"Config":{"Phones":{"Support":"8-800-555-34-78","Moscow":"+7 (495) 580-11-11"},"Recaptcha":{"MaxAttemts":"","BanMinutes":"","Key":"6LcylQwTAAAAAPKTEL635kPeHfKSTEz5_bX7QxWb"},"JS":{"Auth":"/js2/authorize_tabs.~71FB80.js","ShimsRoot":"/js2/shims/","ZeroClipboard":"/js2/jquery/zclip/ZeroClipboard.~E0EE0B.swf","Placeholder":"/js2/shims/placeholder.~E89D70.js"}}},
+    lang = 'ru', ru = true, en = '',    static_prefix = '';
+/*]]>*/

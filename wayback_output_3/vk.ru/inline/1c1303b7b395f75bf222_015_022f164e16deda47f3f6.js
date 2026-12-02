@@ -1,0 +1,1 @@
+;try{if (window.curReady) { window.curReady(); window.dispatchEvent(new CustomEvent('cur-ready')); };} catch (e) {e.__inline_tag = "6f9bb66e"; e.name = `[6f9bb66e] ${e.name}`; throw e;};

@@ -1,0 +1,5 @@
+/*<![CDATA[*/
+var REGRU    = {"from_order":"","mode":"register","site_url_prefix_hosting":"https://hosting.reg.ru","webchat_from":"","is_production":"1","chat_url":"https://webchat.reg.ru/","site_url_prefix_main":"","user":"","user_id":"","visitor_group":"guest"},
+    Site     = {"TipWizards":"","App":{"Tips":{},"Auth":{"Modules":{},"Managers":{}},"isAdaptivePage":"","BugReporter":{},"Collections":{},"Views":{},"Models":{}},"Analytics":{"Callbacks":{"google":[]},"EventHandlers":{},"IsEnabled":{"google":0,"ecommerce":"1"}},"User":{"ShopcartItemsSize":"","IsRetailOrAnonym":"1","IsReseller":""},"Data":{},"Config":{"Seldon":{"PartnerId":14648,"Url":"https://basis.seldon.ru/ru/companies/fastsearch","IsEnabled":1},"Flags":{"inWizard":"","inPayment":""},"cookieDomain":"reg.ru","Recaptcha":{"MaxAttemts":"10","BanMinutes":"10","Key":"6LcylQwTAAAAAPKTEL635kPeHfKSTEz5_bX7QxWb"},"JS":{},"Phones":{"Support":"8-800-555-34-78","Moscow":"+7 (495) 580-11-11"},"desktopWidth":1024,"adaptiveClass":"is_adaptive"}},
+    lang = 'ru', ru = true, en = '',    static_prefix = '';
+/*]]>*/

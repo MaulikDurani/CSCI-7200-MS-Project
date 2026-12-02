@@ -1,0 +1,1 @@
+if (WM.UserConsent.inUserConsentState(["perf-general"], {id: "usabilla"})) {CNN.INJECTOR.loadFeature('usabilla');}

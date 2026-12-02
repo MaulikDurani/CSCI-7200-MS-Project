@@ -1,0 +1,1 @@
+{"props":{"pageProps":{"country":"us","isGdprCountry":false,"localeFromURL":null},"status":0,"isMobile":false,"__N_SSP":true},"page":"/","query":{},"buildId":"ewclwoFxKAVTB9kcF9vN8","assetPrefix":"https://static.snapchat.com/snapchat-dot-com","isFallback":false,"gssp":true,"appGip":true,"scriptLoader":[]}

@@ -1,0 +1,5 @@
+/*<![CDATA[*/
+var REGRU    = {"chat_url":"https://webchat.reg.ru/","mode":"register","webchat_from":"","from_order":"","user_id":"","visitor_group":"guest","is_production":1,"is_jwt_enabled":1,"www_url":"","user":""},
+    Site     = {"Analytics":{"IsEnabled":{"ecommerce":"1","google":0},"EventHandlers":{},"Callbacks":{"google":[]}},"isProduction":1,"App":{"Auth":{"Managers":{},"Modules":{}},"BugReporter":{},"isAdaptivePage":"1","Collections":{},"Tips":{},"Models":{},"Views":{}},"Config":{"CSRFRegenPeriod":"1800","Phones":{"Support":"8 800 555-34-78","Moscow":"+7 (495) 580-11-11"},"Seldon":{"Url":"https://basis.seldon.ru/ru/companies/fastsearch","IsEnabled":1,"PartnerId":14648},"JS":{},"Flags":{"inPayment":"","inWizard":""},"numberOfAvailableZones":750,"desktopWidth":1024,"adaptiveClass":"is_adaptive","cookieDomain":"reg.ru","Recaptcha":{"BanMinutes":"10","MaxAttemts":"10","Key":"6LcylQwTAAAAAPKTEL635kPeHfKSTEz5_bX7QxWb","bruteforceLoginCaptcha":0},"CSRFRenewPeriod":"1500"},"User":{"IsRetailOrAnonym":1,"IsReseller":0,"ShopcartItemsSize":""},"Data":{},"TipWizards":""},
+    lang = 'ru', ru = true, en = '',    static_prefix = '';
+/*]]>*/

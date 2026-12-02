@@ -1,0 +1,1 @@
+if (!CNN.Features || CNN.Features.enableBounceX !== false) {(function (d) {WM.UserConsent.addScript({async: true,src: d.location.protocol + '//tag.bounceexchange.com/340/i.js'}, ["iab","behavior-vendor","person-vendor","storage-vendor"]);})(document);}

@@ -1,0 +1,1 @@
+if (document.location.search.indexOf('nytapp=true') > -1) document.documentElement.classList.add('NYTApp');

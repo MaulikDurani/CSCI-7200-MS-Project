@@ -1,0 +1,1 @@
+domReady.add(function(){var fd = new nFader('fader1');});

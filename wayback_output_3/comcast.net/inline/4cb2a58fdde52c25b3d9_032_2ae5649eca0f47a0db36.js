@@ -1,0 +1,1 @@
+[{&quot;componentInfo&quot;:{&quot;componentID&quot;:&quot;87FA012F-61AD-46A3-B5C0-A8AFAFB76DE8&quot;,&quot;instanceID&quot;:&quot;7fe8daab-2416-439c-a8dc-3cb50d5dcd41&quot;,&quot;componentName&quot;:&quot;XjsFullImage&quot;}}]

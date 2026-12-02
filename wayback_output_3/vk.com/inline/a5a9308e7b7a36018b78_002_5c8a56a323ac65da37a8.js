@@ -1,0 +1,1 @@
+window.domStarted && window.domStarted();

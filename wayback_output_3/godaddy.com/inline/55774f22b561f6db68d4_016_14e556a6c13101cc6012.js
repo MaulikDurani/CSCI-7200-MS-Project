@@ -1,0 +1,1 @@
+window.addEventListener("load",()=>{var n=document.querySelectorAll(".header-tray button.close"),t=function(){document.activeElement.blur()};n.forEach(function(n){n.addEventListener("click",t)})})

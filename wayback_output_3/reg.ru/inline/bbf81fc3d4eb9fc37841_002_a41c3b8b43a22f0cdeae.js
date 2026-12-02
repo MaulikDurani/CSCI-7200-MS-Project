@@ -1,0 +1,7 @@
+/*<![CDATA[*/
+var REGRU    = {"www_url":"","user_email":"","webchat_from":"","user":"","is_production":1,"is_ts":0,"user_id":"","is_dev":0,"is_jwt_enabled":1,"from_order":"","mode":"register","visitor_group":"guest"},
+    Site     = {"Config":{"Seldon":{"Url":"https://basis.seldon.ru/ru/companies/fastsearch","PartnerId":14648,"IsEnabled":1},"CSRFRenewPeriod":"1500","numberOfAvailableZones":750,"referralTransitionTimeout":"15","Phones":{"Moscow":"+7 495 580-11-11","Support":"8 800 555-34-78"},"cookieDomain":"reg.ru","JS":{},"desktopWidth":1024,"Recaptcha":{"MaxAttemts":"10","BanMinutes":"10","Key":"6LeRQqQdAAAAABKgI5J4PaKTrkWYM4MnSENjY0gc","bruteforceLoginCaptcha":""},"isNeedAxiosPendingCsrf":1,"Flags":{"inPayment":"","inWizard":""},"adaptiveClass":"is_adaptive","CSRFRegenPeriod":"1800"},"User":{"ShopcartItemsSize":"","IsAuthorized":0,"IsLLC":0,"IsRetailOrAnonym":1,"IsReseller":0},"isProduction":1,"Data":{},"TipWizards":"","App":{"Tips":{},"Views":{},"Collections":{},"Auth":{"Managers":{},"Modules":{}},"Models":{},"isAdaptivePage":"1","BugReporter":{}},"Analytics":{"ymCounterId":1379221,"Callbacks":{"google":[]},"EventHandlers":{},"IsEnabled":{"google":0}}},
+    lang = 'ru', ru = true, en = '',    static_prefix = '',
+    EFFECT_URL = '//api.chat-effect.ru/widget/2.js',
+    ANALYTIC_URL = 'https://event-logger-bff.svc.reg.ru/';
+/*]]>*/

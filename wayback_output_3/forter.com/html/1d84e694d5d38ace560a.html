@@ -1,0 +1,1474 @@
+
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta charset="UTF-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>class RocketLazyLoadScripts{constructor(){this.triggerEvents=["keydown","mousedown","mousemove","touchmove","touchstart","touchend","wheel"],this.userEventHandler=this._triggerListener.bind(this),this.touchStartHandler=this._onTouchStart.bind(this),this.touchMoveHandler=this._onTouchMove.bind(this),this.touchEndHandler=this._onTouchEnd.bind(this),this.clickHandler=this._onClick.bind(this),this.interceptedClicks=[],window.addEventListener("pageshow",t=>{this.persisted=t.persisted}),window.addEventListener("DOMContentLoaded",()=>{this._preconnect3rdParties()}),this.delayedScripts={normal:[],async:[],defer:[]},this.trash=[],this.allJQueries=[]}_addUserInteractionListener(t){if(document.hidden){t._triggerListener();return}this.triggerEvents.forEach(e=>window.addEventListener(e,t.userEventHandler,{passive:!0})),window.addEventListener("touchstart",t.touchStartHandler,{passive:!0}),window.addEventListener("mousedown",t.touchStartHandler),document.addEventListener("visibilitychange",t.userEventHandler)}_removeUserInteractionListener(){this.triggerEvents.forEach(t=>window.removeEventListener(t,this.userEventHandler,{passive:!0})),document.removeEventListener("visibilitychange",this.userEventHandler)}_onTouchStart(t){"HTML"!==t.target.tagName&&(window.addEventListener("touchend",this.touchEndHandler),window.addEventListener("mouseup",this.touchEndHandler),window.addEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.addEventListener("mousemove",this.touchMoveHandler),t.target.addEventListener("click",this.clickHandler),this._renameDOMAttribute(t.target,"onclick","rocket-onclick"),this._pendingClickStarted())}_onTouchMove(t){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler),t.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(t.target,"rocket-onclick","onclick"),this._pendingClickFinished()}_onTouchEnd(t){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler)}_onClick(t){t.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(t.target,"rocket-onclick","onclick"),this.interceptedClicks.push(t),t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),this._pendingClickFinished()}_replayClicks(){window.removeEventListener("touchstart",this.touchStartHandler,{passive:!0}),window.removeEventListener("mousedown",this.touchStartHandler),this.interceptedClicks.forEach(t=>{t.target.dispatchEvent(new MouseEvent("click",{view:t.view,bubbles:!0,cancelable:!0}))})}_waitForPendingClicks(){return new Promise(t=>{this._isClickPending?this._pendingClickFinished=t:t()})}_pendingClickStarted(){this._isClickPending=!0}_pendingClickFinished(){this._isClickPending=!1}_renameDOMAttribute(t,e,r){t.hasAttribute&&t.hasAttribute(e)&&(event.target.setAttribute(r,event.target.getAttribute(e)),event.target.removeAttribute(e))}_triggerListener(){this._removeUserInteractionListener(this),"loading"===document.readyState?document.addEventListener("DOMContentLoaded",this._loadEverythingNow.bind(this)):this._loadEverythingNow()}_preconnect3rdParties(){let t=[];document.querySelectorAll("script[type=rocketlazyloadscript]").forEach(e=>{if(e.hasAttribute("src")){let r=new URL(e.src).origin;r!==location.origin&&t.push({src:r,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}}),t=[...new Map(t.map(t=>[JSON.stringify(t),t])).values()],this._batchInjectResourceHints(t,"preconnect")}async _loadEverythingNow(){this.lastBreath=Date.now(),this._delayEventListeners(this),this._delayJQueryReady(this),this._handleDocumentWrite(),this._registerAllDelayedScripts(),this._preloadAllScripts(),await this._loadScriptsFromList(this.delayedScripts.normal),await this._loadScriptsFromList(this.delayedScripts.defer),await this._loadScriptsFromList(this.delayedScripts.async);try{await this._triggerDOMContentLoaded(),await this._triggerWindowLoad()}catch(t){console.error(t)}window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this._waitForPendingClicks().then(()=>{this._replayClicks()}),this._emptyTrash()}_registerAllDelayedScripts(){document.querySelectorAll("script[type=rocketlazyloadscript]").forEach(t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)})}async _transformScript(t){return new Promise((await this._littleBreath(),navigator.userAgent.indexOf("Firefox/")>0||""===navigator.vendor)?e=>{let r=document.createElement("script");[...t.attributes].forEach(t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),r.setAttribute(e,t.nodeValue))}),t.text&&(r.text=t.text),r.hasAttribute("src")?(r.addEventListener("load",e),r.addEventListener("error",e)):(r.text=t.text,e());try{t.parentNode.replaceChild(r,t)}catch(i){e()}}:async e=>{function r(){t.setAttribute("data-rocket-status","failed"),e()}try{let i=t.getAttribute("data-rocket-type"),n=t.getAttribute("data-rocket-src");t.text,i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",function r(){t.setAttribute("data-rocket-status","executed"),e()}),t.addEventListener("error",r),n?(t.removeAttribute("data-rocket-src"),t.src=n):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}catch(s){r()}})}async _loadScriptsFromList(t){let e=t.shift();return e&&e.isConnected?(await this._transformScript(e),this._loadScriptsFromList(t)):Promise.resolve()}_preloadAllScripts(){this._batchInjectResourceHints([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}_batchInjectResourceHints(t,e){var r=document.createDocumentFragment();t.forEach(t=>{let i=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(i){let n=document.createElement("link");n.href=i,n.rel=e,"preconnect"!==e&&(n.as="script"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(n.crossOrigin=!0),t.crossOrigin&&(n.crossOrigin=t.crossOrigin),t.integrity&&(n.integrity=t.integrity),r.appendChild(n),this.trash.push(n)}}),document.head.appendChild(r)}_delayEventListeners(t){let e={};function r(t,r){!function t(r){!e[r]&&(e[r]={originalFunctions:{add:r.addEventListener,remove:r.removeEventListener},eventsToRewrite:[]},r.addEventListener=function(){arguments[0]=i(arguments[0]),e[r].originalFunctions.add.apply(r,arguments)},r.removeEventListener=function(){arguments[0]=i(arguments[0]),e[r].originalFunctions.remove.apply(r,arguments)});function i(t){return e[r].eventsToRewrite.indexOf(t)>=0?"rocket-"+t:t}}(t),e[t].eventsToRewrite.push(r)}function i(t,e){let r=t[e];Object.defineProperty(t,e,{get:()=>r||function(){},set(i){t["rocket"+e]=r=i}})}r(document,"DOMContentLoaded"),r(window,"DOMContentLoaded"),r(window,"load"),r(window,"pageshow"),r(document,"readystatechange"),i(document,"onreadystatechange"),i(window,"onload"),i(window,"onpageshow")}_delayJQueryReady(t){let e;function r(r){if(r&&r.fn&&!t.allJQueries.includes(r)){r.fn.ready=r.fn.init.prototype.ready=function(e){return t.domReadyFired?e.bind(document)(r):document.addEventListener("rocket-DOMContentLoaded",()=>e.bind(document)(r)),r([])};let i=r.fn.on;r.fn.on=r.fn.init.prototype.on=function(){if(this[0]===window){function t(t){return t.split(" ").map(t=>"load"===t||0===t.indexOf("load.")?"rocket-jquery-load":t).join(" ")}"string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=t(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach(e=>{delete Object.assign(arguments[0],{[t(e)]:arguments[0][e]})[e]})}return i.apply(this,arguments),this},t.allJQueries.push(r)}e=r}r(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){r(t)}})}async _triggerDOMContentLoaded(){this.domReadyFired=!0,await this._littleBreath(),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._littleBreath(),window.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._littleBreath(),document.dispatchEvent(new Event("rocket-readystatechange")),await this._littleBreath(),document.rocketonreadystatechange&&document.rocketonreadystatechange()}async _triggerWindowLoad(){await this._littleBreath(),window.dispatchEvent(new Event("rocket-load")),await this._littleBreath(),window.rocketonload&&window.rocketonload(),await this._littleBreath(),this.allJQueries.forEach(t=>t(window).trigger("rocket-jquery-load")),await this._littleBreath();let t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this._littleBreath(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}_handleDocumentWrite(){let t=new Map;document.write=document.writeln=function(e){let r=document.currentScript;r||console.error("WPRocket unable to document.write this: "+e);let i=document.createRange(),n=r.parentElement,s=t.get(r);void 0===s&&(s=r.nextSibling,t.set(r,s));let a=document.createDocumentFragment();i.setStart(a,0),a.appendChild(i.createContextualFragment(e)),n.insertBefore(a,s)}}async _littleBreath(){Date.now()-this.lastBreath>45&&(await this._requestAnimFrame(),this.lastBreath=Date.now())}async _requestAnimFrame(){return document.hidden?new Promise(t=>setTimeout(t)):new Promise(t=>requestAnimationFrame(t))}_emptyTrash(){this.trash.forEach(t=>t.remove())}static run(){let t=new RocketLazyLoadScripts;t._addUserInteractionListener(t)}}RocketLazyLoadScripts.run();</script>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="application-name" content="Forter">
+	<meta name="apple-mobile-web-app-title" content="Forter">
+	<meta name="theme-color" content="#ffe44f">
+	<meta name="msapplication-navbutton-color" content="#015de7">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="msapplication-starturl" content="/">
+
+	<link rel="preconnect" href="//facebook.com">
+	<link rel="preconnect" href="//www.google-analytics.com">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="preload" as="font" crossorigin href="https://www.forter.com/wp-content/themes/blank/fonts/b38b8bd9-d96f-4bf9-add1-adbd2b08b802.woff2?t=1681399608" type="font/woff2">
+	<link rel="preload" as="font" crossorigin href="https://www.forter.com/wp-content/themes/blank/fonts/c7dcb253-8dca-459b-aaa9-afef9131ef22.woff2?t=1681399608" type="font/woff2">
+
+	
+
+	<link rel="icon" type="image/png" sizes="16x16" href="https://www.forter.com/wp-content/themes/blank/img/favicon/favicon-16x16.png.webp?t=1681399608">
+<!--	--><!--		<link rel="alternate" href="https://www.forter.com/request-demo/" hreflang="en" />-->
+<!--		<link rel="alternate" href="https://www.forter.com/cn/request-demo/" hreflang="zh" />-->
+<!--	-->
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<link rel="alternate" href="https://www.forter.com/" hreflang="en" />
+<link rel="alternate" href="https://www.forter.com/de/" hreflang="de" />
+<link rel="alternate" href="https://www.forter.com/cn/" hreflang="zh" />
+<link rel="alternate" href="https://www.forter.com/ja/" hreflang="ja" />
+
+	<!-- This site is optimized with the Yoast SEO Premium plugin v20.4 (Yoast SEO v20.5) - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Fraud prevention and protection for digital commerce &ndash; Forter</title><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&#038;display=swap" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&#038;display=swap" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&#038;display=swap" /></noscript><link rel="stylesheet" href="https://www.forter.com/wp-content/cache/min/1/4125102eedf3567813234302acb879b3.css" media="all" data-minify="1" />
+	<meta name="description" content="Forter offers unmatched fraud prevention and protection for digital commerce with real-time decisions for every customer interaction." />
+	<link rel="canonical" href="https://www.forter.com/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:locale:alternate" content="de_DE" />
+	<meta property="og:locale:alternate" content="zh_CN" />
+	<meta property="og:locale:alternate" content="ja_JP" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Fraud prevention and protection for digital commerce" />
+	<meta property="og:description" content="Forter offers unmatched fraud prevention and protection for digital commerce with real-time decisions for every customer interaction." />
+	<meta property="og:url" content="https://www.forter.com/" />
+	<meta property="og:site_name" content="Forter" />
+	<meta property="article:publisher" content="https://www.facebook.com/ForterGlobal" />
+	<meta property="article:modified_time" content="2023-04-11T13:40:02+00:00" />
+	<meta property="og:image" content="https://www.forter.com/wp-content/uploads/2022/06/forter-web-share.jpg" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="700" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:site" content="@ForterGlobal" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.forter.com/","url":"https://www.forter.com/","name":"Fraud prevention and protection for digital commerce &ndash; Forter","isPartOf":{"@id":"https://www.forter.com/#website"},"datePublished":"2022-03-18T00:07:26+00:00","dateModified":"2023-04-11T13:40:02+00:00","description":"Forter offers unmatched fraud prevention and protection for digital commerce with real-time decisions for every customer interaction.","breadcrumb":{"@id":"https://www.forter.com/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://www.forter.com/"]}]},{"@type":"BreadcrumbList","@id":"https://www.forter.com/#breadcrumb","itemListElement":[]},{"@type":"WebSite","@id":"https://www.forter.com/#website","url":"https://www.forter.com/","name":"Forter","description":"The trust platform for digital commerce","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.forter.com/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"en-US"}]}</script>
+	<!-- / Yoast SEO Premium plugin. -->
+
+
+<link rel='dns-prefetch' href='//js.hs-scripts.com' />
+<link rel='dns-prefetch' href='//js.hsforms.net' />
+<link rel='dns-prefetch' href='//www.google-analytics.com' />
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+
+<style id='global-styles-inline-css' type='text/css'>
+body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--duotone--dark-grayscale: url('#wp-duotone-dark-grayscale');--wp--preset--duotone--grayscale: url('#wp-duotone-grayscale');--wp--preset--duotone--purple-yellow: url('#wp-duotone-purple-yellow');--wp--preset--duotone--blue-red: url('#wp-duotone-blue-red');--wp--preset--duotone--midnight: url('#wp-duotone-midnight');--wp--preset--duotone--magenta-yellow: url('#wp-duotone-magenta-yellow');--wp--preset--duotone--purple-green: url('#wp-duotone-purple-green');--wp--preset--duotone--blue-orange: url('#wp-duotone-blue-orange');--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;}:where(.is-layout-flex){gap: 0.5em;}body .is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}body .is-layout-flex{flex-wrap: wrap;align-items: center;}body .is-layout-flex > *{margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+.wp-block-navigation a:where(:not(.wp-element-button)){color: inherit;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}
+.wp-block-pullquote{font-size: 1.5em;line-height: 1.6;}
+</style>
+
+
+
+
+
+
+
+
+
+
+<link rel='stylesheet' id='css-576-css' href='https://www.forter.com/wp-content/themes/blank/css/css-576.css?t=1681399608&#038;ver=6.1.1' type='text/css' media='all and (min-width: 576px)' />
+<link rel='shortlink' href='https://www.forter.com/' />
+<style id='cresta-social-share-counter-inline-css'></style>			<!-- DO NOT COPY THIS SNIPPET! Start of Page Analytics Tracking for HubSpot WordPress plugin v10.1.13-->
+			<script type="rocketlazyloadscript" data-rocket-type="text/javascript" class="hsq-set-content-id" data-content-id="standard-page">
+				var _hsq = _hsq || [];
+				_hsq.push(["setContentType", "standard-page"]);
+			</script>
+			<!-- DO NOT COPY THIS SNIPPET! End of Page Analytics Tracking for HubSpot WordPress plugin -->
+				<meta name="facebook-domain-verification" content="sah5lm6j7qs9oi6yshf1wptpym134h"/>
+
+	<script type="rocketlazyloadscript" data-rocket-type="text/javascript">
+		(function (j, u, k, e, b, o, x) {
+			j["pfObject"] = b;
+			j[b] = j[b] || function () {
+				(j[b].q = j[b].q || []).push(arguments)
+			}, j[b].l = 1 * new Date();
+			o = u.createElement(k),
+				x = u.getElementsByTagName(k)[0];
+			o.async = 1;
+			o.src = e;
+			x.parentNode.insertBefore(o, x)
+		})(window, document, 'script', 'https://cdn-app.pathfactory.com/production/jukebox/current/jukebox.js', "pf");
+		pf('create', 'LB-A83D3BDE-10911');
+	</script>
+	<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript></head>
+
+<body class="home page-template page-template-front-new page-template-front-new-php page page-id-9058 wp-embed-responsive">
+	<div id="page" class="site">
+		<header class="sticky top-0 z-[9999]">
+						
+<div class="nav nav-dark lg-max:bg-white duration-300" :class="{ 'nav-scrolled': scrolled }" x-data="nav" @scroll.window.throttle.100ms="checkScroll" @scroll.window.debounce="checkScroll" @resize.window.throttle.100ms="checkScroll">
+	<div class="px-6 flex items-center justify-between h-16 xl:h-20">
+		<a href="https://www.forter.com/" class="nav-logo duration-[0ms] xl:w-[20rem]">
+			<svg viewBox="0 0 500 94.66027" width="120" fill="currentColor">
+				<path d="m337.099 4.185h-78.227l-2.486 21.222h26.756l-7.753 66.16h24.717l7.75-66.16h26.753z" />
+				<path d="m361.974 57.114h42.808l2.239-19.101h-42.808l1.551-13.231h47.265l2.414-20.597h-71.727l-10.24 87.382h72.364l2.414-20.598h-47.903z" />
+				<path d="m473.84756 35.51713-.03.24966c-.74288 6.36541-6.05392 10.36032-14.46278 10.36032h-16.30753l2.46013-20.97025h16.18c8.28067 0 12.96756 3.4956 12.16016 10.36027m19.507-21.84652c-5.28613-5.991-14.30621-9.48573-27.93658-9.48573h-42.1711l-10.2398 87.38176h24.71634l3.1014-26.46371h10.8302l14.86312 26.46371h28.53562l-17.70455-30.45773c11.6248-4.6198 19.92271-13.48321 21.49106-26.84076l.02932-.2496c1.007-8.61208-.8798-15.35455-5.515-20.34794" />
+				<path d="m118.22092 77.049a51.04856 51.04856 0 0 0 6.72693-9.38247 36.61179 36.61179 0 0 0 3.86577-10.1477 22.921 22.921 0 0 0 -.13943-11.22021 14.94418 14.94418 0 0 0 -7.21936-8.83762c-4.38994-2.51345-10.0461-2.8311-15.13505-2.08049a46.986 46.986 0 0 0 -17.95149 6.96544 58.42682 58.42682 0 0 0 -4.87975 3.47668 3.56453 3.56453 0 0 0 -.9959 1.61307q-.399 2.16143-.61459 4.29957c0 .01981 0 .03531.00084.062.0155.51644.13513 2.26815 1.03378 1.41857a1.03885 1.03885 0 0 1 .1386-.10933 45.94018 45.94018 0 0 1 7.31319-5.78356 36.56531 36.56531 0 0 1 13.95143-5.41343c3.957-.58448 8.35128-.33571 11.76255 1.61827a11.616 11.616 0 0 1 5.61312 6.86641 17.82881 17.82881 0 0 1 .10933 8.72141 28.37141 28.37141 0 0 1 -3.005 7.88643 39.72912 39.72912 0 0 1 -5.2275 7.29335 44.86588 44.86588 0 0 1 -6.05817 5.6028 43.71881 43.71881 0 0 1 -6.33872 4.05683 36.97887 36.97887 0 0 1 -4.74463 2.07017l-.00084.00257s-1.71383.73684-.87716 1.63981a30.85989 30.85989 0 0 0 3.43281 2.26124 3.65442 3.65442 0 0 0 3.29074-.4519 56.65843 56.65843 0 0 0 8.15585-5.218 57.68776 57.68776 0 0 0 7.79264-7.20987" />
+				<path d="m148.19266 5.04376c-10.548-5.87134-23.4433-5.12678-35.13261.79453l-.03274.01634c-.08779.04476-.173.09641-.26079.14117-1.10356.64648.27629.631.27629.631l.00174.00168c9.68631-1.90833 19.08856-2.75361 29.69418 1.91352 12.87724 6.06506 18.4198 19.51811 20.7344 30.36992h.0009s1.21451 2.7244 2.06672.09988c.29353-14.50927-5.72334-27.49753-17.34809-33.968" />
+				<path d="m139.40075 13.55445c-9.49524-5.03469-24.57607-3.394-35.95814-.61716a6.60721 6.60721 0 0 0 -2.39982 1.27913q-1.60879 1.47447-3.13579 3.09279c-.1696.20742-1.206 1.527.18677 1.156.02842-.00688.04991-.00772.07749-.01376 12.316-3.382 27.39939-4.63614 36.00889-.01981 12.6207 6.76743 16.26 18.80628 15.59985 31.73685-.65246 12.77222-6.04608 25.68043-13.45395 36.64068l.00946.00087s-.54056 1.31528.47.76093a52.455 52.455 0 0 0 5.762-4.00949 40.55116 40.55116 0 0 0 2.55306-3.1866c6.665-10.39476 11.20387-22.449 11.51547-34.36049.35552-13.55209-4.13256-25.51171-17.23529-32.45992" />
+				<path d="m142.63959 53.29934a32.75838 32.75838 0 0 0 -.82553-15.39668 21.79789 21.79789 0 0 0 -9.89206-12.06291c-5.92126-3.56621-13.6166-4.36846-20.64746-3.71342a67.00523 67.00523 0 0 0 -21.48669 6.03316c-.03872.06547-.07918.1283-.11795.19371q-.78113 1.33246-1.48739 2.69855c-.04135.07917-.07834.15834-.11879.23757-.20574.40281-.38993.81339-.58706 1.21882-.19024.52165-.3271 1.35747 1.11212.69381.02842-.01292.04907-.01549.07576-.02669a59.86387 59.86387 0 0 1 19.0946-5.7018c6.20192-.66965 13.02272-.04734 18.245 3.1315a18.89017 18.89017 0 0 1 8.594 10.80968 30.17339 30.17339 0 0 1 .513 13.93509 50.23472 50.23472 0 0 1 -4.37186 13.33432 73.66155 73.66155 0 0 1 -8.31855 13.27832 87.80413 87.80413 0 0 1 -9.38507 10.20883l.02065.00514s-.06026.04563-.14979.11708c-.25475.23671-.5001.48288-.75833.717-.3116.37186-.4545.74373.08953.83669a35.95309 35.95309 0 0 0 4.35379.08608l.01724-.04649a4.63183 4.63183 0 0 0 2.65551-1.08028 94.20125 94.20125 0 0 0 9.52019-10.30264 78.07644 78.07644 0 0 0 9.15355-14.54622 53.206 53.206 0 0 0 4.7016-14.65822" />
+				<path d="m91.93628 74.14048a6.1394 6.1394 0 0 1 -2.37575-1.29721 5.56211 5.56211 0 0 1 -1.651-2.72862 9.22155 9.22155 0 0 1 .06116-4.1748 12.4783 12.4783 0 0 1 1.01655-2.72518 16.7 16.7 0 0 1 1.72412-2.76485 20.70353 20.70353 0 0 1 5.32564-4.81865 16.97417 16.97417 0 0 1 6.492-2.52033 8.66654 8.66654 0 0 1 5.47368.75234 5.41438 5.41438 0 0 1 2.6116 3.19775 8.27983 8.27983 0 0 1 .05338 4.05859 13.25673 13.25673 0 0 1 -1.39966 3.66776 18.30544 18.30544 0 0 1 -2.43339 3.39751 20.99556 20.99556 0 0 1 -2.81817 2.60555 20.45278 20.45278 0 0 1 -2.9482 1.88768 16.83781 16.83781 0 0 1 -3.042 1.23608 13.055 13.055 0 0 1 -3.0609.54486 9.193 9.193 0 0 1 -3.02906-.31848m10.01084 2.95073a30.35478 30.35478 0 0 0 4.40029-2.8156 31.34731 31.34731 0 0 0 4.20832-3.89412 27.287 27.287 0 0 0 3.62988-5.06311 19.75154 19.75154 0 0 0 2.0848-5.47542 12.36533 12.36533 0 0 0 -.0766-6.05638 8.065 8.065 0 0 0 -3.895-4.76958 12.93866 12.93866 0 0 0 -8.17044-1.12163 25.40925 25.40925 0 0 0 -9.68721 3.75818 30.988 30.988 0 0 0 -7.94585 7.19009 25.06607 25.06607 0 0 0 -2.57371 4.12311 19.35127 19.35127 0 0 0 -1.36089 3.5042c-.05248.18683-.10759.36756-.15577.56384a13.80312 13.80312 0 0 0 -.09042 6.23028 8.32372 8.32372 0 0 0 2.46444 4.07406 8.92081 8.92081 0 0 0 2.7536 1.65528c.26.09985.52075.19709.79106.27716a13.80808 13.80808 0 0 0 4.52165.47946 19.48975 19.48975 0 0 0 4.563-.81517 25.2851 25.2851 0 0 0 4.53888-1.84465" />
+				<path d="m100.03233 67.71347a9.0382 9.0382 0 0 0 1.31612-.841 9.474 9.474 0 0 0 1.2576-1.16718 8.06362 8.06362 0 0 0 1.08543-1.51066 5.9857 5.9857 0 0 0 .62661-1.63892 3.71512 3.71512 0 0 0 -.02579-1.81628 2.40138 2.40138 0 0 0 -1.16466-1.42371 3.4578 3.4578 0 0 0 -1.78349-.38994 5.32108 5.32108 0 0 0 -.61291.05422 7.58008 7.58008 0 0 0 -2.89992 1.12336 9.34936 9.34936 0 0 0 -2.37832 2.15281 7.34917 7.34917 0 0 0 -.76957 1.23264 5.72884 5.72884 0 0 0 -.45618 1.21714 4.14824 4.14824 0 0 0 -.02412 1.86183 2.49346 2.49346 0 0 0 .736 1.22061 2.72773 2.72773 0 0 0 1.06047.58017 4.1 4.1 0 0 0 1.31355.142 5.819 5.819 0 0 0 1.3592-.24362 7.4824 7.4824 0 0 0 1.36-.55348" />
+				<path d="m33.469 25.407h46.628l2.487-21.223h-71.346l-10.238 87.383h24.716l3.657-31.207h42.17l2.354-20.099h-42.171z" />
+				<path d="m227.66969 35.51713-.0301.24966c-.74546 6.36541-6.05471 10.36032-14.46278 10.36032h-16.30743l2.4575-20.97025h16.18c8.28156 0 12.96587 3.4956 12.16278 10.36027m19.50266-21.84652c-5.28607-5.991-14.30443-9.48573-27.9348-9.48573h-42.17116l-10.23722 87.38176h24.71634l3.09877-26.46371h10.83117l14.86306 26.46371h28.5373l-17.707-30.45773c11.6248-4.6198 19.92528-13.48321 21.49106-26.84076l.02753-.2496c1.00882-8.61208-.87544-15.35455-5.515-20.34794" />
+			</svg>
+
+			<span class="sr-only">Forter</span>
+		</a>
+
+		<div class="lg-max:hidden lg-max:absolute lg-max:top-full lg-max:left-0 lg-max:w-full lg-max:bg-white lg-max:shadow-md" :class="{ 'lg-max:!block': open }">
+			<ul class="xl:flex list-none m-0">
+				<li class="nav-trigger xl:-mb-8 xl:pb-8 relative lg-max:p-2 xl:px-3 lg-max:border-solid lg-max:border-0 lg-max:border-b lg-max:border-forter-gray-2">
+	
+<a href="#" class="nav-link relative" @click.prevent='toggleDropdown("solutions")'>
+	Solutions
+			<div class="xl:hidden absolute top-4 right-4 border-solid border-transparent border-t-current border-4"></div>
+	</a>
+
+	
+			<div class="nav-mega text-xs duration-150 origin-top-left xl:absolute xl:top-full xl:-left-40 xl:bg-white xl:shadow-md" :class="{ 'lg-max:hidden': dropdown !== 'solutions' }">
+	<div class="lg-max:hidden absolute -top-4 left-[13.25rem] border-solid border-transparent border-b-white border-8"></div>
+
+	<div class="xl:flex xl:divide-x xl:divide-forter-gray-2 xl:divide-solid">
+					<div class="xl:p-4 border-y-0 xl:w-[20rem]">
+														<div>
+						<div class="px-2 xl:px-4 pt-2 xl:pt-4 uppercase text-[.8rem] tracking-[.08em] font-semibold text-[#596C95]">Platform</div>
+
+						<ul class="m-0 list-none xl:grid-cols-1">
+															<li>
+									<a href="/platform/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/platform/'">
+										<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+											<svg height="36" viewBox="0 0 36 36" width="36" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" class="nav-icon-circle" r="18" />
+	<path
+		d="m18 11.25.21-.52-.21-.08-.21.08zm8.44 3.38.24.51-.03-1.03zm-8.44 3.94-.24.51.24.11.24-.11zm-8.44-3.94-.21-.52-.03 1.03zm16.64-.51-8.44 3.94.48 1.02 8.44-3.94zm-7.96 3.94-8.44-3.94-.48 1.02 8.44 3.94zm-8.47-2.91 8.44-3.38-.42-1.04-8.44 3.38zm8.02-3.38 8.44 3.38.42-1.04-8.44-3.38z"
+		fill="#85b6ff" />
+	<g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.12">
+		<path d="m26.44 18-8.44 3.94-8.44-3.94" />
+		<path d="m26.44 21.38-8.44 3.94-8.44-3.94" />
+	</g>
+</svg>										</div>
+
+										<div>
+											<div class="text-sm font-semibold lg-max:leading-6 xl:leading-tight">The Trust Platform for Digital Commerce</div>
+											<div class="lg-max:hidden mt-1">Fight fraud and delight customers at every interaction - from signup to checkout to returns</div>
+										</div>
+									</a>
+								</li>
+													</ul>
+					</div>
+														<div>
+						<div class="px-2 xl:px-4 pt-2 xl:pt-4 uppercase text-[.8rem] tracking-[.08em] font-semibold text-[#596C95]">Featured Use Case</div>
+
+						<ul class="m-0 list-none ">
+															<li>
+									<a href="/maximize-conversions-minimize-chargebacks/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/maximize-conversions-minimize-chargebacks/'">
+										<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+											<svg height="36" viewBox="0 0 36 36" width="36" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" class="nav-icon-circle" r="18" />
+	<g fill="none" stroke-width="1.12">
+		<circle cx="18" cy="16.88" r="7.31" stroke="#fff" />
+		<path
+			d="m19.41 15.82c0-.71-.26-1.62-1.43-1.69-.8-.07-1.68.49-1.67 1.36 0 .39.2.85.76 1.11.83.33 2.45.26 2.6 1.43.04.24-.02.54-.1.76-.39.99-1.82 1.22-2.63.54-.39-.32-.58-.84-.58-1.3"
+			stroke="#85b6ff" />
+		<path d="m18.04 12.38v1.43" stroke="#85b6ff" />
+		<path d="m18.04 20.17v1.3" stroke="#85b6ff" />
+		<path d="m15.19 27h5.62" stroke="#85b6ff" />
+	</g>
+</svg>										</div>
+
+										<div>
+											<div class="text-sm font-semibold lg-max:leading-6 xl:leading-tight">Maximize Conversions &amp; Minimize Chargebacks</div>
+											<div class="lg-max:hidden mt-1">Grow revenue, reduce losses, and deliver a seamless customer experience</div>
+										</div>
+									</a>
+								</li>
+													</ul>
+					</div>
+							</div>
+					<div class="xl:p-4 border-y-0 xl:w-[40rem]">
+														<div>
+						<div class="px-2 xl:px-4 pt-2 xl:pt-4 uppercase text-[.8rem] tracking-[.08em] font-semibold text-[#596C95]">Products</div>
+
+						<ul class="m-0 list-none xl:grid xl:grid-cols-2">
+															<li>
+									<a href="/platform/fraud-management/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/platform/fraud-management/'">
+										<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+											<svg height="36" viewBox="0 0 36 36" width="36" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" class="nav-icon-circle" r="18" />
+	<g fill="none">
+		<path
+			d="m11.83 12.29 6.08-1.86 6.09 1.86v6.89c-.06.88-.41 1.72-1 2.38-.61.76-1.32 1.43-2.12 2-.94.69-1.95 1.3-3 1.81-1.05-.51-2.06-1.12-3-1.81-.8-.57-1.51-1.24-2.12-2-.57-.67-.9-1.51-.94-2.38v-6.89z"
+			stroke="#fff" />
+		<path d="m21.13 15.72-3.7 3.41" stroke="#70a9ff" />
+		<path d="m15.36 17.08 2.32 2.63" stroke="#70a9ff" />
+	</g>
+</svg>										</div>
+
+										<div>
+											<div class="text-sm font-semibold lg-max:leading-6 xl:leading-tight">Fraud Management</div>
+											<div class="lg-max:hidden mt-1">Fight fraud, increase approvals, reduce chargebacks</div>
+										</div>
+									</a>
+								</li>
+															<li>
+									<a href="/platform/payment-optimization/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/platform/payment-optimization/'">
+										<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+											<svg height="36" viewBox="0 0 36 36" width="36" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" class="nav-icon-circle" r="18" />
+	<g fill="none" stroke-width="1.12">
+		<path d="m11.8 19.1h2.8" stroke="#85b6ff" />
+		<path d="m26.4 14.6h-16.8" stroke="#fff" />
+		<path d="m15.2 24.2h-6.2v-13.5h18v8.7" stroke="#fff" />
+		<path d="m23.1 22.1 1.3 1.3 2.2-2.1" stroke="#85b6ff" />
+		<path d="m28.7 22.5c0 2.2-1.8 3.9-3.9 3.9s-3.9-1.8-3.9-3.9 1.8-3.9 3.9-3.9 3.9 1.7 3.9 3.9z"
+			stroke="#85b6ff" />
+		<path d="m9 18v6.2h6" stroke="#85b6ff" />
+		<path d="m13.5 26.4 2.2-2.2-2.2-2.2" stroke="#85b6ff" stroke-linecap="square" />
+	</g>
+</svg>										</div>
+
+										<div>
+											<div class="text-sm font-semibold lg-max:leading-6 xl:leading-tight">Payment Optimization</div>
+											<div class="lg-max:hidden mt-1">Minimize friction, maximize conversions, maintain PSD2 compliance</div>
+										</div>
+									</a>
+								</li>
+															<li>
+									<a href="/platform/chargeback-recovery/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/platform/chargeback-recovery/'">
+										<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+											<svg height="36" viewBox="0 0 36 36" width="36" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" class="nav-icon-circle" r="18" />
+	<g fill="none" stroke-width="1.12">
+		<path
+			d="m19.97 16.94c0-.71-.26-1.62-1.43-1.69-.8-.07-1.68.49-1.67 1.36 0 .39.2.85.76 1.11.83.33 2.45.26 2.6 1.43.04.24-.02.54-.1.76-.39.99-1.82 1.22-2.63.54-.39-.32-.58-.84-.58-1.3"
+			stroke="#85b6ff" />
+		<path d="m18.61 13.5v1.43" stroke="#85b6ff" />
+		<path d="m18.61 21.3v1.3" stroke="#85b6ff" />
+		<path
+			d="m9.74 14.72c.15-.36.32-.71.52-1.05 2.56-4.44 8.24-5.96 12.68-3.4 2.53 1.46 4.11 3.93 4.53 6.61m-18.27 3.26c.51 2.52 2.06 4.82 4.46 6.21 4.44 2.56 10.12 1.04 12.68-3.4.1-.18.2-.36.29-.54"
+			stroke="#fff" />
+		<path d="m29.11 14.36-1.55 2.68-2.68-1.55" stroke="#fff" />
+		<path d="m7.59 22.67 1.55-2.68 2.68 1.55" stroke="#fff" />
+	</g>
+</svg>										</div>
+
+										<div>
+											<div class="text-sm font-semibold lg-max:leading-6 xl:leading-tight">Chargeback Recovery</div>
+											<div class="lg-max:hidden mt-1">Automate representment, streamline operations, improve win rates</div>
+										</div>
+									</a>
+								</li>
+															<li>
+									<a href="/platform/identity-protection/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/platform/identity-protection/'">
+										<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+											<svg height="36" viewBox="0 0 36 36" width="36" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" class="nav-icon-circle" r="18" />
+	<g fill="none" stroke-width="1.03">
+		<path d="m18 8.4c-5.3 0-9.6 4.3-9.6 9.6s4.3 9.6 9.6 9.6 9.6-4.3 9.6-9.6-4.3-9.6-9.6-9.6z"
+			stroke="#fff" />
+		<path
+			d="m18 17.8c1.2 0 2.2-1 2.2-2.3 0-1.2-1-2.2-2.2-2.2s-2.2 1-2.2 2.2c-.1 1.3 1 2.3 2.2 2.3z"
+			stroke="#85b6ff" />
+		<path
+			d="m13.5 20.7c.7-1.7 2.5-2.9 4.5-2.9s3.8 1.2 4.5 2.9c-.7 1.4-2.5 2.4-4.5 2.4-2-.1-3.8-1-4.5-2.4z"
+			stroke="#85b6ff" />
+	</g>
+</svg>										</div>
+
+										<div>
+											<div class="text-sm font-semibold lg-max:leading-6 xl:leading-tight">Identity Protection</div>
+											<div class="lg-max:hidden mt-1">Stop ATO, block fake accounts, protect account integrity</div>
+										</div>
+									</a>
+								</li>
+															<li>
+									<a href="/platform/abuse-prevention/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/platform/abuse-prevention/'">
+										<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+											<svg height="36" viewBox="0 0 36 36" width="36" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" class="nav-icon-circle" r="18" />
+	<g fill="none" stroke-width="1.12">
+		<path d="m20.81 13.5v-2.17c0-1.58-1.28-2.89-2.81-2.89s-2.81 1.31-2.81 2.89v2.17"
+			stroke="#fff" />
+		<path d="m16.86 27h9.3l-2.79-12.94h-10.43l-.47 2.24" stroke="#fff" />
+		<path d="m18.84 20.81h-7.31l-1.41 6.19h7.31" stroke="#85b6ff" />
+		<path d="m16.88 18.56 2.25 2.25-2.25 2.25" stroke="#85b6ff" stroke-linecap="square" />
+	</g>
+</svg>										</div>
+
+										<div>
+											<div class="text-sm font-semibold lg-max:leading-6 xl:leading-tight">Abuse Prevention</div>
+											<div class="lg-max:hidden mt-1">Identify and stop policy abuse, protect revenue</div>
+										</div>
+									</a>
+								</li>
+															<li>
+									<a href="/forter-element/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/forter-element/'">
+										<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+											<svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" r="18" class="nav-icon-circle" />
+	<path d="m967.68 539.32a7.5 7.5 0 1 1 -7.5-7.5 7.5 7.5 0 0 1 7.5 7.5z" fill="none" stroke="#fff" transform="translate(-942 -521.5)" />
+	<path d="m960.52 546.82a7.49 7.49 0 0 1 -7.83-7.13c0-.12 0-.25 0-.37" fill="none" stroke="#70a9ff" transform="translate(-942 -521.5)" />
+	<circle cx="23.46" cy="12.55" fill="#fff" r="2.22" />
+	<g fill="#70a9ff">
+		<path d="m954.9 539a2.22 2.22 0 1 1 -2.22-2.22 2.21 2.21 0 0 1 2.22 2.22z" transform="translate(-942 -521.5)" />
+		<circle cx="20.13" cy="24.77" r="2.22" />
+	</g>
+</svg>
+										</div>
+
+										<div>
+											<div class="text-sm font-semibold lg-max:leading-6 xl:leading-tight">Forter Element</div>
+											<div class="lg-max:hidden mt-1">Built for payment service providers to offer their customers differentiated value</div>
+										</div>
+									</a>
+								</li>
+													</ul>
+					</div>
+							</div>
+			</div>
+</div>	</li><li class=" relative lg-max:p-2 xl:px-3 lg-max:border-solid lg-max:border-0 lg-max:border-b lg-max:border-forter-gray-2">
+	
+<a href="/pricing/" class="nav-link relative" >
+	Pricing
+	</a>
+
+	
+	</li><li class="nav-trigger xl:-mb-8 xl:pb-8 relative lg-max:p-2 xl:px-3 lg-max:border-solid lg-max:border-0 lg-max:border-b lg-max:border-forter-gray-2">
+	
+<a href="#" class="nav-link relative" @click.prevent='toggleDropdown("resources")'>
+	Resources
+			<div class="xl:hidden absolute top-4 right-4 border-solid border-transparent border-t-current border-4"></div>
+	</a>
+
+			<div class="nav-dropdown text-xs duration-150 origin-top xl:absolute xl:top-full xl:left-1/2 xl:-translate-x-1/2 xl:p-4 xl:bg-white xl:shadow-md xl:w-[28rem]">
+	<div class="lg-max:hidden absolute -top-4 left-1/2 -translate-x-1/2 border-solid border-transparent border-b-white border-8 "></div>
+
+	<ul class="m-0 list-none " :class="{
+		'lg-max:columns-2': dropdown === 'resources',
+		'lg-max:hidden': dropdown !== 'resources',
+	}">
+					<li class="break-inside-avoid">
+				<a href="/blog/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/blog/'">
+					<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+						<svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" r="18" class="nav-icon-circle" />
+	<rect fill="none" height="14" rx="1.08" stroke="#fff" width="14" x="11" y="11" />
+	<path d="m13.15 13.69h6.26v3.23h-6.26z" fill="#70a9ff" />
+	<g fill="none" stroke="#fff">
+		<path d="m13.09 21.57h9.76" />
+		<path d="m13.09 18.88h9.76" />
+	</g>
+</svg>
+					</div>
+					<div>
+						<div class="text-sm font-semibold lg-max:leading-6">Blog</div>
+						<div class="lg-max:hidden">Get the latest on fraud prevention and digital commerce</div>
+					</div>
+				</a>
+
+							</li>
+					<li class="break-inside-avoid">
+				<a href="/resources/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/resources/'">
+					<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+						<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+	<defs>
+		<style>.cls-1{fill:#005de8;}.cls-2{fill:#fff;}.cls-3{fill:#85b6ff;}</style>
+	</defs>
+	<circle class="cls-1 nav-icon-circle" cx="32" cy="32" r="32"/>
+	<path class="cls-2"
+		  d="M38.88,47c-2.67,0-4.86-2.27-4.88-5.06v-.25s0-.12,0-.12l.02-22.4c.36-1.83,1.93-3.16,3.74-3.16s3.46,1.46,3.72,3.4c.06,.46,.48,.81,1,.84,2.38,.14,4.25,2.2,4.25,4.71,0,.47-.07,.94-.2,1.39-.13,.45,.12,.92,.6,1.11,1.72,.7,2.88,2.47,2.88,4.4,0,1.62-.78,3.1-2.08,3.98h0c-.22,.15-.37,.37-.42,.61-.04,.23,.01,.47,.15,.66,.58,.82,.88,1.78,.88,2.8,0,2.6-2.02,4.72-4.5,4.72-.09,0-.2,0-.33-.01-.4-.02-.77,.13-.98,.42-.93,1.25-2.33,1.96-3.84,1.96Zm-2.88-27.54v22.43c.01,1.72,1.3,3.1,2.88,3.1,.87,0,1.69-.42,2.24-1.16,.62-.84,1.67-1.3,2.74-1.22,.07,0,.13,0,.17,0,1.38,0,2.5-1.22,2.5-2.72,0-.6-.18-1.17-.51-1.64-.45-.64-.62-1.42-.48-2.18,.14-.78,.6-1.46,1.27-1.91h0c.75-.5,1.2-1.37,1.2-2.32,0-1.13-.66-2.15-1.63-2.55-1.43-.58-2.19-2.1-1.76-3.53,.08-.27,.12-.55,.12-.82,0-1.45-1.04-2.64-2.36-2.71-1.47-.08-2.68-1.17-2.87-2.58-.13-.95-.87-1.67-1.73-1.67-.81,0-1.55,.62-1.75,1.46Z"/>
+	<path class="cls-2"
+		  d="M25.12,47c-1.51,0-2.91-.72-3.84-1.96-.2-.27-.54-.43-.9-.43-.22,.01-.33,.02-.42,.02-2.48,0-4.5-2.12-4.5-4.72,0-1.01,.3-1.98,.88-2.8,.14-.2,.19-.43,.15-.66-.05-.24-.19-.46-.42-.61-1.31-.87-2.08-2.36-2.08-3.98,0-1.93,1.16-3.7,2.88-4.4,.48-.19,.73-.66,.6-1.12-.13-.45-.2-.92-.2-1.39,0-2.5,1.87-4.57,4.25-4.71,.52-.03,.94-.38,1-.84,.26-1.94,1.86-3.4,3.72-3.4s3.42,1.43,3.71,3.33l.04,.32v21.76c0,.12,0,.16,0,.2v.27c-.01,2.84-2.2,5.12-4.87,5.12Zm-4.74-4.39c.99,0,1.92,.46,2.5,1.23h0c.55,.74,1.37,1.16,2.24,1.16,1.57,0,2.86-1.38,2.88-3.08l1-.1h-1s0-.1,0-.1c0-.13,0-.26,0-.39V19.76s-.02-.09-.03-.14c-.14-.92-.88-1.63-1.73-1.63s-1.61,.72-1.73,1.67c-.19,1.41-1.4,2.49-2.87,2.58-1.33,.08-2.36,1.27-2.36,2.71,0,.28,.04,.56,.12,.82,.42,1.44-.34,2.95-1.76,3.53-.98,.4-1.63,1.42-1.63,2.55,0,.95,.45,1.81,1.2,2.32,.68,.45,1.13,1.13,1.27,1.91,.14,.76-.03,1.54-.48,2.18-.34,.48-.51,1.05-.51,1.64,0,1.5,1.12,2.72,2.5,2.72,.05,0,.1,0,.17,0,.09,0,.16,0,.24,0Z"/>
+	<rect class="cls-3" x="28" y="23" width="2" height="18"/>
+	<rect class="cls-3" x="34" y="23" width="2" height="18"/>
+</svg>
+					</div>
+					<div>
+						<div class="text-sm font-semibold lg-max:leading-6">Resource Center</div>
+						<div class="lg-max:hidden">Explore insights and best practices from Forter experts and customers</div>
+					</div>
+				</a>
+
+							</li>
+					<li class="break-inside-avoid">
+				<a href="/events/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/events/'">
+					<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+						<svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"
+	 viewBox="0 0 36 36" style="enable-background:new 0 0 36 36;" xml:space="preserve">
+<style type="text/css">
+	.sta{fill:#005DE8;}
+	.stb{fill:none;stroke:#85B6FF;}
+	.stc{fill:none;stroke:#FFFFFF;}
+</style>
+<circle class="sta nav-icon-circle" cx="18" cy="18" r="18"/>
+<line class="stb" x1="13.1" y1="8.5" x2="13.1" y2="11.5"/>
+<line class="stb" x1="23" y1="8.5" x2="23" y2="11.5"/>
+<rect x="19.4" y="15.9" class="stb" width="3" height="3"/>
+<rect x="10.6" y="12" class="stc" width="14.8" height="14.8"/>
+</svg>
+					</div>
+					<div>
+						<div class="text-sm font-semibold lg-max:leading-6">Events</div>
+						<div class="lg-max:hidden">Join Forter at upcoming events</div>
+					</div>
+				</a>
+
+							</li>
+					<li class="break-inside-avoid">
+				<a href="https://hello.forter.com/roi-calculator" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = 'https://hello.forter.com/roi-calculator'">
+					<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+						<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 36 36" style="enable-background:new 0 0 36 36;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#005DE8;}
+	.st1{fill:none;stroke:#FFFFFF;stroke-width:1.125;}
+	.st2{fill:none;stroke:#85B6FF;stroke-width:1.125;}
+</style>
+<circle class="st0 nav-icon-circle" cx="18" cy="18" r="18" />
+<path class="st1" d="M12.4,9h11.2c1.2,0,2.2,1,2.2,2.2v13.5c0,1.2-1,2.2-2.2,2.2H12.4c-1.2,0-2.2-1-2.2-2.2V11.2
+	C10.2,10,11.2,9,12.4,9z"/>
+<path class="st1" d="M10.2,22.5l15.8,0"/>
+<path class="st2" d="M19.3,14.9c0-0.6-0.2-1.5-1.3-1.5c-0.7-0.1-1.5,0.4-1.5,1.2c0,0.4,0.2,0.8,0.7,1c0.7,0.3,2.2,0.2,2.3,1.3
+	c0,0.2,0,0.5-0.1,0.7c-0.3,0.9-1.6,1.1-2.4,0.5c-0.3-0.3-0.5-0.8-0.5-1.2"/>
+<path class="st2" d="M18.1,11.8v1.3"/>
+<path class="st2" d="M18.1,18.8v1.2"/>
+</svg>
+					</div>
+					<div>
+						<div class="text-sm font-semibold lg-max:leading-6">ROI Calculator</div>
+						<div class="lg-max:hidden">See how Forter can maximize your fraud prevention ROI</div>
+					</div>
+				</a>
+
+							</li>
+			</ul>
+
+			
+		<a href="/90day/" class="nav-dropdown-item flex items-center py-4 px-8 gap-4 -m-4 mt-4 text-forter-navy bg-forter-gray-2 lg-max:hidden" @click="window.location = '/90day/'">
+			<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+				<svg viewBox="0 0 36 36" width="36" height="36" xmlns=" http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" r="18" class="nav-icon-circle" />
+	<path d="m13.13 20.58h-.74l-3.62-4.95v4.95h-.77v-6.2h.79l3.57 4.84v-4.84h.77zm5.91 0h-4.04v-6.2h4v.68h-3.3v2h3.3v.69h-3.26v2.14h3.26zm7.19 0h-.83l-1.37-5-1.37 5h-.83l-1.77-6.2h.85l1.38 5.17 1.42-5.17h.64l1.43 5.17 1.36-5.17h.86z" fill="#fff"></path>
+	<path d="m8 23.62h20" fill="none" stroke="#70a9ff"></path>
+</svg>
+			</div>
+
+			<div class="text-sm font-semibold">Check out Forter’s 90-Day Performance Guarantee</div>
+		</a>
+	</div>	
+	</li><li class=" relative lg-max:p-2 xl:px-3 lg-max:border-solid lg-max:border-0 lg-max:border-b lg-max:border-forter-gray-2">
+	
+<a href="/customers/" class="nav-link relative" >
+	Customers
+	</a>
+
+	
+	</li><li class="nav-trigger xl:-mb-8 xl:pb-8 relative lg-max:p-2 xl:px-3 lg-max:border-solid lg-max:border-0 lg-max:border-b lg-max:border-forter-gray-2">
+	
+<a href="#" class="nav-link relative" @click.prevent='toggleDropdown("company")'>
+	Company
+			<div class="xl:hidden absolute top-4 right-4 border-solid border-transparent border-t-current border-4"></div>
+	</a>
+
+			<div class="nav-dropdown text-xs duration-150 origin-top xl:absolute xl:top-full xl:left-1/2 xl:-translate-x-1/2 xl:p-4 xl:bg-white xl:shadow-md xl:w-[24rem]">
+	<div class="lg-max:hidden absolute -top-4 left-1/2 -translate-x-1/2 border-solid border-transparent border-b-white border-8 "></div>
+
+	<ul class="m-0 list-none " :class="{
+		'lg-max:columns-2': dropdown === 'company',
+		'lg-max:hidden': dropdown !== 'company',
+	}">
+					<li class="break-inside-avoid">
+				<a href="/company/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/company/'">
+					<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+						<svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" r="18" class="nav-icon-circle" />
+	<g fill="#fff">
+		<path d="m17.07 23.09a9 9 0 0 0 1.14-1.62 6.21 6.21 0 0 0 .65-1.74 4.06 4.06 0 0 0 0-1.93 2.59 2.59 0 0 0 -1.22-1.52 3.92 3.92 0 0 0 -2.55-.36 7.68 7.68 0 0 0 -3 1.2 8.13 8.13 0 0 0 -.82.59.58.58 0 0 0 -.17.28c-.05.25-.08.5-.11.74 0 .09 0 .39.18.25a8 8 0 0 1 1.24-1 6.16 6.16 0 0 1 2.32-.98 3 3 0 0 1 2 .28 2 2 0 0 1 .95 1.18 3.17 3.17 0 0 1 0 1.5 5.21 5.21 0 0 1 -.51 1.36 6.72 6.72 0 0 1 -.88 1.25 7.19 7.19 0 0 1 -1 1 7.57 7.57 0 0 1 -1.07.7 8.08 8.08 0 0 1 -.8.35s-.29.13-.15.29a4.89 4.89 0 0 0 .58.39.6.6 0 0 0 .55-.08 9.09 9.09 0 0 0 1.38-.9 9.64 9.64 0 0 0 1.29-1.23z" />
+		<path d="m22.13 10.7a6.17 6.17 0 0 0 -5.93.13h-.05c-.18.11.05.11.05.11a7.66 7.66 0 0 1 5 .33c2.17 1 3.1 3.36 3.49 5.23s.21.47.35 0a6.32 6.32 0 0 0 -2.91-5.8z" />
+		<path d="m20.65 12.16c-1.61-.87-4.15-.58-6.07-.11a1.37 1.37 0 0 0 -.4.22c-.18.17-.36.35-.53.54 0 0-.21.26 0 .2 2.08-.58 4.62-.79 6.07 0 2.13 1.16 2.75 3.24 2.64 5.46a13 13 0 0 1 -2.27 6.31s-.09.23.08.13a9.46 9.46 0 0 0 1-.69c.05-.06.31-.37.43-.55a12 12 0 0 0 1.94-5.91 5.7 5.7 0 0 0 -2.89-5.6z" />
+		<path d="m21.19 19a5.65 5.65 0 0 0 -.14-2.65 3.67 3.67 0 0 0 -1.67-2.07 5.61 5.61 0 0 0 -3.48-.64 10.89 10.89 0 0 0 -3.62 1c-.09.15-.17.31-.25.46a2 2 0 0 0 -.1.21c0 .09-.06.24.19.12a9.86 9.86 0 0 1 3.22-1 4.86 4.86 0 0 1 3.08.54 3.23 3.23 0 0 1 1.42 2.03 5.35 5.35 0 0 1 .08 2.39 8.58 8.58 0 0 1 -.74 2.3 11.94 11.94 0 0 1 -1.4 2.28 15.51 15.51 0 0 1 -1.58 1.76 1.59 1.59 0 0 0 -.13.13c-.05.06-.08.12 0 .14a4.57 4.57 0 0 0 .74 0 .85.85 0 0 0 .45-.19 14.87 14.87 0 0 0 1.59-1.81 13.07 13.07 0 0 0 1.55-2.51 9 9 0 0 0 .79-2.49z" />
+		<path d="m14.33 23.1a5.27 5.27 0 0 0 .74-.49 5 5 0 0 0 .71-.67 4.27 4.27 0 0 0 .61-.87 3.35 3.35 0 0 0 .35-.94 2.15 2.15 0 0 0 0-1 1.36 1.36 0 0 0 -.66-.83 2.14 2.14 0 0 0 -1.37-.19 4.25 4.25 0 0 0 -1.64.65 5.27 5.27 0 0 0 -1.35 1.24 4.63 4.63 0 0 0 -.43.71 3.37 3.37 0 0 0 -.23.6v.1a2.57 2.57 0 0 0 0 1.07 1.36 1.36 0 0 0 .88 1h.13a2.17 2.17 0 0 0 .76.08 2.83 2.83 0 0 0 .77-.14 4 4 0 0 0 .73-.32zm-1.69-.51a1 1 0 0 1 -.4-.23 1 1 0 0 1 -.24-.46 1.74 1.74 0 0 1 0-.72 2.64 2.64 0 0 1 .17-.47 2.92 2.92 0 0 1 .29-.48 4 4 0 0 1 .9-.83 2.91 2.91 0 0 1 1.1-.43 1.39 1.39 0 0 1 .92.13.92.92 0 0 1 .44.55 1.38 1.38 0 0 1 0 .7 2.1 2.1 0 0 1 -.24.63 2.9 2.9 0 0 1 -.41.58 2.85 2.85 0 0 1 -.47.45 4.32 4.32 0 0 1 -.5.33 2.87 2.87 0 0 1 -.51.21 2.27 2.27 0 0 1 -.52.09 1.45 1.45 0 0 1 -.53-.05z" />
+		<path d="m14 21.48.22-.14a1.34 1.34 0 0 0 .21-.2 1.51 1.51 0 0 0 .18-.26 1 1 0 0 0 .11-.29.65.65 0 0 0 0-.31.38.38 0 0 0 -.19-.24.63.63 0 0 0 -.3-.07h-.11a1.18 1.18 0 0 0 -.48.19 1.62 1.62 0 0 0 -.41.37 2.39 2.39 0 0 0 -.13.21l-.1.26a.7.7 0 0 0 0 .32.42.42 0 0 0 .13.21.4.4 0 0 0 .18.1.53.53 0 0 0 .22 0h.23z" />
+	</g>
+</svg>
+					</div>
+					<div>
+						<div class="text-sm font-semibold lg-max:leading-6">About</div>
+						<div class="lg-max:hidden">Learn more about Forter’s story and leadership</div>
+					</div>
+				</a>
+
+							</li>
+					<li class="break-inside-avoid">
+				<a href="/careers/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/careers/'">
+					<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+						<svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" r="18" class="nav-icon-circle" />
+	<g fill="none">
+		<path d="m25.12 11.29h-11.12a1.39 1.39 0 0 0 -1.39 1.39v7a1.39 1.39 0 0 0 1.39 1.32h11.12l-2.45-4.86z" stroke="#fff" />
+		<path d="m15.38 16.16v2.78" stroke="#70a9ff" />
+		<path d="m15.38 21.72v5.57" stroke="#70a9ff" />
+	</g>
+</svg>
+					</div>
+					<div>
+						<div class="text-sm font-semibold lg-max:leading-6">Careers</div>
+						<div class="lg-max:hidden">Grow your career with our global team</div>
+					</div>
+				</a>
+
+							</li>
+					<li class="break-inside-avoid">
+				<a href="/newsroom/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/newsroom/'">
+					<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+						<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="32" cy="32" fill="#005de8" r="32" class="nav-icon-circle"/>
+	<g fill="#85b6ff">
+		<path d="m34.5 47h-11.5c-3.86 0-7-3.14-7-7v-21h28v13.5h-2v-11.5h-24v19c0 2.76 2.24 5 5 5h11.5z"/>
+		<path d="m23 27h10v2h-10z"/>
+		<path d="m23 32h5v2h-5z"/>
+		<path d="m44 47h-1v-2h1c1.65 0 3-1.35 3-3v-14h-4v-2h6v16c0 2.76-2.24 5-5 5z"/>
+	</g>
+	<path d="m42.54 51.49-3.47-3.47-3.47 3.47-1.7-.71v-9.74h2v7.32l2.46-2.46h1.42l2.47 2.46v-7.32h2v9.74z" fill="#fff"/>
+	<path d="m36.88 43.79-3.13-1.81.24-2.07-.41-.72-1.88-.83.03-3.63 1.89-.85.43-.75-.21-2.06 3.13-1.84 1.66 1.22h.83s1.67-1.25 1.67-1.25l3.13 1.81-.24 2.07.41.72 1.88.83-.03 3.63-1.89.85-.43.75.21 2.06-3.13 1.84-1.66-1.22h-.83s-1.67 1.25-1.67 1.25zm-.99-2.88.85.49 1.14-.85h2.15s1.13.82 1.13.82l.89-.52-.14-1.42 1.08-1.87 1.31-.59v-1.03s-1.28-.56-1.28-.56l-1.06-1.87.16-1.42-.85-.49-1.14.85-2.15.02-1.13-.83-.89.52.14 1.42-1.08 1.87-1.3.59v1.03s1.28.56 1.28.56l1.06 1.87-.16 1.42z"
+		  fill="#fff"/>
+	<path d="m39.65 36.88c-.21.36-.67.48-1.02.27s-.48-.67-.27-1.02c.21-.36.67-.48 1.02-.27s.48.67.27 1.02z" fill="#fff"/>
+</svg>
+					</div>
+					<div>
+						<div class="text-sm font-semibold lg-max:leading-6">Newsroom</div>
+						<div class="lg-max:hidden">See the latest Forter news and announcements</div>
+					</div>
+				</a>
+
+							</li>
+					<li class="break-inside-avoid">
+				<a href="/privacy-security-hub/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/privacy-security-hub/'">
+					<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+						<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 36 36" style="enable-background:new 0 0 36 36;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#005DE8;}
+	.st1{fill:none;stroke:#FFFFFF;stroke-linecap:square;}
+	.st2{fill:#85B6FF;}
+	.st3{fill:none;stroke:#85B6FF;}
+</style>
+<circle class="st0 nav-icon-circle" cx="18" cy="18" r="18"/>
+<path class="st1" d="M23.9,14H12.1v10.4H24V14H23.9z"/>
+<rect x="16.9" y="18" class="st2" width="2.3" height="2.3"/>
+<path class="st3" d="M18,8.6c1.7,0,3.2,1.4,3.2,3.2V14h-6.3"/>
+<path class="st3" d="M18,8.6c-1.7,0-3.2,1.4-3.2,3.2v2.7"/>
+</svg>
+					</div>
+					<div>
+						<div class="text-sm font-semibold lg-max:leading-6">Privacy & Security</div>
+						<div class="lg-max:hidden">Learn how we keep your information secure and respect data privacy</div>
+					</div>
+				</a>
+
+							</li>
+					<li class="break-inside-avoid">
+				<a href="/contact-us/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/contact-us/'">
+					<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+						<svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
+	<circle cx="18" cy="18" r="18" class="nav-icon-circle" />
+	<path d="m23.56 15.48a5.86 5.86 0 0 1 1.77 7.83l.79 2.85-2.86-.79a5.79 5.79 0 0 1 -2.72.81h-.93a5.86 5.86 0 0 1 -4.61-3.28" fill="none" stroke="#70a9ff" />
+	<path d="m17.17 9.86a6.7 6.7 0 0 1 6.69 6.4v1.06a6.69 6.69 0 0 1 -5.88 5.88h-1.06a6.66 6.66 0 0 1 -3.11-.92l-3.27.9.86-3.18a6.7 6.7 0 0 1 5.77-10.14z" fill="none" stroke="#fff" />
+	<circle cx="17.3" cy="18.95" fill="#70a9ff" r=".76" />
+	<path d="m15.82 14.65a1.37 1.37 0 0 1 1.48-1.29 1.43 1.43 0 0 1 .92 2.58 8.79 8.79 0 0 1 -.92.74v.92" fill="none" stroke="#70a9ff" />
+</svg>
+					</div>
+					<div>
+						<div class="text-sm font-semibold lg-max:leading-6">Contact Us</div>
+						<div class="lg-max:hidden">Speak with one of our Forter experts</div>
+					</div>
+				</a>
+
+							</li>
+			</ul>
+
+	</div>	
+	</li><li class="nav-trigger xl:-mb-8 xl:pb-8 relative lg-max:p-2 xl:px-3 lg-max:border-solid lg-max:border-0 lg-max:border-b lg-max:border-forter-gray-2">
+	
+<a href="#" class="nav-link relative" @click.prevent='toggleDropdown("partners")'>
+	Partners
+			<div class="xl:hidden absolute top-4 right-4 border-solid border-transparent border-t-current border-4"></div>
+	</a>
+
+			<div class="nav-dropdown text-xs duration-150 origin-top xl:absolute xl:top-full xl:left-1/2 xl:-translate-x-1/2 xl:p-4 xl:bg-white xl:shadow-md xl:w-[24rem]">
+	<div class="lg-max:hidden absolute -top-4 left-1/2 -translate-x-1/2 border-solid border-transparent border-b-white border-8 "></div>
+
+	<ul class="m-0 list-none " :class="{
+		'lg-max:columns-2': dropdown === 'partners',
+		'lg-max:hidden': dropdown !== 'partners',
+	}">
+					<li class="break-inside-avoid">
+				<a href="/partners/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/partners/'">
+					<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+						<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="32" cy="32" r="32" fill="#005DE8" class="nav-icon-circle"/>
+<path d="M28 27L24 33.5" stroke="#85B6FF" stroke-width="2"/>
+<path d="M36 27L40 33.5" stroke="#85B6FF" stroke-width="2"/>
+<path d="M28 40H35.5" stroke="#85B6FF" stroke-width="2"/>
+<path d="M32 22.4C33.2886 22.4 34.3333 21.3553 34.3333 20.0667C34.3333 18.778 33.2886 17.7333 32 17.7333C30.7113 17.7333 29.6666 18.778 29.6666 20.0667C29.6666 21.3553 30.7113 22.4 32 22.4Z" stroke="white" stroke-width="2"/>
+<path d="M27.3334 26.1333L27.8 24.9652C28.448 23.4853 30.1197 22.4 31.971 22.4C33.8222 22.4 35.5521 23.4853 36.2 24.9652L36.6667 26.1333" stroke="white" stroke-width="2"/>
+<circle cx="32" cy="21" r="7" stroke="white" stroke-width="2"/>
+<path d="M21 41.4C22.2886 41.4 23.3333 40.3553 23.3333 39.0667C23.3333 37.778 22.2886 36.7333 21 36.7333C19.7113 36.7333 18.6666 37.778 18.6666 39.0667C18.6666 40.3553 19.7113 41.4 21 41.4Z" stroke="white" stroke-width="2"/>
+<path d="M16.3334 45.1333L16.8 43.9652C17.448 42.4853 19.1197 41.4 20.971 41.4C22.8222 41.4 24.5521 42.4853 25.2 43.9652L25.6667 45.1333" stroke="white" stroke-width="2"/>
+<circle cx="21" cy="40" r="7" stroke="white" stroke-width="2"/>
+<path d="M43 41.4C44.2886 41.4 45.3333 40.3553 45.3333 39.0667C45.3333 37.778 44.2886 36.7333 43 36.7333C41.7113 36.7333 40.6666 37.778 40.6666 39.0667C40.6666 40.3553 41.7113 41.4 43 41.4Z" stroke="white" stroke-width="2"/>
+<path d="M38.3334 45.1333L38.8 43.9652C39.448 42.4853 41.1197 41.4 42.971 41.4C44.8222 41.4 46.5521 42.4853 47.2 43.9652L47.6667 45.1333" stroke="white" stroke-width="2"/>
+<circle cx="43" cy="40" r="7" stroke="white" stroke-width="2"/>
+</svg>
+					</div>
+					<div>
+						<div class="text-sm font-semibold lg-max:leading-6">Find a Forter Partner</div>
+						<div class="lg-max:hidden">Forter partners with a variety of industry leaders who can help you maximize your digital commerce revenue</div>
+					</div>
+				</a>
+
+							</li>
+					<li class="break-inside-avoid">
+				<a href="/become-a-partner/" class="nav-dropdown-item flex items-start p-2 gap-2 xl:p-4 xl:gap-4 text-forter-navy" @click="window.location = '/become-a-partner/'">
+					<div class="nav-icon w-6 h-6 xl:w-9 xl:h-9 shrink-0">
+						<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="32" cy="32" r="32" fill="#005DE8" class="nav-icon-circle"/>
+<path d="M30.2491 17.386C31.0363 15.929 33.1355 15.929 33.7916 17.386L37.2028 24.2736C37.4652 24.8034 38.1212 25.3332 38.646 25.3332L46.2556 26.5253C47.9613 26.7902 48.6173 28.777 47.3053 29.9691L41.7948 35.3997C41.27 35.9295 41.1388 36.5918 41.27 37.2541L42.582 44.9364C42.8444 46.5258 41.1388 47.8504 39.6956 47.0557L37.7276 45.996L32.8731 43.3469C32.3483 43.082 31.5611 43.082 31.0363 43.3469L24.2139 46.9232C22.7707 47.7179 21.0651 46.3934 21.3275 44.8039L22.6395 37.1216C22.7707 36.4593 22.5083 35.7971 22.1147 35.2673L16.6042 29.8366C15.4234 28.777 16.0794 26.7902 17.6538 26.5253L25.2635 25.3332C25.9195 25.3332 26.4443 24.8034 26.8379 24.2736L30.2491 17.386Z" stroke="white" stroke-width="2" stroke-linecap="square"/>
+<path d="M29 32L30.1147 33.1462L31.2295 34.2924L35.2243 30.6262" stroke="#85B6FF" stroke-width="2"/>
+</svg>
+					</div>
+					<div>
+						<div class="text-sm font-semibold lg-max:leading-6">Become a Forter Partner</div>
+						<div class="lg-max:hidden">Join the Forter Partner Program today and help merchants understand who they can trust</div>
+					</div>
+				</a>
+
+							</li>
+			</ul>
+
+	</div>	
+	</li>			</ul>
+
+			<div class="p-4 flex justify-between xl:hidden">
+				<a href="/request-demo/" class="btn m-0 hover:text-white">
+					Request Demo				</a>
+
+				<a href="https://portal.forter.com/" class="nav-link">
+					Log In				</a>
+			</div>
+		</div>
+
+		<div class="flex items-center gap-4 lg-max:ml-auto justify-end xl:w-[21rem]">
+			<a href="/request-demo/" class="btn m-0 lg-max:!hidden hover:text-white">
+				Request Demo			</a>
+
+			<a href="https://portal.forter.com/" class="nav-link lg-max:!hidden">
+				Log In			</a>
+
+
+		</div>
+
+		<button type="button" class="xl:hidden w-6 h-6 ml-4 p-0 bg-transparent border-0 focus:outline-none" @click="open = !open">
+			<div class="w-6 h-[2px] bg-forter-blue duration-300 -translate-y-[2px]" :class="{ 'rotate-45 translate-y-px': open }"></div>
+			<div class="w-6 h-[2px] bg-forter-blue duration-300 translate-y-[2px]" :class="{ '-rotate-45 -translate-y-px': open }"></div>
+			<span class="sr-only">Toggle Navigation</span>
+		</button>
+	</div>
+</div>
+		</header>
+
+		<div id="content" class="site-content">
+
+	<div class="relative pt-16 pb-80 bg-forter-midnight text-white text-center">
+		<video class="layer object-cover" src="/wp-content/uploads/2022/03/home-hero.webm" playsinline muted autoplay loop></video>
+		<div class="h-20"></div>
+
+		<div class="relative container max-w-3xl">
+			<h2 class="text-4xl lg:text-6xl text-white mb-6">
+				The Trust Platform for digital commerce			</h2>
+
+			<p class="mb-12 text-xl font-secondary">
+				Accurate, real-time decisions about every digital interaction, powered by the largest network of online retailers.			</p>
+
+						<div class="flex flex-wrap justify-center items-center gap-6 mt-12">
+									<a href="https://www.forter.com/request-demo/" class="btn blue m-0" target="">Request Demo</a>
+				
+									<span class="hero-video-trigger cursor-pointer wistia_embed wistia_async_hp1z4j42te popover=true popoverContent=link
+">
+						<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path d="M1.08789 8.83105C1.08789 4.35875 4.69664 0.75 9.16895 0.75C13.6412 0.75 17.25 4.35875 17.25 8.83105C17.25 13.3034 13.6412 16.9121 9.16895 16.9121C4.69664 16.9121 1.08789 13.3034 1.08789 8.83105Z"
+								  stroke="currentColor" stroke-width="1.5"/>
+							<path d="M8.13477 10.5791V7.06927L10.9354 8.80749L8.13477 10.5791Z" stroke="currentColor" stroke-width="1.5"/>
+						</svg>
+
+						<span>Watch Video</span>
+					</span>
+								<div class="we-chat">
+									</div>
+			</div>
+		</div>
+			</div>
+	</div>
+
+
+	<div class="py-16 md:py-24 lg:py-32">
+		<div class="container">
+							<h2 class="text-center text-3xl lg:text-5xl text-forter-midnight mb-6 md:mb-10 lg:mb-14">
+					Leading brands trust Forter				</h2>
+										<div class="pb-12">
+					<div class="relative block-over-image-slider slick-grace !overflow-visible">
+													<div>
+    <a href="https://explore.forter.com/decision-makers-jenna-flateman-posner?utm_source=web&utm_medium=home&utm_campaign=Decision Makers: Snipes&utm_term=&utm_content=" class="block md:flex items-center text-forter-blue-1 hover:text-forter-blue-1" target="_blank">
+        <div class="relative md:self-stretch md:w-1/2 lg:w-2/3 overflow-hidden md:rounded-lg bg-white">
+            <div class="aspect-w-16 aspect-h-9 md:aspect-h-11"></div>
+                            <img width="790" height="544" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20790%20544'%3E%3C/svg%3E" class="layer object-cover lock" alt="Portrait of Jenna Flateman Posner, Chief Digital Officer of Snipes" decoding="async" data-lazy-srcset="https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home.png.webp 790w,https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home-478x329.png.webp 478w,https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home-221x152.png.webp 221w,https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home-560x386.png.webp 560w,https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home-330x227.png 330w,https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home-703x484.png 703w,https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home-212x146.png 212w" data-lazy-sizes="(max-width: 790px) 100vw, 790px" data-lazy-src="https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home.png.webp" /><noscript><img width="790" height="544" src="https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home.png.webp" class="layer object-cover lock" alt="Portrait of Jenna Flateman Posner, Chief Digital Officer of Snipes" decoding="async" srcset="https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home.png.webp 790w,https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home-478x329.png.webp 478w,https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home-221x152.png.webp 221w,https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home-560x386.png.webp 560w,https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home-330x227.png 330w,https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home-703x484.png 703w,https://www.forter.com/wp-content/uploads/2023/03/DM-Tile_Home-212x146.png 212w" sizes="(max-width: 790px) 100vw, 790px" /></noscript>            
+            
+                    </div>
+
+        <div class="md:w-1/2 lg:w-1/3 z-10">
+            <div class="bg-white md:rounded-lg shadow-blue-glow lg:-ml-32 p-8 md:p-16 space-y-4 md:space-y-6">
+                                    <div class="flex">
+                        <div class="pill bg-forter-blue">DECISION MAKER</div>
+                    </div>
+                
+                                    <h2 class="text-2xl lg:text-3xl text-forter-midnight mb-0">Decision Maker: Jenna Flateman Posner</h2>
+                
+                                    <div class="[&>p]:mb-0 text-forter-black">How rugby and real estate prepared SNIPES’ Chief Digital Officer for quick thinking and a life of calculated risk</div>
+                
+                                    <div class="!mt-10 uppercase text-xs font-semibold tracking-widest text-forter-blue font-secondary">Read now</div>
+                            </div>
+        </div>
+    </a>
+</div>
+											</div>
+				</div>
+										<div class="flex flex-wrap gap-4 xl:gap-5 md:flex-row xl:flex-nowrap justify-center items-center md:items-stretch">
+											    <a href="https://www.forter.com/customers/asos/" target="_blank" class="group max-w-[220px] min-w-[220px] xl:min-w-0 flex-1 flex items-stretch">
+    <div class="relative bg-forter-blue/30  rounded-md overflow-hidden transition-all text-center bg-black ">
+                    <img width="212" height="303" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20212%20303'%3E%3C/svg%3E" class="object-cover aspect-[4/5]" alt="Asos" decoding="async" data-lazy-srcset="https://www.forter.com/wp-content/uploads/2021/01/asos-customer-card@2x-fix.jpg.webp 212w,https://www.forter.com/wp-content/uploads/2021/01/asos-customer-card@2x-fix-106x152.jpg.webp 106w" data-lazy-sizes="(max-width: 212px) 100vw, 212px" data-lazy-src="https://www.forter.com/wp-content/uploads/2021/01/asos-customer-card@2x-fix.jpg.webp" /><noscript><img width="212" height="303" src="https://www.forter.com/wp-content/uploads/2021/01/asos-customer-card@2x-fix.jpg.webp" class="object-cover aspect-[4/5]" alt="Asos" decoding="async" srcset="https://www.forter.com/wp-content/uploads/2021/01/asos-customer-card@2x-fix.jpg.webp 212w,https://www.forter.com/wp-content/uploads/2021/01/asos-customer-card@2x-fix-106x152.jpg.webp 106w" sizes="(max-width: 212px) 100vw, 212px" /></noscript>                <div class="layer bg-gradient-to-b from-forter-blue/0 to-forter-blue group-hover:bg-forter-blue/70 transition-all"></div>
+                    <div class="absolute top-1/2 -translate-y-1/2 w-full flex justify-center px-4">
+                <img width="1024" height="1024" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%201024'%3E%3C/svg%3E" class="max-h-[64px] w-auto" alt="asos logo" decoding="async" data-lazy-src="https://www.forter.com/wp-content/uploads/2020/07/forter-asos-logo-ecommerce-retail.svg" /><noscript><img width="1024" height="1024" src="https://www.forter.com/wp-content/uploads/2020/07/forter-asos-logo-ecommerce-retail.svg" class="max-h-[64px] w-auto" alt="asos logo" decoding="async" /></noscript>            </div>
+                <div class="flex items-center justify-center max-w-[21px] absolute bottom-[6px] right-[6px]">
+            <svg width="21" viewBox="0 0 21 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="10.5604" cy="11.1016" r="10.3748" fill="#70A9FF"/>
+                <path d="M6.41504 10.5001c-.33217 0-.60144.2693-.60144.6015 0 .3321.26927.6014.60144.6014v-1.2029Zm8.71536 1.0267c.2349-.2348.2349-.6156 0-.8505l-3.8275-3.82756c-.2349-.23487-.6157-.23487-.8506 0-.2349.23488-.2349.61569 0 .85057l3.4022 3.40229-3.4022 3.4022c-.2349.2349-.2349.6157 0 .8506s.6157.2349.8506 0l3.8275-3.8276Zm-8.71536.1762h8.29006v-1.2029H6.41504v1.2029Z" fill="#fff"/>
+            </svg>
+        </div>
+    </div>
+</a>
+											    <a href="https://www.forter.com/customers/nordstrom/" target="_blank" class="group max-w-[220px] min-w-[220px] xl:min-w-0 flex-1 flex items-stretch">
+    <div class="relative bg-forter-blue/30  rounded-md overflow-hidden transition-all text-center bg-black ">
+                    <img width="268" height="295" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20268%20295'%3E%3C/svg%3E" class="object-cover aspect-[4/5]" alt="" decoding="async" data-lazy-srcset="https://www.forter.com/wp-content/uploads/2022/05/nordstrom-bg.jpg.webp 268w,https://www.forter.com/wp-content/uploads/2022/05/nordstrom-bg-138x152.jpg.webp 138w,https://www.forter.com/wp-content/uploads/2022/05/nordstrom-bg-212x233.jpg.webp 212w" data-lazy-sizes="(max-width: 268px) 100vw, 268px" data-lazy-src="https://www.forter.com/wp-content/uploads/2022/05/nordstrom-bg.jpg.webp" /><noscript><img width="268" height="295" src="https://www.forter.com/wp-content/uploads/2022/05/nordstrom-bg.jpg.webp" class="object-cover aspect-[4/5]" alt="" decoding="async" srcset="https://www.forter.com/wp-content/uploads/2022/05/nordstrom-bg.jpg.webp 268w,https://www.forter.com/wp-content/uploads/2022/05/nordstrom-bg-138x152.jpg.webp 138w,https://www.forter.com/wp-content/uploads/2022/05/nordstrom-bg-212x233.jpg.webp 212w" sizes="(max-width: 268px) 100vw, 268px" /></noscript>                <div class="layer bg-gradient-to-b from-forter-blue/0 to-forter-blue group-hover:bg-forter-blue/70 transition-all"></div>
+                    <div class="absolute top-1/2 -translate-y-1/2 w-full flex justify-center px-4">
+                <img width="154" height="20" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20154%2020'%3E%3C/svg%3E" class="max-h-[64px] w-auto" alt="" decoding="async" data-lazy-src="https://www.forter.com/wp-content/uploads/2020/10/Nordstrom-logo.svg" /><noscript><img width="154" height="20" src="https://www.forter.com/wp-content/uploads/2020/10/Nordstrom-logo.svg" class="max-h-[64px] w-auto" alt="" decoding="async" /></noscript>            </div>
+                <div class="flex items-center justify-center max-w-[21px] absolute bottom-[6px] right-[6px]">
+            <svg width="21" viewBox="0 0 21 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="10.5604" cy="11.1016" r="10.3748" fill="#70A9FF"/>
+                <path d="M6.41504 10.5001c-.33217 0-.60144.2693-.60144.6015 0 .3321.26927.6014.60144.6014v-1.2029Zm8.71536 1.0267c.2349-.2348.2349-.6156 0-.8505l-3.8275-3.82756c-.2349-.23487-.6157-.23487-.8506 0-.2349.23488-.2349.61569 0 .85057l3.4022 3.40229-3.4022 3.4022c-.2349.2349-.2349.6157 0 .8506s.6157.2349.8506 0l3.8275-3.8276Zm-8.71536.1762h8.29006v-1.2029H6.41504v1.2029Z" fill="#fff"/>
+            </svg>
+        </div>
+    </div>
+</a>
+											    <a href="https://www.forter.com/customers/priceline/" target="_blank" class="group max-w-[220px] min-w-[220px] xl:min-w-0 flex-1 flex items-stretch">
+    <div class="relative bg-forter-blue/30  rounded-md overflow-hidden transition-all text-center bg-black ">
+                    <img width="268" height="294" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20268%20294'%3E%3C/svg%3E" class="object-cover aspect-[4/5]" alt="" decoding="async" data-lazy-srcset="https://www.forter.com/wp-content/uploads/2022/05/priceline-bg.jpg.webp 268w,https://www.forter.com/wp-content/uploads/2022/05/priceline-bg-139x152.jpg.webp 139w,https://www.forter.com/wp-content/uploads/2022/05/priceline-bg-212x233.jpg.webp 212w" data-lazy-sizes="(max-width: 268px) 100vw, 268px" data-lazy-src="https://www.forter.com/wp-content/uploads/2022/05/priceline-bg.jpg.webp" /><noscript><img width="268" height="294" src="https://www.forter.com/wp-content/uploads/2022/05/priceline-bg.jpg.webp" class="object-cover aspect-[4/5]" alt="" decoding="async" srcset="https://www.forter.com/wp-content/uploads/2022/05/priceline-bg.jpg.webp 268w,https://www.forter.com/wp-content/uploads/2022/05/priceline-bg-139x152.jpg.webp 139w,https://www.forter.com/wp-content/uploads/2022/05/priceline-bg-212x233.jpg.webp 212w" sizes="(max-width: 268px) 100vw, 268px" /></noscript>                <div class="layer bg-gradient-to-b from-forter-blue/0 to-forter-blue group-hover:bg-forter-blue/70 transition-all"></div>
+                    <div class="absolute top-1/2 -translate-y-1/2 w-full flex justify-center px-4">
+                <img width="143" height="33" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20143%2033'%3E%3C/svg%3E" class="max-h-[64px] w-auto" alt="" decoding="async" data-lazy-src="https://www.forter.com/wp-content/uploads/2020/10/priceline-logo.svg" /><noscript><img width="143" height="33" src="https://www.forter.com/wp-content/uploads/2020/10/priceline-logo.svg" class="max-h-[64px] w-auto" alt="" decoding="async" /></noscript>            </div>
+                <div class="flex items-center justify-center max-w-[21px] absolute bottom-[6px] right-[6px]">
+            <svg width="21" viewBox="0 0 21 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="10.5604" cy="11.1016" r="10.3748" fill="#70A9FF"/>
+                <path d="M6.41504 10.5001c-.33217 0-.60144.2693-.60144.6015 0 .3321.26927.6014.60144.6014v-1.2029Zm8.71536 1.0267c.2349-.2348.2349-.6156 0-.8505l-3.8275-3.82756c-.2349-.23487-.6157-.23487-.8506 0-.2349.23488-.2349.61569 0 .85057l3.4022 3.40229-3.4022 3.4022c-.2349.2349-.2349.6157 0 .8506s.6157.2349.8506 0l3.8275-3.8276Zm-8.71536.1762h8.29006v-1.2029H6.41504v1.2029Z" fill="#fff"/>
+            </svg>
+        </div>
+    </div>
+</a>
+											    <a href="https://www.forter.com/customers/asics/" target="_blank" class="group max-w-[220px] min-w-[220px] xl:min-w-0 flex-1 flex items-stretch">
+    <div class="relative bg-forter-blue/30  rounded-md overflow-hidden transition-all text-center bg-black ">
+                    <img width="497" height="424" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20497%20424'%3E%3C/svg%3E" class="object-cover aspect-[4/5]" alt="" decoding="async" data-lazy-srcset="https://www.forter.com/wp-content/uploads/2022/12/asics-case-study-thumbnail.png.webp 497w,https://www.forter.com/wp-content/uploads/2022/12/asics-case-study-thumbnail-386x329.png.webp 386w,https://www.forter.com/wp-content/uploads/2022/12/asics-case-study-thumbnail-178x152.png.webp 178w,https://www.forter.com/wp-content/uploads/2022/12/asics-case-study-thumbnail-330x282.png 330w,https://www.forter.com/wp-content/uploads/2022/12/asics-case-study-thumbnail-212x181.png 212w" data-lazy-sizes="(max-width: 497px) 100vw, 497px" data-lazy-src="https://www.forter.com/wp-content/uploads/2022/12/asics-case-study-thumbnail.png.webp" /><noscript><img width="497" height="424" src="https://www.forter.com/wp-content/uploads/2022/12/asics-case-study-thumbnail.png.webp" class="object-cover aspect-[4/5]" alt="" decoding="async" srcset="https://www.forter.com/wp-content/uploads/2022/12/asics-case-study-thumbnail.png.webp 497w,https://www.forter.com/wp-content/uploads/2022/12/asics-case-study-thumbnail-386x329.png.webp 386w,https://www.forter.com/wp-content/uploads/2022/12/asics-case-study-thumbnail-178x152.png.webp 178w,https://www.forter.com/wp-content/uploads/2022/12/asics-case-study-thumbnail-330x282.png 330w,https://www.forter.com/wp-content/uploads/2022/12/asics-case-study-thumbnail-212x181.png 212w" sizes="(max-width: 497px) 100vw, 497px" /></noscript>                <div class="layer bg-gradient-to-b from-forter-blue/0 to-forter-blue group-hover:bg-forter-blue/70 transition-all"></div>
+                    <div class="absolute top-1/2 -translate-y-1/2 w-full flex justify-center px-4">
+                <img width="112" height="37" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20112%2037'%3E%3C/svg%3E" class="max-h-[64px] w-auto" alt="" decoding="async" data-lazy-src="https://www.forter.com/wp-content/uploads/2022/05/asics-logo-white.svg" /><noscript><img width="112" height="37" src="https://www.forter.com/wp-content/uploads/2022/05/asics-logo-white.svg" class="max-h-[64px] w-auto" alt="" decoding="async" /></noscript>            </div>
+                <div class="flex items-center justify-center max-w-[21px] absolute bottom-[6px] right-[6px]">
+            <svg width="21" viewBox="0 0 21 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="10.5604" cy="11.1016" r="10.3748" fill="#70A9FF"/>
+                <path d="M6.41504 10.5001c-.33217 0-.60144.2693-.60144.6015 0 .3321.26927.6014.60144.6014v-1.2029Zm8.71536 1.0267c.2349-.2348.2349-.6156 0-.8505l-3.8275-3.82756c-.2349-.23487-.6157-.23487-.8506 0-.2349.23488-.2349.61569 0 .85057l3.4022 3.40229-3.4022 3.4022c-.2349.2349-.2349.6157 0 .8506s.6157.2349.8506 0l3.8275-3.8276Zm-8.71536.1762h8.29006v-1.2029H6.41504v1.2029Z" fill="#fff"/>
+            </svg>
+        </div>
+    </div>
+</a>
+											    <a href="https://www.forter.com/customers/delivery/" target="_blank" class="group max-w-[220px] min-w-[220px] xl:min-w-0 flex-1 flex items-stretch">
+    <div class="relative bg-forter-blue/30  rounded-md overflow-hidden transition-all text-center bg-black ">
+                    <img width="632" height="336" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20632%20336'%3E%3C/svg%3E" class="object-cover aspect-[4/5]" alt="delivery.com order" decoding="async" data-lazy-srcset="https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1.jpg.webp 632w,https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1-480x255.jpg.webp 480w,https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1-286x152.jpg.webp 286w,https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1-560x298.jpg.webp 560w,https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1-330x175.jpg 330w,https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1-212x113.jpg.webp 212w" data-lazy-sizes="(max-width: 632px) 100vw, 632px" data-lazy-src="https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1.jpg.webp" /><noscript><img width="632" height="336" src="https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1.jpg.webp" class="object-cover aspect-[4/5]" alt="delivery.com order" decoding="async" srcset="https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1.jpg.webp 632w,https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1-480x255.jpg.webp 480w,https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1-286x152.jpg.webp 286w,https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1-560x298.jpg.webp 560w,https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1-330x175.jpg 330w,https://www.forter.com/wp-content/uploads/2020/01/Delivery-hero-1-212x113.jpg.webp 212w" sizes="(max-width: 632px) 100vw, 632px" /></noscript>                <div class="layer bg-gradient-to-b from-forter-blue/0 to-forter-blue group-hover:bg-forter-blue/70 transition-all"></div>
+                    <div class="absolute top-1/2 -translate-y-1/2 w-full flex justify-center px-4">
+                <img width="137" height="42" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20137%2042'%3E%3C/svg%3E" class="max-h-[64px] w-auto" alt="" decoding="async" data-lazy-src="https://www.forter.com/wp-content/uploads/2022/03/forter-delivery-logo-white.svg" /><noscript><img width="137" height="42" src="https://www.forter.com/wp-content/uploads/2022/03/forter-delivery-logo-white.svg" class="max-h-[64px] w-auto" alt="" decoding="async" /></noscript>            </div>
+                <div class="flex items-center justify-center max-w-[21px] absolute bottom-[6px] right-[6px]">
+            <svg width="21" viewBox="0 0 21 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="10.5604" cy="11.1016" r="10.3748" fill="#70A9FF"/>
+                <path d="M6.41504 10.5001c-.33217 0-.60144.2693-.60144.6015 0 .3321.26927.6014.60144.6014v-1.2029Zm8.71536 1.0267c.2349-.2348.2349-.6156 0-.8505l-3.8275-3.82756c-.2349-.23487-.6157-.23487-.8506 0-.2349.23488-.2349.61569 0 .85057l3.4022 3.40229-3.4022 3.4022c-.2349.2349-.2349.6157 0 .8506s.6157.2349.8506 0l3.8275-3.8276Zm-8.71536.1762h8.29006v-1.2029H6.41504v1.2029Z" fill="#fff"/>
+            </svg>
+        </div>
+    </div>
+</a>
+											    <a href="https://www.forter.com/customers/deckers/" target="_blank" class="group max-w-[220px] min-w-[220px] xl:min-w-0 flex-1 flex items-stretch">
+    <div class="relative bg-forter-blue/30  rounded-md overflow-hidden transition-all text-center bg-black ">
+                    <img width="212" height="303" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20212%20303'%3E%3C/svg%3E" class="object-cover aspect-[4/5]" alt="Deckers" decoding="async" data-lazy-srcset="https://www.forter.com/wp-content/uploads/2021/01/deckers-customer-card@2x.jpg.webp 212w,https://www.forter.com/wp-content/uploads/2021/01/deckers-customer-card@2x-106x152.jpg.webp 106w" data-lazy-sizes="(max-width: 212px) 100vw, 212px" data-lazy-src="https://www.forter.com/wp-content/uploads/2021/01/deckers-customer-card@2x.jpg.webp" /><noscript><img width="212" height="303" src="https://www.forter.com/wp-content/uploads/2021/01/deckers-customer-card@2x.jpg.webp" class="object-cover aspect-[4/5]" alt="Deckers" decoding="async" srcset="https://www.forter.com/wp-content/uploads/2021/01/deckers-customer-card@2x.jpg.webp 212w,https://www.forter.com/wp-content/uploads/2021/01/deckers-customer-card@2x-106x152.jpg.webp 106w" sizes="(max-width: 212px) 100vw, 212px" /></noscript>                <div class="layer bg-gradient-to-b from-forter-blue/0 to-forter-blue group-hover:bg-forter-blue/70 transition-all"></div>
+                    <div class="absolute top-1/2 -translate-y-1/2 w-full flex justify-center px-4">
+                <img width="151" height="22" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20151%2022'%3E%3C/svg%3E" class="max-h-[64px] w-auto" alt="" decoding="async" data-lazy-src="https://www.forter.com/wp-content/uploads/2023/02/Deckers-logo-2-2.svg" /><noscript><img width="151" height="22" src="https://www.forter.com/wp-content/uploads/2023/02/Deckers-logo-2-2.svg" class="max-h-[64px] w-auto" alt="" decoding="async" /></noscript>            </div>
+                <div class="flex items-center justify-center max-w-[21px] absolute bottom-[6px] right-[6px]">
+            <svg width="21" viewBox="0 0 21 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="10.5604" cy="11.1016" r="10.3748" fill="#70A9FF"/>
+                <path d="M6.41504 10.5001c-.33217 0-.60144.2693-.60144.6015 0 .3321.26927.6014.60144.6014v-1.2029Zm8.71536 1.0267c.2349-.2348.2349-.6156 0-.8505l-3.8275-3.82756c-.2349-.23487-.6157-.23487-.8506 0-.2349.23488-.2349.61569 0 .85057l3.4022 3.40229-3.4022 3.4022c-.2349.2349-.2349.6157 0 .8506s.6157.2349.8506 0l3.8275-3.8276Zm-8.71536.1762h8.29006v-1.2029H6.41504v1.2029Z" fill="#fff"/>
+            </svg>
+        </div>
+    </div>
+</a>
+									</div>
+										<div class="flex justify-center mt-7 lg:mt-9">
+					<a href="https://www.forter.com/customers/" target=""
+					   class="uppercase text-xs font-semibold tracking-widest text-forter-blue font-secondary">SEE ALL CUSTOMER STORIES ></a>
+				</div>
+					</div>
+	</div>
+
+
+<div class="py-16 md:py-12 mt-0 bg-forter-midnight text-white v-line relative bg-forter-midnight overflow-hidden">
+	<video class="layer object-cover pointer-events-none" src="/wp-content/uploads/2022/03/particles-solutions-value-props.webm" playsinline="" muted="" autoplay="" loop=""></video>
+	<div class="container grid sm:grid-cols-3 md:grid-cols-12 lg:gap-16 items-center">
+		<div class="col-span-12 lg:col-span-5 relative">
+			<h2 class="text-3xl lg:text-5xl text-white text-center lg:text-left">Digital commerce is built on trust</h2>
+			<p class="text-white lg:text-2xl text-center lg:text-left poppins">The Forter Trust Platform provides a complete view of trust across the entire commerce journey for every customer, every time.</p>
+			<div class="journey-button text-center lg:text-left mb-12 lg:mb-0">
+													<a class="btn blue" href="https://www.forter.com/platform/">LEARN ABOUT OUR PLATFORM</a>
+							</div>
+		</div>
+		<div class="col-span-12 lg:col-span-2 relative">
+			<div id="thumbnail-slider" class="splide">
+				<div class="splide__track">
+					<ul class="splide__list">
+						<li class="splide__slide thumb__slide">
+							<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+								 viewBox="0 0 48 48" style="enable-background:new 0 0 48 48;" xml:space="preserve">
+																<path class="st0" d="M38.9,30.4c-1.8-4.3-6-7.6-10.7-8.8c1.7-1.3,2.8-3.3,2.8-5.6c0-3.9-3.1-7-7-7c-3.9,0-7,3.1-7,7
+									c0,2.3,1.1,4.3,2.7,5.5C15,22.8,11,26,9.1,30.4l-0.2,0.4l0.2,0.4c2.4,4.6,8.2,7.6,14.8,7.7c6.5,0,12.6-3.1,15-7.7l0.2-0.4L38.9,30.4
+									z M19,16c0-2.8,2.2-5,5-5s5,2.2,5,5s-2.2,5-5,5S19,18.8,19,16z M23.9,37c-5.5-0.1-10.6-2.6-12.8-6.2c2.2-4.7,7.3-7.8,12.8-7.8
+									c5.5,0,10.8,3.2,13,7.8C34.7,34.5,29.4,37,23.9,37z"/>
+								</svg>
+
+							<div class="thumb-text">ACCOUNT CREATION</div>
+						</li>
+						<li class="splide__slide thumb__slide">
+							<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+								 viewBox="0 0 48 48" style="enable-background:new 0 0 48 48;" xml:space="preserve">
+							<g>
+								<polygon class="st0" points="16.3,20.3 14.5,22.1 12.7,20.3 11.3,21.7 13.1,23.5 11.3,25.3 12.7,26.7 14.5,24.9 16.3,26.7
+									17.7,25.3 15.9,23.5 17.7,21.7 	"/>
+								<polygon class="st0" points="24.3,20.3 22.5,22.1 20.7,20.3 19.3,21.7 21.1,23.5 19.3,25.3 20.7,26.7 22.5,24.9 24.3,26.7
+									25.7,25.3 23.9,23.5 25.7,21.7 	"/>
+								<path class="st0" d="M35.5,15H14c-4.7,0-8.5,3.8-8.5,8.5c0,4.7,3.8,8.5,8.5,8.5h21.5c4.7,0,8.5-3.8,8.5-8.5
+									C44,18.8,40.2,15,35.5,15z M14,30c-3.6,0-6.5-2.9-6.5-6.5S10.4,17,14,17h16c-1.9,1.6-3,3.9-3,6.5s1.2,4.9,3,6.5H14z M35.5,30
+									c-3.6,0-6.5-2.9-6.5-6.5s2.9-6.5,6.5-6.5c1.7,0,3.2,0.6,4.3,1.7l-5,5l-2.1-2.2l-1.4,1.4l3.5,3.6l6.3-6.2c0.6,1,0.9,2.1,0.9,3.3
+									C42,27.1,39.1,30,35.5,30z"/>
+							</g>
+							</svg>
+
+							<div class="thumb-text">LOGIN/UPDATE</div>
+						</li>
+
+						<li class="splide__slide thumb__slide">
+							<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+								 viewBox="0 0 48 48" style="enable-background:new 0 0 48 48;" xml:space="preserve">
+<g>
+	<circle class="st0" cx="18.6" cy="37.8" r="2"/>
+	<circle class="st0" cx="30.1" cy="37.8" r="2"/>
+	<path class="st0" d="M37.5,13H29H14.1c-1.4-2.7-3.4-4-6.1-4v2c1.5,0,3.4,0.4,4.7,3.7l3.9,11.7c-0.9,0.6-1.5,1.6-1.5,2.7
+		c0,1.7,1.5,3.2,3.2,3.2h15v-2h-15c-0.6,0-1.2-0.6-1.2-1.2c0-0.5,0.4-0.9,0.7-1.1l1.6-0.3l15.3-2c0.4-0.1,0.7-0.3,0.8-0.7l0,0
+		l2.9-10.7l0.3-1.3H37.5z M33.8,23.8l-14.2,1.9l0,0l-0.4,0.1l-0.6,0.1L14.9,15H29h7.2L33.8,23.8z"/>
+</g>
+</svg>
+
+							<div class="thumb-text">CHECKOUT</div>
+						</li>
+						<li class="splide__slide thumb__slide">
+							<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+								 viewBox="0 0 48 48" style="enable-background:new 0 0 48 48;" xml:space="preserve">
+
+<g>
+	<path class="st0" d="M41,15.1L24,7.9L7,15v5.9h1l-0.2,1C8.1,22,9,22.5,9,24h0.1C9,24.2,9,24.3,9,24.5V41h3h4h2h5h2h5h2h4h3V24.5
+		c0-0.2,0-0.3-0.1-0.5H39c0-1.5,0.9-2,1.2-2.1L40,21h1V15.1z M12,39h-1V24.5c0-1.4,1.1-2.5,2.5-2.5s2.5,1.1,2.5,2.5V39H12z M18,39
+		V24.5c0-1.4,1.1-2.5,2.5-2.5s2.5,1.1,2.5,2.5V39H18z M25,39V24.5c0-1.4,1.1-2.5,2.5-2.5s2.5,1.1,2.5,2.5V39H25z M37,39h-1h-4V24.5
+		c0-1.4,1.1-2.5,2.5-2.5s2.5,1.1,2.5,2.5V39z M39,19.9H9v-3.5l15-6.3l15,6.4V19.9z"/>
+	<circle class="st0" cx="24" cy="15.5" r="2"/>
+</g>
+</svg>
+
+							<div class="thumb-text">PAYMENT ECOSYSTEM</div>
+						</li>
+
+
+						<li class="splide__slide thumb__slide">
+							<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+								 viewBox="0 0 48 48" style="enable-background:new 0 0 48 48;" xml:space="preserve">
+
+								<polygon class="st0" points="9,9 9,18 11,18 11,11 23,11 23,18 25,18 25,11 37,11 37,37 30,37 28,37 24,37 11,37 11,28 19.6,28
+									17.3,30.3 18.7,31.7 23.4,27 18.7,22.3 17.3,23.7 19.6,26 9,26 9,39 10,39 24,39 28,39 30,39 39,39 39,9 "/>
+							</svg>
+
+							<div class="thumb-text">RETURNS</div>
+						</li>
+
+
+						<li class="splide__slide thumb__slide">
+							<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+								 viewBox="0 0 48 48" style="enable-background:new 0 0 48 48;" xml:space="preserve">
+
+								<g>
+									<path class="st0" d="M30,12c-2.4,0-4.7,0.7-6.6,2H7v8v6v6h16.4c1.9,1.3,4.2,2,6.6,2c6.6,0,12-5.4,12-12C42,17.4,36.6,12,30,12z
+										 M9,16h12.1c-1,1.2-1.9,2.5-2.4,4H9V16z M18.2,22c-0.1,0.7-0.2,1.3-0.2,2s0.1,1.3,0.2,2H9v-4H18.2z M9,28h9.7
+										c0.5,1.5,1.3,2.8,2.4,4H9V28z M30,34c-5.5,0-10-4.5-10-10c0-5.5,4.5-10,10-10s10,4.5,10,10C40,29.5,35.5,34,30,34z"/>
+									<path class="st0" d="M30,22.9c-0.4-0.1-0.8-0.2-1-0.2c-0.4-0.2-0.5-0.4-0.6-0.8c0-0.2,0.1-0.5,0.3-0.7c0.3-0.3,0.7-0.4,1.2-0.4
+										c0.4,0,1.2,0.1,1.2,1.5h2c0-1.7-0.8-2.9-2.1-3.3v-1.9h-2V19c-0.6,0.1-1.2,0.4-1.7,0.8c-0.6,0.6-0.9,1.3-0.9,2.1
+										c0,1.1,0.7,2.1,1.8,2.6c0.4,0.2,0.9,0.3,1.4,0.4c1.3,0.3,1.9,0.5,1.9,1c0,0.1,0,0.4-0.1,0.6c-0.2,0.5-0.6,0.6-0.9,0.7
+										c-0.5,0.1-1.1,0-1.5-0.3c-0.4-0.3-0.5-0.8-0.5-1.2h-2c0,1,0.5,2.1,1.2,2.7c0.4,0.3,0.8,0.5,1.3,0.7v1.8h2v-1.8c1-0.3,1.9-1,2.2-1.9
+										c0.1-0.2,0.3-0.9,0.2-1.6C33.3,23.6,31.3,23.2,30,22.9z"/>
+								</g>
+							</svg>
+
+							<div class="thumb-text">CHARGEBACKS</div>
+
+						</li>
+
+
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="col-span-12 lg:col-span-5 relative">
+			<div id="main-carousel" class="splide" aria-label="Beautiful Images">
+				<div class="splide__track">
+					<ul class="splide__list">
+																					<li class="splide__slide main__slide">
+									<a href="https://www.forter.com/platform/identity-protection"
+									   class="flex-1 flex flex-col justify-between bg-forter-blue/30 hover:bg-forter-blue/70 text-white rounded-md text-center group transition-all overflow-hidden">
+										<div class="main__slide_img">
+																																		<img width="36" height="36" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2036%2036'%3E%3C/svg%3E" alt="" data-lazy-src="https://www.forter.com/wp-content/uploads/2023/02/forter-identity-protection.svg"/><noscript><img width="36" height="36" src="https://www.forter.com/wp-content/uploads/2023/02/forter-identity-protection.svg" alt=""/></noscript>
+																					</div>
+										<div class="splide-content">
+											<h3 class="text-base lg:text-2xl text-white">Identity Protection</h3>
+											<p class="text-sm	 lg:text-lg text-white">Forter Identity Protection seamlessly detects fake and duplicate account attempts to prevent harmful fraud and abuse such as card testing attacks, fraudulent reviews, abuse of referral & sign-up incentives, re-trial of subscription services, and more</p>
+										</div>
+										<div class="splide-btm font-secondary uppercase font-semibold text-xs py-6 px-3 w-full text-center bg-forter-blue/30 group-hover:bg-forter-blue group-hover:text-white transition-all tracking-widest">
+											Learn More >										</div>
+									</a>
+								</li>
+															<li class="splide__slide main__slide">
+									<a href="https://www.forter.com/platform/identity-protection"
+									   class="flex-1 flex flex-col justify-between bg-forter-blue/30 hover:bg-forter-blue/70 text-white rounded-md text-center group transition-all overflow-hidden">
+										<div class="main__slide_img">
+																																		<img width="36" height="36" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2036%2036'%3E%3C/svg%3E" alt="" data-lazy-src="https://www.forter.com/wp-content/uploads/2023/02/forter-identity-protection.svg"/><noscript><img width="36" height="36" src="https://www.forter.com/wp-content/uploads/2023/02/forter-identity-protection.svg" alt=""/></noscript>
+																					</div>
+										<div class="splide-content">
+											<h3 class="text-base lg:text-2xl text-white">Identity Protection</h3>
+											<p class="text-sm	 lg:text-lg text-white">Forter Identity Protection stops ATOs to prevent fraudulent purchases with saved payment details, extraction of loyalty point balances, impersonation of users for phishing and social engineering, and more</p>
+										</div>
+										<div class="splide-btm font-secondary uppercase font-semibold text-xs py-6 px-3 w-full text-center bg-forter-blue/30 group-hover:bg-forter-blue group-hover:text-white transition-all tracking-widest">
+											Learn More >										</div>
+									</a>
+								</li>
+															<li class="splide__slide main__slide">
+									<a href="https://www.forter.com/platform/fraud-management"
+									   class="flex-1 flex flex-col justify-between bg-forter-blue/30 hover:bg-forter-blue/70 text-white rounded-md text-center group transition-all overflow-hidden">
+										<div class="main__slide_img">
+																																		<img width="36" height="36" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2036%2036'%3E%3C/svg%3E" alt="Forter Fraud Management product icon" data-lazy-src="https://www.forter.com/wp-content/uploads/2023/02/forter-product-icon_fraud-management.svg"/><noscript><img width="36" height="36" src="https://www.forter.com/wp-content/uploads/2023/02/forter-product-icon_fraud-management.svg" alt="Forter Fraud Management product icon"/></noscript>
+																					</div>
+										<div class="splide-content">
+											<h3 class="text-base lg:text-2xl text-white">Fraud Management</h3>
+											<p class="text-sm	 lg:text-lg text-white">Forter Fraud Management delivers an instant approve/decline decision to stop fraudsters, reduce chargebacks, and approve more transactions from genuine customers</p>
+										</div>
+										<div class="splide-btm font-secondary uppercase font-semibold text-xs py-6 px-3 w-full text-center bg-forter-blue/30 group-hover:bg-forter-blue group-hover:text-white transition-all tracking-widest">
+											Learn More >										</div>
+									</a>
+								</li>
+															<li class="splide__slide main__slide">
+									<a href="https://www.forter.com/platform/payment-optimization"
+									   class="flex-1 flex flex-col justify-between bg-forter-blue/30 hover:bg-forter-blue/70 text-white rounded-md text-center group transition-all overflow-hidden">
+										<div class="main__slide_img">
+																																		<img width="36" height="36" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2036%2036'%3E%3C/svg%3E" alt="Forter Payment Optimization product icon" data-lazy-src="https://www.forter.com/wp-content/uploads/2023/02/forter-product-icon_payment-optimization.svg"/><noscript><img width="36" height="36" src="https://www.forter.com/wp-content/uploads/2023/02/forter-product-icon_payment-optimization.svg" alt="Forter Payment Optimization product icon"/></noscript>
+																					</div>
+										<div class="splide-content">
+											<h3 class="text-base lg:text-2xl text-white">Payment Optimization</h3>
+											<p class="text-sm	 lg:text-lg text-white">Forter Payment Optimization builds trust with issuing banks and card networks to optimize payment decisions that improve conversion rates, shift chargeback liability, minimize friction, and maintain PSD2 compliance</p>
+										</div>
+										<div class="splide-btm font-secondary uppercase font-semibold text-xs py-6 px-3 w-full text-center bg-forter-blue/30 group-hover:bg-forter-blue group-hover:text-white transition-all tracking-widest">
+											Learn More >										</div>
+									</a>
+								</li>
+															<li class="splide__slide main__slide">
+									<a href="https://www.forter.com/platform/abuse-prevention"
+									   class="flex-1 flex flex-col justify-between bg-forter-blue/30 hover:bg-forter-blue/70 text-white rounded-md text-center group transition-all overflow-hidden">
+										<div class="main__slide_img">
+																																		<img width="36" height="36" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2036%2036'%3E%3C/svg%3E" alt="" data-lazy-src="https://www.forter.com/wp-content/uploads/2023/02/forter-product-icon_abuse-prevention.svg"/><noscript><img width="36" height="36" src="https://www.forter.com/wp-content/uploads/2023/02/forter-product-icon_abuse-prevention.svg" alt=""/></noscript>
+																					</div>
+										<div class="splide-content">
+											<h3 class="text-base lg:text-2xl text-white">Abuse Prevention</h3>
+											<p class="text-sm	 lg:text-lg text-white">Forter Abuse Prevention identifies repeat refund abusers committing returns, Item-not-Received (INR), and appeasement abuse to protect revenue while maintaining a quality experience for genuine customers.</p>
+										</div>
+										<div class="splide-btm font-secondary uppercase font-semibold text-xs py-6 px-3 w-full text-center bg-forter-blue/30 group-hover:bg-forter-blue group-hover:text-white transition-all tracking-widest">
+											Learn More >										</div>
+									</a>
+								</li>
+															<li class="splide__slide main__slide">
+									<a href="https://www.forter.com/platform/chargeback-recovery"
+									   class="flex-1 flex flex-col justify-between bg-forter-blue/30 hover:bg-forter-blue/70 text-white rounded-md text-center group transition-all overflow-hidden">
+										<div class="main__slide_img">
+																																		<img width="36" height="36" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2036%2036'%3E%3C/svg%3E" alt="Forter Chargeback Recovery Icon" data-lazy-src="https://www.forter.com/wp-content/uploads/2023/02/forter-product-icon_chargeback-recovery-1.svg"/><noscript><img width="36" height="36" src="https://www.forter.com/wp-content/uploads/2023/02/forter-product-icon_chargeback-recovery-1.svg" alt="Forter Chargeback Recovery Icon"/></noscript>
+																					</div>
+										<div class="splide-content">
+											<h3 class="text-base lg:text-2xl text-white">Chargeback Recovery</h3>
+											<p class="text-sm	 lg:text-lg text-white">Forter Chargeback Recovery automates the chargeback remediation process, identifies claims to dispute, consolidates data in a single location, and streamlines operations to dispute and win more chargeback claims.</p>
+										</div>
+										<div class="splide-btm font-secondary uppercase font-semibold text-xs py-6 px-3 w-full text-center bg-forter-blue/30 group-hover:bg-forter-blue group-hover:text-white transition-all tracking-widest">
+											Learn More >										</div>
+									</a>
+								</li>
+															<li class="splide__slide main__slide">
+									<a href="https://www.forter.com/platform/chargeback-recovery"
+									   class="flex-1 flex flex-col justify-between bg-forter-blue/30 hover:bg-forter-blue/70 text-white rounded-md text-center group transition-all overflow-hidden">
+										<div class="main__slide_img">
+																																		<img width="36" height="36" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2036%2036'%3E%3C/svg%3E" alt="" data-lazy-src="https://www.forter.com/wp-content/uploads/2023/02/forter-product-icon_chargeback-recovery.svg"/><noscript><img width="36" height="36" src="https://www.forter.com/wp-content/uploads/2023/02/forter-product-icon_chargeback-recovery.svg" alt=""/></noscript>
+																					</div>
+										<div class="splide-content">
+											<h3 class="text-base lg:text-2xl text-white">Chargeback Recovery</h3>
+											<p class="text-sm	 lg:text-lg text-white">Forter Chargeback Recovery automates the entire chargeback remediation process, identifying claims to dispute, consolidating data in a single location, and managing operations so that you can dispute and win more chargeback claims.</p>
+										</div>
+										<div class="splide-btm font-secondary uppercase font-semibold text-xs py-6 px-3 w-full text-center bg-forter-blue/30 group-hover:bg-forter-blue group-hover:text-white transition-all tracking-widest">
+											Learn More >										</div>
+									</a>
+								</li>
+													
+
+					</ul>
+				</div>
+			</div>
+
+		</div>
+
+	</div>
+</div>
+
+
+	<section id="learn-more" class="py-16 md:py-24 lg:py-32">
+		<div class="container">
+							<div class="row items-center">
+					<div class="col md:w-7/12">
+						<div class="section-title low-title">
+							<h2 class="learn-more-title text-forter-midnight no-dots">The Latest News from Forter</h2>
+						</div>
+					</div>
+
+					<div class="col md:w-5/12 hidden md:flex justify-end">
+											</div>
+				</div>
+
+									<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+													<div>
+								
+    <div>
+
+            <a href="https://resources.forter.com/resources/frost-sullivan-names?lb_email=contact.email" class="block aspect-w-11 aspect-h-16 hover:shadow-blue-glow bg-forter-blue rounded overflow-hidden duration-300 transition-all group">
+    
+            <img width="500" height="700" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20700'%3E%3C/svg%3E" class="object-cover lock" alt="" decoding="async" data-lazy-src="https://www.forter.com/wp-content/uploads/2022/12/resource-center-thumbnail-FS-radar-report-22-500x700.png.webp" /><noscript><img width="500" height="700" src="https://www.forter.com/wp-content/uploads/2022/12/resource-center-thumbnail-FS-radar-report-22-500x700.png.webp" class="object-cover lock" alt="" decoding="async" /></noscript>    
+    <div class="bg-gradient-to-b from-forter-blue/0 to-forter-blue"></div>
+
+    <div class="flex flex-col justify-between items-start p-8 group-hover:-translate-y-2 duration-300">
+
+                    <div class="align-top pill bg-forter-blue/70">
+                REPORT            </div>
+        
+        <h2 class="text-xl text-white mb-0 mt-auto font-normal group-hover:-translate-y-2 duration-300">Forter Named the “Clear Leader” in eCommerce Fraud Prevention</h2>
+    </div>
+            </a>
+    </div>
+							</div>
+													<div>
+								
+    <div>
+
+            <a href="https://resources.forter.com/resources/451-business-impact-brief-2023?lb_email=contact.email" class="block aspect-w-11 aspect-h-16 hover:shadow-blue-glow bg-forter-blue rounded overflow-hidden duration-300 transition-all group">
+    
+            <img width="500" height="700" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20700'%3E%3C/svg%3E" class="object-cover lock" alt="" decoding="async" data-lazy-src="https://www.forter.com/wp-content/uploads/2023/04/451_Tile-500x700.png.webp" /><noscript><img width="500" height="700" src="https://www.forter.com/wp-content/uploads/2023/04/451_Tile-500x700.png.webp" class="object-cover lock" alt="" decoding="async" /></noscript>    
+    <div class="bg-gradient-to-b from-forter-blue/0 to-forter-blue"></div>
+
+    <div class="flex flex-col justify-between items-start p-8 group-hover:-translate-y-2 duration-300">
+
+                    <div class="align-top pill bg-forter-blue/70">
+                Report            </div>
+        
+        <h2 class="text-xl text-white mb-0 mt-auto font-normal group-hover:-translate-y-2 duration-300">The 451 Business Impact Brief 2023: Fraud Prevention</h2>
+    </div>
+            </a>
+    </div>
+							</div>
+													<div>
+								
+    <div>
+
+            <a href="https://resources.forter.com/resources/aero-report-2021-all?lb_email=contact.email" class="block aspect-w-11 aspect-h-16 hover:shadow-blue-glow bg-forter-blue rounded overflow-hidden duration-300 transition-all group">
+    
+            <img width="500" height="700" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20700'%3E%3C/svg%3E" class="object-cover lock" alt="" decoding="async" data-lazy-src="https://www.forter.com/wp-content/uploads/2022/02/aero-img-500x700.png.webp" /><noscript><img width="500" height="700" src="https://www.forter.com/wp-content/uploads/2022/02/aero-img-500x700.png.webp" class="object-cover lock" alt="" decoding="async" /></noscript>    
+    <div class="bg-gradient-to-b from-forter-blue/0 to-forter-blue"></div>
+
+    <div class="flex flex-col justify-between items-start p-8 group-hover:-translate-y-2 duration-300">
+
+                    <div class="align-top pill bg-forter-blue/70">
+                Report            </div>
+        
+        <h2 class="text-xl text-white mb-0 mt-auto font-normal group-hover:-translate-y-2 duration-300">Annual eCommerce Revenue Optimization (AERO) Reports</h2>
+    </div>
+            </a>
+    </div>
+							</div>
+											</div>
+									</div>
+	</section>
+
+	<div class="py-16 md:py-24 lg:py-32 relative bg-forter-midnight">
+		<video class="layer object-cover pointer-events-none" src="/wp-content/uploads/2022/03/particles-solutions-value-props.webm" playsinline muted autoplay loop></video>
+		<div class="container relative">
+							<div class="flex justify-center mb-6 lg:mb-8">
+					<img width="60" height="52" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2052'%3E%3C/svg%3E" class="h-[48px] w-auto" alt="" decoding="async" data-lazy-src="https://www.forter.com/wp-content/uploads/2023/03/icon-1.svg" /><noscript><img width="60" height="52" src="https://www.forter.com/wp-content/uploads/2023/03/icon-1.svg" class="h-[48px] w-auto" alt="" decoding="async" /></noscript>				</div>
+										<h2 class="text-center text-3xl lg:text-5xl my-0 text-white max-w-4xl mx-auto">
+					Unbeatable Results				</h2>
+										<p class="mb-12 mt-6 text-xl font-secondary text-center text-white max-w-2xl mx-auto">
+					On average, businesses who switch to Forter reduce their chargeback rate by 72% and false declines by 46%				</p>
+			
+						<div class="flex justify-center mt-8 lg:mt-12"
+			">
+			<a href="https://hello.forter.com/roi-calculator?__hstc=51647990.9d46d7b478ecbb289b291cebb6f0bd88.1676573189768.1677671727848.1677689633881.34&__hssc=51647990.19.1677689633881&__hsfp=2988704010" class="btn blue m-0" target="">calculate your roi</a>
+		</div>
+			</div>
+	</div>
+
+<div data-bg="https://www.forter.com/wp-content/themes/blank/img/cta-bg.svg?t=1681399607" id="form-cta" class="py-16 md:py-24 lg:py-32 bg-cover space-y-16 rocket-lazyload" style="">
+	<div class="container max-w-3xl sm:text-center text-white space-y-4">
+
+		
+					<h2 class="text-3xl lg:text-5xl text-current mb-0">
+				Ready to maximize your digital commerce revenue?			</h2>
+		
+
+	</div>
+
+			<div class="container max-w-2xl">
+			<div class="bg-white rounded-lg shadow p-8 md:p-16" data-aos="fade-up">
+									<div class="footer-badge p-badge flex justify-center pb-4">
+						<a href="https://www.g2.com/products/forter/reviews" target="_blank">
+							<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2080%20104'%3E%3C/svg%3E" width="80" height="104" alt="Leader Fall 2022" data-lazy-src="https://www.forter.com/wp-content/themes/blank/img/badge.svg"><noscript><img src="https://www.forter.com/wp-content/themes/blank/img/badge.svg" width="80" height="104" alt="Leader Fall 2022"></noscript>
+						</a>
+						<a href="https://www.g2.com/products/forter/reviews" target="_blank">
+							<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2080%20104'%3E%3C/svg%3E" width="80" height="104" alt="Leader Winter 2023" data-lazy-src="https://www.forter.com/wp-content/themes/blank/img/medal.svg"><noscript><img src="https://www.forter.com/wp-content/themes/blank/img/medal.svg" width="80" height="104" alt="Leader Winter 2023"></noscript>
+						</a>
+						<a href="https://www.g2.com/products/forter/reviews" target="_blank">
+							<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2080%20104'%3E%3C/svg%3E" width="80" height="104" alt="Leader Spring 2023" data-lazy-src="https://www.forter.com/wp-content/themes/blank/img/l-badge.svg"><noscript><img src="https://www.forter.com/wp-content/themes/blank/img/l-badge.svg" width="80" height="104" alt="Leader Spring 2023"></noscript>
+						</a>
+						<a href="https://www.g2.com/products/forter/reviews" target="_blank">
+							<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2080%20104'%3E%3C/svg%3E" width="80" height="104" alt="Leader Spring 2023" data-lazy-src="https://www.forter.com/wp-content/themes/blank/img/m-badge.svg"><noscript><img src="https://www.forter.com/wp-content/themes/blank/img/m-badge.svg" width="80" height="104" alt="Leader Spring 2023"></noscript>
+						</a>
+					</div>
+
+																		<h3 class="text-xl lg:text-3xl text-center pb-3">
+						Schedule a one-on-one demo to learn how Forter can help your business					</h3>
+								<div class="opacity-0" x-data="hubspotForm('bde9ff3f-740c-4580-91a6-ddb98d192d41')"></div>
+			</div>
+		</div>
+	</div>
+</div><!-- #content -->
+
+<footer id="colophon" class="site-footer">
+    <div id="up_btn"><a href="#" title="Back to top"><span>Back to top</span> <i
+                    class="arrow-new"></i></a></div>
+    <div class="footer-main">
+
+        <div class="container">
+            <div class="row justify-center footer-columns">
+                <div class="col md:w-1/6 footer-column !md:flex-row">
+                    <div class="footer-logo">
+                        <a href="https://www.forter.com/" title="Forter Logo">
+                            <svg class="nav__logo" id="Layer_1" data-name="Layer 1" width="500"
+                                 viewBox="0 0 500 94.66027" aria-hidden="true">
+                                <polygon
+                                        points="337.099 4.185 258.872 4.185 256.386 25.407 283.142 25.407 275.389 91.567 300.106 91.567 307.856 25.407 334.609 25.407 337.099 4.185"
+                                ></polygon>
+                                <polygon
+                                        points="361.974 57.114 404.782 57.114 407.021 38.013 364.213 38.013 365.764 24.782 413.029 24.782 415.443 4.185 343.716 4.185 333.476 91.567 405.84 91.567 408.254 70.969 360.351 70.969 361.974 57.114"
+                                ></polygon>
+                                <path d="M473.84756,35.51713l-.03.24966c-.74288,6.36541-6.05392,10.36032-14.46278,10.36032H443.04725l2.46013-20.97025h16.18c8.28067,0,12.96756,3.4956,12.16016,10.36027m19.507-21.84652c-5.28613-5.991-14.30621-9.48573-27.93658-9.48573H423.24686l-10.2398,87.38176H437.7234l3.1014-26.46371H451.655l14.86312,26.46371h28.53562L477.34919,61.10891c11.6248-4.6198,19.92271-13.48321,21.49106-26.84076l.02932-.2496c1.007-8.61208-.8798-15.35455-5.515-20.34794"
+                                ></path>
+                                <path d="M118.22092,77.049a51.04856,51.04856,0,0,0,6.72693-9.38247,36.61179,36.61179,0,0,0,3.86577-10.1477,22.921,22.921,0,0,0-.13943-11.22021,14.94418,14.94418,0,0,0-7.21936-8.83762c-4.38994-2.51345-10.0461-2.8311-15.13505-2.08049a46.986,46.986,0,0,0-17.95149,6.96544,58.42682,58.42682,0,0,0-4.87975,3.47668,3.56453,3.56453,0,0,0-.9959,1.61307q-.399,2.16143-.61459,4.29957c0,.01981,0,.03531.00084.062.0155.51644.13513,2.26815,1.03378,1.41857a1.03885,1.03885,0,0,1,.1386-.10933,45.94018,45.94018,0,0,1,7.31319-5.78356,36.56531,36.56531,0,0,1,13.95143-5.41343c3.957-.58448,8.35128-.33571,11.76255,1.61827a11.616,11.616,0,0,1,5.61312,6.86641,17.82881,17.82881,0,0,1,.10933,8.72141,28.37141,28.37141,0,0,1-3.005,7.88643,39.72912,39.72912,0,0,1-5.2275,7.29335,44.86588,44.86588,0,0,1-6.05817,5.6028,43.71881,43.71881,0,0,1-6.33872,4.05683,36.97887,36.97887,0,0,1-4.74463,2.07017l-.00084.00257s-1.71383.73684-.87716,1.63981a30.85989,30.85989,0,0,0,3.43281,2.26124,3.65442,3.65442,0,0,0,3.29074-.4519,56.65843,56.65843,0,0,0,8.15585-5.218,57.68776,57.68776,0,0,0,7.79264-7.20987"
+                                ></path>
+                                <path d="M148.19266,5.04376c-10.548-5.87134-23.4433-5.12678-35.13261.79453l-.03274.01634c-.08779.04476-.173.09641-.26079.14117-1.10356.64648.27629.631.27629.631l.00174.00168c9.68631-1.90833,19.08856-2.75361,29.69418,1.91352,12.87724,6.06506,18.4198,19.51811,20.7344,30.36992h.0009s1.21451,2.7244,2.06672.09988c.29353-14.50927-5.72334-27.49753-17.34809-33.968"
+                                ></path>
+                                <path d="M139.40075,13.55445c-9.49524-5.03469-24.57607-3.394-35.95814-.61716a6.60721,6.60721,0,0,0-2.39982,1.27913Q99.434,15.69089,97.907,17.30921c-.1696.20742-1.206,1.527.18677,1.156.02842-.00688.04991-.00772.07749-.01376,12.316-3.382,27.39939-4.63614,36.00889-.01981,12.6207,6.76743,16.26,18.80628,15.59985,31.73685-.65246,12.77222-6.04608,25.68043-13.45395,36.64068l.00946.00087s-.54056,1.31528.47.76093a52.455,52.455,0,0,0,5.762-4.00949,40.55116,40.55116,0,0,0,2.55306-3.1866c6.665-10.39476,11.20387-22.449,11.51547-34.36049.35552-13.55209-4.13256-25.51171-17.23529-32.45992"
+                                ></path>
+                                <path d="M142.63959,53.29934a32.75838,32.75838,0,0,0-.82553-15.39668A21.79789,21.79789,0,0,0,131.922,25.83975c-5.92126-3.56621-13.6166-4.36846-20.64746-3.71342a67.00523,67.00523,0,0,0-21.48669,6.03316c-.03872.06547-.07918.1283-.11795.19371q-.78113,1.33246-1.48739,2.69855c-.04135.07917-.07834.15834-.11879.23757-.20574.40281-.38993.81339-.58706,1.21882-.19024.52165-.3271,1.35747,1.11212.69381.02842-.01292.04907-.01549.07576-.02669a59.86387,59.86387,0,0,1,19.0946-5.7018c6.20192-.66965,13.02272-.04734,18.245,3.1315a18.89017,18.89017,0,0,1,8.594,10.80968,30.17339,30.17339,0,0,1,.513,13.93509,50.23472,50.23472,0,0,1-4.37186,13.33432,73.66155,73.66155,0,0,1-8.31855,13.27832,87.80413,87.80413,0,0,1-9.38507,10.20883l.02065.00514s-.06026.04563-.14979.11708c-.25475.23671-.5001.48288-.75833.717-.3116.37186-.4545.74373.08953.83669a35.95309,35.95309,0,0,0,4.35379.08608l.01724-.04649a4.63183,4.63183,0,0,0,2.65551-1.08028,94.20125,94.20125,0,0,0,9.52019-10.30264A78.07644,78.07644,0,0,0,137.938,67.95756a53.206,53.206,0,0,0,4.7016-14.65822"
+                                ></path>
+                                <path d="M91.93628,74.14048a6.1394,6.1394,0,0,1-2.37575-1.29721,5.56211,5.56211,0,0,1-1.651-2.72862,9.22155,9.22155,0,0,1,.06116-4.1748,12.4783,12.4783,0,0,1,1.01655-2.72518,16.7,16.7,0,0,1,1.72412-2.76485A20.70353,20.70353,0,0,1,96.037,55.63117a16.97417,16.97417,0,0,1,6.492-2.52033,8.66654,8.66654,0,0,1,5.47368.75234,5.41438,5.41438,0,0,1,2.6116,3.19775,8.27983,8.27983,0,0,1,.05338,4.05859,13.25673,13.25673,0,0,1-1.39966,3.66776,18.30544,18.30544,0,0,1-2.43339,3.39751,20.99556,20.99556,0,0,1-2.81817,2.60555,20.45278,20.45278,0,0,1-2.9482,1.88768,16.83781,16.83781,0,0,1-3.042,1.23608,13.055,13.055,0,0,1-3.0609.54486,9.193,9.193,0,0,1-3.02906-.31848m10.01084,2.95073a30.35478,30.35478,0,0,0,4.40029-2.8156,31.34731,31.34731,0,0,0,4.20832-3.89412,27.287,27.287,0,0,0,3.62988-5.06311,19.75154,19.75154,0,0,0,2.0848-5.47542,12.36533,12.36533,0,0,0-.0766-6.05638,8.065,8.065,0,0,0-3.895-4.76958,12.93866,12.93866,0,0,0-8.17044-1.12163,25.40925,25.40925,0,0,0-9.68721,3.75818,30.988,30.988,0,0,0-7.94585,7.19009,25.06607,25.06607,0,0,0-2.57371,4.12311,19.35127,19.35127,0,0,0-1.36089,3.5042c-.05248.18683-.10759.36756-.15577.56384a13.80312,13.80312,0,0,0-.09042,6.23028,8.32372,8.32372,0,0,0,2.46444,4.07406,8.92081,8.92081,0,0,0,2.7536,1.65528c.26.09985.52075.19709.79106.27716a13.80808,13.80808,0,0,0,4.52165.47946,19.48975,19.48975,0,0,0,4.563-.81517,25.2851,25.2851,0,0,0,4.53888-1.84465"
+                                ></path>
+                                <path d="M100.03233,67.71347a9.0382,9.0382,0,0,0,1.31612-.841,9.474,9.474,0,0,0,1.2576-1.16718,8.06362,8.06362,0,0,0,1.08543-1.51066,5.9857,5.9857,0,0,0,.62661-1.63892,3.71512,3.71512,0,0,0-.02579-1.81628,2.40138,2.40138,0,0,0-1.16466-1.42371,3.4578,3.4578,0,0,0-1.78349-.38994,5.32108,5.32108,0,0,0-.61291.05422,7.58008,7.58008,0,0,0-2.89992,1.12336A9.34936,9.34936,0,0,0,95.453,62.25617a7.34917,7.34917,0,0,0-.76957,1.23264,5.72884,5.72884,0,0,0-.45618,1.21714,4.14824,4.14824,0,0,0-.02412,1.86183,2.49346,2.49346,0,0,0,.736,1.22061,2.72773,2.72773,0,0,0,1.06047.58017,4.1,4.1,0,0,0,1.31355.142,5.819,5.819,0,0,0,1.3592-.24362,7.4824,7.4824,0,0,0,1.36-.55348"
+                                ></path>
+                                <polygon
+                                        points="33.469 25.407 80.097 25.407 82.584 4.184 11.238 4.184 1 91.567 25.716 91.567 29.373 60.36 71.543 60.36 73.897 40.261 31.726 40.261 33.469 25.407"
+                                ></polygon>
+                                <path d="M227.66969,35.51713l-.0301.24966c-.74546,6.36541-6.05471,10.36032-14.46278,10.36032H196.86938l2.4575-20.97025h16.18c8.28156,0,12.96587,3.4956,12.16278,10.36027m19.50266-21.84652c-5.28607-5.991-14.30443-9.48573-27.9348-9.48573H177.06636L166.82914,91.56664h24.71634l3.09877-26.46371h10.83117l14.86306,26.46371h28.5373l-17.707-30.45773c11.6248-4.6198,19.92528-13.48321,21.49106-26.84076l.02753-.2496c1.00882-8.61208-.87544-15.35455-5.515-20.34794"
+                                ></path>
+                            </svg>
+                        </a>
+                    </div>
+					<div class="footer-badge md:pt-4">
+						<a href="https://www.g2.com/products/forter/reviews" target="_blank">
+							<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2080%20104'%3E%3C/svg%3E" width="80" height="104" alt="Leader Fall 2022" data-lazy-src="https://www.forter.com/wp-content/themes/blank/img/badge.svg"><noscript><img src="https://www.forter.com/wp-content/themes/blank/img/badge.svg" width="80" height="104" alt="Leader Fall 2022"></noscript>
+						</a>
+						<a href="https://www.g2.com/products/forter/reviews" target="_blank">
+							<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2080%20104'%3E%3C/svg%3E" width="80" height="104" alt="Leader Winter 2023" data-lazy-src="https://www.forter.com/wp-content/themes/blank/img/medal.svg"><noscript><img src="https://www.forter.com/wp-content/themes/blank/img/medal.svg" width="80" height="104" alt="Leader Winter 2023"></noscript>
+						</a>
+						<a href="https://www.g2.com/products/forter/reviews" target="_blank">
+							<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2080%20104'%3E%3C/svg%3E" width="80" height="104" alt="Leader Winter 2023" data-lazy-src="https://www.forter.com/wp-content/themes/blank/img/l-badge.svg"><noscript><img src="https://www.forter.com/wp-content/themes/blank/img/l-badge.svg" width="80" height="104" alt="Leader Winter 2023"></noscript>
+						</a>
+						<a href="https://www.g2.com/products/forter/reviews" target="_blank">
+							<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2080%20104'%3E%3C/svg%3E" width="80" height="104" alt="Leader Winter 2023" data-lazy-src="https://www.forter.com/wp-content/themes/blank/img/m-badge.svg"><noscript><img src="https://www.forter.com/wp-content/themes/blank/img/m-badge.svg" width="80" height="104" alt="Leader Winter 2023"></noscript>
+						</a>
+					</div>
+					<div class="footer-lang">
+						<div class="flex items-center gap-2 flex-col justify-start text-left">
+							<select name="lang_choice_1" id="lang_choice_1" class="pll-switcher-select">
+	<option value="https://www.forter.com/" lang="en-US" selected='selected'>English</option>
+	<option value="https://www.forter.com/de/" lang="de-DE">Deutsch</option>
+	<option value="https://www.forter.com/cn/" lang="zh-CN">中文 (中国)</option>
+	<option value="https://www.forter.com/ja/" lang="ja">日本語</option>
+
+</select>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript">
+					//<![CDATA[
+					document.getElementById( "lang_choice_1" ).addEventListener( "change", function ( event ) { location.href = event.currentTarget.value; } )
+					//]]>
+				</script>						</div>
+
+					</div>
+                </div>
+
+                                    <div class="col w-1/2 md:w-1/6 footer-column">
+                        <ul>
+                            <li>Products</li>
+                            <li><a href="/platform/fraud-management/">Fraud Management</a></li>
+                            <li><a href="/platform/payment-optimization/">Payment Optimization</a></li>
+                            <li><a href="/platform/chargeback-recovery/">Chargeback Recovery</a></li>
+                            <li><a href="/platform/identity-protection/">Identity Protection</a></li>
+                            <li><a href="/platform/abuse-prevention/">Abuse Prevention</a></li>
+                            <li><a href="/forter-element/">Forter Element</a></li>
+                        </ul>
+                    </div>
+                    <div class="col w-1/2 md:w-1/6 footer-column">
+                        <ul>
+                            <li>RESOURCES</li>
+							<li><a href="/pricing/">Pricing</a></li>
+							<li><a href="/blog/">Blog</a></li>
+							<li><a href="/resources/">Resource Center</a></li>
+							<li><a href="/events/">Events</a></li>
+							<li><a href="https://hello.forter.com/roi-calculator/">ROI Calculator</a></li>
+							<li><a href="https://forter-developer.readme.io/">Documentation</a></li>
+						</ul>
+                    </div>
+                    <div class="col w-1/2 md:w-1/6 footer-column">
+                        <ul>
+                            <li>COMPANY</li>
+                            <li><a href="/company/">About</a></li>
+                            <li><a href="/careers/">Careers</a></li>
+                            <li><a href="/partners/">Partners</a></li>
+                            <li><a href="/customers/">Customers</a></li>
+                            <li><a href="/privacy-security-hub/">Privacy & Security</a></li>
+							<li><a href="/contact-us/">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="col w-1/2 md:w-1/6 footer-column">
+                        <ul>
+                            <li>CONTACT US</li>
+                            <li>1-800-537-0601</li>
+                            <li><a href="/cdn-cgi/l/email-protection#4a23242c250a2c25383e2f3864292527"><span class="__cf_email__" data-cfemail="5b32353d341b3d34292f3e2975383436">[email&#160;protected]</span></a></li>
+                            <li><a href="/cdn-cgi/l/email-protection#6013010c051320060f121405124e030f0d"><span class="__cf_email__" data-cfemail="582b39343d2b183e372a2c3d2a763b3735">[email&#160;protected]</span></a></li>
+                            <li><a href="/cdn-cgi/l/email-protection#d3a0a6a3a3bca1a793b5bca1a7b6a1fdb0bcbe"><span class="__cf_email__" data-cfemail="01727471716e737541676e737564732f626e6c">[email&#160;protected]</span></a></li>
+                        </ul>
+                        <ul class="footer-social">
+                            <li class="footer-social__item"><a href="https://twitter.com/ForterGlobal" title="Twitter"
+                                                               target="_blank" rel="noopener noreferrer"
+                                                               class="footer-social__item__link">
+                                    <svg height="100%" version="1.1" viewBox="0 0 512 512" height="18px" width="18px">
+                                        <rect height="18" width="18" x="56" y="56"/>
+                                        <path d="M161.014,464.013c193.208,0 298.885,-160.071 298.885,-298.885c0,-4.546 0,-9.072 -0.307,-13.578c20.558,-14.871 38.305,-33.282 52.408,-54.374c-19.171,8.495 -39.51,14.065 -60.334,16.527c21.924,-13.124 38.343,-33.782 46.182,-58.102c-20.619,12.235 -43.18,20.859 -66.703,25.498c-19.862,-21.121 -47.602,-33.112 -76.593,-33.112c-57.682,0 -105.145,47.464 -105.145,105.144c0,8.002 0.914,15.979 2.722,23.773c-84.418,-4.231 -163.18,-44.161 -216.494,-109.752c-27.724,47.726 -13.379,109.576 32.522,140.226c-16.715,-0.495 -33.071,-5.005 -47.677,-13.148l0,1.331c0.014,49.814 35.447,93.111 84.275,102.974c-15.464,4.217 -31.693,4.833 -47.431,1.802c13.727,42.685 53.311,72.108 98.14,72.95c-37.19,29.227 -83.157,45.103 -130.458,45.056c-8.358,-0.016 -16.708,-0.522 -25.006,-1.516c48.034,30.825 103.94,47.18 161.014,47.104"/>
+                                    </svg>
+                                </a></li>
+                            <li class="footer-social__item"><a href="https://www.facebook.com/globalforter/"
+                                                               title="Facebook" target="_blank"
+                                                               rel="noopener noreferrer"
+                                                               class="footer-social__item__link">
+                                    <svg height="100%" version="1.1" viewBox="0 0 512 512" height="18px" width="18px">
+                                        <path d="M374.245,285.825l14.104,-91.961l-88.233,0l0,-59.677c0,-25.159 12.325,-49.682 51.845,-49.682l40.117,0l0,-78.291c0,0 -36.408,-6.214 -71.214,-6.214c-72.67,0 -120.165,44.042 -120.165,123.775l0,70.089l-80.777,0l0,91.961l80.777,0l0,222.31c16.197,2.542 32.798,3.865 49.709,3.865c16.911,0 33.512,-1.323 49.708,-3.865l0,-222.31l74.129,0Z"/>
+                                    </svg>
+                                </a></li>
+                            <li class="footer-social__item"><a href="https://www.linkedin.com/company/forter/"
+                                                               title="Linkedin" target="_blank"
+                                                               rel="noopener noreferrer"
+                                                               class="footer-social__item__link">
+                                    <svg style="enable-background:new 0 0 512 512;" version="1.1" viewBox="0 0 512 512"
+                                         height="18px" width="18px" xml:space="preserve"
+                                         xmlns="http://www.w3.org/2000/svg"
+                                         xmlns:xlink="http://www.w3.org/1999/xlink"><g id="comp_x5F_201-linkedin">
+                                            <g>
+                                                <rect height="316.249" width="102.59" x="26.623" y="169.75"/>
+                                                <path d="M408.65,173.458c-1.092-0.341-2.123-0.715-3.268-1.037c-1.381-0.313-2.754-0.577-4.16-0.8    c-5.443-1.095-11.414-1.871-18.408-1.871c-59.805,0-97.746,43.617-110.238,60.461V169.75h-102.59v316.249h102.588V313.501    c0,0,77.525-108.273,110.24-28.754v201.252h102.563V272.588C485.377,224.804,452.717,184.986,408.65,173.458z"/>
+                                                <path d="M76.803,126.626c27.707,0,50.176-22.522,50.176-50.313c0-27.785-22.469-50.312-50.176-50.312    c-27.711,0-50.18,22.526-50.18,50.312C26.623,104.103,49.092,126.626,76.803,126.626z"/>
+                                            </g>
+                                        </g>
+                                        <g id="Layer_1"/></svg>
+                                </a></li>
+                        </ul>
+                        <div class="footer-copy">&copy;&nbsp;Forter</div>
+                    </div>
+                    
+
+            </div>
+        </div>
+    </div>
+
+
+</footer><!-- #colophon -->
+</div><!-- #page -->
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="rocketlazyloadscript" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/themes/blank/js/jquery-3.2.1.min.js?ver=1' id='jquery-js'></script>
+<script type="rocketlazyloadscript" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/plugins/cresta-social-share-counter/js/jquery.cresta-social-effect.min.js?ver=2.9.9.3' id='cresta-social-effect-js-js' defer></script>
+<script type='text/javascript' id='leadin-script-loader-js-js-extra'>
+/* <![CDATA[ */
+var leadin_wordpress = {"userRole":"visitor","pageType":"home","leadinPluginVersion":"10.1.13"};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/cache/min/1/2776164.js?ver=1681399776' async defer id='hs-script-loader'></script>
+<script type="rocketlazyloadscript" data-rocket-type='text/javascript' data-rocket-src='https://js.hsforms.net/forms/v2.js?ver=6.1.1' id='hubspot-forms-js'></script>
+<script type="rocketlazyloadscript" data-rocket-type='text/javascript' id='blank-custom-js-js-before'>
+const forterFormInfo = {"language":"EN","requestedResource":null}
+</script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/cache/min/1/wp-content/themes/blank/js/custom.js?ver=1681399776' id='blank-custom-js-js' defer></script>
+<script type="rocketlazyloadscript" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/themes/blank/js/alpine-collapse.js?t=1681399607&#038;ver=6.1.1' id='forter-alpine-collapse-js' defer></script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/cache/min/1/wp-content/themes/blank/js/alpine-intersect.js?ver=1681399776' id='forter-alpine-intersect-js' defer></script>
+<script type="rocketlazyloadscript" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/themes/blank/js/alpine.js?t=1681399608&#038;ver=6.1.1' id='forter-alpine-js' defer></script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/cache/min/1/wp-content/themes/blank/js/aos.js?ver=1681399776' id='blank-aos-js-js' defer></script>
+<script type="rocketlazyloadscript" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/themes/blank/js/js.cookie.min.js?t=1681399607&#038;ver=6.1.1' id='blank-cookie-js-js' defer></script>
+<script type="rocketlazyloadscript" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/themes/blank/js/splide.min.js?t=1681399608&#038;ver=6.1.1' id='blank-splde-js-js' defer></script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/cache/min/1/wp-content/themes/blank/js/splide-init.js?ver=1681399796' id='blank-splde-init-js-js' defer></script>
+<script type="rocketlazyloadscript" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/themes/blank/js/slick.min.js?t=1681399608&#038;ver=6.1.1' id='blank-slick-js-js' defer></script>
+<script type="rocketlazyloadscript" data-rocket-type='text/javascript' data-rocket-src='https://www.forter.com/wp-content/themes/blank/js/jquery.hoverIntent.min.js?t=1681399607&#038;ver=6.1.1' id='blank-hoverintent-js-js' defer></script>
+		<script type="rocketlazyloadscript" data-minify="1" data-rocket-src="https://www.forter.com/wp-content/cache/min/1/marketing.js?ver=1681399796" data-rocket-type="text/javascript" defer></script>
+		<script type="rocketlazyloadscript">
+			var cpTenantDomain = "forter"; // replace with your subdomain
+			var cpRouterName = "Demo_Inbound_Router"; // replace with the router's name
+			window.addEventListener("message", function (event) {
+				if (event.data.type === "hsFormCallback" && event.data.eventName === "onFormSubmit") {
+					var lead = {};
+					for (var key in event.data.data) {
+						if (Array.isArray(event.data.data[key].value)) event.data.data[key].value = event.data.data[key].value.toString();
+						lead[event.data.data[key].name] = event.data.data[key].value;
+					}
+					if (Object.keys(lead).length <= 1) {
+						lead = event.data.data;
+					}
+					ChiliPiper.submit(cpTenantDomain, cpRouterName, {
+						map: true,
+						lead: lead
+					});
+				}
+			});
+		</script>
+				<script type="rocketlazyloadscript" data-rocket-type="text/javascript">!function(t,e){"use strict";function n(){if(!a){a=!0;for(var t=0;t<d.length;t++)d[t].fn.call(window,d[t].ctx);d=[]}}function o(){"complete"===document.readyState&&n()}t=t||"docReady",e=e||window;var d=[],a=!1,c=!1;e[t]=function(t,e){return a?void setTimeout(function(){t(e)},1):(d.push({fn:t,ctx:e}),void("complete"===document.readyState||!document.attachEvent&&"interactive"===document.readyState?setTimeout(n,1):c||(document.addEventListener?(document.addEventListener("DOMContentLoaded",n,!1),window.addEventListener("load",n,!1)):(document.attachEvent("onreadystatechange",o),window.attachEvent("onload",n)),c=!0)))}}("wpBruiserDocReady",window);
+			(function(){var wpbrLoader = (function(){var g=document,b=g.createElement('script'),c=g.scripts[0];b.async=1;b.src='https://www.forter.com/?gdbc-client=3.1.43-'+(new Date()).getTime();c.parentNode.insertBefore(b,c);});wpBruiserDocReady(wpbrLoader);window.onunload=function(){};window.addEventListener('pageshow',function(event){if(event.persisted){(typeof window.WPBruiserClient==='undefined')?wpbrLoader():window.WPBruiserClient.requestTokens();}},false);})();
+</script><script type="rocketlazyloadscript" data-rocket-type='text/javascript'>
+(function() {
+				var expirationDate = new Date();
+				expirationDate.setTime( expirationDate.getTime() + 31536000 * 1000 );
+				document.cookie = "pll_language=en; expires=" + expirationDate.toUTCString() + "; path=/; secure; SameSite=Lax";
+			}());
+</script>
+	<!--	<script type="rocketlazyloadscript" data-rocket-type="text/javascript" id="hs-script-loader" async defer data-rocket-src="//js.hs-scripts.com/2776164.js"></script>-->
+
+	<!-- Google Tag Manager -->
+	<script type="rocketlazyloadscript">
+		(function (w, d, s, l, i) {
+			w[l] = w[l] || [];
+			w[l].push({
+				'gtm.start': new Date().getTime(),
+				event: 'gtm.js'
+			});
+			var f = d.getElementsByTagName(s)[0],
+				j = d.createElement(s),
+				dl = l != 'dataLayer' ? '&l=' + l : '';
+			j.async = true;
+			j.src =
+				'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+			f.parentNode.insertBefore(j, f);
+		})(window, document, 'script', 'dataLayer', 'GTM-TRW3GRR');
+	</script>
+	<!-- End Google Tag Manager -->
+
+	<!-- Hotjar Tracking Code for www.forter.com -->
+	<script type="rocketlazyloadscript">
+		(function (h, o, t, j, a, r) {
+			h.hj = h.hj || function () {
+				(h.hj.q = h.hj.q || []).push(arguments)
+			};
+			h._hjSettings = {hjid: 2043727, hjsv: 6};
+			a = o.getElementsByTagName('head')[0];
+			r = o.createElement('script');
+			r.async = 1;
+			r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+			a.appendChild(r);
+		})(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
+	</script>
+
+
+	<script type="rocketlazyloadscript">
+		(function () {
+			var zi = document.createElement('script');
+			zi.type = 'text/javascript';
+			zi.async = true;
+			zi.src = 'https://ws.zoominfo.com/pixel/pwQZfmWmTnoZGS2TAnRV';
+			var s = document.getElementsByTagName('script')[0];
+			s.parentNode.insertBefore(zi, s);
+		})();
+	</script>
+	<noscript>
+		<img src="https://ws.zoominfo.com/pixel/pwQZfmWmTnoZGS2TAnRV" width="1" height="1" style="display: none;"/>
+	</noscript>
+
+
+	<script src="https://consent.cookiefirst.com/banner.js" data-cookiefirst-key="87a943bc-dd30-454e-9dc5-233d95033f7e"></script>
+	<script type="rocketlazyloadscript" charset="ISO-8859-1" data-rocket-src="//fast.wistia.com/assets/external/E-v1.js" async></script>
+
+	
+	<script>window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://www.forter.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script>
+
+
+</body>
+</html>
+<!-- Rocket has webp -->
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me -->

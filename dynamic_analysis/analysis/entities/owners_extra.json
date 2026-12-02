@@ -1,0 +1,4 @@
+{
+  "_note": "Same-owner additions to domain_entity.json (DuckDuckGo Tracker Radar entity map). Format: registered domain -> owner display name. Add a domain here when two hosts belong to one organisation but the map does not say so.",
+  "domains": {}
+}

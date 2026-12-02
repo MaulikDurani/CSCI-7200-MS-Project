@@ -1,0 +1,5 @@
+/*<![CDATA[*/
+var REGRU    = {"is_production":1,"visitor_group":"guest","user_id":"","chat_url":"https://webchat.reg.ru/","www_url":"","mode":"register","from_order":"","webchat_from":"","is_jwt_enabled":"1","user":""},
+    Site     = {"Analytics":{"EventHandlers":{},"Callbacks":{"google":[]},"IsEnabled":{"ecommerce":"1","google":0}},"Config":{"numberOfAvailableZones":750,"desktopWidth":1024,"Seldon":{"Url":"https://basis.seldon.ru/ru/companies/fastsearch","PartnerId":14648,"IsEnabled":1},"adaptiveClass":"is_adaptive","Flags":{"inPayment":"","inWizard":""},"JS":{},"CSRFRenewPeriod":"1500","cookieDomain":"reg.ru","CSRFRegenPeriod":"1800","Recaptcha":{"MaxAttemts":"10","bruteforceLoginCaptcha":0,"Key":"6LcylQwTAAAAAPKTEL635kPeHfKSTEz5_bX7QxWb","BanMinutes":"10"},"Phones":{"Support":"8-800-555-34-78","Moscow":"+7 (495) 580-11-11"}},"App":{"Models":{},"Auth":{"Managers":{},"Modules":{}},"Tips":{},"Views":{},"BugReporter":{},"Collections":{},"isAdaptivePage":"1"},"isProduction":1,"Data":{},"User":{"IsReseller":0,"IsRetailOrAnonym":1,"ShopcartItemsSize":""},"TipWizards":""},
+    lang = 'ru', ru = true, en = '',    static_prefix = '';
+/*]]>*/

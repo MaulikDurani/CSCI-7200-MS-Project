@@ -1,0 +1,3818 @@
+{
+ "built": "2026-10-12",
+ "sources": [
+  {
+   "id": "Disconnect",
+   "url": "https://raw.githubusercontent.com/mozilla-services/shavar-prod-lists/master/disconnect-blacklist.json",
+   "license": "Copyright 2010-2026 Disconnect, Inc. / Licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license (the \u201cLicense\u201d). A sum",
+   "categories": [
+    "FingerprintingInvasive",
+    "FingerprintingGeneral",
+    "Anti-fraud"
+   ],
+   "rows": 580
+  },
+  {
+   "id": "TrackerRadar",
+   "url": "https://github.com/duckduckgo/tracker-radar",
+   "commit": "197a396da8b8cdf2df1ded141cb58f2507e446d5 2026-10-09",
+   "categories": [
+    "Fraud Prevention",
+    "Ad Fraud"
+   ],
+   "rows": 57,
+   "note": "domains/US only; license CC BY-NC-SA 4.0"
+  }
+ ],
+ "domains": {
+  "00px.net": {
+   "vendor": "AdxSpace",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "1film.to": {
+   "vendor": "1film.to",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "1rx.io": {
+   "vendor": "RhythmOne",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "2449march2024.com": {
+   "vendor": "horonstogly.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "2475april2024.com": {
+   "vendor": "horonstogly.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "2477april2024.com": {
+   "vendor": "horonstogly.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "2487may2024.com": {
+   "vendor": "horonstogly.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "2489may2024.com": {
+   "vendor": "horonstogly.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "2493may2024.com": {
+   "vendor": "horonstogly.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "2497may2024.com": {
+   "vendor": "horonstogly.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "24metrics.com": {
+   "vendor": "24metrics",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "24smi.net": {
+   "vendor": "Smi",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "24ttl.stream": {
+   "vendor": "24TTL",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "2mdn.net": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral",
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 1
+  },
+  "2o7.net": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "4e7d2b3cdfc7.edge.sdk.awswaf.com": {
+   "vendor": "Amazon",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "66e489b29fed.edge.sdk.awswaf.com": {
+   "vendor": "Amazon",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "7a75ebcbd7.com": {
+   "vendor": "BeMob",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "7ool.net": {
+   "vendor": "7ool.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "7roundprince.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "7seasky.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "a.mysalo.store": {
+   "vendor": "mysalo.store",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "a.topincome.cc": {
+   "vendor": "topincome.cc",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "a4cdn.org": {
+   "vendor": "a4cdn.org",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "aaaacdn.com": {
+   "vendor": "Aaaacdn.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "aamapi.com": {
+   "vendor": "AuditedMedia",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "aamapiv2.com": {
+   "vendor": "AuditedMedia",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "aamsitecertifier.com": {
+   "vendor": "AuditedMedia",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "abtshield.com": {
+   "vendor": "Edge NPD",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "acint.net": {
+   "vendor": "ArtificialComputationIntelligence",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "acredo.space": {
+   "vendor": "acredo.space",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ad-maven.com": {
+   "vendor": "AdMaven",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ad-score.com": {
+   "vendor": "Mediaocean",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ad2iction.com": {
+   "vendor": "TNL Mediagene",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "adbot.tw": {
+   "vendor": "Adbot",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "adbrain.com": {
+   "vendor": "The Trade Desk",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "adbrn.com": {
+   "vendor": "The Trade Desk",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "addin1.name": {
+   "vendor": "addin1.name",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ade20c079e66.8bd379d4.us-east-1.token.awswaf.com": {
+   "vendor": "Amazon",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "adentifi.com": {
+   "vendor": "AdTheorent",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "adform.net": {
+   "vendor": "Adform",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 2
+  },
+  "adgrx.com": {
+   "vendor": "AdGear",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "adjust.com": {
+   "vendor": "AppLovin",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "admd.ink": {
+   "vendor": "Botman Networks",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "admeld.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "admicro.vn": {
+   "vendor": "VCCorp",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "admob.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "adnium.com": {
+   "vendor": "Adnium",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "adrta.com": {
+   "vendor": "Pixalate",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "adsafeprotected.com": {
+   "vendor": "Integral Ad Science",
+   "lists": [
+    "Disconnect:FingerprintingGeneral",
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "adschill.com": {
+   "vendor": "adschill.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "adsco.re": {
+   "vendor": "AdScore",
+   "lists": [
+    "Disconnect:FingerprintingInvasive",
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "adserver.com": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "adservice.google.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "adskeeper.com": {
+   "vendor": "AdsKeeper",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "adsrvr.org": {
+   "vendor": "The Trade Desk",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "adsxtits.com": {
+   "vendor": "adsxtits.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "adsymptotic.com": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "adtng.com": {
+   "vendor": "EthicalCapitalPartners",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "adwords.google.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "adxyield.com": {
+   "vendor": "HumanSecurity",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "adzilla1.name": {
+   "vendor": "adzilla1.name",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "adzmath.com": {
+   "vendor": "HumanSecurity",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "aeis.alicdn.com": {
+   "vendor": "AlibabaGroup",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "aeu.alicdn.com": {
+   "vendor": "AlibabaGroup",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "affasi.com": {
+   "vendor": "Zaful",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "affec.tv": {
+   "vendor": "Affectv",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "ai.trk42.net": {
+   "vendor": "42Ads",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "aiactiv.io": {
+   "vendor": "Ai ACTIV",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "aibsgc.com": {
+   "vendor": "aibsgc.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "aivalabs.com": {
+   "vendor": "BevyCommerce",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "albacross.com": {
+   "vendor": "Albacross",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "allstarunion.com": {
+   "vendor": "StarUnion",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "amocrm.ru": {
+   "vendor": "amoCRM",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "analytics.bestofluck.io": {
+   "vendor": "bestofluck.io",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "analytics.fatmedia.io": {
+   "vendor": "ad-shot",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "analytics.webgains.io": {
+   "vendor": "ad pepper group",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "andstarsbuilding.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ansira.com": {
+   "vendor": "Ansira",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "answerscloud.com": {
+   "vendor": "Verint",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "antifraudjs.friends2follow.com": {
+   "vendor": "Friends2Follow",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "api.adquery.io": {
+   "vendor": "adQuery",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "api.alpharank.io": {
+   "vendor": "Alpharank",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "api.fouanalytics.com": {
+   "vendor": "FouAnalytics",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "api.iafstats.com": {
+   "vendor": "iafstats.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "app-worker.visitor-analytics.io": {
+   "vendor": "The Website Intelligence Platform",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "app.mambasms.com": {
+   "vendor": "MambaSMS",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "appcast.io": {
+   "vendor": "AppCast",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "apps.pingone.com": {
+   "vendor": "Ping Identity",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "apxl.io": {
+   "vendor": "Apxl.io",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "areyouahuman.com": {
+   "vendor": "Imperva",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "arkoselabs.com": {
+   "vendor": "ArkoseLabs",
+   "lists": [
+    "Disconnect:Anti-fraud",
+    "TrackerRadar:Fraud Prevention"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "aseasky.link": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "asepourioter.com": {
+   "vendor": "asepourioter.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "assets.alicdn.com": {
+   "vendor": "AlibabaGroup",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "assets.ibcstack.com": {
+   "vendor": "ibcstack.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "assets.staticimg.com": {
+   "vendor": "staticimg.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "astarsbuilding.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "atdmt.com": {
+   "vendor": "Meta",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "atlassolutions.com": {
+   "vendor": "Meta",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "audienceiq.com": {
+   "vendor": "Experian",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "auditedmedia.com": {
+   "vendor": "AuditedMedia",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "auditude.com": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "aunstollarinets.com": {
+   "vendor": "aunstollarinets.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "avantlink.com": {
+   "vendor": "AvantLink",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "avantmetrics.com": {
+   "vendor": "AvantLink",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "b112j.com": {
+   "vendor": "b112j.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "b2c.com": {
+   "vendor": "Marketing Science",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "bannercrowd.net": {
+   "vendor": "Bannercrowd",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "bashirian.biz": {
+   "vendor": "ClickFrog",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "beelinks.solutions": {
+   "vendor": "Beelinks",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "benovel.com": {
+   "vendor": "Novel",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "bestofall.info": {
+   "vendor": "bestofall.info",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "betssonpalantir.com": {
+   "vendor": "BetssonPalantir",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "bidswitch.net": {
+   "vendor": "IPONWEB",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "bing.com": {
+   "vendor": "Microsoft",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 2
+  },
+  "bitmedia.io": {
+   "vendor": "BitMedia",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "bizweb.dktcdn.net": {
+   "vendor": "Sapo",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "bkrtx.com": {
+   "vendor": "Oracle",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "blackfire.io": {
+   "vendor": "Upsun",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "blismedia.com": {
+   "vendor": "Blis",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "bloblohub.com": {
+   "vendor": "bloblohub.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "bluecava.com": {
+   "vendor": "Adstra",
+   "lists": [
+    "Disconnect:FingerprintingInvasive",
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 2
+  },
+  "bluekai.com": {
+   "vendor": "Oracle",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "bobabillydirect.org": {
+   "vendor": "bobabillydirect.org",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "bollyocean.com": {
+   "vendor": "bollyocean.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "boostbox.com.br": {
+   "vendor": "BoostBox",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "bounceexchange.com": {
+   "vendor": "Wunderkind",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "bouncex.com": {
+   "vendor": "Wunderkind",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "bouncex.net": {
+   "vendor": "Wunderkind",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "breaktime.com.tw": {
+   "vendor": "BreakTime",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "browseranalytic.com": {
+   "vendor": "BrowserAnalytic",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "bt.fraud0.com": {
+   "vendor": "Fraud0",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "bttrack.com": {
+   "vendor": "Bidtellect",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 1
+  },
+  "buckridge.link": {
+   "vendor": "ClickFrog",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "buzzoola.com": {
+   "vendor": "Buzzoola",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "byroundprince.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "c.albss.com": {
+   "vendor": "albss.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "c3metrics.com": {
+   "vendor": "C3 Metrics",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "c3tag.com": {
+   "vendor": "C3 Metrics",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "c60708c831e2.b32e02cd.us-east-2.token.awswaf.com": {
+   "vendor": "Amazon",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cacheserv.com": {
+   "vendor": "cacheserv.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cafirebreather.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "campfirecroutondecorator.com": {
+   "vendor": "Clickadu",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "capitalaudience.com": {
+   "vendor": "Merchant Protocol",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "captcha-delivery.com": {
+   "vendor": "Datadome",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "carts.guru": {
+   "vendor": "CartsGuru",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "catiuribripent.com": {
+   "vendor": "catiuribripent.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn-net.com": {
+   "vendor": "American Express",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "cdn-onmar.novaontech.com": {
+   "vendor": "Novaon Tech",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn-path.com": {
+   "vendor": "cdn-path.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn.al-adtech.com": {
+   "vendor": "al-adtech.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn.alevco.de": {
+   "vendor": "Alevco",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "cdn.asksuite.com": {
+   "vendor": "Asksuite",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "cdn.boletius.com": {
+   "vendor": "boletius.com",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "cdn.brand-display.com": {
+   "vendor": "Knorex",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn.cohesionapps.com": {
+   "vendor": "cohesionapps.com",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "cdn.deviceinf.com": {
+   "vendor": "deviceinf.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn.gbqofs.com": {
+   "vendor": "gbqofs.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn.getdeviceinf.com": {
+   "vendor": "getdeviceinf.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn.insurads.com": {
+   "vendor": "InsurAds",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn.loop11.com": {
+   "vendor": "Loop11",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn.luckylabs.io": {
+   "vendor": "SPINS",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn.nativery.com": {
+   "vendor": "Nativery",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn.pushnami.com": {
+   "vendor": "Pushnami",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn.quadpay.com": {
+   "vendor": "Zip",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "cdn.spxl.ink": {
+   "vendor": "spxl.ink",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn.tapioni.com": {
+   "vendor": "Adspyglass",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn1cloudflare.xyz": {
+   "vendor": "cdn1cloudflare.xyz",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "cdn4.forter.com": {
+   "vendor": "Forter",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "chat-content.beanfun.com": {
+   "vendor": "Gamania",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "choozle.com": {
+   "vendor": "Choozle",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "cityrobotflower.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "claydar.com": {
+   "vendor": "Clay",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "clean.gg": {
+   "vendor": "HumanSecurity",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "cleantalk.org": {
+   "vendor": "CleanTalk",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "clearlink.com": {
+   "vendor": "ClearLink",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "clickcease.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "clickguard.com": {
+   "vendor": "ClickGuard",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "clickyab.com": {
+   "vendor": "Clickayab",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "client.protechts.net": {
+   "vendor": "HumanSecurity",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "clixtell.com": {
+   "vendor": "Clixtell",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "clrstm.com": {
+   "vendor": "EMX Digital",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "cometlytrack.com": {
+   "vendor": "Cometly",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "consumable.com": {
+   "vendor": "Consumable",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "contents-search-windows.com": {
+   "vendor": "contents-search-windows.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "contextweb.com": {
+   "vendor": "Pulsepoint",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 1
+  },
+  "conversantmedia.com": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "crwdcntrl.net": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "cs.deviceatlas-cdn.com": {
+   "vendor": "Device Atlas",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "curoax.com": {
+   "vendor": "curoax.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "customfingerprints.bablosoft.com": {
+   "vendor": "Bablosoft",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "d.rageagainstthesoap.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "d1af033869koo7.cloudfront.net": {
+   "vendor": "d1af033869koo7.cloudfront.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "d1cr9zxt7u0sgu.cloudfront.net": {
+   "vendor": "d1cr9zxt7u0sgu.cloudfront.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "d1vg5xiq7qffdj.cloudfront.net": {
+   "vendor": "d1vg5xiq7qffdj.cloudfront.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "d1z3r0i09bwium.cloudfront.net": {
+   "vendor": "d1z3r0i09bwium.cloudfront.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "d27xr6oh14aaqn.cloudfront.net": {
+   "vendor": "d27xr6oh14aaqn.cloudfront.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "d38xvr37kwwhcm.cloudfront.net": {
+   "vendor": "d38xvr37kwwhcm.cloudfront.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "d3dn269ayoh5p6.cloudfront.net": {
+   "vendor": "d3dn269ayoh5p6.cloudfront.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "d9253bf4bdfd.edge.sdk.awswaf.com": {
+   "vendor": "Amazon",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "datadome.co": {
+   "vendor": "Datadome",
+   "lists": [
+    "Disconnect:Anti-fraud",
+    "TrackerRadar:Fraud Prevention"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "de5282c3ca0c.edge.sdk.awswaf.com": {
+   "vendor": "Amazon",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "deductgreedyheadroom.com": {
+   "vendor": "Clickadu",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "demandingoverdriveunthread.com": {
+   "vendor": "Clickadu",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "demdex.com": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "demdex.net": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "dep-x.com": {
+   "vendor": "Samhub",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "designbloxlive.com": {
+   "vendor": "Infillion",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "destinationurl.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "developers.google.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "device.maxmind.com": {
+   "vendor": "MaxMind",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "dfsdk.com": {
+   "vendor": "Seon",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "digital.flytedesk.com": {
+   "vendor": "Flytedesk",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "digitalwindow.com": {
+   "vendor": "Awin",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "dlswbr.baidu.com": {
+   "vendor": "Baidu",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "dmpxs.com": {
+   "vendor": "dmpxs",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "dmtracker.com": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "dotomi.com": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "doubleclick.net": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "doubleverify.com": {
+   "vendor": "DoubleVerify",
+   "lists": [
+    "Disconnect:FingerprintingGeneral",
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "doyouad.com": {
+   "vendor": "Wise R&D",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "drawbrid.ge": {
+   "vendor": "Microsoft",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "dtmpub.com": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "durchsichtig.xyz": {
+   "vendor": "Klar",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "duube1y6ojsji.cloudfront.net": {
+   "vendor": "duube1y6ojsji.cloudfront.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "dwin1.com": {
+   "vendor": "Awin",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "dyntrk.com": {
+   "vendor": "DynAdmic",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "dz7188oz6lnyb.cloudfront.net": {
+   "vendor": "dz7188oz6lnyb.cloudfront.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "earmuffpostnasalrisotto.com": {
+   "vendor": "Clickadu",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ecal.com": {
+   "vendor": "HyperKu",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "edge.eu1.fullstory.com": {
+   "vendor": "Fullstory",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "edge.fullstory.com": {
+   "vendor": "Fullstory",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "efrontier.com": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "elements.stytch.com": {
+   "vendor": "Twilio",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "embed.cartfulsolutions.com": {
+   "vendor": "Cartful",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "emjcd.com": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "ero-advertising.com": {
+   "vendor": "EroAdvertising",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "everestads.net": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "everestjs.net": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "everesttech.net": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "exponential.com": {
+   "vendor": "Exponential Interactive",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "extend.tv": {
+   "vendor": "ZypMedia",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "eyenewton.ru": {
+   "vendor": "EyeNewton",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "f459fdc403a6.edge.sdk.awswaf.com": {
+   "vendor": "Amazon",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "f98792672267.edge.sdk.awswaf.com": {
+   "vendor": "Amazon",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "facebook.com": {
+   "vendor": "Meta",
+   "lists": [
+    "Disconnect:FingerprintingGeneral",
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 1
+  },
+  "facebook.net": {
+   "vendor": "Meta",
+   "lists": [
+    "Disconnect:FingerprintingGeneral",
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 2
+  },
+  "fanplayr.com": {
+   "vendor": "Fanplayr",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "fanza.cc": {
+   "vendor": "fanza.cc",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "fastclick.com": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "fastclick.net": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "fb.com": {
+   "vendor": "Meta",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "fbsbx.com": {
+   "vendor": "Meta",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "fcmatch.google.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "fcmatch.youtube.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "fengkongcloud.com": {
+   "vendor": "iShumei",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "fg8dgt.com": {
+   "vendor": "FastG8",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "fiksu.com": {
+   "vendor": "Fiksu",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "files.ascent360.com": {
+   "vendor": "Ascent360",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "fishrobotflower.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "fixidle.com": {
+   "vendor": "fixidle.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "flixcdn.com": {
+   "vendor": "flixcdn.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "flocktory.com": {
+   "vendor": "QIWIGroup",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "flux-cdn.com": {
+   "vendor": "Flux",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "flyde.io": {
+   "vendor": "Flyde",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "foresee.com": {
+   "vendor": "Verint",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "forroundprince.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "forseasky.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "forter.com": {
+   "vendor": "Forter",
+   "lists": [
+    "TrackerRadar:Fraud Prevention"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "fpcdn.io": {
+   "vendor": "FingerprintJS",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "fpjscdn.net": {
+   "vendor": "FingerprintJS",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "fpnpmcdn.net": {
+   "vendor": "FingerprintJS",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "fqtag.com": {
+   "vendor": "Impact",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "franecki.net": {
+   "vendor": "ClickFrog",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "fraudjs.io": {
+   "vendor": "Gleam",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "fraudmetrix.cn": {
+   "vendor": "tongdun.cn",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "friendfeed.com": {
+   "vendor": "Meta",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "friendshipmale.com": {
+   "vendor": "Unseen",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "funcaptcha.com": {
+   "vendor": "ArkoseLabs",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "g.alicdn.com": {
+   "vendor": "AlibabaGroup",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "g.lazcdn.com": {
+   "vendor": "AlibabaGroup",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "geetest.com": {
+   "vendor": "GeeTest",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "getclicky.com": {
+   "vendor": "Roxr Software",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "gfl85trk.com": {
+   "vendor": "gfl85trk.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "gmail.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "go.showmeyouradsnow.com": {
+   "vendor": "showmeyouradsnow.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "goallbest.com": {
+   "vendor": "goallbest.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "gonreommon.com": {
+   "vendor": "gonreommon.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "google-analytics.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "googleadservices.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "googlemail.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "googlesyndication.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "googletagservices.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "graphenedigitalanalytics.in": {
+   "vendor": "GrapheneMedia",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "greencolumnart.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "greencolumnhealth.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "greystripe.com": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "guoshipartners.com": {
+   "vendor": "OneAd",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "gw-ec.com": {
+   "vendor": "Zaful",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "hcaptcha.com": {
+   "vendor": "IntuitionMachines",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "healthroundprince.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "herbgreencolumn.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "herbstarsbuilding.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "hilltopads.net": {
+   "vendor": "HilltopAds",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "hitbox.com": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "hotelchamp.com": {
+   "vendor": "HotelChamp",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "iesnare.com": {
+   "vendor": "TransUnion",
+   "lists": [
+    "TrackerRadar:Fraud Prevention"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "iivt.com": {
+   "vendor": "PartyPoker",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "imedao.com": {
+   "vendor": "Xueqiu",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "imedia.cz": {
+   "vendor": "Seznam",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "imweb.me": {
+   "vendor": "IWeb",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "infolinks.com": {
+   "vendor": "Infolinks",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "intentiq.com": {
+   "vendor": "Almondnet Group",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 1
+  },
+  "invitemedia.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "iseaskies.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "islay.tech": {
+   "vendor": "iSlaymetrics",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ismatlab.com": {
+   "vendor": "ismatlab.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "isstarsbuilding.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "itch.io": {
+   "vendor": "Itch",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "janusaent.com": {
+   "vendor": "Janusaent",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "jioadsweb.akamaized.net": {
+   "vendor": "Reliance",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "js.securionpay.com": {
+   "vendor": "Shift4",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "jsc.idealmedia.io": {
+   "vendor": "Ideal Media",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "jsc.mgid.com": {
+   "vendor": "MGID",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "jsc.native.azerion.com": {
+   "vendor": "Azerion",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "jssdk.opin.media": {
+   "vendor": "opin.media",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "jubnaadserve.com": {
+   "vendor": "DIGIMENA",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "justuno.com": {
+   "vendor": "justuno",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "k-analytix.com": {
+   "vendor": "Equifax",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "kargo.com": {
+   "vendor": "Kargo",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 1
+  },
+  "keenquill.com": {
+   "vendor": "Admiral",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "kepler.captcha.qcloud.com": {
+   "vendor": "Tencent",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "keytiles.com": {
+   "vendor": "Keytiles",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "kissmetrics.com": {
+   "vendor": "NPDigital",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "kitewheel.com": {
+   "vendor": "CSG",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "km0trk.com": {
+   "vendor": "km0trk.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "kn9kyufxl4.map.azionedge.net": {
+   "vendor": "Azion",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "konduto.com": {
+   "vendor": "Equifax",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "krux.com": {
+   "vendor": "Salesforce",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "kyc.red": {
+   "vendor": "Signifyd",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "lduhtrp.net": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "leadinfo.net": {
+   "vendor": "LeadInfo",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "leadlander.com": {
+   "vendor": "Upland",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "leadtrackingdata.com": {
+   "vendor": "CallSource",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "lf-c-flwb.bytetos.com": {
+   "vendor": "bytetetos.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "lf16-tiktok-web.tiktokcdn-us.com": {
+   "vendor": "Bytedance",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "libertystmedia.com": {
+   "vendor": "CAM4PAYS",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "liftdna.com": {
+   "vendor": "OpenX",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "liftoffintl.io": {
+   "vendor": "Liftoff Mobile",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ligatus.com": {
+   "vendor": "Teads",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "linkprotect.cudasvc.com": {
+   "vendor": "Barracuda",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "listenlayer.com": {
+   "vendor": "ListenLayer",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "liveramp.com": {
+   "vendor": "LiveRamp",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "lmsqueezy.com": {
+   "vendor": "Stripe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "lordofthesuperfrogs.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "lotame.com": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "lptracker.io": {
+   "vendor": "lptracker",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "lura.live": {
+   "vendor": "Akta",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "maggieeatstheangel.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "manhattan.hintup.io": {
+   "vendor": "HintUP",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "mapixl.com": {
+   "vendor": "MarketingArchitects",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "marketingcloudfx.com": {
+   "vendor": "Web FX",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "mathtag.com": {
+   "vendor": "Infillion",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "maxmind.com": {
+   "vendor": "MaxMind",
+   "lists": [
+    "Disconnect:FingerprintingInvasive",
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "mcizas.com": {
+   "vendor": "mcizas.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "media-rockstargames-com.akamaized.net": {
+   "vendor": "Take-Two",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "mediamath.com": {
+   "vendor": "Infillion",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "mediaplex.com": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "mediarithmics.com": {
+   "vendor": "mediarithmics",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 1
+  },
+  "mercadopago.com": {
+   "vendor": "MercadoLibre",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "metrics.nsureapi.com": {
+   "vendor": "nSure.ai",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "metrics.psmmarketing.com": {
+   "vendor": "Firestorm Marketing",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "mfadsrvr.com": {
+   "vendor": "IPONWEB",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 1
+  },
+  "mgid.com": {
+   "vendor": "MGID",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "michiganrobotflower.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "mmapiws.com": {
+   "vendor": "MaxMind",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "moatads.com": {
+   "vendor": "Oracle",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "mobials.com": {
+   "vendor": "Mobials",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "monti-config.bqstreamer.com": {
+   "vendor": "OpenWeb",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "montwam.top": {
+   "vendor": "Adnium",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "mpsnare.iesnare.com": {
+   "vendor": "TransUnion",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "my.hornblower.com": {
+   "vendor": "Hornblower Group",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "namastedharma.com": {
+   "vendor": "namastedharma.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "negishim.com": {
+   "vendor": "Negishim",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "negishim.org": {
+   "vendor": "Negishim",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "news.jennydanny.com": {
+   "vendor": "Jennydanny.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ngenix.net": {
+   "vendor": "NGENIX",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "nnowa.com": {
+   "vendor": "nnowa.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "nofraud.com": {
+   "vendor": "NoFraud",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "notolytix.com": {
+   "vendor": "Noto",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "nwwais.com": {
+   "vendor": "nwwais.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "o789thktrk.com": {
+   "vendor": "o789thktrk.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ocms.cloud": {
+   "vendor": "ocms.cloud",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ofgreencolumn.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "omni-databank.com": {
+   "vendor": "omni-databank.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "omniture.com": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "omtrdc.net": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "onef.pro": {
+   "vendor": "OneF",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "onevision.com.tw": {
+   "vendor": "OneAd",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "online-metrix.net": {
+   "vendor": "RELX",
+   "lists": [
+    "Disconnect:FingerprintingInvasive",
+    "TrackerRadar:Fraud Prevention"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "onsite.joinground.com": {
+   "vendor": "Ground",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "openfpcdn.io": {
+   "vendor": "FingerprintJS",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "openx.com": {
+   "vendor": "OpenX",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "openx.net": {
+   "vendor": "OpenX",
+   "lists": [
+    "Disconnect:FingerprintingGeneral",
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "openx.org": {
+   "vendor": "OpenX",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "openxenterprise.com": {
+   "vendor": "OpenX",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "origo.hu": {
+   "vendor": "Mediaworks",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "othersides.top": {
+   "vendor": "othersides.top",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "owneriq.net": {
+   "vendor": "Inmar",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "perfdrive.com": {
+   "vendor": "Radware",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "perfiliate.com": {
+   "vendor": "Awin",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "perimeterx.com": {
+   "vendor": "HumanSecurity",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "perimeterx.net": {
+   "vendor": "HumanSecurity",
+   "lists": [
+    "Disconnect:Anti-fraud",
+    "TrackerRadar:Fraud Prevention"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "phoenix-widget.com": {
+   "vendor": "Phoenix",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "pinpoll.com": {
+   "vendor": "PinPoll",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "pixanalytics.com": {
+   "vendor": "PixAnalytics",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "pixel.barion.com": {
+   "vendor": "Barion",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "pixel.thoughtmetric.io": {
+   "vendor": "ThoughtMetric",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "pixeltrack.clientgear.com": {
+   "vendor": "Yeahmobi",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "pixlee.com": {
+   "vendor": "Emplifi",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "plerdy.com": {
+   "vendor": "Plerdy",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "plus.google.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "plusone.google.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "podname.com": {
+   "vendor": "Admiral",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "polen.com.br": {
+   "vendor": "Polen",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "poll-maker.com": {
+   "vendor": "Poll Maker",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "postrank.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "powerstarsbuilding.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ppcprotect.com": {
+   "vendor": "Lunio",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "prod-adenty-cdn.azureedge.net": {
+   "vendor": "prod-adenty-cdn.azureedge.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "prometheusintelligencetechnology.com": {
+   "vendor": "PrometheusIntelligenceTechnology",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "protoroundprince.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "prvc.io": {
+   "vendor": "prvc.io",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "pubfuture-ad.com": {
+   "vendor": "PubFuture",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "pubmatic.com": {
+   "vendor": "PubMatic",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 2
+  },
+  "pubnation.com": {
+   "vendor": "OpenX",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 2
+  },
+  "push-ad.com": {
+   "vendor": "AdNext Group",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "px-cdn.net": {
+   "vendor": "HumanSecurity",
+   "lists": [
+    "Disconnect:Anti-fraud",
+    "TrackerRadar:Fraud Prevention"
+   ],
+   "tr_fingerprinting": 2
+  },
+  "px-cloud.net": {
+   "vendor": "HumanSecurity",
+   "lists": [
+    "Disconnect:Anti-fraud",
+    "TrackerRadar:Fraud Prevention"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "pxlclnmdecom-a.akamaihd.net": {
+   "vendor": "Akamai",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "quitzon.net": {
+   "vendor": "ClickFrog",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "rdrctgoweb.com": {
+   "vendor": "rdrctgoweb.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "recaptcha.net": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "refersion.com": {
+   "vendor": "Refersion",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "reichelcormier.bid": {
+   "vendor": "ClickFrog",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "reo.dev": {
+   "vendor": "Reo.Dev",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "rerender.jewelml.io": {
+   "vendor": "Jewel ML",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "reson8.com": {
+   "vendor": "Resonate Networks",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "revjet.com": {
+   "vendor": "RevJet",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 2
+  },
+  "revoffers.com": {
+   "vendor": "Katalys",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "rfihub.net": {
+   "vendor": "Zeta Global",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 1
+  },
+  "riamiavid.com": {
+   "vendor": "riamiavid.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "rlcdn.com": {
+   "vendor": "LiveRamp",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 1
+  },
+  "rollick.io": {
+   "vendor": "Rollick",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "romero.ediemidnightzombies.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "roundprinceweb.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "rqtrk.eu": {
+   "vendor": "RoqAd",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "rsz.sk": {
+   "vendor": "Azet",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "rtmark.net": {
+   "vendor": "Propeller Ads",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "rto-study.oss-us-west-1.aliyuncs.com": {
+   "vendor": "AlibabaGroup",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "rxayc.com": {
+   "vendor": "rxayc.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "s.marvellousmachine.net": {
+   "vendor": "Maytrics",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "s.nitropay.com": {
+   "vendor": "Overwolf",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "s1.hdslb.com": {
+   "vendor": "Bilibili",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "s1.kwai.net": {
+   "vendor": "Joyo",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "s13emagst.akamaized.net": {
+   "vendor": "eMAG",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "s2.teraboxcdn.com": {
+   "vendor": "teraboxcdn.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "s20.tiktokcdn.com": {
+   "vendor": "Bytedance",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "s3.images-iherb.com": {
+   "vendor": "iHerb",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "salbraddrepilly.com": {
+   "vendor": "horonstogly.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "sardine.ai": {
+   "vendor": "SardineAI",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "sas.nsm-corp.com": {
+   "vendor": "PlayD",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "score.juicyscore.com": {
+   "vendor": "JuicyScore",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "script.anura.io": {
+   "vendor": "Anura",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "script.mfilterit.net": {
+   "vendor": "Six Dee Netad Solutions",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "sdiapi.com": {
+   "vendor": "sourcedefense",
+   "lists": [
+    "TrackerRadar:Fraud Prevention"
+   ],
+   "tr_fingerprinting": 2
+  },
+  "sdk.fek.pulselive.com": {
+   "vendor": "Sony",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "sdk.nsureapi.com": {
+   "vendor": "nSure.ai",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "sdtagging.azureedge.net": {
+   "vendor": "sdtagging.azureedge.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "seaskydvd.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "seaskylink.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "sec.webeyez.com": {
+   "vendor": "Webeyez Analytics",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "seel.com": {
+   "vendor": "Seel",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "segreencolumn.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "selectablemedia.com": {
+   "vendor": "People Inc.",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "semantiqo.com": {
+   "vendor": "Semantiqo",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "sendpulse.com": {
+   "vendor": "SendPulse",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "seroundprince.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "servedbyopenx.com": {
+   "vendor": "OpenX",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "seseasky.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "sf14g.com": {
+   "vendor": "Upland",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "sf16-website-login.neutral.ttwstatic.com": {
+   "vendor": "Bytedance",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "shiftdigitalapps.io": {
+   "vendor": "Shiftdigitalapps.io",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "sift.com": {
+   "vendor": "SiftScience",
+   "lists": [
+    "Disconnect:Anti-fraud",
+    "TrackerRadar:Fraud Prevention"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "siftscience.com": {
+   "vendor": "SiftScience",
+   "lists": [
+    "Disconnect:Anti-fraud",
+    "TrackerRadar:Fraud Prevention"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "signifyd.com": {
+   "vendor": "Signifyd",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "simility.com": {
+   "vendor": "Paypal",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "sitewithg.com": {
+   "vendor": "sitewithg.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "smarketer.de": {
+   "vendor": "Smarketer",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "smartcaptcha.yandexcloud.net": {
+   "vendor": "Yandex",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "smartjscdn.sindyk.com": {
+   "vendor": "Digital Partners Group",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "smartlock.google.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "smartyads.com": {
+   "vendor": "SmartyAds",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "smct.io": {
+   "vendor": "intent.ly",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "smrtb.com": {
+   "vendor": "Smart RTB",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 0
+  },
+  "socital.com": {
+   "vendor": "Socital",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "sp-trk.com": {
+   "vendor": "Spider Labs",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "sparkloop.app": {
+   "vendor": "SparkLoop",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "spiddefrexpron.com": {
+   "vendor": "spiddefrexpron.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "spider.australiarevival.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ssm.codes": {
+   "vendor": "Sem, Seo and More Online Marketing",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "st-n.ads1-adnow.com": {
+   "vendor": "Adnow",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "st-n.ads5-adnow.com": {
+   "vendor": "Adnow",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "st-n.ads6-adnow.com": {
+   "vendor": "Adnow",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "st-n.ads7-adnow.com": {
+   "vendor": "Adnow",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "starsbuildingweb.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "static-resources.botnot.io": {
+   "vendor": "Yofi",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "static.affilae.com": {
+   "vendor": "NETILUM",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "static.airpackapp.com": {
+   "vendor": "airpackapp.com",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "static.airwallex.com": {
+   "vendor": "Airwallex",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "static.developer.riotgames.com": {
+   "vendor": "Tencent",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "static.mocortech.com": {
+   "vendor": "mocortech.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "static.qiota.com": {
+   "vendor": "Opper",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "stats.tazeros.com": {
+   "vendor": "Media Zoom",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "steelhouse.com": {
+   "vendor": "MNTN",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "steelhousemedia.com": {
+   "vendor": "MNTN",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "storeland.ru": {
+   "vendor": "Storeland",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "stripe.network": {
+   "vendor": "Stripe",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "stripst.com": {
+   "vendor": "Stripchat",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "superpinkday.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "t.adcell.com": {
+   "vendor": "FirstLead",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "t.daexauto.com": {
+   "vendor": "daexauto.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "t.makehook.ws": {
+   "vendor": "Celonis",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "t.tnafpt.com": {
+   "vendor": "tnafpt.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "tag.dtk.abtasty.com": {
+   "vendor": "ABTasty",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "tag.fanhub.geniussports.com": {
+   "vendor": "Genius Sports",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "tags.clickagy.com": {
+   "vendor": "ZoomInfo",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "tags.dxmdp.com": {
+   "vendor": "dxmdp.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "tags.tiqcdn.com": {
+   "vendor": "Tealium",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "tapad.com": {
+   "vendor": "Tapad",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "tdslinetraffic.com": {
+   "vendor": "tdslinetraffic.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "teamblue.services": {
+   "vendor": "TeamBlue",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "technoratimedia.com": {
+   "vendor": "Synacor",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 1
+  },
+  "techsolutions.com.tw": {
+   "vendor": "TechSolutions",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "teracent.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "teracent.net": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "thehotelsnetwork.com": {
+   "vendor": "Lighthouse",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "thepointyspritesclub.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "thesmilingpencils.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "thetradedesk.com": {
+   "vendor": "The Trade Desk",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "thirdwatch.ai": {
+   "vendor": "RazorPay",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "thisgreencolumn.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "tncid.app": {
+   "vendor": "TheNewCo",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "togreencolumn.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "tongdun.net": {
+   "vendor": "tongdun.cn",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "touchclarity.com": {
+   "vendor": "Adobe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "tp88trk.com": {
+   "vendor": "tp88trk",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "tracify.ai": {
+   "vendor": "Tracify",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "trackalyzer.com": {
+   "vendor": "Upland",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "tracking-client.91app.com": {
+   "vendor": "91App",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "tracking.server.bytecon.com": {
+   "vendor": "bytecon.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "trafficjunky.com": {
+   "vendor": "EthicalCapitalPartners",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "tranquilveil.com": {
+   "vendor": "Admiral",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "trendemon.com": {
+   "vendor": "Trendemon",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "trynow.net": {
+   "vendor": "trynow.net",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "tvpixel.com": {
+   "vendor": "LiveRamp",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "twik.io": {
+   "vendor": "Twik",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "udzpel.com": {
+   "vendor": "udzpel.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ufpcdn.com": {
+   "vendor": "AdCash",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "uncn.jp": {
+   "vendor": "Bulbit",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 1
+  },
+  "unseenreport.com": {
+   "vendor": "Unseen",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "upscope.io": {
+   "vendor": "Upscope",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "userreport.com": {
+   "vendor": "AudienceProject",
+   "lists": [
+    "TrackerRadar:Ad Fraud"
+   ],
+   "tr_fingerprinting": 2
+  },
+  "validate.onecount.net": {
+   "vendor": "GCN Publishing",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "valueclick.com": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "valueclick.net": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "valueclickmedia.com": {
+   "vendor": "PublicisGroupe",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "vcmedia.vn": {
+   "vendor": "VCCorp",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "vendemore.com": {
+   "vendor": "Dun & Bradstreet",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "verticalhealth.net": {
+   "vendor": "VerticalHealth",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "viadata.store": {
+   "vendor": "viadata.store",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "vic-m.co": {
+   "vendor": "VicinityMedia",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "vocento.com": {
+   "vendor": "Vocento",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "voice.google.com": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "vpaid.vidoomy.com": {
+   "vendor": "Vidoomy",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "vreview.tv": {
+   "vendor": "Indent",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "wandzcdn.com": {
+   "vendor": "ABTasty",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "warumbistdusoarm.space": {
+   "vendor": "Warumbistdusoarm",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "wayin.com": {
+   "vendor": "Marigold",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "webmecanik.com": {
+   "vendor": "Webmecanik",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "webmessenger.ekonsilio.io": {
+   "vendor": "eKonsilio",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "webtrafficsource.com": {
+   "vendor": "webtrafficsource.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "whiteops.com": {
+   "vendor": "HumanSecurity",
+   "lists": [
+    "Disconnect:Anti-fraud"
+   ]
+  },
+  "wisej1355.com": {
+   "vendor": "wisej1355.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "wisokykulas.bid": {
+   "vendor": "ClickFrog",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "withflowersea.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "wortindely.com": {
+   "vendor": "wortindely.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "wpadmngr.com": {
+   "vendor": "wpadmngr",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "wrethicap.info": {
+   "vendor": "AdMaven",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "x01.aidata.io": {
+   "vendor": "aidata",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "xdiwbc.com": {
+   "vendor": "xdiwbc.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "xfyun.cn": {
+   "vendor": "Xfyun",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "xiaoyuanzhao.com": {
+   "vendor": "Shixiseng",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "y-track.com": {
+   "vendor": "Mediarithmics",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "yieldmo.com": {
+   "vendor": "Yieldmo",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "yoox.it": {
+   "vendor": "Yoox",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "yougreencolumn.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "youseasky.com": {
+   "vendor": "CHEQ",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ytsa.net": {
+   "vendor": "Google",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "z0000g.yvmads.com": {
+   "vendor": "yvmads.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "zadn.vn": {
+   "vendor": "VNG Group",
+   "lists": [
+    "Disconnect:FingerprintingGeneral"
+   ]
+  },
+  "zaful.com": {
+   "vendor": "Zaful",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "zatnoh.com": {
+   "vendor": "zatnoh",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "zbaseglobal.com": {
+   "vendor": "zbaseglobal.com",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "zeronaught.com": {
+   "vendor": "F5",
+   "lists": [
+    "Disconnect:FingerprintingGeneral",
+    "TrackerRadar:Fraud Prevention"
+   ],
+   "tr_fingerprinting": 3
+  },
+  "zipmoney.com.au": {
+   "vendor": "Zip",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "ztsrv.com": {
+   "vendor": "LeadsHub",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  },
+  "zuulo.xyz": {
+   "vendor": "Zuulo.xyz",
+   "lists": [
+    "Disconnect:FingerprintingInvasive"
+   ]
+  }
+ }
+}

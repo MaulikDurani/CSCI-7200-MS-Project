@@ -1,0 +1,1 @@
+window.homePopoverTimeout = 6

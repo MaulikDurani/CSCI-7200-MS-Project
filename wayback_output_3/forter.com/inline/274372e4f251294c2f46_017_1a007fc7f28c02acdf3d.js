@@ -1,0 +1,1 @@
+var rocket_beacon_data = {"ajax_url":"https:\/\/www.forter.com\/wp-admin\/admin-ajax.php","nonce":"543ce4b791","url":"https:\/\/www.forter.com","is_mobile":false,"width_threshold":1600,"height_threshold":700,"delay":500,"debug":null,"status":{"atf":true},"elements":"img, video, picture, p, main, div, li, svg, section, header, span"}

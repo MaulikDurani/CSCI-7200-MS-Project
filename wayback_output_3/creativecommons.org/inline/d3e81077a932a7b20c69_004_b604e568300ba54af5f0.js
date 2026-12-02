@@ -1,0 +1,1 @@
+var monsterinsights_frontend = {"js_events_tracking":"true","download_extensions":"doc,pdf,ppt,zip,xls,docx,pptx,xlsx","inbound_paths":"[]","home_url":"https:\/\/creativecommons.org","hash_tracking":"false","ua":"UA-2010376-1","v4_id":"G-J83GSCH0LS"};

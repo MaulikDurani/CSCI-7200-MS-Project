@@ -1,0 +1,3 @@
+"use strict";var _paq=_paq||[];//test #10 - hero button style in the persistent hover bar
+if(document.documentElement.classList.contains("is-mobile")&&!document.documentElement.classList.contains("is-brave")){_paq.push(["AbTesting::create",{name:"test_10",percentage:20,includedTargets:[{"attribute":"url","inverted":"0","type":"any","value":"/"}],excludedTargets:[],variations:[{name:"original",activate:function activate(event){// usually nothing needs to be done here
+}},{name:"alternate_persistent_hero",activate:function activate(event){document.getElementById("persistent-download-button").classList.add("btn--hero")}}],trigger:function trigger(){return true}}])}

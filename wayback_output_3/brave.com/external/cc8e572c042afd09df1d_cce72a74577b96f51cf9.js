@@ -1,0 +1,2 @@
+"use strict";(function(){function isChrome(){return!navigator.brave&&!navigator.userAgent.match(/Edg|OPR/)&&navigator.userAgent.match(/Chrome|CriOS/);}
+if(isChrome()){document.querySelector("html").classList.add("is-chrome");}})();

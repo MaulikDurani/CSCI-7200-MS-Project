@@ -1,0 +1,1 @@
+(function (d) {var e = d.createElement('script');e.async = true;e.type = 'text/javascript';e.onload = function _onJSMDLoad(e) {jQuery(d).triggerAnalyticsReady();};e.src = '//agility.cnn.com/turner/cnn-prod/Bootstrap.js';d.body.appendChild(e);})(document);

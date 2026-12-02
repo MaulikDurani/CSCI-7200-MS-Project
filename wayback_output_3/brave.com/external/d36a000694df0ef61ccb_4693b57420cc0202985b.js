@@ -1,0 +1,5 @@
+"use strict";var _paq=_paq||[];var html=document.querySelector("html");// test #5 -  Download button color
+var buttonHero=document.getElementById("home-download-button-hero");if(html.classList.contains("is-desktop")){_paq.push(["AbTesting::create",{name:"test_5",// you can also use '5' (ID of the experiment) to hide the name
+percentage:5,includedTargets:[{"attribute":"url","inverted":"0","type":"any","value":"/"}],excludedTargets:[],variations:[{name:"original",activate:function activate(event){// usually nothing needs to be done here
+}},{name:"button_mauve",activate:function activate(event){buttonHero.classList.remove("btn--ghost");buttonHero.classList.add("btn--mauve")}},{name:"button_orange",activate:function activate(event){buttonHero.classList.remove("btn--ghost")}},{name:"button_blurple",activate:function activate(event){buttonHero.classList.remove("btn--ghost");buttonHero.classList.add("btn--blurple")}}],trigger:function trigger(){return true;// here you can further customize which of your visitors will participate in this experiment
+}}])}

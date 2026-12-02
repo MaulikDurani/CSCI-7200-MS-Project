@@ -1,0 +1,1 @@
+var time_start = new Date().getTime();

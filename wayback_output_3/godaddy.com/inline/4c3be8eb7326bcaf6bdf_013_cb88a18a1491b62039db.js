@@ -1,0 +1,1 @@
+uxel.data.thirdParty.livePerson = { js: '//img1.wsimg.com/fos/liveperson/js/liveperson_20150217.min.js', css: '//img1.wsimg.com/fos/liveperson/css/chat-window_20140205.css' };

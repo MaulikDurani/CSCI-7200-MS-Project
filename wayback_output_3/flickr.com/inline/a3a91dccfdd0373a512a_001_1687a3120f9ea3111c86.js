@@ -1,0 +1,1 @@
+!function(t){t.DARLA_CONFIG={events:{AGOF:{name:"AGOF",ps:"RS"}},positions:{RS:{id:"RS",dest:"tgtRS",hcpx:1,wcpx:1,h:1,w:1,supports:!1},MSPL:{dest:"tgtMSPL",clean:"boxMSPL",w:400,h:225,flex:!0}}}}(window,document);

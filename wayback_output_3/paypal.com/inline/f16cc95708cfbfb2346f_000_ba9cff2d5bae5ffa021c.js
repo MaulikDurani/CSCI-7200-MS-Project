@@ -1,0 +1,1 @@
+{"@context":"http://www.schema.org","@type":"Corporation","@id":"https://www.paypal.com/us/#corporation","name":"PayPal","url":"https://www.paypal.com/us/","logo":"https://www.paypalobjects.com/webstatic/i/logo/rebrand/ppcom.png"}

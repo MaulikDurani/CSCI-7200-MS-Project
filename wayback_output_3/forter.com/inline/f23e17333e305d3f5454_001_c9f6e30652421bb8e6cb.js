@@ -1,0 +1,1 @@
+{"@context":"https://schema.org","@type":"Organization","url":"https://www.forter.com/","sameAs":["https://www.facebook.com/Forter-390562221081226/","https://www.linkedin.com/company/forter/","https://twitter.com/forterfraudfree"],"@id":"https://www.forter.com/#organization","name":"Forter","logo":"https://www.forter.com/wp-content/uploads/2019/04/logo-forter.png"}

@@ -1,0 +1,1 @@
+{"@context":"https://schema.org","@id":"https://www.paypal.com/us/#website","@type":"WebSite","inLanguage":"us","name":"PayPal","url":"https://www.paypal.com/us/"}

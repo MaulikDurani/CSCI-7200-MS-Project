@@ -1,0 +1,1 @@
+CNN.Features = CNN.Features || {};CNN.Features.enablePinnedTopAd = false;

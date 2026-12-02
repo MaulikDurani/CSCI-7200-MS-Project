@@ -1,0 +1,1 @@
+(function (doc, $, fd) {fd.measure(function () {if ($('div.ad-ad_mod_35731bb1e').length > 0) {fd.mutate(function () {var scriptElement = doc.createElement('script');scriptElement.async = true;scriptElement.type = 'text/javascript';scriptElement.src = '//z.cdn.turner.com/ads/cnn/singles/cnn_homepage_rb.js';doc.body.appendChild(scriptElement);});}});})(document, jQuery, fastdom);

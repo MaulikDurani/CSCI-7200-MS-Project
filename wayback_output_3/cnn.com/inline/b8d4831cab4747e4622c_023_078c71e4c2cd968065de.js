@@ -1,0 +1,1 @@
+WM.UserConsent.addScript({async: true,defer: true,src: "//get.s-onetag.com/c15ddde9-ec7d-4a49-b8ca-7a21bc4b943b/tag.min.js"}, ["iab","ads-vendor"]);

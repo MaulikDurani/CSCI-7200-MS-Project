@@ -1,0 +1,1 @@
+cpNs.cookiePolicy();

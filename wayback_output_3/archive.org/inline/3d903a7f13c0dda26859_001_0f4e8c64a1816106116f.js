@@ -1,0 +1,1 @@
+AJS.lists_v_tiles_setup('top');

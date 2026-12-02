@@ -1,0 +1,1 @@
+window.highline = {"lazyLoadAll":true,"lazyLoadOnlyFirstCarouselPage":true,"enable3xSizing":true,"enableRetinaSizing":false,"safeSizeLargeImages":true,"isUfesCachedPage":false};

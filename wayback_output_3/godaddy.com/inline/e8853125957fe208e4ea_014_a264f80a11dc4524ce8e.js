@@ -1,0 +1,1 @@
+window.cms = window.cms || {}, window.cms.contentHost = 'https://content.godaddy.com'

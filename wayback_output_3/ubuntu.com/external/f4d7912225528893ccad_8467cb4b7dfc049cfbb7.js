@@ -1,0 +1,3 @@
+function getPrimaryParentLanguage(){var language=navigator.language||navigator.userLanguage||navigator.browserLanguage||navigator.systemLanguage;if(language.indexOf("-")!==-1){if(language!=="zh-TW"){language=language.split("-")[0];}}
+return language;}
+const preferredLanguageInput=document.querySelector("#preferredLanguage");if(preferredLanguageInput){preferredLanguageInput.value=getPrimaryParentLanguage()||"";}

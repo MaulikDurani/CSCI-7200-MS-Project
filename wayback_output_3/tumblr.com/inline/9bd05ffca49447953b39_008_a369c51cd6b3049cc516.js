@@ -1,0 +1,1 @@
+<div class="loading search_results_section">Loading...</div>

@@ -1,0 +1,1 @@
+var chosenVariation = cxApi.chooseVariation();

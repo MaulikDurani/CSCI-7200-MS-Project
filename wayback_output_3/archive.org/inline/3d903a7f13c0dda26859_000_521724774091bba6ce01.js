@@ -1,0 +1,1 @@
+AJS.nav_tophat_setup();

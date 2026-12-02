@@ -1,0 +1,1 @@
+{"@context":"http:\/\/schema.org","@type":"WebSite","@id":"#website","url":"https:\/\/creativecommons.org\/","name":"Creative Commons","potentialAction":{"@type":"SearchAction","target":"https:\/\/creativecommons.org\/?s={search_term_string}","query-input":"required name=search_term_string"}}

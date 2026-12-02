@@ -1,0 +1,1 @@
+document.domain_check_form.js_on.value='on'

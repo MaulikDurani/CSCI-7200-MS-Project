@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "about": "Curated list of the browser features the taint runtime labels. One feature = one Chrome API member (id 'Interface.member', the catalog path without '.prototype'). A member in 'value' is typed: string|number|boolean|list|object|bytes|promise. Booleans cannot carry a taint label (see README), so they are listed for the oracle and for coverage, not for taint. Not exhaustive: it is the set a fingerprinting script is known to read, extended from v1's families and BFAD's lists.",
+  "tiers": {
+    "device": "properties of the browser, OS or hardware (the fingerprint proper)",
+    "state": "values the site or the browser stored for this visitor (cookie, localStorage reads): identifiers, not device properties",
+    "probe": "measurements and capability tests whose value only matters through what it is compared with (font probing, feature detection). Off unless --implicit"
+  },
+  "tables": {
+    "gl_params": {
+      "0x1F00": "VENDOR", "0x1F01": "RENDERER", "0x1F02": "VERSION", "0x8B8C": "SHADING_LANGUAGE_VERSION",
+      "0x0D33": "MAX_TEXTURE_SIZE", "0x0D3A": "MAX_VIEWPORT_DIMS", "0x8869": "MAX_VERTEX_ATTRIBS",
+      "0x8DFB": "MAX_VERTEX_UNIFORM_VECTORS", "0x8DFC": "MAX_VARYING_VECTORS", "0x8DFD": "MAX_FRAGMENT_UNIFORM_VECTORS",
+      "0x8B4D": "MAX_COMBINED_TEXTURE_IMAGE_UNITS", "0x8B4C": "MAX_VERTEX_TEXTURE_IMAGE_UNITS", "0x8872": "MAX_TEXTURE_IMAGE_UNITS",
+      "0x851C": "MAX_CUBE_MAP_TEXTURE_SIZE", "0x84E8": "MAX_RENDERBUFFER_SIZE",
+      "0x846E": "ALIASED_LINE_WIDTH_RANGE", "0x846D": "ALIASED_POINT_SIZE_RANGE",
+      "0x0D52": "RED_BITS", "0x0D53": "GREEN_BITS", "0x0D54": "BLUE_BITS", "0x0D55": "ALPHA_BITS", "0x0D56": "DEPTH_BITS", "0x0D57": "STENCIL_BITS",
+      "0x0D50": "SUBPIXEL_BITS", "0x80A9": "SAMPLES", "0x80A8": "SAMPLE_BUFFERS", "0x86A3": "COMPRESSED_TEXTURE_FORMATS",
+      "0x9245": "UNMASKED_VENDOR_WEBGL", "0x9246": "UNMASKED_RENDERER_WEBGL", "0x84FF": "MAX_TEXTURE_MAX_ANISOTROPY_EXT",
+      "0x8073": "MAX_3D_TEXTURE_SIZE", "0x88FF": "MAX_ARRAY_TEXTURE_LAYERS", "0x8CDF": "MAX_COLOR_ATTACHMENTS", "0x8824": "MAX_DRAW_BUFFERS",
+      "0x8A2E": "MAX_COMBINED_UNIFORM_BLOCKS", "0x80E9": "MAX_ELEMENTS_INDICES", "0x80E8": "MAX_ELEMENTS_VERTICES",
+      "0x9125": "MAX_FRAGMENT_INPUT_COMPONENTS", "0x8A2D": "MAX_FRAGMENT_UNIFORM_BLOCKS", "0x8B49": "MAX_FRAGMENT_UNIFORM_COMPONENTS",
+      "0x8904": "MIN_PROGRAM_TEXEL_OFFSET", "0x8905": "MAX_PROGRAM_TEXEL_OFFSET", "0x8D57": "MAX_SAMPLES",
+      "0x9111": "MAX_SERVER_WAIT_TIMEOUT", "0x84FD": "MAX_TEXTURE_LOD_BIAS", "0x8C8A": "MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS",
+      "0x8C8B": "MAX_TRANSFORM_FEEDBACK_SEPARATE_ATTRIBS", "0x8C80": "MAX_TRANSFORM_FEEDBACK_SEPARATE_COMPONENTS",
+      "0x8A30": "MAX_UNIFORM_BLOCK_SIZE", "0x8A2F": "MAX_UNIFORM_BUFFER_BINDINGS", "0x8B4B": "MAX_VARYING_COMPONENTS",
+      "0x9122": "MAX_VERTEX_OUTPUT_COMPONENTS", "0x8A2B": "MAX_VERTEX_UNIFORM_BLOCKS", "0x8B4A": "MAX_VERTEX_UNIFORM_COMPONENTS",
+      "0x8A34": "UNIFORM_BUFFER_OFFSET_ALIGNMENT", "0x8A33": "MAX_COMBINED_FRAGMENT_UNIFORM_COMPONENTS", "0x8A31": "MAX_COMBINED_VERTEX_UNIFORM_COMPONENTS"
+    }
+  },
+  "families": [
+    {"family": "navigator", "tier": "device", "members": [
+      "Navigator.userAgent:string", "Navigator.platform:string", "Navigator.appVersion:string", "Navigator.appName:string",
+      "Navigator.appCodeName:string", "Navigator.vendor:string", "Navigator.vendorSub:string", "Navigator.product:string",
+      "Navigator.productSub:string", "Navigator.language:string", "Navigator.languages:list", "Navigator.hardwareConcurrency:number",
+      "Navigator.deviceMemory:number", "Navigator.maxTouchPoints:number", "Navigator.webdriver:boolean", "Navigator.cookieEnabled:boolean",
+      "Navigator.doNotTrack:string", "Navigator.javaEnabled:boolean", "Navigator.pdfViewerEnabled:boolean",
+      "Navigator.plugins:object", "Navigator.mimeTypes:object"]},
+    {"family": "navigator.plugins", "tier": "device", "members": [
+      "PluginArray.length:number", "PluginArray.item:object", "PluginArray.namedItem:object",
+      "MimeTypeArray.length:number", "MimeTypeArray.item:object", "MimeTypeArray.namedItem:object",
+      "Plugin.name:string", "Plugin.description:string", "Plugin.filename:string", "Plugin.length:number",
+      "MimeType.type:string", "MimeType.description:string", "MimeType.suffixes:string"]},
+    {"family": "client_hints", "tier": "device", "members": [
+      "Navigator.userAgentData:object", "NavigatorUAData.brands:list", "NavigatorUAData.mobile:boolean", "NavigatorUAData.platform:string",
+      {"id": "NavigatorUAData.getHighEntropyValues", "value": "promise", "refine": {"by": "result_keys", "as": "id", "note": "architecture, bitness, brands, formFactor, fullVersionList, mobile, model, platform, platformVersion, uaFullVersion, wow64"}},
+      "NavigatorUAData.toJSON:object"]},
+    {"family": "network_info", "tier": "device", "members": [
+      "Navigator.connection:object", "Navigator.getBattery:promise", "Navigator.onLine:boolean",
+      "NetworkInformation.effectiveType:string", "NetworkInformation.downlink:number", {"id": "NetworkInformation.downlinkMax", "value": "number", "desktop": false, "note": "behind the Blink runtime flag NetInfoDownlinkMax; the catalog marks it not shipped in Chrome 143 and it is absent in desktop Chromium 153 (it did ship in earlier releases)"},
+      "NetworkInformation.rtt:number", "NetworkInformation.saveData:boolean", {"id": "NetworkInformation.type", "value": "string", "desktop": false, "note": "behind the Blink runtime flag NetInfoDownlinkMax; the catalog marks it not shipped in Chrome 143 and it is absent in desktop Chromium 153 (it did ship in earlier releases)"},
+      "BatteryManager.level:number", "BatteryManager.chargingTime:number", "BatteryManager.dischargingTime:number", "BatteryManager.charging:boolean"]},
+    {"family": "screen", "tier": "device", "members": [
+      "Screen.width:number", "Screen.height:number", "Screen.availWidth:number", "Screen.availHeight:number", "Screen.availLeft:number",
+      "Screen.availTop:number", "Screen.colorDepth:number", "Screen.pixelDepth:number", "Screen.orientation:object", "Screen.isExtended:boolean",
+      "ScreenOrientation.type:string", "ScreenOrientation.angle:number",
+      "Window.devicePixelRatio:number", "Window.outerWidth:number", "Window.outerHeight:number", "Window.innerWidth:number", "Window.innerHeight:number",
+      "Window.screenX:number", "Window.screenY:number", "Window.screenLeft:number", "Window.screenTop:number",
+      "VisualViewport.width:number", "VisualViewport.height:number", "VisualViewport.scale:number", "VisualViewport.offsetLeft:number", "VisualViewport.offsetTop:number"]},
+    {"family": "canvas", "tier": "device", "members": [
+      "HTMLCanvasElement.toDataURL:string",
+      {"id": "HTMLCanvasElement.toBlob", "value": "bytes", "result": "callback:0"},
+      {"id": "OffscreenCanvas.convertToBlob", "value": "promise"},
+      "CanvasRenderingContext2D.getImageData:object", "OffscreenCanvasRenderingContext2D.getImageData:object", "ImageData.data:bytes"]},
+    {"family": "webgl", "tier": "device", "members": [
+      {"id": "WebGLRenderingContext.getParameter", "value": "object", "refine": {"by": "arg", "index": 0, "as": "id", "table": "gl_params"}},
+      {"id": "WebGL2RenderingContext.getParameter", "value": "object", "refine": {"by": "arg", "index": 0, "as": "id", "table": "gl_params"}},
+      "WebGLRenderingContext.getSupportedExtensions:list", "WebGL2RenderingContext.getSupportedExtensions:list",
+      {"id": "WebGLRenderingContext.getShaderPrecisionFormat", "value": "object", "refine": {"by": "arg", "index": [0, 1], "as": "detail"}},
+      {"id": "WebGL2RenderingContext.getShaderPrecisionFormat", "value": "object", "refine": {"by": "arg", "index": [0, 1], "as": "detail"}},
+      "WebGLRenderingContext.getContextAttributes:object", "WebGL2RenderingContext.getContextAttributes:object",
+      {"id": "WebGLRenderingContext.readPixels", "value": "bytes", "result": "out_arg:6"},
+      {"id": "WebGL2RenderingContext.readPixels", "value": "bytes", "result": "out_arg:6"},
+      "WebGLShaderPrecisionFormat.rangeMin:number", "WebGLShaderPrecisionFormat.rangeMax:number", "WebGLShaderPrecisionFormat.precision:number"]},
+    {"family": "audio", "tier": "device", "members": [
+      "AudioBuffer.getChannelData:bytes",
+      {"id": "AudioBuffer.copyFromChannel", "value": "bytes", "result": "out_arg:0"},
+      {"id": "AnalyserNode.getFloatFrequencyData", "value": "bytes", "result": "out_arg:0"},
+      {"id": "AnalyserNode.getByteFrequencyData", "value": "bytes", "result": "out_arg:0"},
+      {"id": "AnalyserNode.getFloatTimeDomainData", "value": "bytes", "result": "out_arg:0"},
+      {"id": "AnalyserNode.getByteTimeDomainData", "value": "bytes", "result": "out_arg:0"},
+      "OfflineAudioContext.startRendering:promise", "OfflineAudioCompletionEvent.renderedBuffer:object", "DynamicsCompressorNode.reduction:number",
+      "BaseAudioContext.sampleRate:number", "AudioContext.baseLatency:number", "AudioContext.outputLatency:number", "AudioDestinationNode.maxChannelCount:number"]},
+    {"family": "webrtc", "tier": "device", "members": [
+      "RTCSessionDescription.sdp:string", "RTCPeerConnection.localDescription:object", "RTCPeerConnection.currentLocalDescription:object",
+      "RTCPeerConnection.pendingLocalDescription:object", "RTCPeerConnectionIceEvent.candidate:object",
+      "RTCIceCandidate.candidate:string", "RTCIceCandidate.address:string", "RTCIceCandidate.relatedAddress:string"]},
+    {"family": "timezone_locale", "tier": "device", "members": [
+      {"id": "Date.getTimezoneOffset", "value": "number", "catalog": false, "standard": "ECMAScript"},
+      {"id": "Intl.DateTimeFormat.resolvedOptions", "value": "object", "catalog": false, "standard": "ECMA-402",
+       "refine": {"by": "result_keys", "as": "id", "note": "locale, calendar, numberingSystem, timeZone, hourCycle, hour12, ..."}}]},
+    {"family": "device_list", "tier": "device", "members": [
+      "MediaDevices.enumerateDevices:promise", "MediaDeviceInfo.deviceId:string", "MediaDeviceInfo.groupId:string", "MediaDeviceInfo.label:string", "MediaDeviceInfo.kind:string",
+      "SpeechSynthesis.getVoices:list", "SpeechSynthesisVoice.name:string", "SpeechSynthesisVoice.lang:string", "SpeechSynthesisVoice.voiceURI:string", "SpeechSynthesisVoice.localService:boolean",
+      {"id": "Permissions.query", "value": "promise", "refine": {"by": "arg_field", "index": 0, "field": "name", "as": "detail"}},
+      "PermissionStatus.state:string"]},
+    {"family": "cookie", "tier": "state", "members": ["Document.cookie:string"]},
+    {"family": "storage", "tier": "state", "members": [
+      {"id": "Storage.getItem", "value": "string", "refine": {"by": "arg", "index": 0, "as": "detail"}}]},
+    {"family": "layout_probe", "tier": "probe", "members": [
+      "HTMLElement.offsetWidth:number", "HTMLElement.offsetHeight:number", "Element.getBoundingClientRect:object", "Element.getClientRects:list",
+      "Element.clientWidth:number", "Element.clientHeight:number", "Element.scrollWidth:number", "Element.scrollHeight:number",
+      "CanvasRenderingContext2D.measureText:object", "OffscreenCanvasRenderingContext2D.measureText:object", "TextMetrics.width:number",
+      "DOMRect.width:number", "DOMRect.height:number", "DOMRectReadOnly.width:number", "DOMRectReadOnly.height:number"]},
+    {"family": "feature_probe", "tier": "probe", "members": [
+      "FontFaceSet.check:boolean", "FontFaceSet.load:promise", "HTMLMediaElement.canPlayType:string", {"id": "MediaSource.isTypeSupported", "value": "boolean", "static": true},
+      {"id": "CSS.supports", "value": "boolean", "static": true}, "MediaQueryList.matches:boolean"]}
+  ],
+  "v1_exceptions": {
+    "NetworkInformation.onchange": "event-handler property; v1's rule '^NetworkInformation\\.' was broader than the values it meant",
+    "PluginArray.refresh": "method that returns undefined; no value to label",
+    "Screen.left": "not a Chrome member (not in the Blink IDL catalog); a name from BFAD's VisibleV8 list",
+    "ScreenOrientation.lock": "method that returns a promise of nothing; v1's '^ScreenOrientation\\.' rule was broader than the values it meant",
+    "ScreenOrientation.unlock": "returns undefined; same rule as ScreenOrientation.lock",
+    "WebGLRenderingContext.getContextAttribute": "not a Chrome member (singular; the real one is getContextAttributes); a typo in a list v1 hooked from"
+  },
+  "v1_taint_wrapped": ["CSS.supports", "MediaSource.isTypeSupported"],
+  "language_probes": {
+    "family": "feature_probe", "tier": "probe",
+    "note": "Not API members. The runtime labels `'x' in window|navigator|document|CSS|screen` and `typeof window.x` with the id `in:<receiver>.<x>` or `typeof:<receiver>.<x>`. These produced 90% of v1's rows on ebay.com (ontouchstart, setInterval); they exist only under --implicit."
+  },
+  "deferred": [
+    "StorageManager.estimate, MediaCapabilities.decodingInfo, Navigator.getGamepads, IndexedDB reads, font enumeration through document.fonts (FontFaceSet iteration), CSS computed styles (getComputedStyle) as sources: reviewed, not added in M2, because the BFAD lists and the ebay baseline do not show them carrying data. Add with a line in this file when a run shows them."
+  ]
+}

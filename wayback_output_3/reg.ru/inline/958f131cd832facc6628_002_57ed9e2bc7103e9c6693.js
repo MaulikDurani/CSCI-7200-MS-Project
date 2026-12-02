@@ -1,0 +1,5 @@
+/*<![CDATA[*/
+var REGRU = {"from_order":"","mode":"register","site_url_prefix_hosting":"https://hosting.reg.ru","is_production":"1","chat_url":"https://webchat.reg.ru/","site_url_prefix_main":"","user":"","user_id":"","visitor_group":"guest"},
+    Site  = {"App":{"Auth":{"Modules":{},"Managers":{}},"BugReporter":{},"Collections":{},"Views":{},"Models":{}},"Analytics":{"EventHandlers":{},"Ecommerce":{"addProduct":{},"addImpression":{}},"IsEnabled":{"google":0,"ecommerce":"1","seldon":0}},"User":{"ShopcartItemsSize":"","IsRetailOrAnonym":"1","IsReseller":""},"Data":{},"Config":{"ShopLots":{"MinPriceStart":"100","MinPriceLimit":"0.3","MaxPriceStart":"9999999"},"Phones":{"Support":"8-800-555-34-78","Moscow":"+7 (495) 580-11-11"},"Recaptcha":{"MaxAttemts":"10","BanMinutes":"10","Key":"6LcylQwTAAAAAPKTEL635kPeHfKSTEz5_bX7QxWb"},"JS":{"Auth":"/js2/authorize_tabs.~47FC89.js","BugReporter":"/js2/bug-reporter.~3DDD95.js","ShimsRoot":"/js2/shims/","ZeroClipboard":"/js2/jquery/zclip/ZeroClipboard.~E0EE0B.swf","Placeholder":"/js2/shims/placeholder.~E89D70.js"}}},
+    lang = 'ru', ru = true, en = '',    static_prefix = '';
+/*]]>*/

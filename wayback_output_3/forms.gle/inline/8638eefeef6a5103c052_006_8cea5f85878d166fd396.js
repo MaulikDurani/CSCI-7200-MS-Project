@@ -1,0 +1,1 @@
+window['_wjdc'] = function (d) {window['_wjdd'] = d};

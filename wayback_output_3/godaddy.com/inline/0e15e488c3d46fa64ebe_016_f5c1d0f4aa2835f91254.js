@@ -1,0 +1,1 @@
+(function(){function n(n){n.forEach(function(n){try{var t=new XMLHttpRequest;t.open("GET",n);t.send()}catch(i){console.log(`Prefetch Asset failed ${n}`,i.message)}})}window.cms=window.cms||{};window.cms.prefetchAssets=window.cms.prefetchAssets||{};window.cms.prefetchAssets.fetchAssets=n})()

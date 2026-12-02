@@ -1,0 +1,1 @@
+var ajaxurl = 'https://www.brave.com/wp-admin/admin-ajax.php';

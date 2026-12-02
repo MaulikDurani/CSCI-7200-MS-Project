@@ -1,0 +1,1 @@
+(function(){"use strict";function e(){function e(){return Boolean(document.createElement("link").relList?.supports?.("preload"))}e()||document.querySelectorAll('link[rel="preload"]').forEach((e=>{e.onload="",e.rel="stylesheet"}))}return e})()({});

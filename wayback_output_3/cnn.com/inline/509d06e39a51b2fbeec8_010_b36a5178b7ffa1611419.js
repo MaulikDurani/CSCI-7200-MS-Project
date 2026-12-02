@@ -1,0 +1,1 @@
+(function (d) {var e;e = d.createElement('script');e.type = 'text/javascript';e.onload = function _onJSMDLoad(e) {jQuery(d).triggerAnalyticsReady();};e.src = '//cdn.cnn.com/analytics/cnnexpan/jsmd.min.js';d.getElementsByTagName('head')[0].appendChild(e);})(document);

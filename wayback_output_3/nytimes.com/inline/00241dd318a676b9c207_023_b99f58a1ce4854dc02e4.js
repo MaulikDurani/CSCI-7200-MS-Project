@@ -1,0 +1,1 @@
+window.magnum.writeLogo('small', 'https://a1.nyt.com/assets/homepage/20171009-110023/images/foundation/logos/', '', '', 'standard', 'site-index-branding-link', '');

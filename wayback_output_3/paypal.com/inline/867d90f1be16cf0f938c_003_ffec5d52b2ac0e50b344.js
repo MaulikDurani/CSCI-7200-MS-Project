@@ -1,0 +1,26 @@
+(function(){
+    function loadScript(src, cb) {
+      var s, r, t;
+      r = false;
+      s = document.createElement("script");
+      s.type = "text/javascript";
+      s.src = src;
+      s.onload = s.onreadystatechange = function() {
+        if (!r && (!this.readyState || this.readyState == "complete")) {
+          r = true;
+          cb();
+        }
+      };
+      t = document.getElementsByTagName("body")[0];
+      t.appendChild(s);
+    }
+    function mountCode() {
+        if (typeof window !== "undefined" && window.document && window.document.createElement) {
+            var appElement = React.createElement(window.PageBundle.default,   {modelData: window.modelData});
+            ReactDOM.hydrate(appElement, window.document.getElementById("app-element-mountpoint"));
+        }
+    }
+    window.addEventListener('load', function() {
+        loadScript("https://www.paypalobjects.com/marketing-resources/js/e7/d02b569f5cd5c298d2b3e7d00e4b4de7851a5e.js", mountCode);
+    });
+})();
